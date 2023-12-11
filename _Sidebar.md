@@ -1,1 +1,1 @@
-#[Home](https://github.com/KonradHeinser/EBSGFramework/wiki)
+# [Home](https://github.com/KonradHeinser/EBSGFramework/wiki)
