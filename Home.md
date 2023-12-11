@@ -4,6 +4,9 @@ Please note that this wiki assumes that you have a basic understanding of how to
 
  - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities
 
+
+ - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
+
 # Requiring this mod
 ### To make this a hard requirement (your mod will not work if this mod isn't enabled), add the following code to your about.xml:
 
