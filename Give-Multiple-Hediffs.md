@@ -1,5 +1,7 @@
 This acts like Vanilla's GiveHediff, but allows for a lot more options. Each individual hediff can be assigned the same tags as what GiveHediff would give, so for example, you can make it apply buff A to both target and caster, buff B to only target, and buff C to only caster, all in one ability comp. The hediff comp accepts one input, a list of hediffsToGive. The hediff to give tags are:
 
+---
+
  - hediffDef : Each desired hediff will require its own list item.
  - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain.
  - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target.
@@ -7,6 +9,8 @@ This acts like Vanilla's GiveHediff, but allows for a lot more options. Each ind
  - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single tag.
  - replaceExisting : Default (false) : If true, removes the old hediff and adds a new one with the designated severity. If false, adds severity to the old one if it exists, or adds a new one.
  - severity : Default (1) : Starting severity or, if replaceExisting is false, added severity.
+
+---
 
 Example of comp in an ability that adds those generic buffs mentioned earlier.
 
