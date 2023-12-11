@@ -1,3 +1,27 @@
-Welcome to the EBSGFramework wiki!
+The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the code that was made for the Biotech Style Genes and Superhero Genes series. Having it in one framework like this makes it easy for me to use the code across multiple EBSG mods, and, on the off chance anyone is actually interested, it allows people to use this code in their own mods. My goal with this wiki is to help other people use this code, and to help me use this code in a couple weeks when I've forgotten what I added.
 
-I ain't got shit yet. Please come back later!
+Please note that this wiki assumes that you have a basic understanding of how to code in Rimworld, so if anything doesn't make sense please make sure you first take a [look at the modding wiki](https://www.rimworldwiki.com/wiki/Modding_Tutorials) to be walked through various basic modding concepts.
+
+ - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities
+
+# Requiring this mod
+### To make this a hard requirement (your mod will not work if this mod isn't enabled), add the following code to your about.xml:
+
+In modDependencies
+```
+    <li>
+      <packageId>EBSG.Framework</packageId>
+      <displayName>Expanded Biotech Style Genes Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+      <downloadUrl>https://github.com/KonradHeinser/EBSGFramework</downloadUrl>
+    </li>
+```
+In loadAfter: `<li>EBSG.Framework</li>`
+
+### To make this a soft requirement (your mod will work without this, but certain parts won't be active) add the following code depending on situation:
+
+If you have entire defs or patches that are only active with this mod enabled, add this to your LoadFolders.xml, and make the relevant folders :
+
+ ```<li IfModActive="EBSG.Framework">1.4/Mods/EBSGFramework</li>```
+
+If only a few specific things rely on this framework (i.e. a couple defs or some comps) add this after the thing : `MayRequire="EBSG.Framework"`
