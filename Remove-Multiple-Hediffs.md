@@ -33,6 +33,7 @@ Example of comp in an ability that removes most injuries with the most basic of 
                     <li>AcidBurn</li>
                     <li>BloodLoss</li>
                 </hediffs>
+                <recursiveChecks>3</recursiveChecks> <!--No reason to have this, but maybe I'm paranoid-->
             </li>
         </comps>
 ```
