@@ -4,3 +4,15 @@
  - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain)
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
  - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
+
+# [Genes]()
+
+# [Hediffs]()
+
+# [Thoughts]()
+
+# [Equip Restrict]()
+
+# [Hive Mind Genes]()
+
+# [Dynamic Resource Genes]()
