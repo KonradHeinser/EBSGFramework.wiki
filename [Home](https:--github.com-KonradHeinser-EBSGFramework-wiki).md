@@ -1,0 +1,2 @@
+# Abilities
+[Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/RemoveMultipleHediffs)
