@@ -1,5 +1,7 @@
 This ability comp inherits from the bloodfeeder mark, but makes it more broadly usable as the bloodfeeder comp will always add bloodfeeder marks, even when not desired. There are 3 required tags (will get errors if missing), and several optional ones(Have defaults or can be ignored). 
 
+---
+
 Required
  - hemogenGain : Due to how hemogen is coded, these values should be 1% what you desire. For example, if you want to gain 10 hemogen, put 0.1
  - resistanceGain : Increases resistance of the target if applicable.
@@ -14,6 +16,8 @@ Optional
  - replacementHediff : If this is given a hediffDef, then that will be applied on the target's neck (gotta keep up the vampire theme here).
  - hediffToSelf : Hediff added to self.
  - damageSelf : Default (false) : While false, AoEs cast by the pawn should ignore them.
+
+---
 
 Adapted example from Superhero Genes (using EBSG comp instead of SHG). This is one of the Hemomancer abilities available to Hemothieves.
 
