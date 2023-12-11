@@ -24,4 +24,4 @@ If you have entire defs or patches that are only active with this mod enabled, a
 
  ```<li IfModActive="EBSG.Framework">1.4/Mods/EBSGFramework</li>```
 
-If only a few specific things rely on this framework (i.e. a couple defs or some comps) add this after the thing : `MayRequire="EBSG.Framework"`
+If only a few specific things rely on this framework (i.e. a couple defs or some comps) add this in the tag : `MayRequire="EBSG.Framework"`
