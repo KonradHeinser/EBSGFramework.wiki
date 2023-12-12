@@ -9,7 +9,7 @@
 
 # [Hediffs]()
 
-# [Stats]()
+# [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
 
 # [Thoughts]()
 
