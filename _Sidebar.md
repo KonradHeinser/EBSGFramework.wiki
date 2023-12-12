@@ -15,6 +15,6 @@
 
 # [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 
-# [Hive Mind Genes]()
+# [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes)
 
 # [Dynamic Resource Genes]()
