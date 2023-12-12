@@ -11,7 +11,7 @@
 
 # [Thoughts]()
 
-# [Equip Restrict]()
+# [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 
 # [Hive Mind Genes]()
 
