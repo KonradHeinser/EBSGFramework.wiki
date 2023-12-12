@@ -9,6 +9,8 @@
 
 # [Hediffs]()
 
+# [Stats]()
+
 # [Thoughts]()
 
 # [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
