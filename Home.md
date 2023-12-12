@@ -4,7 +4,7 @@ Please note that this wiki assumes that you have a basic understanding of how to
 
  - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities
 
-
+ - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
 
 # Requiring this mod
