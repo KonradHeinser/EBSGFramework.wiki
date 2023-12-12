@@ -18,3 +18,4 @@
 # [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes)
 
 # [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
+ - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes)
