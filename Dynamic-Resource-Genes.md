@@ -6,4 +6,12 @@ Now for minor caveats. Interacting with other resources is limited. There is an 
 
 Enough rambling though, let's get into coding the Resource Gene. If you're just starting, these are in the order you are most likely to need them.
 
+Basic Mod Extension for genes
+```
+	<modExtensions>
+            <li Class="SuperHeroGenesBase.DRGExtension">
+            </li>
+	</modExtensions>
+```
+
 The pages have not been made yet. Please come back later!
