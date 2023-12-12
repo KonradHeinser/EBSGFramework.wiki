@@ -1,4 +1,4 @@
-# Main Resource Gene
+## Main Resource Gene
 The most important portion of the DRG system is the Resource Gene itself. This is the gene referenced by all other parts of the system, and handles the bars, the hediffs, and even the primary resource packs pawns look for. A lot of this system is handled by the normal GeneDef stuff, meaning all DRGs should have this stuff within the GeneDef itself:
 
 ```
