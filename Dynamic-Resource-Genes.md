@@ -5,3 +5,5 @@ Just to be clear, don't expect to make weird resource genes like Alpha Gene's me
 Now for minor caveats. Interacting with other resources is limited. There is an ability to convert from one DRG to another, but that cannot convert with Hemogen, any SHG resource, or any resource added by a mod that isn't a DRG, unless you use the standard individual cost comps. You also won't get a special alert for your resource, just a generic "low on a resource". There isn't a way to specify what resource, so I left it generic.
 
 Enough rambling though, let's get into coding the Resource Gene. If you're just starting, these are in the order you are most likely to need them.
+
+The pages have not been made yet. Please come back later!
