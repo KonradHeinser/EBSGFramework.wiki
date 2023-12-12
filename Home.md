@@ -2,9 +2,10 @@ The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the
 
 Please note that this wiki assumes that you have a basic understanding of how to code in Rimworld, so if anything doesn't make sense please make sure you first take a [look at the modding wiki](https://www.rimworldwiki.com/wiki/Modding_Tutorials) to be walked through various basic modding concepts.
 
- - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities
- - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization
+ - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
+ - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
  - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
+ - [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes) - Create hives that gain hediffs when your hive roles reach your specified thresholds.
  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
 
 # Requiring this mod
