@@ -21,7 +21,7 @@ In modDependencies
 ```
 In loadAfter: `<li>EBSG.Framework</li>`
 
-### To make this a soft requirement (your mod will work without this, but certain parts won't be active) add the following code depending on situation:
+### To make this a soft requirement (the core of your mod will work without this framework, but certain parts won't be active) add the following code depending on situation:
 
 If you have entire defs or patches that are only active with this mod enabled, add this to your LoadFolders.xml, and make the relevant folders :
 
