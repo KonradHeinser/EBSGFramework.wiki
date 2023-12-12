@@ -15,7 +15,7 @@ In modDependencies
     <li>
       <packageId>EBSG.Framework</packageId>
       <displayName>Expanded Biotech Style Genes Framework</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163</steamWorkshopUrl>
       <downloadUrl>https://github.com/KonradHeinser/EBSGFramework</downloadUrl>
     </li>
 ```
