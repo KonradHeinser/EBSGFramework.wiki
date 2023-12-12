@@ -1,5 +1,5 @@
 ## Main Resource Gene
-The most important portion of the DRG system is the Resource Gene itself. This is the gene referenced by all other parts of the system, and handles the bars, the hediffs, and even the primary resource packs pawns look for. A lot of this system is handled by the normal GeneDef stuff, meaning all DRGs should have this stuff within the GeneDef itself:
+The most important portion of the DRG system is the Resource Gene itself. This is the gene referenced by all other parts of the system, and handles the bars, the hediffs, and even the primary resource packs pawns look for. A lot of this system is handled by the normal GeneDef stuff, meaning all main DRGs should have this stuff within the GeneDef itself:
 
 ```
         <geneClass>EBSGFramework.ResourceGene</geneClass>
@@ -14,6 +14,7 @@ The most important portion of the DRG system is the Resource Gene itself. This i
         <resourceDescription>Insert resource description here.</resourceDescription>
         <resourceLabel>insert resource label here</resourceLabel>
 ```
+### Bar customizing
 
 All of that stuff will tell the game that the resource gene is, well a resource. Below all of these would be the extension itself, which gives details about what the code needs to do with the resource. Lets start with customizing the bar, and telling the code that this is the main gene.
 
@@ -29,6 +30,8 @@ All of that stuff will tell the game that the resource gene is, well a resource.
             </li>
 	</modExtensions>
 ```
+### Max resource and related hediffs
+
 Next up will be demonstrating the tags that alter the maximum values the stat can have, and what happens when the maximum or minimum are reached. It's important to note that maximum and maxStat are mutually exclusive.
 ```
 	<modExtensions>
@@ -50,6 +53,60 @@ Next up will be demonstrating the tags that alter the maximum values the stat ca
             </li>
 	</modExtensions>
 ```
+### Ingestion
+
+And the final, but probably most important, thing to deal with is telling the gene what things will give the resource. This is split into two categories, resource packs and generic raw foods. The raw foods part may seem weird to some, but those who use Hemogenic a lot may have noticed that raw human flesh gives a bit of Hemogen when consumed. The amount given is based on the nutrition of each item, and the number of items consumed.
+```
+	<modExtensions>
+            <li Class="EBSGFramework.DRGExtension">
+                <!--Basics-->
+		<isMainGene>True</isMainGene> <!--Tells the code that this is the gene handling the resource manipulation-->
+<!--Does as their name implies. If you want to see them in action, make the RGBs two very different colors-->
+                <barColor>(255, 255, 0)</barColor> 
+                <barHighlightColor>(205, 205, 50)</barHighlightColor>
+                <iconThing>Uranium</iconThing> 
+
+                <!--Limit stuff-->
+                <maximum>10</maximum>
+                <maxStat>maxStatDefName</maxStat>
+                <maxFactorStat>maxFactorStatDefName</maxFactorStat>
+                <cravingHediff>cravingHediffDefName</cravingHediff>
+                <overchargeHediff>overchargeHediffDefName</overchargeHediff>
+
+                <!--Resource Packs-->
+                <resourcePacksAllowed>True</resourcePacksAllowed> <!--True is the default value for this, and you should only set it to false if you don't have resource packs-->
+                <resourcePacks> <!--This should only include items that actually have a related outcome doer-->
+                    <li>ResourcePackDefName</li>
+                </resourcePacks>
+                <gainStat>gainStatDefName</gainStat> <!--Optional. Increases resources gained from packs-->
+
+                <!--Ingestion Effects-->
+                <checkIngestion>True</checkIngestion> <!--If this is not manually set to true, then the code just assumes there aren't special effects-->
+                <eggIngestionEffect>0.04</eggIngestionEffect> <!--As far as I know, it only counts what Rimworld knows is a raw egg-->
+                <drugIngestionEffect>0.04</drugIngestionEffect> <!--Probably won't do much since most drugs don't have nutrition, and aren't consumed in massive quantities-->
+                <corpseIngestionEffect>0.04</corpseIngestionEffect> <!--Still not 100% sure if this works, but it should activate if someone picks up a corpse to eat it-->
+                <humanlikeIngestionEffect>0.04</humanlikeIngestionEffect> <!--Hemogen uses 0.0375 for this. Only covers raw meat from a humanlike source-->
+                <genericMeatIngestionEffect>0.04</genericMeatIngestionEffect> <!--Non-human raw meat. If you want all meat to be covered, set both to the same value-->
+            </li>
+	</modExtensions>
+```
+---
+
+## Draining genes
+
+The final thing to cover is drain/regen genes, similar to HemogenDrain. These require almost nothing. Slap this code into a GeneDef, and you have yourself a draining gene. Make the loss negative, and you have a regeneration gene.
+```
+        <resourceLabel>insert resource label here</resourceLabel>
+        <geneClass>EBSGFramework.ResourceDrainGene</geneClass>
+        <prerequisite>InsertMainGeneDefNameHere</prerequisite> <!--All that really matters is that the main resource gene is always there-->
+        <resourceLossPerDay>0.1</resourceLossPerDay> <!--Losing 10 per day-->
+        <modExtensions>
+	    <li Class="EBSGFramework.DRGExtension">
+                <mainResourceGene>InsertMainGeneDefNameHere</mainResourceGene> <!--This must be whatever the main resource gene is-->
+	    </li>
+	</modExtensions>
+
+```
 
 ---
 
@@ -58,7 +115,7 @@ Adapted Superhero Genes resource for Radiomancers, a type of superhero that uses
     <GeneDef ParentName="SHG_ArchetypeBase">
         <defName>SHG_Archetypes_Radiomancer</defName>
         <label>radiomancer</label>
-        <description>Radiomancers constantly generate massive amounts of energy in their body. This was achieved by splicing specific portions of a Superhero Gene, then recombining them into something that makes the pawn in question a biological reactor.</description>
+        <description>There was a lengthy description here, but I killed it for this example.</description>
         <iconPath>Archetypes/Gene_Radiomancer</iconPath>
         <prerequisite />
         <geneClass>EBSGFramework.ResourceGene</geneClass>
@@ -70,7 +127,7 @@ Adapted Superhero Genes resource for Radiomancers, a type of superhero that uses
         <resourceGizmoType>EBSGFramework.GeneGizmo_ResourceGene</resourceGizmoType>
         <showGizmoOnWorldView>false</showGizmoOnWorldView>
         <showGizmoWhenDrafted>true</showGizmoWhenDrafted>
-        <resourceDescription>A special form of radiation that supheroes constantly generate within their body using large amounts of excess life force granted by fragments of the Superhero Gene that were spliced into the parent gene(s).</resourceDescription>
+        <resourceDescription>I have murdered another description!</resourceDescription>
         <resourceLabel>radiation</resourceLabel>
         <biostatArc>1</biostatArc>
         <resourceLossPerDay>-0.1</resourceLossPerDay>
