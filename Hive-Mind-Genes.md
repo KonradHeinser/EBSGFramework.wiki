@@ -56,3 +56,5 @@ Part of an [Example Hive](https://github.com/KonradHeinser/EBSGHiveMindExample/b
 	</modExtensions>
     </GeneDef>
 ```
+
+Note: The current system only allows for 3 hediffs per checked role, but future versions may increase this to 5, 7, 9, etc.
