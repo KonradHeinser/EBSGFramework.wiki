@@ -9,7 +9,7 @@ Enough rambling though, let's get into coding the Resource Gene. If you're just 
 Basic Mod Extension for genes
 ```
 	<modExtensions>
-            <li Class="SuperHeroGenesBase.DRGExtension">
+            <li Class="EBSGFramework.DRGExtension">
             </li>
 	</modExtensions>
 ```
