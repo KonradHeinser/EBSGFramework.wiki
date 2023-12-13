@@ -15,3 +15,4 @@ Basic Mod Extension for genes
 ```
 
  - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) : Set up the main resource gene and drain/regen genes
+ - [Resource Packs](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs) : Add a special ingestion outcome doer that alters the resource
