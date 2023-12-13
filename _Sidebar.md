@@ -28,3 +28,5 @@
  - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes)
  - [Resource Packs](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs)
  - [Craving and Overcharge Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Craving-and-Overcharge-Hediffs)
+ - [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities)
+ - [Converting Resources](https://github.com/KonradHeinser/EBSGFramework/wiki/Converting-Resources)
