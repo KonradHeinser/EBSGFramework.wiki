@@ -14,4 +14,4 @@ Basic Mod Extension for genes
 	</modExtensions>
 ```
 
- - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) - Set up the main resource gene and drain/regen genes
+ - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) : Set up the main resource gene and drain/regen genes
