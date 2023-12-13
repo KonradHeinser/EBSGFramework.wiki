@@ -13,7 +13,13 @@
 
 # [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
 
-# [Thoughts]()
+# [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts)
+ - [People in the Colony](https://github.com/KonradHeinser/EBSGFramework/wiki/People-in-the-Colony)
+ - [Desired Genes Opinion Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Opinion-Precept)
+ - [Desired Genes Mood Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Mood-Precept)
+ - [Gene in Colony Mood Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept)
+ - [Gene in Colony Mood Toggle Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Toggle-Precept)
+ - [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept)
 
 # [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 
