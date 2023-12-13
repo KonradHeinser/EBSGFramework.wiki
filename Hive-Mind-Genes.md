@@ -1,7 +1,9 @@
 This extension allows you to make genes that make the carrier part of a hive. This works by having the pawn check for all other player pawns on the map that are in the same hive, then applying hediffs based on the lower and upper thresholds you set. For example, you can add a Core gene for a hive that has extreme debuffs when another core is in the hive, but provides bonuses when they are the only one. This Core can check for Drones in the hive, and apply hediffs based on how many are found. 
 
-Each gene can only add one hive role, but multiple genes can be added to the same pawn to make them perform multiple roles, or be part of multiple hives. This modExtension can be added to a gene with the following code:
+Each gene can only add one hive role, but multiple genes can be added to the same pawn to make them perform multiple roles, or be part of multiple hives. This class and modExtension can be added to a gene with the following code:
 ```
+        <geneClass>EBSGFramework.HiveMindGene</geneClass>
+
         <modExtensions>
 	     <li Class="EBSGFramework.HiveMindExtension">
                 <hiveKey>InsertHiveKeyHere</hiveKey>
