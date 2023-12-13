@@ -5,7 +5,7 @@
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
  - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 
-# [Genes]()
+# [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
 
 # [Hediffs]()
 
