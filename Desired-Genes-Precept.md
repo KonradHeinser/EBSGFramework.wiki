@@ -1,0 +1,78 @@
+This allows you to make precepts to judge any gene, which had to be made because the bloodfeeder precept only allows for one, very specific gene. This has two parts, the opinion of other pawns who have/lack the gene, and a mood for the pawn themselves having/lacking the gene. These are too easy to add to your xml to warrant a full explanation, so here's some adapted example from Superhero Genes.
+
+```
+    <ThoughtDef>
+        <defName>SHG_Supers_Loved_Opinion_Super</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_Precept_GeneExtension_Social</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>loved super</label> <!--Innate love for those with the Superhero Gene-->
+                <baseOpinionOffset>10</baseOpinionOffset>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <relatedGene>SuperHeroBase</relatedGene> <!--Gene that the code checks for-->
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>SHG_Supers_LovedSuper</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_Precept_HasRelatedGene</workerClass>
+        <stages>
+            <li>
+                <label>super self appreciation</label>
+                <description>I am a super. I can make a difference.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <relatedGene>SuperHeroBase</relatedGene>
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>SHG_Supers_Supremacy_Opinion_Super</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_Precept_GeneExtension_Social</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>super supremacy</label> <!--Innate hatred for those without the Superhero Gene-->
+                <baseOpinionOffset>-40</baseOpinionOffset>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <relatedGene>SuperHeroBase</relatedGene>
+                <checkNotPresent>True</checkNotPresent> <!--Defaults to false, and while true it makes this active if the pawn does NOT have the gene-->
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>SHG_Supers_SupremacySuper</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_Precept_HasRelatedGene</workerClass>
+        <stages>
+            <li>
+                <label>non-super self hatred</label>
+                <description>I am what I hate. I must find a way to discover my true potential.</description>
+                <baseMoodEffect>-15</baseMoodEffect>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <relatedGene>SuperHeroBase</relatedGene>
+                <checkNotPresent>True</checkNotPresent>
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+
+```
