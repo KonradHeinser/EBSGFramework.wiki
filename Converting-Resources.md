@@ -1,4 +1,4 @@
-Is set up similar to the normal resource using abilities, but uses a special comp:
+This is set up similar to the normal resource using abilities, but uses a special comp:
 
 ```
         <comps>
