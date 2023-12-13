@@ -1,7 +1,8 @@
 This workerClass applies one of 3 stages. In the first stage, the worker found no matches when it checked the relatedGene. The second stage is used when at least one match was found, but the leader does not meet the criteria. The third one is active when the leader does meet the criteria.
 
 Adapted examples from Superhero Genes
-``` <!--Seeing if anyone has the gene-->
+``` 
+    <!--Seeing if anyone has the gene-->
     <ThoughtDef>
         <defName>SHG_SuperColonist_Revered</defName>
         <thoughtClass>Thought_Situational</thoughtClass>
