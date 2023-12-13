@@ -7,6 +7,7 @@
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
  - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
+ - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder)
 
 # [Hediffs]()
 
