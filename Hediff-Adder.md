@@ -1,0 +1,22 @@
+To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't always better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if a new gene is added through any other method, like a gene randomizing hediff as a wild example.
+
+Here's all the options you can have from a mutated example
+```
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <modExtensions>
+	    <li Class="EBSGFramework.EBSGExtension">
+                <hediffsToApply>
+                    <li>
+                        <hediff>EBSG_DamagedKidney</hediff> <!--Each hediff you want to add requires its own li-->
+                        <bodyParts>
+                            <li>Kidney</li>
+                            <li>Kidney</li>
+                        </bodyParts>
+                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will increase the severity of an existing hediff when applicable, and if false it'll abort missing if there's already a hediff there-->
+                        <severity>0.5</severity> <!--This is the default value-->
+                    </li>
+                </hediffsToApply>
+                <vanishingGene>true</vanishingGene> <!--Makes the gene go away as soon as it's done adding the hediffs-->
+	    </li>
+	</modExtensions>
+```
