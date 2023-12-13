@@ -26,3 +26,5 @@
 
 # [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
  - [The Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes)
+ - [Resource Packs](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs)
+ - [Craving and Overcharge Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Craving-and-Overcharge-Hediffs)
