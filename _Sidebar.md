@@ -6,6 +6,7 @@
  - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
+ - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
 
 # [Hediffs]()
 
