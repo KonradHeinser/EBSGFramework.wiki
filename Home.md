@@ -4,6 +4,7 @@ Please note that this wiki assumes that you have a basic understanding of how to
 
  - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
  - [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
+ - [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
  - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
  - [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
  - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
