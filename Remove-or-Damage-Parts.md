@@ -6,7 +6,7 @@ The comp to remove a part looks like this:
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
                 <bodyPartsToRemove>
-                    <li>Kidney</li> <!--This should be the defName of whatever body part you want removed-->
+                    <li>Kidney</li> <!--This should be the defName of the body part you want removed-->
                 </bodyPartsToRemove>
             </li>
         </comps>
@@ -19,7 +19,7 @@ Alternatively, you can use the same comp to create a list of bodyPartsToDamage. 
             <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
                 <bodyPartsToDamage>
                     <li>
-                        <bodyPart>Kidney</bodyPart> <!--Like with removal, this should be the defName of the desired part-->
+                        <bodyPart>Kidney</bodyPart> <!--Like with removal, this should be a defName-->
                         <damagePercentage>0.5</damagePercentage> <!--Takes away half of the hit points-->
                     </li>
                 </bodyPartsToDamage>
