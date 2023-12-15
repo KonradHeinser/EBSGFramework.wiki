@@ -6,3 +6,4 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
  - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) : Gives injury repair/part regrowth based on hediff severity
  - [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non-Allies) : Version of give hediffs in an area around the pawn to only non-player pawns
  - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) : Adds and progresses new hediffs on the pawn when thresholds are passed
+ - [Hediff While Moving](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-While-Moving) : Throws hediffs on the pawn based on whether they are moving or not. Has separate lists for moving and not moving
