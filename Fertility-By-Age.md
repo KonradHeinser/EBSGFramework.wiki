@@ -1,4 +1,4 @@
-This extension can be used to change the effects age has on fertility, and due to its nature, is only really explainable with examples since most of the work is deciding on the curve which contains points in the format of (age in years, fertility multiplier). There are 3 options to choose from. First is to edit the normal curves in the gene's mod extension:
+This extension can be used to change the effects age has on fertility, and due to its nature, is only really explainable with examples since most of the work is deciding on the curve which contains points in the format of (age in years, fertility multiplier). There are two options to choose from. First is to edit the normal curves in the gene's mod extension:
 
 ```
         <modExtensions>
@@ -72,7 +72,7 @@ These two methods are mutually exclusive, and the first match the code finds wil
         </modExtensions>
 ```
 
-To avoid potential issues, this only goes with the first gene the pawn has, and that gene's overriding genes will be ignored, so don't try to give them grandchildren. If you want to make the gene incompatible with all other fertility by age genes add the following exclusion tag:
+To avoid potential issues, this only goes with the first gene the pawn has, and that gene's overriding genes will be ignored, so don't try to give them grandchildren. If you want to have fertility affected by age without actually changing the normal curve, you can use [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age). If you want to make the gene incompatible with all other fertility by age genes add the following exclusion tag:
 
 ```
         <exclusionTags>
