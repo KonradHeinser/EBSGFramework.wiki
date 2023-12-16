@@ -48,3 +48,13 @@ These categories don't really mix well together (apparels and weapons can if you
  - limitedToApparels : The only apparel the pawn can use are items on this list
  - limitedToWeapons : The only weapons the pawn can use are items on this list
  - forbiddenEquipments : The pawn cannot equip items on this list
+
+```
+        <modExtensions>
+            <li Class="EBSGFramework.EquipRestrictExtension">
+                <limitedToWeapons> <!--I don't trust you with sharp objects. Or guns. Or anything beyond a glorified stick-->
+                    <li>MeleeWeapon_Club</li>
+                </limitedToWeapons>
+            </li>
+	</modExtensions>
+```
