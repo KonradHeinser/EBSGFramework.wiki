@@ -20,3 +20,5 @@ Here's all the options you can have from a mutated example
 	    </li>
 	</modExtensions>
 ```
+
+Important note: If you leave onlyIfNew as false, make sure to test that the hediff itself is fine with that. For example, PsionicAmplifier needs to have onlyIfNew be true due to some issues with how it adds stuff.
