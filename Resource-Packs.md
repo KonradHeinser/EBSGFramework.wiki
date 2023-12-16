@@ -11,7 +11,7 @@ By this point I am going to assume that you have gone through the considerable w
 
 Now that I think about it, that doesn't have as much impact when I'm not dramatically switching slides or turning a camera. 
 
-All that separates a resource pack from any other food item is those 6 lines of code, 4 if you already have another ingestion outcome. If you want pawns to look for this item whenever they are low on resource (doesn't currently work automatically trying to lower the resource), make sure to add the Thing's DefName to the resource packs list on your main resource gene.
+All that separates a resource pack from any other food item is those 6 lines of code, 4 if you already have another ingestion outcome. If you want pawns to look for this item whenever they are low on resource (doesn't currently work for automatically trying to lower the resource), make sure to add the Thing's DefName to the resource packs list on your main resource gene.
 
 Full adapted code of example radiation pack for Superhero Genes
 ```
