@@ -1,5 +1,7 @@
 # [Home](https://github.com/KonradHeinser/EBSGFramework/wiki)
 
+# [Updates](https://github.com/KonradHeinser/EBSGFramework/wiki/Updates)
+
 # [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities)
  - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain)
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
