@@ -1,6 +1,7 @@
-To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't always better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if a new gene is added through any other method, like a gene randomizing hediff as a wild example.
+To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't always better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if a new gene is added through any other method, like a gene randomizing hediff as a wild example. 
 
-Here's all the options you can have from a mutated example
+Here's all the options you can have from a mutated example. If you want the hediff to apply to the full body instead of specific parts, all you need to do is not include the body parts tag, and the code will apply it to the full body
+
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
         <modExtensions>
