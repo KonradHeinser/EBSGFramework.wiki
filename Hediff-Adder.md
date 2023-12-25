@@ -3,7 +3,13 @@ To head off any comments, I know Vanilla Expanded Framework has a hediff adding 
 Here's all the options you can have from a mutated example. If you want the hediff to apply to the full body instead of specific parts, all you need to do is not include the body parts tag, and the code will apply it to the full body
 
 ```
+        <!--Basic gene class for genes that don't need to use another class-->
         <geneClass>EBSGFramework.HediffAdder</geneClass>
+
+        <!--Use this in place of Gene_HemogenDrain-->
+        <geneClass>SuperHeroGenesBase.Gene_HemoHediffAdder</geneClass>
+
+
         <modExtensions>
 	    <li Class="EBSGFramework.EBSGExtension">
                 <hediffsToApply>
