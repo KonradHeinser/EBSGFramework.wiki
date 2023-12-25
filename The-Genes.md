@@ -110,6 +110,12 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 ---
 
+## Hediff Adder
+
+If you want to have the initial or drain genes apply a specific hediff when added similar to what [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) does, you can do that by adding the same extension as what Hediff Adder uses. You do not need a special gene class to do this as the functionality is built directly into the DRG Gene classes.
+
+---
+
 Adapted Superhero Genes resource for Radiomancers, a type of superhero that uses a specialized form of radiation.
 ```
     <GeneDef ParentName="SHG_ArchetypeBase">
