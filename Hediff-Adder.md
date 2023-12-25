@@ -7,7 +7,7 @@ Here's all the options you can have from a mutated example. If you want the hedi
         <geneClass>EBSGFramework.HediffAdder</geneClass>
 
         <!--Use this in place of Gene_HemogenDrain-->
-        <geneClass>SuperHeroGenesBase.Gene_HemoHediffAdder</geneClass>
+        <geneClass>EBSGFramework.Gene_HemoHediffAdder</geneClass>
 
 
         <modExtensions>
