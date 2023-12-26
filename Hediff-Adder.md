@@ -19,7 +19,7 @@ Here's all the options you can have from a mutated example. If you want the hedi
                             <li>Kidney</li>
                             <li>Kidney</li>
                         </bodyParts>
-                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will increase the severity of an existing hediff when applicable, and if false it'll abort missing if there's already a hediff there-->
+                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will increase the severity of an existing hediff when applicable, and if false it'll abort if the hediff is already there-->
                         <severity>0.5</severity> <!--This is the default value-->
                     </li>
                 </hediffsToApply>
