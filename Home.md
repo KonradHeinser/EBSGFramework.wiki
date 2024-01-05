@@ -2,6 +2,8 @@ The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the
 
 Please note that this wiki assumes that you have a basic understanding of how to code in Rimworld, so if anything doesn't make sense please make sure you first take a [look at the modding wiki](https://www.rimworldwiki.com/wiki/Modding_Tutorials) to be walked through various basic modding concepts.
 
+If you have questions or things you'd like added, please take them to [the Discord server](https://discord.gg/7CSmJ28yTu) or [the Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163). 
+
  - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
  - [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
  - [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
