@@ -3,7 +3,7 @@ The most important portion of the DRG system is the Resource Gene itself. This i
 
 ```
         <geneClass>EBSGFramework.ResourceGene</geneClass>
-        <resourceLossPerDay>-0.1</resourceLossPerDay> <!--Negative means regeneration. A -1 would mean regenerating 100 per day-->
+        <resourceLossPerDay>1</resourceLossPerDay> <!--Negative means regeneration. A -1 would mean regenerating 100 per day-->
         <resourceGizmoThresholds>
             <li>0.25</li>
             <li>0.5</li>
