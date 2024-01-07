@@ -8,7 +8,7 @@ This page will record the latest updates to the framework, and what said updates
     - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) can be psychic. The psychic effects can be applied globally like normal ability comps, or on specific hediff sets
     - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) is extended to include all gene classes added by the framework, including hive genes and additional fertility by age. It is built directly into those classes, so nothing new needs to occur to use the hediff adder
     - [Ingestible Dependency Genes]() : Create dependency on any ingestible things. This accepts both things and thing categories, and will check ingredient lists (if enabled) to see if a meal the pawn consume happens to fit the criteria
-    - More stuff that can't be mentioned until I've solidified the ideas
+    - More stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
 
