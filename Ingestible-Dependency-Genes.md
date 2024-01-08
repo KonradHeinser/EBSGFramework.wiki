@@ -16,7 +16,9 @@ You need a positive severity per day for the automatic description to generate t
 
 ```
         <comps>
-<!--This is equivalent to the normal dependency genes. The thresholds are 5, 30, and 60 days with the normal severities-->
+<!--This is equivalent to the normal dependency genes. 
+The thresholds are 5, 30, and 60 days with the normal severities-->
+
             <li Class="HediffCompProperties_SeverityPerDay">
                 <severityPerDay>0.2</severityPerDay> 
                 <minAge>13</minAge>
