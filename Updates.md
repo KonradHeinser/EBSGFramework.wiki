@@ -3,11 +3,14 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Early 2024: Major update of various parts
-    - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) can be psychic. This can be added to the comp the same way it would be added to any other ability comp
-    - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) gains a cost factor stat (for CompProperties_AbilityResourceCost), and a passive regeneration/drain stat (attached to the main gene)
-    - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) can be psychic. The psychic effects can be applied globally like normal ability comps, or on specific hediff sets
-    - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) is extended to include all gene classes added by the framework, including hive genes and additional fertility by age. It is built directly into those classes, so nothing new needs to occur to use the hediff adder
-    - [Ingestible Dependency Genes]() : Create dependency on any ingestible things. This accepts both thing defs and thing categories, and will check ingredient lists (if enabled) to see if a meal the pawn consume happens to fit the criteria
+    - New things
+      - [Ingestible Dependency Genes]() : Create dependency on any ingestible things. This accepts both thing defs and thing categories, and will check ingredient lists (if enabled) to see if a meal the pawn consume happens to fit the criteria
+
+    - Updates
+      - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) can be psychic. This can be added to the comp the same way it would be added to any other ability comp
+      - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) gains a cost factor stat (for CompProperties_AbilityResourceCost), and a passive regeneration/drain stat (attached to the main gene)
+      - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) can be psychic. The psychic effects can be applied globally like normal ability comps, or on specific hediff sets
+      - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) is extended to include all gene classes added by the framework, including hive genes and additional fertility by age. It is built directly into those classes, so nothing new needs to occur to use the hediff adder
     - More stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
