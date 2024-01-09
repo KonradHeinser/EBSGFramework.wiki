@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
  - Early 2024: Major update of various parts
     - New things
       - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) : Create dependency on any ingestible things. This accepts both thing defs and thing categories, and will check ingredient lists (if enabled) to see if a meal the pawn consume happens to fit the criteria
+      - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) : Create genes that alter the passion and level of skills you choose, or completely random ones. This allows for skill changes to be added directly to individual genes so you don't have to rely on the template system
 
     - Updates
       - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) can be psychic. This can be added to the comp the same way it would be added to any other ability comp
