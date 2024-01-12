@@ -50,6 +50,8 @@ Next up will be demonstrating the tags that alter the maximum values the stat ca
                 <maxFactorStat>maxFactorStatDefName</maxFactorStat> <!--Multiplies whatever maximum is set above by the value of this stat-->
                 <cravingHediff>cravingHediffDefName</cravingHediff> <!--When the resource is out, this hediff starts climbing-->
                 <overchargeHediff>overchargeHediffDefName</overchargeHediff><!--When the resource is at the max, this hediff starts climbing-->
+                <gainStat>gainStatDefName</gainStat> <!--Multiplies any resource gains from non-gene, non-ability sources-->
+                <passiveFactorStat>passiveStatDefName</passiveFactorStat> <!--Multiplies the effects of resource genes and resource drain genes-->
 
             </li>
 	</modExtensions>
