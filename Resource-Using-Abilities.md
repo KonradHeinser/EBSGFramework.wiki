@@ -5,6 +5,8 @@ These act the same as hemogen cost abilities, they just use a different class an
             <li Class="EBSGFramework.CompProperties_AbilityResourceCost">
                 <resourceCost>0.10</resourceCost> <!--Consumes 10 resource-->
                 <mainResourceGene>InsertResourceDefNameHere</mainResourceGene>
+                <costFactorStat>InsertStatDefNameHere</costFactorStat>
+                <checkMaximum>True</checkMaximum> <!--Default (True) Checks the resource maximum to see if the ability can be used. If set to false, then the user will still be able to use abilities that pass the limit, and that excess will be stored to offset future resource losses-->
             </li>
         </comps>
 ```
