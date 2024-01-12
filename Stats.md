@@ -1,4 +1,4 @@
-These are just generic stats created within the framework that can be attached anywhere that would normally mess with stats, from traits to hediffs to genes to some other stuff I'm sure. There's nothing special to do to use them. Stats with a minimum value, then a factor of 0 will only bring it as close to 0 as the minimum allows.
+These are just generic stats created within the framework that can be attached anywhere that would normally mess with stats, from traits to hediffs to genes to some other stuff I'm sure. There's nothing special to do to use them. Stats with a minimum value that get a statFactor of 0 will only bring it as close to 0 as the minimum allows.
 
  - EBSG_DeathrestEfficiency : Default (1) : Min (0.001) : Deathrest efficiency alters how long it takes a pawn to finish deathresting. The higher the efficiency, the faster the resting.
  - EBSG_PawnGestationSpeed : Default (1) : Min (0.001) : Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.
