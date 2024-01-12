@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Early 2024: Round 2 of the Major update of various parts
+    - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
 
@@ -18,14 +19,12 @@ This page will record the latest updates to the framework, and what said updates
       - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) : Sets the severity based on the number of nearby pawns. Can be customized to only include humans, only include player pawns, and only include non-player pawns
       - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) : Create genes that alter the passion and level of skills you choose, or completely random ones. This allows for skill changes to be added directly to individual genes so you don't have to rely on the template system
 
-
     - Updates
       - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) can be psychic. This can be added to the comp the same way it would be added to any other ability comp
       - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) gains a cost factor stat (for CompProperties_AbilityResourceCost), and a passive regeneration/drain stat (attached to the main gene)
       - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) can be psychic. The psychic effects can be applied globally like normal ability comps, or on specific hediff sets
       - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) is extended to include all gene classes added by the framework, including hive genes and additional fertility by age. It is built directly into those classes, so nothing new needs to occur to use the hediff adder
       - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) gains removeHediffAfterwards (Default True). When set to false, the hediff in question will try to stick around after creating genes. Should only be set to false if there are other purposes for the hediff that can't be satisfied by adding multiple hediffs
-    - More stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
 
