@@ -75,12 +75,12 @@ Example from SHG - Only the Hemomancer. This ability create a burst around the c
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBurst">
                 <radius>10</radius>
-				<damageDef>Burn</damageDef>
-				<injureSelf>false</injureSelf>
-				<explosionSound>Foam_Impact</explosionSound>
-				<postExplosionThing>SHG_BloodMist</postExplosionThing>
-				<postExplosionThingChance>100</postExplosionThingChance>
-				<damageAmount>40</damageAmount>
+		<damageDef>Burn</damageDef>
+		<injureSelf>false</injureSelf>
+		<explosionSound>Foam_Impact</explosionSound>
+		<postExplosionThing>SHG_BloodMist</postExplosionThing>
+		<postExplosionThingChance>100</postExplosionThingChance>
+		<damageAmount>40</damageAmount>
             </li>
             <li Class="EBSGFramework.CompProperties_AbilityBloodDrain">
                 <hemogenGain>0.1</hemogenGain>
@@ -94,24 +94,23 @@ Example from SHG - Only the Hemomancer. This ability create a burst around the c
         </comps>
     </AbilityDef>
 
-
-	<ThingDef Name="SHG_BaseGas" Abstract="True">
-		<thingClass>Gas</thingClass>
-		<label>gas</label>
-		<category>Gas</category>
-		<altitudeLayer>Gas</altitudeLayer>
-		<useHitPoints>false</useHitPoints>
-		<tickerType>Normal</tickerType>
-		<graphicData>
-			<graphicClass>Graphic_Gas</graphicClass>
-			<shaderType>Transparent</shaderType>
+    <ThingDef Name="SHG_BaseGas" Abstract="True">
+	<thingClass>Gas</thingClass>
+	<label>gas</label>
+	<category>Gas</category>
+	<altitudeLayer>Gas</altitudeLayer>
+	<useHitPoints>false</useHitPoints>
+	<tickerType>Normal</tickerType>
+	<graphicData>
+	    <graphicClass>Graphic_Gas</graphicClass>
+	    <shaderType>Transparent</shaderType>
             <texPath>Things/Gas/Puff</texPath>
             <drawSize>2.2</drawSize>
-		</graphicData>
+	</graphicData>
         <gas>
             <rotationSpeed>10</rotationSpeed>
         </gas>
-	</ThingDef>
+    </ThingDef>
 
     <ThingDef ParentName="SHG_BaseGas">
         <defName>SHG_BloodMist</defName>
