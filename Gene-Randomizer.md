@@ -23,6 +23,7 @@ These are all the tags that can be added to the comp:
  - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
  - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
  - geneSets : This is the list of gene lists. The simple appearance of it looks similar to this
+ - removeHediffAfterwards : Default (True) : If you can't apply multiple hediffs for some reason and need this hediff to do more, set this to false
 
 ```
                 <geneSets>
