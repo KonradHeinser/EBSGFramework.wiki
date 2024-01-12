@@ -9,6 +9,7 @@ Here's all the options you can have from a mutated example. If you want the hedi
         <!--Use this in place of Gene_HemogenDrain-->
         <geneClass>EBSGFramework.Gene_HemoHediffAdder</geneClass>
 
+        <!--If you're using any other class within this framework, you don't need a special class-->
 
         <modExtensions>
 	    <li Class="EBSGFramework.EBSGExtension">
