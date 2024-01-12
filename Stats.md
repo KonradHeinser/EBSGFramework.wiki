@@ -4,6 +4,10 @@ These are just generic stats created within the framework that can be attached a
  - EBSG_PawnGestationSpeed : Default (1) : Min (0.001) : Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.
  - EBSG_BloodlossRecoveryBonus : Default (0) : Min (-1) : Alters how quickly pawns recover from bloodloss. At 0%, the pawn recovers blood at the normal rate, while at 100% the pawn recovers from bloodloss twice as fast as normal. It is recommended to only use offsets for this.
 
+---
+
+Example of one of the stats in use. This doesn't really require extra work on your part, so I didn't provide examples of all of them:
+
 ```
     <GeneDef ParentName="EBSG_DeathrestSpeedBase">
         <defName>EBSG_AbysmalDeathrestSpeed</defName>
