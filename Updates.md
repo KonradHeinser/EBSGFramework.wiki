@@ -4,8 +4,6 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Early 2024: Round 2 of the Major update of various parts
-    - New Things
-      -
     - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
