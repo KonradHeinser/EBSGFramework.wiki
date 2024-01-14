@@ -8,6 +8,8 @@ Biome Genes allow you to make genes that cause carriers to have preferences for 
         </modExtensions>
 ```
 
+---
+
 Most of the customizing tags within this extension use lists to allow for multiple effects more easily. I'm giving it in list form as there isn't really a practical way for me to demonstrate every single one individually, but the example at the bottom shows how you can use a lot of these. The following list includes all tags available for this class, separated by category:
 
  - Need Offsets - This isn't for the main extension area, but the individual need offsets. For an example of what I mean, scroll to the bottom where a gene changes the amount of recreation the pawn has, or to [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) where you can find a similar effect in ability form. All 5 needOffsetsPerHour have these options:
