@@ -8,7 +8,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Januray 14, 2024
+ - Soonish, 2024
+    - Added [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) : Ability comp that offsets the need level of all need defs you specify. Includes option for multiplying specific offsets by a stat value
+    - Added [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes) : Genes that offset needs and add hediffs based on what biome the pawn is in. Also includes options for water near the pawn (while in a map) and effects while it's raining
+
+ - January 14, 2024
     - Added [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
     - Expanded [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) to be able to create xenophiles/xenophobes
 
