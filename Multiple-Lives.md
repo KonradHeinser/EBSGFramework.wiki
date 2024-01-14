@@ -3,7 +3,7 @@ If at first you don't succeed, die die again. This hediff comp allows you to cre
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_MultipleLives">
-                <extraLives>1</extraLives> <!--If set to -666, then the pawn should have infinite lives, this is always required-->
+                <extraLives>1</extraLives> <!--If set to -666, then the pawn has infinite lives, always required-->
             </li>
         </comps>
 ```
