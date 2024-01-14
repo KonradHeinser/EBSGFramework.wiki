@@ -26,6 +26,7 @@
  - [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies)
  - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
  - [Hediff While Moving](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-While-Moving)
+ - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives)
  - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts)
  - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) 
  - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration)
