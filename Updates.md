@@ -8,8 +8,6 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Soonish, 2024
-
  - January 14, 2024
     - Added [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
     - Expanded [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) to be able to create xenophiles/xenophobes
