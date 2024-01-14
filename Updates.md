@@ -4,6 +4,8 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Early 2024: Round 2 of the Major update of various parts
+    - New Things
+      - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
     - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
