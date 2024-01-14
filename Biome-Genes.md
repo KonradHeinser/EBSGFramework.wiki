@@ -45,6 +45,14 @@ Most of the customizing tags within this extension use lists to allow for multip
    - hediffsWhileOutOfWater : List of HediffDefs
    - needOffsetsPerHourNotInWater : List of need offsets
 
+
+If the carrier is intended to enjoy water, you can include the gene on the relax in water job list with the below patch operation, simply switching out InsertGeneDefNameHere with your gene's defName. If you have multiple genes to add to the list, you can add more li's, and should add some new lines and proper indentation:
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/JoyGiverDef[defName="EBSG_RelaxInWater"]/modExtensions/li[@Class="EBSGFramework.EBSGExtension"]/relatedGenes</xpath>
+        <value><li>InsertGeneDefNameHere</li></value>
+    </Operation>
+
 ---
 
 Example of a gene which makes the carrier prefer wet climates and being around water. The hediffs I made for this didn't actually do anything, just had labels similar to their defName:
@@ -103,4 +111,9 @@ Example of a gene which makes the carrier prefer wet climates and being around w
             </li>
         </modExtensions>
     </GeneDef>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/JoyGiverDef[defName="EBSG_RelaxInWater"]/modExtensions/li[@Class="EBSGFramework.EBSGExtension"]/relatedGenes</xpath>
+        <value><li>AquaticGene</li></value>
+    </Operation>
 ```
