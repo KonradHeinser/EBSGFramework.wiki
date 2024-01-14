@@ -10,7 +10,7 @@ These classes can be applied to ThoughtDefs to apply various moods and effects. 
  - [Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept) : Make precept opinions/moods for someone having or missing specific genes
  - [Gene in Colony Mood Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept) : Make precept moods that for having or missing specific genes
  - [Gene in Colony Mood Toggle Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Toggle-Precept) : Creates mood with one stage that either is or is not active based on a present, or completely absent, gene
- - [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) : Makes it so everyone feels specific emotions about the carrier of a gene/genes
+ - [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) : Makes it so everyone feels specific emotions about the carrier of a gene/genes, or create a xenophobic/philic gene
  - [People in the Colony](https://github.com/KonradHeinser/EBSGFramework/wiki/People-in-the-Colony) : Make thoughts similar to Reclusive
  - [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept) : Creates moods based on the trees the pawn sees without making them care about trees being chopped down
 
