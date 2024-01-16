@@ -45,7 +45,7 @@ Any customization beyond this point will require the EBSGExtension, so if you wa
 ```
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
-                <maxWaterDistance>5</maxWaterDistance> <!--Tells the code to count water within 5 tiles-->
+                <maxWaterDistance>5</maxWaterDistance><!--Tells the code to count water within 5 tiles-->
             </li>
         </modExtensions>
 ```
@@ -55,7 +55,7 @@ You can make the thought use multiple levels by adding a list of thresholds in t
 ```
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
-                <maxWaterDistance>5</maxWaterDistance> <!--Tells the code to count water within 5 tiles-->
+                <maxWaterDistance>5</maxWaterDistance><!--Tells the code to count water within 5 tiles-->
                 <thresholds>
                     <li>1</li>
                     <li>3</li>
