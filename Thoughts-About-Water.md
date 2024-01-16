@@ -68,7 +68,7 @@ You can make the thought use multiple levels by adding a list of thresholds in t
 
 ---
 
-Example of a thought that provides increased mood the more water is nearby, up to 40 if there are 10 water tiles within a radius of 5
+Example of a thought that provides increased mood the more water is nearby, up to 40 if there are 10 water tiles within a radius of 5, but only for pawns with the imaginary WaterLover trait
 
 ```
     <ThoughtDef>
