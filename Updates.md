@@ -6,6 +6,7 @@ This page will record the latest updates to the framework, and what said updates
  - Early 2024: Round 2 of the Major update of various parts
     - New Stuff
       - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
+      - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health off all parts a pawn has
     - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
