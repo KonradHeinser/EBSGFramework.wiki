@@ -8,10 +8,12 @@
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
  - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport)
  - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
+ - [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability)
  - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
  - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age)
+ - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes)
  - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age)
  - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance)
  - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder)
