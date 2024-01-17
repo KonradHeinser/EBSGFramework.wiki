@@ -5,4 +5,5 @@ These ability comps allow you to perform additional functions beyond what Vanill
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) : Give Hediff on steroids
   - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) : Upgraded version of the vanilla farskip
   - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster) : Works similar to word of love, but only makes the target feel opinions about the caster
+  - [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) : Ability comp that offsets the need level of all need defs you specify. Includes option for multiplying specific offsets by a stat value
  - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs) : Remove more than one hediff at a time
