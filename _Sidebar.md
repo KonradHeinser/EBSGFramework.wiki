@@ -35,6 +35,8 @@
 
 # [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
 
+# [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things)
+
 # [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts)
  - [Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept)
  - [Gene in Colony Mood Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept)
