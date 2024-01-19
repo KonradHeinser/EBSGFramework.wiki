@@ -8,6 +8,7 @@ If you have questions or things you'd like added, please take them to [the Disco
  - [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
  - [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
  - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
+ - [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things) - While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
  - [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
  - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
 
