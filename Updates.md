@@ -5,11 +5,13 @@ This page will record the latest updates to the framework, and what said updates
 
  - Early 2024: Round 2 of the Major update of various parts
     - New Stuff
-      - [Spawn Age Limiter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Gene class that allows you to force any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of your desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
+      - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
       - [New Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for kill satiety, comfort, beauty, mood, and recreation
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health off all parts a pawn has
       - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
       - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Adds extension stuff for thoughts to receive multipliers to their values based on the pawn's genes
+      - [Spawn Age Limiter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Gene class that allows you to force any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of your desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
+
 
     - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
