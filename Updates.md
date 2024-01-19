@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 
  - Early 2024: Round 2 of the Major update of various parts
     - New Stuff
+      - [Ingestible Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Ingestible outcome doer that causes the ingestion to cause effects based on the severity of the hediff added, a completely separate hediff, or a list of a bunch of hediffs
       - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
       - [New Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for kill satiety, comfort, beauty, mood, and recreation
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health off all parts a pawn has
