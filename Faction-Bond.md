@@ -1,4 +1,4 @@
-This hediff comp sets the related hediff's severity to be equal to the number of people in the faction with the hediff. This doesn't work with any other hediff that has a severity setting/changing comp. This comp checks specifically for the hediff defName, so two different hediff defs will be handled separately, but one hediff provided by two different sources will be on the same list.
+This hediff comp sets the related hediff's severity to be equal to the number of people in the faction with the hediff (i.e. 1 person with the hediff sets the severity to 1, while 3 pawns sets the severity to 3). This doesn't work with any other hediff that has a severity setting/changing comp. This comp checks specifically for the hediff defName, so two different hediff defs will be handled separately, but one hediff provided by two different sources will be on the same list.
 
 There aren't any extra options for this one, so all you need to do is add the comp into your hediff comps:
 
