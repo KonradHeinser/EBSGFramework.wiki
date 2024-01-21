@@ -11,8 +11,9 @@ This comp has the following tags available to it. Note that you probably shouldn
  - defaultSeverity : Default (1) : If the pawn is not drafted, in combat, or experiencing any of the listed mental states, this is the severity used
  - fightingSeverity : Default (2) : If the pawn is targeting a hostile and not experiencing any of the listed mental states, this is the severity used
  - draftedSeverity : Default (2) : If the pawn is drafted, not in combat, and not experiencing any of the listed mental states, this is the severity used. This can be set to the same severity as defaultSeverity or fightingSeverity to cause it to have the same effect as those
- - mentalStateEffects : A list of mental state defNames and the severity to use when under that state. Each li within this tag should have these two things:
-   - mentalState : The mental state defName. If empty, then as soon as the code reaches this point it will set the hediff severity to the below value as long as the pawn is in any mental state
+ - mentalStateEffects : A list of mental state defNames and the severity to use when under that state. Each li within this tag can have these things:
+   - mentalState : The mental state defName. If this and mentalStates are empty, then as soon as the code reaches this point it will set the hediff severity to the below value as long as the pawn is in any mental state
+   - mentalStates : A list of mental state defNames
    - mentalSeverity : Default (3) : If the pawn is in the required mental state, this is the severity used. Any number of mental states can be linked to the same severity, but each one must be listed individually
 
 ---
@@ -47,28 +48,16 @@ Generic example of a hediff that has all the violent mental breaks assign a seve
                 <fightingSeverity>2</fightingSeverity> <!--Technically not needed, but it's here as an example-->
                 <mentalStateEffects>
                     <li>
-                        <mentalState>Berserk</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>Slaughterer</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>MurderousRage</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>Tantrum</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>TargetedTantrum</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>BedroomTantrum</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>SadisticRage</mentalState>
-                    </li>
-                    <li>
-                        <mentalState>SocialFighting</mentalState>
+                        <mentalStates>
+                            <li>Berserk</li>
+                            <li>Slaughterer</li>
+                            <li>MurderousRage</li>
+                            <li>Tantrum</li>
+                            <li>TargetedTantrum</li>
+                            <li>BedroomTantrum</li>
+                            <li>SadisticRage</li>
+                            <li>SocialFighting</li>
+                        </mentalStates>
                     </li>
                     <li MayRequire="Ludeon.Rimworld.Ideology">
                         <mentalState>BerserkTrance</mentalState>
