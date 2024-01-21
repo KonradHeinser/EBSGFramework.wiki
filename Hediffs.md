@@ -12,6 +12,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 ---
 
  - Severity Setters : All of these hediff comps set the hediff severity statically, which makes them not work well with each other, or any other hediff comp that sets or changes severity:
+
    - [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond) : Sets the severity to be equal to the number of people in the faction on the current map that have the hediff
    - [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) : Hediff comp that sets the hediff's severity based on whether or not the pawn is drafted, undrafted, or in specific mental states
    - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) : Sets the severity based on the number of viable nearby pawns
