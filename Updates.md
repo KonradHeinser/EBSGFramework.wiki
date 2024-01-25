@@ -9,6 +9,7 @@ This page will record the latest updates to the framework, and what said updates
       - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
       - [New Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for kill satiety, comfort, beauty, mood, and recreation
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health of all parts a pawn has
+      - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called outgoing damage factor. Multiplies all damage the pawn does
       - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
       - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Adds extension stuff for thoughts to receive multipliers to their values based on the pawn's genes
       - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes) : Hediff comp that sets the hediff's severity based on how many allies on the map/in the caravan meet the genetic requirements. This will not work with any other hediff comp that sets or changes severity
