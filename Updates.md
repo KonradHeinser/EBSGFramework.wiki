@@ -14,6 +14,7 @@ This page will record the latest updates to the framework, and what said updates
       - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes) : Hediff comp that sets the hediff's severity based on how many allies on the map/in the caravan meet the genetic requirements. This will not work with any other hediff comp that sets or changes severity
       - [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) : Hediff comp that sets the hediff's severity based on whether or not the pawn is drafted, undrafted, or in specific mental states. This will not work with any other hediff comp that sets or changes severity
       - [Spawn Age Limiter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Gene class that allows you to force any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of your desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
+      - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All five types use the same options, so they are all on the same page
 
 
     - Stuff that can't be mentioned until I've solidified the ideas. Check back later
