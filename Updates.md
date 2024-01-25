@@ -5,16 +5,17 @@ This page will record the latest updates to the framework, and what said updates
 
  - Early 2024: Round 2 of the Major update of various parts
     - New Stuff
+      - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Hediff comp that creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
       - [Ingestible Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Ingestible outcome doer that causes the ingestion to cause effects based on the severity of the hediff added, a completely separate hediff, or a list of a bunch of hediffs
       - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
       - [New Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for kill satiety, comfort, beauty, mood, and recreation
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health of all parts a pawn has
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called outgoing damage factor. Multiplies all damage the pawn does
-      - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
-      - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Adds extension stuff for thoughts to receive multipliers to their values based on the pawn's genes
       - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes) : Hediff comp that sets the hediff's severity based on how many allies on the map/in the caravan meet the genetic requirements. This will not work with any other hediff comp that sets or changes severity
       - [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) : Hediff comp that sets the hediff's severity based on whether or not the pawn is drafted, undrafted, or in specific mental states. This will not work with any other hediff comp that sets or changes severity
       - [Spawn Age Limiter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Gene class that allows you to force any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of your desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
+      - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
+      - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Adds extension stuff for thoughts to receive multipliers to their values based on the pawn's genes
       - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All five types use the same options, so they are all on the same page
 
 
