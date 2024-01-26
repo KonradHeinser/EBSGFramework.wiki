@@ -17,7 +17,7 @@ For the basic portions of the ThoughtDef, you'll need a special worker class, al
 Here are all of the tags related to this worker. compoundingHatred is the only non-list tag:
  - checkedGenes : This is the only required tags, unless opinionOfAllOthers is true. The list of items is checked, and if any thought is found, then the opinion becomes active
  - opinionOfAllOthers : Default (False) : Causes the opinion to always be active, or if compounding hatred is true, to add 1 to the stage progress before checking for checkedGenes. You usually want to add a requiredGenes list if you want to make a xenophobe/phile gene
-    - nullifyingGenes changes its function to checking the other pawn's genes instead of checking their own
+    - nullifyingGenes will check the other pawn's genes instead of checking the carrier's
     - xenophilobic : Default (True) : When deciding on opinions of all others, nullify the thought if the other is the same xenotype. This is to allow xenophiles and xenophobes to use the same gene without having it included in the nullifyingGenes list
  - nullifyingGenes : If a pawn has one of these genes, then they will not have an opinion of the checked genes, and the thought will always be inactive for them. It is important to note that if a checked gene is not on this list, then you'll create a gene that loves/hates others with their gene, or any other checked gene
  - requiredGenes : This acts as a reverse to nullifyingGenes. The pawn must have one of these genes to consider looking through the genes of the pawn they are developing an opinion of
