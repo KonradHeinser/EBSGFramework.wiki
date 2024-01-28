@@ -3,7 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Early 2024: Round 2 of the Major update of various parts
+ - Soon(ish) 2024: Round 2 of the Major update of various parts
     - New Stuff
       - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Hediff comp that creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
       - [Ingestible Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Ingestible outcome doer that causes the ingestion to cause effects based on the severity of the hediff added, a completely separate hediff, or a list of a bunch of hediffs
