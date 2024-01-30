@@ -31,3 +31,29 @@ The only exception is the spawn age limiter because the HediffAdder inherits fro
 ```
 
 Important note: If you leave onlyIfNew as false, make sure to test that the hediff itself is fine with that. If, for whatever reason, errors are thrown, let me know so I can take a look at it.
+
+---
+
+Example of what the damaged kidney gene actually looks like:
+
+```
+    <GeneDef>
+        <defName>EBSG_DamagedKidney</defName>
+        <label>damaged kidney</label>
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <description>There was a description here.</description>
+        <displayCategory>EBSG_BodyParts</displayCategory>
+        <iconPath>EBSG/Gene_DamagedKidney</iconPath>
+        <displayOrderInCategory>0.1</displayOrderInCategory>
+        <biostatMet>1</biostatMet>
+        <exclusionTags><li>EBSG_Kidney</li></exclusionTags>
+        <customEffectDescriptions>
+            <li>One kidney loses 50% health on spawn.</li>
+        </customEffectDescriptions>
+        <modExtensions>
+	    <li Class="EBSGFramework.EBSGExtension">
+                <hediffsToApply><li><hediff>EBSG_DamagedKidney</hediff></li></hediffsToApply>
+            </li>
+	</modExtensions>
+    </GeneDef>
+```
