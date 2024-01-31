@@ -1,4 +1,4 @@
-This hediff comp gives the pawn specific genes based on the severity of the hediff it's attached to. While this was designed to be used with a [severity setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs), but any method for adding hediffs and changing their severity should make this work without issue. The comp demonstrated below shows all of the options, though if you'd like to add more gene sets, just make more copies of the list within genesAtSeverities: 
+This hediff comp gives the pawn specific genes based on the severity of the hediff it's attached to. While this was originally designed to be used with a [severity setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs), but any method for adding hediffs and changing their severity should make this work without issue. The comp demonstrated below shows all of the options, though if you'd like to add more gene sets, just make more copies of the list within genesAtSeverities: 
 
 ```
         <comps>
