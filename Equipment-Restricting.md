@@ -49,6 +49,11 @@ These categories don't really mix well together (apparels and weapons can if you
  - limitedToWeapons : The only weapons the pawn can use are items on this list
  - forbiddenEquipments : The pawn cannot equip items on this list
 
+These last few completely disable equipping anything in that category. Only use these if you never want the pawn to equip any of the covered equipment. It is recommended that any pawn that uses these spawn with a special pawn kind that lacks the related equipment as the only time the code is capable of checking these is when the pawn is actively trying to equip something, and only that something will be checked
+ - noEquipment : Default (False) : Completely stops the pawn from equipping anything
+ - noApparel : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls apparel
+ - noWeapons : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a weapon
+
 ```
         <modExtensions>
             <li Class="EBSGFramework.EquipRestrictExtension">
