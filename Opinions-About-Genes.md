@@ -70,6 +70,9 @@ Below is an example of what a xenophile thought would look like. The xenophile g
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <opinionOfAllOthers>True</opinionOfAllOthers>
+                <nullifyingGenes>
+                    <li>SHG_Psionist_UniversallyLiked</li>
+                </nullifyingGenes>
             </li>
         </modExtensions>
     </ThoughtDef>
