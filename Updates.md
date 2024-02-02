@@ -9,6 +9,7 @@ This page will record the latest updates to the framework, and what said updates
       - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Hediff comp that creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
       - [Ingestible Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Ingestible outcome doer that causes the ingestion to cause effects based on the severity of the hediff added, a completely separate hediff, or a list of a bunch of hediffs
       - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
+      - [Mutating Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Mutating-Genes) : Genes that alter a pawn's genes shortly after landing. These act as a lesser version of the [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) hediff comp
       - [New Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for kill satiety, comfort, beauty, mood, and recreation
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called healthiness. Multiplies the health of all parts a pawn has
       - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called outgoing damage factor. Multiplies all damage the pawn does
