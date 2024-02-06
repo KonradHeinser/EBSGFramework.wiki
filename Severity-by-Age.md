@@ -15,7 +15,7 @@ The options available are these:
 
 ---
 
-For these examples, I'm going to have to set a bit of a scene to help with understanding the different effects. For this example, all 3 pawns are exactly halfway through their life
+For these examples, I'm going to have to set a bit of a scene to help with understanding the different effects. For this example, all 3 pawns are exactly halfway through their life, and the additional factor is never changed from its 0.1 default value
  - A 4 year old raccoon with an 8 year life expectancy
  - A 40 year old human with an 80 year life expectancy and a lifespan factor of 1
  - An 80 year old human with an 80 year life expectancy and a lifespan factor of 2
