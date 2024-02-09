@@ -23,8 +23,6 @@ All of these change the rate that various needs change, assuming the pawn has sa
  - EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
  - EBSG_JoyFallRate : Changes the rate that the pawn's recreation need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
 
-\* While I have tested the stat as much as I can, there is a chance that I missed something, or that certain mods don't like what I'm doing. Make sure you test thoroughly to ensure neither situation causes you issues.
-
 ---
 
 Example of one of the stats in use. This doesn't really require extra work on your part, so I didn't provide examples of all of them:
@@ -43,3 +41,7 @@ Example of one of the stats in use. This doesn't really require extra work on yo
         </statFactors>
     </GeneDef>
 ```
+
+---
+
+\* While I have tested the stat as much as I can, there is a chance that I missed something, or that certain mods don't like what I'm doing. Make sure you test thoroughly to ensure neither situation causes you issues.
