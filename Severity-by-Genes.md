@@ -20,7 +20,7 @@ These are all the tags that can be attached to the comp. The first ones are put 
    - gene : Gene that is checked for to be valid
    - anyOfGene : A list of genes that are check for to be valid. Pawn must have any one of the genes
    - allOfGene : A list of genes that are check for to be valid. Pawn must have all of the genes
-   - effect : effect that is added to the base if the gene requirements are met
+   - effect : Amount that is added to the base if the gene requirements are met
    - statFactor : Multiplier of the effect. Stacks with geneEffectStatFactor if applicable
 
 ---
