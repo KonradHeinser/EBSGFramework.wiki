@@ -25,7 +25,7 @@ These are all the tags that can be attached to the comp. The first ones are put 
 
 ---
 
-This hediff has its severity increased by 0.5 every hour over the span of said hour if the pawn is not hemogenic, and if they are the hediff is increased by the pawn's InjuryHealingFactor + 0.5 because the effect of the hemogenic gene was never changed from its default value of 1:
+This hediff has its severity increased by 0.5 every day over the span of said day if the pawn is not hemogenic, and if they are the hediff is increased by the pawn's InjuryHealingFactor + 0.5 because the effect of the hemogenic gene was never changed from its default value of 1:
 
 ```
     <HediffDef ParentName="EBSG_TestHediffBase">
@@ -43,5 +43,4 @@ This hediff has its severity increased by 0.5 every hour over the span of said h
             </li>
         </comps>
     </HediffDef>
-
 ```
