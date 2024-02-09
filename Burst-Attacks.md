@@ -52,37 +52,45 @@ Turns out explosions have a lot of options available, as those are just the util
 Example from SHG - Only the Hemomancer. This ability create a burst around the caster with a radius of 10 that combined this comp with the [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) ability comp to create an "evaporating blood" effect:
 
 ```
-    <AbilityDef ParentName="SHGHemoThiefBase">
+    <AbilityDef>
         <defName>SHG_Hemomancer_BloodBoil</defName>
         <label>blood boil</label>
-        <description>Release invisible balls of hemogen all around you that cause everyone around you to suddenly suffer sever burns as some of their blood evaporates.\n\nThis will return some hemogen based on how many people are hit, and create a cloud around the Reaper that makes it harder for people to shoot.\n\nThis will not raise hemogen to be above 80%.</description>
+        <description>There was a description here.</description>
         <iconPath>Hemomancer/Thief/Gene_Hemomancer_BloodBoil</iconPath>
         <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
         <canUseAoeToGetTargets>True</canUseAoeToGetTargets>
         <ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>
-        <targetRequired>false</targetRequired>
         <showCastingProgressBar>true</showCastingProgressBar>
+        <aiCanUse>True</aiCanUse>
+        <category>Sanguophage</category>
         <cooldownTicksRange>2500</cooldownTicksRange>
         <statBases>
             <Ability_EffectRadius>10</Ability_EffectRadius>
+            <requireLineOfSight>False</requireLineOfSight>
         </statBases>
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
             <range>10</range>
             <drawAimPie>false</drawAimPie>
+            <warmupTime>1</warmupTime>
             <targetParams>
+                <canTargetPawns>True</canTargetPawns>
                 <canTargetSelf>True</canTargetSelf>
+                <canTargetBuildings>False</canTargetBuildings>
+                <canTargetLocations>False</canTargetLocations>
+                <canTargetMechs>False</canTargetMechs>
+                <canTargetPlants>False</canTargetPlants>
             </targetParams>
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBurst">
                 <radius>10</radius>
-		<damageDef>Burn</damageDef>
-		<injureSelf>false</injureSelf>
-		<explosionSound>Foam_Impact</explosionSound>
-		<postExplosionThing>SHG_BloodMist</postExplosionThing>
-		<postExplosionThingChance>100</postExplosionThingChance>
-		<damageAmount>40</damageAmount>
+                <damageDef>Burn</damageDef>
+                <injureSelf>false</injureSelf>
+                <explosionSound>Foam_Impact</explosionSound>
+                <postExplosionThing>SHG_BloodMist</postExplosionThing>
+                <postExplosionThingChance>100</postExplosionThingChance>
+                <damageAmount>40</damageAmount>
             </li>
             <li Class="EBSGFramework.CompProperties_AbilityBloodDrain">
                 <hemogenGain>0.1</hemogenGain>
