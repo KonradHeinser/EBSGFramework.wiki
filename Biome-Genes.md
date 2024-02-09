@@ -17,15 +17,39 @@ Most of the customizing tags within this extension use lists to allow for multip
    - offset : The base amount the need is changed by. A value of 1 would max out the need after 1 hour
    - offsetFactorStat : A multiplier on the offset
 
- - Good Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the good biome hediffs and need offsets are applied
+---
+
+ - Amazing Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
+   - amazingBiomes : List of BiomeDefs
+   - hediffsWhileInAmazingBiome : List of HediffDefs
+   - needOffsetsPerHourInAmazingBiome : List of need offsets
+
+ - Great Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
+   - greatBiomes : List of BiomeDefs
+   - hediffsWhileInGreatBiome : List of HediffDefs
+   - needOffsetsPerHourInGreatBiome : List of need offsets
+
+ - Good Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
    - goodBiomes : List of BiomeDefs
    - hediffsWhileInGoodBiome : List of HediffDefs
    - needOffsetsPerHourInGoodBiome : List of need offsets
 
- - Bad Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the bad biome hediffs and need offsets are applied
+ - Bad Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
    - badBiomes : List of BiomeDefs
    - hediffsWhileInBadBiome : List of HediffDefs
    - needOffsetsPerHourInBadBiome : List of need offsets
+
+ - Terrible Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
+   - terribleBiomes : List of BiomeDefs
+   - hediffsWhileInTerribleBiome : List of HediffDefs
+   - needOffsetsPerHourInTerribleBiome : List of need offsets
+
+ - Abysmal Biomes - If the pawn's current map, or caravan tile, has one of these biomes, the related hediffs and need offsets are applied
+   - abysmalBiomes : List of BiomeDefs
+   - hediffsWhileInAbysmalBiome : List of HediffDefs
+   - needOffsetsPerHourInAbysmalBiome : List of need offsets
+
+---
 
  - biomeOverridesWater : Default (False) : This belongs between sections as, if this is true, then the below stuff won't be checked unless the pawn is in a neutral biome (any BiomeDef that isn't listed)
 
@@ -45,6 +69,7 @@ Most of the customizing tags within this extension use lists to allow for multip
    - hediffsWhileOutOfWater : List of HediffDefs
    - needOffsetsPerHourNotInWater : List of need offsets
 
+---
 
 If the carrier is intended to enjoy water, you can include the gene on the relax in water job list with the below patch operation, simply switching out InsertGeneDefNameHere with your gene's defName. If you have multiple genes to add to the list, you can add more li's, and should add some new lines and proper indentation:
 
