@@ -59,6 +59,7 @@ Example from SHG - Only the Hemomancer. This ability create a burst around the c
         <iconPath>Hemomancer/Thief/Gene_Hemomancer_BloodBoil</iconPath>
         <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
         <canUseAoeToGetTargets>True</canUseAoeToGetTargets>
+        <targetRequired>false</targetRequired>
         <ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>
         <showCastingProgressBar>true</showCastingProgressBar>
         <aiCanUse>True</aiCanUse>
