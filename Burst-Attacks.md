@@ -49,14 +49,14 @@ Turns out explosions have a lot of options available, as those are just the util
 
 ---
 
-Example from SHG - Only the Hemomancer. This ability create a burst around the caster with a radius of 10 that combined this comp with the [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) ability comp to create an "evaporating blood" effect:
+Slightly altered example from SHG - Only the Hemomancer. This ability create a burst around the caster with a radius of 10 that combined this comp with the [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) ability comp to create an "evaporating blood" effect:
 
 ```
     <AbilityDef>
         <defName>SHG_Hemomancer_BloodBoil</defName>
         <label>blood boil</label>
         <description>There was a description here.</description>
-        <iconPath>Hemomancer/Thief/Gene_Hemomancer_BloodBoil</iconPath>
+        <iconPath>UI/Icons/Genes/Gene_Bloodfeeder</iconPath>
         <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
         <canUseAoeToGetTargets>True</canUseAoeToGetTargets>
         <targetRequired>false</targetRequired>
@@ -67,13 +67,13 @@ Example from SHG - Only the Hemomancer. This ability create a burst around the c
         <cooldownTicksRange>2500</cooldownTicksRange>
         <statBases>
             <Ability_EffectRadius>10</Ability_EffectRadius>
-            <requireLineOfSight>False</requireLineOfSight>
         </statBases>
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
             <range>10</range>
             <drawAimPie>false</drawAimPie>
             <warmupTime>1</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
             <targetParams>
                 <canTargetPawns>True</canTargetPawns>
                 <canTargetSelf>True</canTargetSelf>
