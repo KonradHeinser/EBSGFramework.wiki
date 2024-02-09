@@ -3,10 +3,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Soon(ish) 2024: Round 2 of the Major update of various parts
+ - Imminent 2024: Round 2 of the Major update of various parts
     - New Stuff
       - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) : Genes that grant abilities based on what other genes the pawn does or does not have
-      - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) expanded to include options for stopping pawns from equipping all equipment, all weapons, or all apparel
       - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Hediff comp that creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
       - [Ingestible Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Ingestible outcome doer that causes the ingestion to cause effects based on the severity of the hediff added, a completely separate hediff, or a list of a bunch of hediffs
       - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Ability comp that increases or decreases the experience a pawn has in the specified skill(s)
@@ -17,15 +16,19 @@ This page will record the latest updates to the framework, and what said updates
       - [New Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called psyfocus fall rate offset and psyfocus fall rate factor. The offset takes effect before the multiplier, and if the offset is negative, it slows psyfocus fall. It can even regenerate it if the offset decrease is greater than the fall rate the bar section causes
       - [Severity by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Age) : Hediff comp that sets the hediff's severity based on how old the pawn is. Includes some normalization options to handle some things having very different lifespans
       - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes) : Hediff comp that sets the hediff's severity based on how many allies on the map/in the caravan meet the genetic requirements. This will not work with any other hediff comp that sets or changes severity
+      - [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) : Hediff comp that sets the hediff's severity based on how various genetic requirements. This will not work with any other hediff comp that sets or changes severity
       - [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) : Hediff comp that sets the hediff's severity based on whether or not the pawn is drafted, undrafted, or in specific mental states. This will not work with any other hediff comp that sets or changes severity
+      - [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes) : Hediff comp that increases the hediff's severity based on how various genetic requirements
       - [Spawn Age Limiter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Gene class that allows you to force any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of your desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
       - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) : Hediff comp that adds genes temporarily based on the severity. Multiple gene sets can be made to cause the hediff to give genes based on various situations
       - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : ThoughtWorker that can be tied to traits or genes that sets stage based on nearby water
       - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Adds extension stuff for thoughts to receive multipliers to their values based on the pawn's genes
       - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All five types use the same options, so they are all on the same page
 
+    - Updates
+      - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) expanded to include options for stopping pawns from equipping all equipment, all weapons, or all apparel
+      - Expanded [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes) to include options for amazing biomes, great biomes, terrible biomes, and abysmal biomes
 
-    - Stuff that can't be mentioned until I've solidified the ideas. Check back later
 
 ---
 
