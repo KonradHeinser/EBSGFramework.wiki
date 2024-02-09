@@ -20,6 +20,8 @@ This ability comp allows you to create an explosion around the caster with as mu
 
 		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here-->
 		<injureSelf>false</injureSelf> <!--Default (False), while false, the caster will be on a "don't target" list-->
+                <injureAllies>true</injureAllies> <!--Default (True), while false, the caster and all pawns in their faction will be on a "don't target" list-->
+                <injureNonHostiles>true</injureNonHostiles> <!--Default (True), while false, only hostile pawns will be actively targetted-->
 		<damageAmount>40</damageAmount>
                 <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
                 <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to no penetration, so you'll need to set this manually-->
