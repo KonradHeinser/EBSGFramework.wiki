@@ -1,8 +1,29 @@
 These are just generic stats created within the framework that can be attached anywhere that would normally mess with stats, from traits to hediffs to genes to some other stuff I'm sure. There's nothing special to do to use them. Stats with a minimum value that get a statFactor of 0 will only bring it as close to 0 as the minimum allows.
 
- - EBSG_DeathrestEfficiency : Default (1) : Min (0.001) : Deathrest efficiency alters how long it takes a pawn to finish deathresting. The higher the efficiency, the faster the resting.
  - EBSG_PawnGestationSpeed : Default (1) : Min (0.001) : Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.
  - EBSG_BloodlossRecoveryBonus : Default (0) : Min (-1) : Alters how quickly pawns recover from bloodloss. At 0%, the pawn recovers blood at the normal rate, while at 100% the pawn recovers from bloodloss twice as fast as normal. It is recommended to only use offsets for this.
+ - EBSG_Healthiness : Default (1) : Min (0.1) : Increases the health and lethal damage threshold of the pawn. The higher this is, the more health all of the pawn's parts will have.
+ - EBSG_DeathrestEfficiency : Default (1) : Min (0.0001) : Deathrest efficiency alters how long it takes a pawn to finish deathresting. The higher the efficiency, the faster the resting.
+ - EBSG_GrowthPointRate : Default (1) : Min (0) : Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.
+ - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage.
+ - EBSG_PsyfocusFallRateOffset : Default (0) : Min (-999999) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
+ - EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
+
+---
+
+All of these change the rate that various needs change, assuming the pawn has said need. They all have a default value of 1, and a minimum value of 0.0001:
+
+ - EBSG_KillThirstRate : Changes the rate that the pawn's kill satiety need moves, assuming they have one. The lower this is, the less the pawn needs to murder.
+ - EBSG_ComfortRiseRate : Changes the rate that the pawn's comfort need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+ - EBSG_ComfortFallRate : Changes the rate that the pawn's comfort need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+ - EBSG_BeautyRiseRate : Changes the rate that the pawn's beauty need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+ - EBSG_BeautyFallRate : Changes the rate that the pawn's beauty need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+ - EBSG_MoodRiseRate : Changes the rate that the pawn's mood rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+ - EBSG_MoodFallRate : Changes the rate that the pawn's mood falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+ - EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+ - EBSG_JoyFallRate : Changes the rate that the pawn's recreation need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+
+ * While I have tested the stat as much as I can, there is a chance that I missed something, or that certain mods don't like what I'm doing. Make sure you test thoroughly to ensure neither situation causes you issues.
 
 ---
 
