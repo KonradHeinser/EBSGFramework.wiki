@@ -3,7 +3,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Imminent 2024: Round 2 of the Major update of various parts
+ - Early 2024
+   - Added [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
+
+ - February 08, 2024: Round 2 of the Major update of various parts
     - New Stuff
       - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) : Genes that grant abilities based on what other genes the pawn does or does not have
       - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Ability comp that has all the same options as bursts, but centers it on a selected target instead of always being on the caster. You can probably stack this with burst if so desired
