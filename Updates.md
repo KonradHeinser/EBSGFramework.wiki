@@ -3,8 +3,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Early 2024
+ - February 10, 2024
    - Added [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
+   - Minor bug fixes
 
  - February 08, 2024: Round 2 of the Major update of various parts
     - New Stuff
