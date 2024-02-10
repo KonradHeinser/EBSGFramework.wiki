@@ -4,6 +4,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
  - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Create explosions at a location with the ability to customize every viable option available to explosions
  - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : Create explosions around the caster with the ability to customize every viable option available to explosions
  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) : Give Hediff on steroids
+ - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
  - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Increase or decrease the experience a pawn has in specified skill(s)
  - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) : Upgraded version of the vanilla farskip
  - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster) : Works similar to word of love, but only makes the target feel opinions about the caster
