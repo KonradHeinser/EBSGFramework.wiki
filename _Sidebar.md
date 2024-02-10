@@ -7,6 +7,7 @@
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
 - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
+- [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
 - [Learn Skill](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill)
 - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport)
 - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
