@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 
  - February 10, 2024
    - Added [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
+   - Big fix for [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) that should make it save pawns properly now
    - Minor bug fixes
 
  - February 08, 2024: Round 2 of the Major update of various parts
