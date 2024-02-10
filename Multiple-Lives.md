@@ -9,7 +9,7 @@ If at first you don't succeed, die die again. This hediff comp allows you to cre
 ```
 
 After you've set up the maximum number of lives, you're going to need to decide what system is handling said lives, either the hediff severity or the hediff comp itself. If you use severity, then the max severity is going to determine how much hediff severity is taken each time a life is lost. These two tags are mutually exclusive
-  - daysToRecoverLife : Handled by the comp itself. If you have things that will influence hediff severity, but you don't want those things to influence life count, use this. If this is set to 0 and you aren't using severity, the pawn will never regain lives
+  - daysToRecoverLife : Default (0) : Handled by the comp itself. If you have things that will influence hediff severity, but you don't want those things to influence life count, use this. If this is set to 0 and you aren't using severity, the pawn will never regain lives
   - useSeverityNotDays : Default (False) : When set to true, this comp will use the hediff severity to determine life count, and reduce the severity whenever a life is lost (other than the final one). Each life takes an equal amount of severity, so if you have a special label for each life, make sure to set the minSeverities to those points
 
 The revival process itself also has some customization options. Please note that even if you want a pawn to revive instantly, you'll need to set one of these so the code knows that
