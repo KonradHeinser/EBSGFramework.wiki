@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Mid 2024 : AI porting
+ - Q2 2024 : AI porting
     - Port over all the stuff from SHG's AI into something a bit easier for anyone to use
 
 ---
