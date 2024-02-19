@@ -1,5 +1,9 @@
 This page will record the latest updates to the framework, and what said updates contain. If I'm presently working on a major update, that update will appear on the top of the list, and will expand based on what the update is almost guaranteed to contain. To make it a bit easier to read, each major update will also start a new section on this list.
 
+---
+
+ - Mid 2024 : AI porting
+    - Port over all the stuff from SHG's AI into something a bit easier for anyone to use
 
 ---
 
