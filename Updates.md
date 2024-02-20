@@ -8,7 +8,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - February 14, 2024
-   - [Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) and [Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) attacks now display their explosion radius properly
+   - [Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks now display their explosion radius properly
 
  - February 10, 2024
    - Added [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
