@@ -113,9 +113,23 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 ---
 
+## Conditional drains/regens
+
+Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some tags that allow you to only take effect when specific conditions are met.
+
+Or more accurately, it will have tags in the next update. I'm currently a bunch of them right now, and all the ones that I can get working will show up in place of this message when the next EBSG update is done.
+
+---
+
 ## Hediff Adder
 
 If you want to have the initial or drain genes apply a specific hediff when added similar to what [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) does, you can do that by adding the same extension as what Hediff Adder uses. You do not need a special gene class to do this as the functionality is built directly into the DRG Gene classes.
+
+---
+
+## Known bugs
+
+- If a drain gene is added at a different time from when the main gene is added, the gizmo does not report it on the list. After some experimentation, this appears to be a solely visual caused by limitations in when the drain gene list is made, which can only occur on add or post-reload. The drain/regen itself should still apply without issue though.
 
 ---
 
