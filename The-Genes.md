@@ -1,4 +1,5 @@
 ## Main Resource Gene
+
 The most important portion of the DRG system is the Resource Gene itself. This is the gene referenced by all other parts of the system, and handles the bars, the hediffs, and even the primary resource packs pawns look for. A lot of this system is handled by the normal GeneDef stuff, meaning all main DRGs should have this stuff within the GeneDef itself:
 
 ```
@@ -113,7 +114,7 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 ---
 
-## Conditional drains/regens
+## Conditional Draining / Regeneration
 
 Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some tags that allow you to only take effect when specific conditions are met.
 
@@ -127,7 +128,7 @@ If you want to have the initial or drain genes apply a specific hediff when adde
 
 ---
 
-## Known bugs
+## Known Bugs
 
 - If a drain gene is added at a different time from when the main gene is added, the gizmo does not report it on the list. After some experimentation, this appears to be a solely visual caused by limitations in when the drain gene list is made, which can only occur on add or post-reload. The drain/regen itself should still apply without issue though.
 
