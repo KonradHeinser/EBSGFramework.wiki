@@ -2,8 +2,16 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Q2 2024 : Thinking about abilities
+ - Q2 or Q3 2024 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
+
+---
+
+ - Q2 2024 : Some DRG and a lot of abilities
+   - [Aging Hediff Comp]() : Changes the pawn's age over time for however long the hediff is attached
+   - [Create Items Ability]() : Create things with a pattern system similar to vanilla's raise wall ability
+   - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) can check for certain conditions to be met before draining/regenerating the resource
+   - [Severity by Light Level]() : Use a light level curve to set the severity of the hediff
 
 ---
 
