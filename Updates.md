@@ -13,6 +13,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Create Linked Hediffs Ability]() : Adds a hediff to the target, and another hediff to the caster. If either die, the hediff on the other automatically goes away
    - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) can check for certain conditions to be met before draining/regenerating the resource
    - [Severity by Light Level]() : Use a light level curve to set the severity of the hediff
+   - [Severity Change per Attack]() : Changes the hediff's severity every time the pawn attacks based on the criteria set
 
 ---
 
