@@ -16,7 +16,7 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
                 <statRadius>InsertStatDefNameHere</statRadius> <!--Overrides radius with whatever stat value is found-->
                 <excludeRadius>1</excludeRadius> <!--Area around the caster that should be ignored-->
 
-		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here-->
+		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here as long as it is different from the damage def of the attack itself-->
 		<injureSelf>false</injureSelf> <!--Default (False), it is strongly recommended this one remains this way-->
 		<damageAmount>40</damageAmount>
                 <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
