@@ -14,7 +14,6 @@ This page will record the latest updates to the framework, and what said updates
 
  - Soon(ish) 2024 : Radiomancer stuff
    - [Aging Hediff Comp]() : Changes the pawn's age over time for however long the hediff is attached
-   - [Change Map Condition]() : Add map conditions like cold snaps and eclipses
    - [Create Items Ability]() : Create things with a pattern system similar to vanilla's raise wall ability
    - [Create Linked Hediffs Ability]() : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
    - [Display Severity]() : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left)
@@ -23,6 +22,7 @@ This page will record the latest updates to the framework, and what said updates
       - Also also includes a [DRG burst]() ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
    - [Severity by Light Level]() : Use a light level curve to set the severity of the hediff
    - [Severity Change per Attack]() : Changes the hediff's severity every time the pawn attacks based on the criteria set
+   - [Trigger Game Condition]() : Add map conditions like cold snaps and eclipses
    - Various minor bug fixes
 
  - February 14, 2024
