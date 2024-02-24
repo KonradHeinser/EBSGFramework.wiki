@@ -7,15 +7,17 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Q2 2024 : Some DRG and a lot of abilities
+ - Q2 2024 : Major update 3 (lots of experimenting on pawns)
+
+---
+
+ - Soon(ish) 2024 : Radiomancer stuff
    - [Aging Hediff Comp]() : Changes the pawn's age over time for however long the hediff is attached
    - [Create Items Ability]() : Create things with a pattern system similar to vanilla's raise wall ability
    - [Create Linked Hediffs Ability]() : Adds a hediff to the target, and/or a hediff on the caster. If the target dies, the hediff on the automatically goes away
    - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) can check for certain conditions to be met before draining/regenerating the resource
    - [Severity by Light Level]() : Use a light level curve to set the severity of the hediff
    - [Severity Change per Attack]() : Changes the hediff's severity every time the pawn attacks based on the criteria set
-
----
 
  - February 14, 2024
    - [Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks now display their explosion radius properly
