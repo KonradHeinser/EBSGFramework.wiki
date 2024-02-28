@@ -8,11 +8,11 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Q2 2024 : Major update 3 (lots of me experimenting on pawns)
-   - [Ability Validator]() : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
 
 ---
 
- - Soon(ish) 2024 : Radiomancer stuff
+ - Soon(ish) 2024 : SHG - Just the Radiomancer stuff
+   - [Ability Validator]() : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
    - [Aging Hediff Comp]() : Changes the pawn's age over time for however long the hediff is attached
    - [Create Items Ability]() : Create things with a pattern system similar to vanilla's raise wall ability
    - [Create Linked Hediffs Ability]() : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
