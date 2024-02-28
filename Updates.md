@@ -8,6 +8,9 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Q2 2024 : Major update 3 (lots of me experimenting on pawns)
+   - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Severity by Time of Day]() : Severity setter that uses a curve to assign severity based on progress through day
+   - [Skill Hediffs]() : Change skill levels with hediffs similar to how you can change the levels with [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes)
 
 ---
 
