@@ -18,6 +18,8 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
 
 		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here as long as it is different from the damage def of the attack itself-->
 		<injureSelf>false</injureSelf> <!--Default (False), it is strongly recommended this one remains this way-->
+		<injureAllies>true</injureAllies> <!--Default (True), when false, pawn's in the same faction are added to the ignore list-->
+		<injureNonHostiles>true</injureNonHostiles> <!--Default (True), when false, only pawns Rimworld recognizes as hostile are not added to the ignore list-->
 		<damageAmount>40</damageAmount>
                 <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
                 <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to no penetration, so you'll need to set this manually-->
