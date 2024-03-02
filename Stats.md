@@ -5,7 +5,7 @@ These are just generic stats created within the framework that can be attached a
  - EBSG_Healthiness : Default (1) : Min (0.1) : Increases the health and lethal damage threshold of the pawn. The higher this is, the more health all of the pawn's parts will have.
  - EBSG_DeathrestEfficiency : Default (1) : Min (0.0001) : Deathrest efficiency alters how long it takes a pawn to finish deathresting. The higher the efficiency, the faster the resting.
  - EBSG_GrowthPointRate : Default (1) : Min (0) : Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.
- - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage.
+ - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage. (At the moment this appears to be bugged, and the damage factor is not properly added to the damage amount. Fix attempt is ongoing)
  - EBSG_PsyfocusFallRateOffset : Default (0) : Min (-999999) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
  - EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
 
