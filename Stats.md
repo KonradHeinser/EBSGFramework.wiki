@@ -44,4 +44,4 @@ Example of one of the stats in use. This doesn't really require extra work on yo
 
 ---
 
-\* While I have tested the stat as much as I can, there is a chance that I missed something, or that certain mods don't like what I'm doing. Make sure you test thoroughly to ensure neither situation causes you issues.
+\* While I have tested the stat as much as I can, there is a high chance that I missed something, or that certain mods don't like what I'm doing, or that my tests lied to me. Make sure you test thoroughly to ensure neither situation causes you issues.
