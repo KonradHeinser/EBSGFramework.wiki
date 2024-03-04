@@ -35,6 +35,7 @@ This ability comp allows you to create an explosion around the caster with as mu
 ```
 
 Turns out explosions have a lot of options available, as those are just the utility options. These last tags (which I'm just going to be listing instead of creating full tags for), will allow you to customize the appearance, sound, and thing creation:
+
   - explosionSound - The sound the explosion makes
   - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
   - screenShakeFactor : Default (0) : Shake that screen
