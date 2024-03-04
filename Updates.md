@@ -14,18 +14,20 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Soon(ish) 2024 : SHG - Just the Radiomancer stuff
-   - [Ability Validator]() : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
-   - [Aging Hediff Comp]() : Changes the pawn's age over time for however long the hediff is attached
-   - [Create Items Ability]() : Create things with a pattern system similar to vanilla's raise wall ability
-   - [Create Linked Hediffs Ability]() : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
-   - [Display Severity]() : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left)
+ - March 8, 2024 : SHG - Just the Radiomancer stuff
+   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
+   - [Aging Hediff Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
+   - [Create Items Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) : Create things with a pattern system similar to vanilla's raise wall ability
+   - [Create Linked Hediffs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
+   - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) : Hediff comp that destroys the body on death, with an optional thing replacer and added death sound. Intended more as a catch for having nothing else that exists that fits to fit purpose. If you have a usable alternative, stick with that
+   - [Display Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity) : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left)
    - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) can check for certain conditions to be met before draining/regenerating the resource
-      - Also gains a special [DRG battery recharge]() ability that gives battery based on resource used, and allows for a percentage of the resource to be used instead of a static amount
-      - Also also includes a [DRG burst]() ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
-   - [Severity by Light Level]() : Use a light level curve to set the severity of the hediff
-   - [Severity Change per Attack]() : Changes the hediff's severity every time the pawn attacks based on the criteria set
-   - [Trigger Game Condition]() : Add map conditions like cold snaps and eclipses
+      - Also gains a special [DRG battery recharge](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Battery-Recharge) ability that gives battery based on resource used, and allows for a percentage of the resource to be used instead of a static amount
+      - Also also includes a [DRG burst](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-Attacks) ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
+      - Also also ALSO includes a [DRG blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Blast-Attacks) ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
+   - [Severity by Light Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Light-Level) : Use a light level curve to set the severity of the hediff
+   - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Changes the hediff's severity every time the pawn attacks based on the criteria set
+   - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
    - Various minor bug fixes
 
  - February 14, 2024
