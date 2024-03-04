@@ -118,7 +118,26 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some tags that allow you to only take effect when specific conditions are met.
 
-Or more accurately, it will have tags in the next update. I'm currently a bunch of them right now, and all the ones that I can get working will show up in place of this message when the next EBSG update is done.
+ - requiredHediffs : List of hediffs that the pawn needs to have all of to make the gene offset the resource
+ - requireOneOfHediffs : List of hediffs that the pawn needs to have any one of to make the gene offset the resource
+ - forbiddenHediffs : List of hediffs that the pawn needs to have none of to make the gene offset the resource
+
+ - minLightLevel : Default (0) : Minimum light level to be able to offset the resource. For example, I use 0.6 to signify sunlight or artificial sunlight
+ - maxLightLevel : Default (1) : Maximum light level to be able to offset the resource. For example, I use 0.3 to signify only dim light
+ - startTime : Default (0) : % of progress through the day that needs to have passed to be able to offset. For example, making this a 0.5 while endTime remains at 1 signifies noon to midnight, causing it to not offset the resource while late at night or morning
+ - endTime : Default (1) : % of progress through the day it needs to be before to be able to offset. For example, making this a 0.5 while startTime remains at 0 signifies midnight to noon, causing it to not offset the resource while afternoon or early in the night
+
+ - needLevels : Special list of items that cause the resource to only be offset if all needs are in their specified ranges (min 0 to max 1)
+
+```
+		<needLevels>
+		    <li>
+		        <need>InsertNeedDefNameHere</need>
+		        <minNeedLevel>0</minNeedLevel>
+		        <maxNeedLevel>1</maxNeedLevel>
+		    </li>
+		</needLevels>
+```
 
 ---
 
