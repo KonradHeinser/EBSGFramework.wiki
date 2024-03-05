@@ -26,6 +26,7 @@ This page will record the latest updates to the framework, and what said updates
       - Also also includes a [DRG burst](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks) ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
       - Also also ALSO includes a [DRG blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks) ability which increases in radius and damage based on resource consumed, with all that dynamic cost stuff mentioned above
    - [Severity by Light Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Light-Level) : Use a light level curve to set the severity of the hediff
+   - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities) : Severity setter that sets the severity based on the severity of other hediffs it's told to check
    - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Changes the hediff's severity every time the pawn attacks based on the criteria set
    - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
    - Various minor bug fixes
