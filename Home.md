@@ -21,7 +21,7 @@ If you have questions or things you'd like added, please take them to [the Disco
 
 ---
 
-# Requiring this mod
+## Requiring this mod
 ### To make this a hard requirement (your mod will not work if this mod isn't enabled), add the following code to your about.xml:
 
 In modDependencies
@@ -46,7 +46,7 @@ If only a few specific things rely on this framework (i.e. a couple defs or some
 
 ---
 
-# Credits / Acknowledgments
+## Credits / Acknowledgments
 
  - [Sovereign](https://steamcommunity.com/id/Sovereign484854/myworkshopfiles/) has helped come up with some of the ideas in the mod, and, more importantly, has helped me with art stuff to compensate for my complete inability to do art stuff
  - [Aelanna](https://steamcommunity.com/id/aelanna/myworkshopfiles/) and [Steve](https://steamcommunity.com/profiles/76561198050761947/myworkshopfiles/) helped answer a lot of my dumb and weird and weirdly dumb questions so I could figure out how to make some of this code actually function instead of blowing up Rimworld and every computer that runs the framework
