@@ -19,6 +19,8 @@ If you have questions or things you'd like added, please take them to [the Disco
  - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) - Create a dependency gene for any ingestible item
  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
 
+---
+
 # Requiring this mod
 ### To make this a hard requirement (your mod will not work if this mod isn't enabled), add the following code to your about.xml:
 
@@ -40,3 +42,11 @@ If you have entire defs or patches that are only active with this mod enabled, a
  ```<li IfModActive="EBSG.Framework">1.4/Mods/EBSGFramework</li>```
 
 If only a few specific things rely on this framework (i.e. a couple defs or some comps) add this in the tag : `MayRequire="EBSG.Framework"`
+
+
+---
+
+# Credits / Acknowledgments
+
+ - [Sovereign](https://steamcommunity.com/id/Sovereign484854/myworkshopfiles/) has helped come up with some of the ideas in the mod, and, more importantly, has helped me with art stuff to compensate for my complete inability to do art stuff
+ - [Aelanna](https://steamcommunity.com/id/aelanna/myworkshopfiles/) and [Steve](https://steamcommunity.com/profiles/76561198050761947/myworkshopfiles/) helped answer a lot of my dumb and weird and weirdly dumb questions so I could figure out how to make some of this code actually function instead of blowing up Rimworld and every computer that runs the framework
