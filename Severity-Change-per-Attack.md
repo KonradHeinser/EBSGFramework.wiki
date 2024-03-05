@@ -14,7 +14,7 @@ These are the options available:
 
 ---
 
-Example from SHG - Just the Radiomancer which used an ability that applied [explosions to melee attacks(https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps), with each use of the ability adding one more charge. The charge display comp is explained [here](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity)
+Example from SHG - Just the Radiomancer which used an ability that applied [explosions to melee attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps), with each use of the ability adding one more charge. The charge display comp is explained [here](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity)
 
 
 ```
