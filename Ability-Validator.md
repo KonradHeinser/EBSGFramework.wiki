@@ -1,0 +1,129 @@
+This ability comp allows you to set up abilities that can only be used in certain conditions. This can check various things, from the conditions on the caster's map, the caster themselves, and the target. The basic comp looks like this:
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+                <disableGizmo>True</disableGizmo> <!--Default (True). Disables the gizmo if the caster or map prevents using-->
+            </li>
+        </comps>
+```
+
+These are the options for checking the conditions on the caster's map:
+ - minPartOfDay : Default (0) : Minimum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and maxPartOfDay remains at 1, then the ability is only usable in afternoon and early night
+ - maxPartOfDay : Default (1) : Maximum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and minPartOfDay remains at 0, then the ability is only usable in late night and morning
+ - requireOneOfWeather : List of WeatherDefs that allow the ability to be used
+ - forbiddenWeather : List of WeatherDefs that prevent the ability from being used
+ - requireOneOfCondition : List of GameConditionDefs that allow the ability to be used
+ - forbiddenMapConditions : List of GameConditionDefs that prevent the ability from being used
+
+Caster checking tags:
+ - minCasterLightLevel : Default (0) : Minimum light level in the area the pawn is standing in
+ - maxCasterLightLevel : Default (1) : Maximum light level in the area the pawn is standing in
+
+ - casterHasAnyOfHediffs : List of HediffDefs that the pawn requires at least one of for the ability to be usable
+ - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
+ - casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
+
+ - casterCapLimiters : Special list of items that check the pawn's capacities
+   - capacity : The PawnCapacityDef to check for
+   - minCapValue : Default (0) : The minimum level required. 1 is 100%
+   - maxCapValue : Default (9999) : The maximum level the cap can be at
+ - casterSkillLimiters : Special list of items that check the pawn's skills
+   - skill : The SkillDef to check for
+   - minLevel : Default (0) : The lowest skill level required
+   - maxLevel : Default (20) : The maximum level the skill can be at
+ - casterStatLimiters : Special list of items that check the pawn's stats
+   - stat : The StatDef to check for
+   - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
+   - maxStatValue : Default (99999) : The maximum stat value the stat can be at
+
+Target checking tags:
+ - minTargetLightLevel : Default (0) : Minimum light level in the area the target is standing in
+ - maxTargetLightLevel : Default (1) : Maximum light level in the area the target is standing in
+
+ - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
+ - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
+ - targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
+
+ - targetHasAnyOfGenes : List of GeneDefs that the target requires at least one of for the ability to be usable
+ - targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
+ - targetHasNoneOfGenes : List of GeneDefs that prevent casting if the target has any of them
+
+ - targetCapLimiters : Special list of items that check the target's capacities
+   - capacity : The PawnCapacityDef to check for
+   - minCapValue : Default (0) : The minimum level required. 1 is 100%
+   - maxCapValue : Default (9999) : The maximum level the cap can be at
+ - targetSkillLimiters : Special list of items that check the target's skills
+   - skill : The SkillDef to check for
+   - minLevel : Default (0) : The lowest skill level required
+   - maxLevel : Default (20) : The maximum level the skill can be at
+ - targetStatLimiters : Special list of items that check the target's stats
+   - stat : The StatDef to check for
+   - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
+   - maxStatValue : Default (99999) : The maximum stat value the stat can be at
+
+---
+
+These are examples from SHG - Just the Radiomancer. The first one is impossible to cast on pawns that have the radiomancer gene (a prerequisite for the cellular destabilization gene), and the second one is impossible to cast on pawns that already have the related hediff
+
+```
+    <AbilityDef ParentName="SHG_JtR_PowerAbilitiesBase">
+        <defName>SHG_Radiomancer_CellularDestabilization</defName>
+        <label>cellular destabilization</label>
+        <description>There was a description here.</description>
+        <iconPath>Radiomancer/Decay/Gene_Radiomancer_CellularDestabilization</iconPath>
+        <verbProperties>
+            <range>10</range>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+                <targetHasNoneOfGenes>
+                    <li>SHG_Archetypes_Radiomancer</li>
+                </targetHasNoneOfGenes>
+            </li>
+            <li Class="CompProperties_AbilityGiveHediff">
+                <compClass>CompAbilityEffect_GiveHediff</compClass>
+                <hediffDef>SHG_Radiomancer_CellularDestabilization</hediffDef>
+            </li>
+            <li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+                <resourceCost>0.20</resourceCost>
+                <mainResourceGene>SHG_Archetypes_Radiomancer</mainResourceGene>
+            </li>
+        </comps>
+    </AbilityDef>
+
+    <AbilityDef ParentName="SHG_JtR_PowerAbilitiesBase">
+        <defName>SHG_Radiomancer_LimitlessPotential</defName>
+        <label>limitless potential</label>
+        <description>There was a description here.</description>
+        <iconPath>Radiomancer/Emission/Gene_Radiomancer_LimitlessPotential</iconPath>
+        <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
+        <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+        <verbProperties>
+            <range>10</range>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+                <canTargetBuildings>False</canTargetBuildings>
+                <canTargetMechs>False</canTargetMechs>
+                <canTargetAnimals>False</canTargetAnimals>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+                <targetHasNoneOfHediffs>
+                    <li>SHG_Radiomancer_LimitlessPotential</li>
+                </targetHasNoneOfHediffs>
+            </li>
+            <li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
+                <hediffsToGive>
+                    <li><hediffDef>SHG_Radiomancer_LimitlessPotential</hediffDef></li>
+                    <li><hediffDef>SHG_EverEvolving_Enlightenment</hediffDef></li>
+                </hediffsToGive>
+            </li>
+            <li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+                <resourceCost>0.1</resourceCost>
+                <mainResourceGene>SHG_Archetypes_Radiomancer</mainResourceGene>
+            </li>
+        </comps>
+    </AbilityDef>
+```
