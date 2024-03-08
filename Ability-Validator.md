@@ -11,6 +11,10 @@ This ability comp allows you to set up abilities that can only be used in certai
 These are the options for checking the conditions on the caster's map:
  - minPartOfDay : Default (0) : Minimum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and maxPartOfDay remains at 1, then the ability is only usable in afternoon and early night
  - maxPartOfDay : Default (1) : Maximum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and minPartOfDay remains at 0, then the ability is only usable in late night and morning
+ - minimumRainRate : Default (0) : Requires the map has a WeatherDef with a rain rate above this
+ - maximumRainRate : Default (9999) : Requires the map has a WeatherDef with a rain rate below this
+ - minimumSnowRate : Default (0) : Requires the map has a WeatherDef with a snow rate above this
+ - maximumSnowRate : Default (9999) : Requires the map has a WeatherDef with a snow rate below this
  - requireOneOfWeather : List of WeatherDefs that allow the ability to be used
  - forbiddenWeather : List of WeatherDefs that prevent the ability from being used
  - requireOneOfCondition : List of GameConditionDefs that allow the ability to be used
