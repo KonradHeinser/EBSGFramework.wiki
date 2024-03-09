@@ -9,11 +9,10 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q2 2024 : Major update 3 (lots of me experimenting on pawns)
    - [Coma Sleep Genes]() : Create genes similar to deathrest
-   - [Severity by Time of Day]() : Severity setter that uses a curve to assign severity based on progress through day
 
 ---
 
- - March 8, 2024 : SHG - Just the Radiomancer stuff
+ - March 9, 2024 : SHG - Just the Radiomancer stuff
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
    - [Aging Hediff Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
    - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather) : Ability comp that immediately changes the weather to the new one you specify
@@ -29,6 +28,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Hediffs While in Severity Ranges](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-in-Severity-Ranges) : Hediff comp that adds other hediffs to the pawn while the hediff is at certain severity levels. Unlike [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs), these hediffs are deleted the moment the comp's hediff leave the severity range
    - [Severity by Light Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Light-Level) : Use a light level curve to set the severity of the hediff
    - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities) : Severity setter that sets the severity based on the severity of other hediffs it's told to check
+   - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day) : Severity setter that uses a curve to assign severity based on progress through day
    - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Changes the hediff's severity every time the pawn attacks based on the criteria set
    - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Hediff comp that changes the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
    - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
