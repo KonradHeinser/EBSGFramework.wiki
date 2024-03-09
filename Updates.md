@@ -10,8 +10,6 @@ This page will record the latest updates to the framework, and what said updates
  - Q2 2024 : Major update 3 (lots of me experimenting on pawns)
    - [Coma Sleep Genes]() : Create genes similar to deathrest
 
----
-
  - March 9, 2024 : SHG - Just the Radiomancer stuff
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
    - [Aging Hediff Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
@@ -33,6 +31,8 @@ This page will record the latest updates to the framework, and what said updates
    - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Hediff comp that changes the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
    - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
    - Various minor bug fixes
+
+---
 
  - February 14, 2024
    - [Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks now display their explosion radius properly
