@@ -2,13 +2,14 @@ This acts like Vanilla's GiveHediff, but allows for a lot more options. Each ind
 
 ---
 
- - hediffDef : Each desired hediff will require its own list item.
- - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain.
- - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target.
- - applyToTarget : Default (true) : Applies this hediff to the target. Usually no reason to set this to false due to the below tag.
- - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single tag.
- - replaceExisting : Default (false) : If true, removes the old hediff and adds a new one with the designated severity. If false, adds severity to the old one if it exists, or adds a new one.
- - severity : Default (1) : Starting severity or, if replaceExisting is false, added severity.
+ - hediffDef : Each desired hediff will require its own list item
+ - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain
+ - bodyParts : A list of body parts to apply the hediff to. Overrides onlyBrain
+ - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target
+ - applyToTarget : Default (true) : Applies this hediff to the target. Usually no reason to set this to false due to the below tag
+ - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single tag
+ - replaceExisting : Default (false) : If true, removes the old hediff and adds a new one with the designated severity. If false, adds severity to the old one if it exists, or adds a new one
+ - severity : Default (1) : Starting severity or, if replaceExisting is false, added severity
 
 ---
 
