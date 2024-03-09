@@ -14,7 +14,7 @@ These are the tags available to the comp:
 
 ---
 
-It is important to note that of everything in this framework, I rate this second most error risky, with the outgoing damage stat winning first place. I do not say that lightly as I know there's an entire system in this framework for [making resource genes without needing to learn C#](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), which for all I know has mod incompatabilities that I haven't found yet. If you use this comp, test thoroughly both in vanilla and modded, and if you have a specialized thing that acts similar to this, that may be the better option.
+It is important to note that of everything in this framework, I rate this second most error risky, with the outgoing damage stat winning first place. I do not say that lightly as I know there's an entire system in this framework for [making resource genes without needing to learn C#](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), which for all I know has massive mod incompatabilities that I haven't found yet. If you use this comp, test thoroughly both in vanilla and modded, and if you have a specialized thing that acts similar to this, that may be the better option.
 
 ---
 
