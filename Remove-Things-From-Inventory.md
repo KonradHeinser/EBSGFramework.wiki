@@ -12,7 +12,7 @@ These are the tags available:
  - targetCount : Default (1) : The amount of said thing to remove
  - targetBestEffort : Default (False) : When true, the ability will still cast if the target doesn't have enough of the item available. It will remove whatever amount it can, and not care about the rest
 
- - casterThing : The ThingDef to remove fromthe caster's inventory
+ - casterThing : The ThingDef to remove from the caster's inventory
  - casterCount : Default (1) : The amount of said thing to remove
  - casterBestEffort : Default (False) : When true, the ability will still cast if the caster doesn't have enough of the item available. It will remove whatever amount it can, and not care about the rest
  - disableGizmoIfCasterInvalid : Default (True) : If the caster doesn't have enough of the item in their inventory and casterBestEffort is false, then this would cause the gizmo to be disabled while true
