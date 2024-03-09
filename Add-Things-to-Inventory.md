@@ -9,11 +9,11 @@ This ability comp allows you to add an item directly to the caster's and/or the 
 
 These are the tags available:
  - targetThing : The ThingDef to add to the target's inventory
- - targetCount : The amount of said thing to add
+ - targetCount : Default (1) : The amount of said thing to add
  - targetStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
  - casterThing : The ThingDef to add to the caster's inventory
- - casterCount : The amount of said thing to add
+ - casterCount : Default (1) : The amount of said thing to add
  - casterStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
 ---
