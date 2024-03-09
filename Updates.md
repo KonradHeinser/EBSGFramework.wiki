@@ -7,7 +7,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Q2 2024 : Major update 3 (lots of me experimenting on pawns)
+ - Q2 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
    - [Coma Sleep Genes]() : Create genes similar to deathrest
 
  - March 9, 2024 : SHG - Just the Radiomancer stuff
