@@ -19,3 +19,4 @@ Basic Mod Extension for genes
  - [Craving and Overcharge Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Craving-and-Overcharge-Hediffs) : Hediffs that appear when the resource runs out or sits at the maximum for extended periods of time
  - [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities) : Make abilities that use(or give) the resource
  - [Converting Resources](https://github.com/KonradHeinser/EBSGFramework/wiki/Converting-Resources) : Make abilities that convert one DRG resource into another
+ - [Special DRG Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Abilities) : Make abilities similar to non-DRG ones that scale based on a variable amount of the consumed resource
