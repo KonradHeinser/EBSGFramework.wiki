@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
- - Q2 or Q3 2024 : Thinking about abilities
+ - Q2 or Q3 2024 : Major Update 4 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
 ---
