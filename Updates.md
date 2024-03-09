@@ -17,7 +17,7 @@ This page will record the latest updates to the framework, and what said updates
  - March 8, 2024 : SHG - Just the Radiomancer stuff
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
    - [Aging Hediff Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
-   - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather)
+   - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather) : Ability comp that immediately changes the weather to the new one you specify
    - [Create Items Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) : Create things with a pattern system similar to vanilla's raise wall ability
    - [Create Linked Hediffs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
    - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) : Hediff comp that destroys the body on death, with an optional thing replacer and added death sound. Intended more as a catch for having nothing else that exists that fits to fit purpose. If you have a usable alternative, stick with that
