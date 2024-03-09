@@ -8,7 +8,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Q2 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
-   - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds items directly to the pawn's inventory, from resources to stuffable items
+   - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to the pawn's inventory, from resources to stuffable items
    - [Coma Sleep Genes]() : Create genes similar to deathrest
 
  - March 9, 2024 : SHG - Just the Radiomancer stuff
