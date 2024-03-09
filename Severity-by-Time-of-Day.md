@@ -39,7 +39,7 @@ This simplistic example just makes a hediff display in the health tab whenever i
             </li>
         </stages>
         <comps>
-            <li Class="EBSGFramework.HediffCompProperties_SeverityByLightLevel">
+            <li Class="EBSGFramework.HediffCompProperties_SeverityByTimeOfDay">
                 <timeToSeverityCurve>
                     <points>
                         <li>(0, 0.9)</li>
