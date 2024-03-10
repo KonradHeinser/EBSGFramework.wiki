@@ -10,7 +10,7 @@ This page will record the latest updates to the framework, and what said updates
  - Q1 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
    - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to a pawn's inventory, from resources to stuffable items
    - [Coma Sleep Genes]() : Create genes similar to deathrest
-   - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Hediff comp that deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
+   - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) : Hediff comp that deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
    - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Removes an item directly from a pawn's inventory
    - Updates
      - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) should now be able to apply to specific body parts
