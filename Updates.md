@@ -9,6 +9,7 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q1 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) : Thing comp that makes things and things made from it regenerate as long as they have a ticker
    - Updates
      - Finally fixed outgoing damage stat. Probably.
 
