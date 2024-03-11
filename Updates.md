@@ -9,6 +9,7 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q1 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called EBSG_DeathrestFallRate. No related genes for this one due to the balance complications that I didn't want to deal with
 
  - March 10, 2024
    - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to a pawn's inventory, from resources to stuffable items
