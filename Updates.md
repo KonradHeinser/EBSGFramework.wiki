@@ -5,7 +5,7 @@ This page will record the latest updates to the framework, and what said updates
  - Q2 2024 : Major Update 4 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
- - Q1 or Q2 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
+ - Q1 or Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Coma Sleep Genes]() : Create genes similar to deathrest
 
 # Everything above this point only works in 1.5
