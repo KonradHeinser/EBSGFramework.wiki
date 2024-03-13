@@ -13,6 +13,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
  - Probably Final Pre-1.5 Update
+   - [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) : Creates other hediffs when the attached hediff is removed
    - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called EBSG_DeathrestFallRate. No related genes for this one due to the balance complications that I didn't want to deal with
    - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Hediff comp that allows you to set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
 
