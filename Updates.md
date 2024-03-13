@@ -5,11 +5,16 @@ This page will record the latest updates to the framework, and what said updates
  - Q2 2024 : Major Update 4 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
+ - Q1 or Q2 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
+   - [Coma Sleep Genes]() : Create genes similar to deathrest
+
+# Everything above this point only works in 1.5
+
 ---
 
- - Q1 2024 : The rest of Major update 3 (lots of me experimenting on pawns)
-   - [Coma Sleep Genes]() : Create genes similar to deathrest
+ - Probably Final Pre-1.5 Update
    - [New Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) called EBSG_DeathrestFallRate. No related genes for this one due to the balance complications that I didn't want to deal with
+   - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Hediff comp that allows you to set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
 
  - March 10, 2024
    - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to a pawn's inventory, from resources to stuffable items
