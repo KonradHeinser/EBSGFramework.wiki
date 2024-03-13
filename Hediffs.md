@@ -2,6 +2,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 
  - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
  - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) : Adds and progresses new hediffs on the pawn when thresholds are passed
+ - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) : Deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
  - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) : Destroys the body on death, with an optional thing replacer and added death sound. Intended more as a catch for having nothing else that exists that fits the desired purpose. If you have a usable alternative, stick with that
  - [Display Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity) : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left, % progress, etc)
  - [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) : Gives abilities based on hediff severity
