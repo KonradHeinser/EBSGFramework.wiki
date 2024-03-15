@@ -7,6 +7,9 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q1 or Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+ 
+ - Soonish 2024 : 1.5 Update
+   - Removed [EBSG_JoyFallRate](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) due to vanilla gaining JoyFallRateFactor
 
 # Everything above this point only works in 1.5
 
