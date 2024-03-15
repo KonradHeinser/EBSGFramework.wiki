@@ -5,10 +5,10 @@ This page will record the latest updates to the framework, and what said updates
  - Q2 2024 : Major Update 4 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
- - Q1 or Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
+ - Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Coma Sleep Genes]() : Create genes similar to deathrest
  
- - Soonish 2024 : 1.5 Update
+ - March 15, 2024 : 1.5 Update
    - Removed [EBSG_JoyFallRate](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) due to vanilla gaining JoyFallRateFactor
    - Removed around 30-40 errors that popped up after the update
 
