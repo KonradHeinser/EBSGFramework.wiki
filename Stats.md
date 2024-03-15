@@ -22,7 +22,6 @@ All of these change the rate that various needs change, assuming the pawn has sa
  - EBSG_MoodRiseRate : Changes the rate that the pawn's mood rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
  - EBSG_MoodFallRate : Changes the rate that the pawn's mood falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
  - EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
- - EBSG_JoyFallRate : Changes the rate that the pawn's recreation need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
 
 ---
 
@@ -46,3 +45,9 @@ Example of one of the stats in use. This doesn't really require extra work on yo
 ---
 
 \* While I have tested the stat as much as I can, there is a high chance that I missed something, or that certain mods don't like what I'm doing, or that my tests lied to me. Make sure you test thoroughly to ensure neither situation causes you issues.
+
+---
+
+Removed after 1.4
+ - EBSG_JoyFallRate : Changes the rate that the pawn's recreation need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+
