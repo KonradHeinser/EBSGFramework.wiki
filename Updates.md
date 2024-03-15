@@ -10,6 +10,7 @@ This page will record the latest updates to the framework, and what said updates
  
  - Soonish 2024 : 1.5 Update
    - Removed [EBSG_JoyFallRate](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) due to vanilla gaining JoyFallRateFactor
+   - Removed around 30 errors that popped up after the update
 
 # Everything above this point only works in 1.5
 
