@@ -9,7 +9,7 @@ This ability comp allow the pawn to "fly" to another world tile. This acts almos
 
 The comp has 3 options available:
  - baseCost : Default (0) : Cost removed before calculating max distance
- - costPerTile : Default (0.1) : Amount of the resource to take
+ - costPerTile : Default (0.1) : Amount of the resource to take per tile
  - maxDistance : The maximum number of world tiles that can be traveled, regardless of the amount of stored resource
  - skyfallerLeaving : Default (DropPodLeaving) : The ThingDef that determines the visuals and sounds related to the pawn leaving. Must be a skyfaller. One of the limitations previously mentioned are that the pawn's graphics themselves can't be used (due to how rimworld would try to handle the textures), but a generic pawn shape in a glowing aura could be used.
  - worldObject : Default (TravelingTransportPods) : The WorldObjectDef used to determine visuals and speed. Two of the three limitations are related to this, namely that the visual is static like with skyfallerLeaving, and the speed is determined by the worldObjectClass, which won't be customizable without a custom worldObjectClass. If / when one is added to the framework those words will link to it
