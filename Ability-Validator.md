@@ -46,6 +46,10 @@ Caster checking tags:
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
    - maxStatValue : Default (99999) : The maximum stat value the stat can be at
+ - casterNeedLevels : Special list of items that cause the ability to only work if all needs are in their specified ranges (min 0 to max 1)
+   - need : The need to check for
+   - minNeedLevel : Default (0)
+   - maxNeedLevel : Default (1)
 
 ---
 
@@ -73,6 +77,10 @@ Target checking tags:
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
    - maxStatValue : Default (99999) : The maximum stat value the stat can be at
+ - targetNeedLevels : Special list of items that cause the ability to only work if all needs are in their specified ranges (min 0 to max 1)
+   - need : The need to check for
+   - minNeedLevel : Default (0)
+   - maxNeedLevel : Default (1)
 
 ---
 
