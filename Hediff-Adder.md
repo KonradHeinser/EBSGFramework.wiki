@@ -21,7 +21,7 @@ The only exception is the spawn age limiter because the HediffAdder inherits fro
                             <li>Kidney</li>
                             <li>Kidney</li>
                         </bodyParts>
-                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will increase the severity of an existing hediff when applicable, and if false it'll abort if the hediff is already there-->
+                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will replace an existing hediff when applicable, and if false it'll increase the severity if there is already a hediff there-->
                         <severity>0.5</severity> <!--This is the default value-->
                     </li>
                 </hediffsToApply>
