@@ -57,6 +57,9 @@ Next up will be demonstrating the tags that alter the maximum values the stat ca
             </li>
 	</modExtensions>
 ```
+
+It is important to remember that every ability that uses the resource has the 100x multiplier, so if you see an ability explained here that has 0.1 in its example, that translates to 10 resource in-game.
+
 ### Ingestion
 
 And the final, but probably most important, thing to deal with is telling the gene what things will give the resource. This is split into two categories, resource packs and generic raw foods. The raw foods part may seem weird to some, but those who use Hemogenic a lot may have noticed that raw human flesh gives a bit of Hemogen when consumed. The amount given is based on the nutrition of each item, and the number of items consumed.
