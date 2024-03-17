@@ -98,3 +98,5 @@
 - [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities)
 - [Converting Resources](https://github.com/KonradHeinser/EBSGFramework/wiki/Converting-Resources)
 - [Special DRG Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Abilities)
+
+# [Test Bases](https://github.com/KonradHeinser/EBSGFramework/wiki/Test-Bases)
