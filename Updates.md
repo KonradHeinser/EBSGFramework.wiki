@@ -13,7 +13,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
    - [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) : While the gene is active the pawn gains specific hediffs based on their age
    - [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age) : When the pawn passes the specified age the gene become inactive
-   - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) : Customizable variant of the kill thirst need
+   - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) : Customizable variant of the kill thirst need
    - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
  
  - March 15, 2024 : 1.5 Update
