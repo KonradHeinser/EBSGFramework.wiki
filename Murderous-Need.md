@@ -25,6 +25,8 @@ Conditionals
  - allowInsects : Default (True) : Killing insects satisfies the need. This is separate from animals
  - allowAnimals : Default (True) : Killing animals satisfies the need
 
+For the related low thought, see [Need Thoughts]().
+
 ---
 
 This example creates a variation of the kill thirst gene that accepts any kill to satisfy the need. Because it just uses the default increasePerKill it technically doesn't need the extension at all, it's just there to provide a more thorough example of what it would look like:
