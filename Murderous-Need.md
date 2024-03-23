@@ -25,7 +25,7 @@ Conditionals
  - allowInsects : Default (True) : Killing insects satisfies the need. This is separate from animals
  - allowAnimals : Default (True) : Killing animals satisfies the need
 
-For the related low thought, see [Need Thoughts]().
+For the related low thought, see [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts).
 
 ---
 
