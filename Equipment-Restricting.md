@@ -53,6 +53,13 @@ These last few completely disable equipping anything in that category. Only use 
  - noEquipment : Default (False) : Completely stops the pawn from equipping anything
  - noApparel : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls apparel
  - noWeapons : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a weapon
+ - onlyRanged : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a ranged weapon. Will not stop ranged abilities from being used
+ - onlyMelee: Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a melee weapon. Will not stop pawns from using unarmed attacks or ranged weapon tools to avoid potential errors
+
+
+---
+
+This example could be added to a gene or xenotype to stop pawns from equipping any weapon that is not a vanilla club
 
 ```
         <modExtensions>
