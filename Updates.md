@@ -14,6 +14,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
    - [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) : While the gene is active the pawn gains specific hediffs based on their age
    - [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age) : When the pawn passes the specified age the gene become inactive
+   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained a random chance of success and the ability to add effects similar to [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) that trigger if the pawn can't revive due to lack of lives or random chance
    - [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts) : Thought worker with a stage based on the need level
    - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) : Customizable variant of the kill thirst need
    - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
