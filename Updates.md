@@ -8,6 +8,7 @@ This page will record the latest updates to the framework, and what said updates
  - Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now check need levels and properly notifies if the target should be a pawn
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) gains onlyMelee and onlyRanged
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
      - [And a DRG variant of it](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Fly-to-Map-Tile)
    - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
