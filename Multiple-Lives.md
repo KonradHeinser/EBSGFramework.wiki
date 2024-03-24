@@ -19,6 +19,17 @@ The revival process itself also has some customization options. Please note that
 If you want to set up something similar to the deathless gene, where the pawn can walk off anything except losing their brain, there is a special tag you can enable
   - needBrainToRevive : Default (False) : Pawn needs to have head and brain to start reviving
 
+For additional options on conditions for the pawn to revive, you have these options
+ - revivalChance : Default (1) : Chance that the pawn can begin reviving. If this doesn't come to pass, then pawns with infinite lives die, and pawns with finite lives expend extra lives until Rimworld's random function gives you a lucky number
+ - onlyOneChance : Default (False) : Removes expending extra lives, meaning failing the random chance once results in instant death
+
+The hediff comp also contains a built in [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) portion that would activate in the event that the pawn is unable to revive due to lack of lives or random chance. Note that there are risks with using this as there is a chance that this interacts poorly with other on death effects:
+ - deleteOnFailedRevive : Default (False) : Destroys the corpse on final death and checks for things to spawn and special sounds from the below tags
+ - extraDeathSound : Creates a sound centered on the dead pawn's location
+ - thingSpawn : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
+ - thingsToSpawn : List version of thingSpawn
+
+
 And the last thing only matters to those who want to remove the tooltip additions. By default, hovering over the hediff in the health tab will tell the player the progress (if the pawn is reviving or regaining a life), and how many lives are left (or say they have infinite lives)
   - includeProgressOnTooltip : Default (True) : Shows revival or life regaining progress if applicable. Display days remaining
   - includeRemainingLivesOnTooltip : Default (True) : Informs the player if the pawn is on their last life, has extra lives remaining, or if they are immortal
