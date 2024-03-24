@@ -8,13 +8,13 @@ Similar to how the death acidifier destroys all equipment on death, this hediff 
 ```
 
 These are the tags available to the comp:
- - extraDeathSound : Creates a sound centered on the dead pawn
+ - extraDeathSound : Creates a sound centered on the dead pawn's location
  - thingSpawn : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
  - thingsToSpawn : List version of thingSpawn
 
 ---
 
-It is important to note that of everything in this framework, I rate this second most error risky, with the outgoing damage stat winning first place. I do not say that lightly as I know there's an entire system in this framework for [making resource genes without needing to learn C#](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), which for all I know has massive mod incompatabilities that I haven't found yet. If you use this comp, test thoroughly both in vanilla and modded, and if you have a different, more specialized comp that acts similar to this, that may be the better option.
+It is important to note that of everything in this framework, I rate this second most error risky, with the outgoing damage stat winning first place. I do not say that lightly as I know there's an entire system in this framework for [making resource genes without needing to learn C#](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), which for all I know has massive mod incompatibilities that I haven't found yet. If you use this comp, test thoroughly both in vanilla and modded, and if you have a different, more specialized comp that acts similar to this, that may be the better option.
 
 ---
 
