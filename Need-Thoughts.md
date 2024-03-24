@@ -12,7 +12,7 @@ Note: If some part of the ThoughtDef's EBSGExtension is missing, then the though
 
 ---
 
-Basic Curve Need Mood's are needs which only use one stage, but the baseMoodEffect of that stage changes automatically based on the current need level. A vanilla example of this would be the Kill Thirst need, which always displays the same label and description when the mood appears, but mood penalty gets worse as the need goes lower. These are what are required for this type of thoughtdef, though the exact points in the curve can be changed as desired:
+Basic Curve Need Mood's are needs which only use one stage, but the baseMoodEffect of that stage changes automatically based on the current need level. A vanilla example of this would be the Kill Thirst need, which always displays the same label and description when the mood appears, but mood penalty gets worse as the need goes lower. These are what are required for this type of thoughtdef, though the exact points in the curve can be changed as desired. The curve points should go from low to high, with the left number representing the current percantage satisfaction for the need:
 
 ```
         <thoughtClass>EBSGFramework.Thought_Situational_BasicCurveNeedMood</thoughtClass>
