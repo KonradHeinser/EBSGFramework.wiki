@@ -64,7 +64,7 @@ This example could be added to a gene or xenotype to stop pawns from equipping a
 ```
         <modExtensions>
             <li Class="EBSGFramework.EquipRestrictExtension">
-                <limitedToWeapons> <!--I don't trust you with sharp objects. Or guns. Or anything beyond a glorified stick-->
+                <limitedToWeapons>
                     <li>MeleeWeapon_Club</li>
                 </limitedToWeapons>
             </li>
