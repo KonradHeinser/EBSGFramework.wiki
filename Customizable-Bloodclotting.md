@@ -4,7 +4,7 @@ This gene class allows you to create super-clotting gene variants that can use a
         <geneClass>EBSGFramework.Gene_CustomizableClotting</geneClass>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
-                <ClotCheckInterval>360</ClotCheckInterval>
+                <clotCheckInterval>360</clotCheckInterval>
                 <minTendQuality>0.2</minTendQuality>
                 <maxTendQuality>0.7</maxTendQuality>
             </li>
