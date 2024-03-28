@@ -4,12 +4,13 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q2 2024 : Major Update 4 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
-   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained the ability to add effects visual and audio effects when they start or finish reviving
 
 ---
 
  - Q2 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained 
+
 
  - March 27, 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now check need levels and properly notifies if the target should be a pawn
@@ -19,8 +20,9 @@ This page will record the latest updates to the framework, and what said updates
    - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
    - [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) : While the gene is active the pawn gains specific hediffs based on their age
    - [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age) : When the pawn passes the specified age the gene become inactive
-   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained a random chance of success and the ability to add effects similar to [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) that trigger if the pawn can't revive due to lack of lives or random chance
-     - Fixed bug in [Multiple Lives hediff comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) where if you had a multi-life pawn die within 3.33 seconds of another multi-life pawn successfully reviving, the multiple life component would go into the fetal position
+   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained a random chance of success and the ability to add effects similar to [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) that trigger if the pawn can't revive due to lack of lives or random chance, and also the ability to add effects visual and audio effects when they start or finish reviving
+     - Fixed bug where if you had a multi-life pawn die within 3.33 seconds of another multi-life pawn successfully reviving, the multiple life component would go into the fetal position
+     - Fixed a few other bugs
    - [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts) : Thought worker with a stage based on the need level
    - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) : Customizable variant of the kill thirst need
    - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
