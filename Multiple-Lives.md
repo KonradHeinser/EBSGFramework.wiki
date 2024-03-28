@@ -23,11 +23,20 @@ For additional options on conditions for the pawn to revive, you have these opti
  - revivalChance : Default (1) : Chance that the pawn can begin reviving. If this doesn't come to pass, then pawns with infinite lives die, and pawns with finite lives expend extra lives until Rimworld's random function gives you a lucky number
  - onlyOneChance : Default (False) : Removes expending extra lives, meaning failing the random chance once results in instant death
 
+There are also options for spawning things (i.e. ethereal objects) and sounds when the pawn begins or ends their revival process:
+ - reviveStartSound : Creates a sound centered on the dead pawn's location
+ - thingSpawnOnReviveStart : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
+ - thingsToSpawnOnReviveStart : List version of thingSpawnOnReviveStart
+
+ - reviveEndSound : Creates a sound centered on the dead pawn's location
+ - thingSpawnOnReviveEnd : A single thing to spawn on the pawn's location. Can be an ethereal object that quickly goes away to create special effects
+ - thingsToSpawnOnReviveEnd : List version of thingSpawnOnReviveEnd
+
 The hediff comp also contains a built in [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) portion that would activate in the event that the pawn is unable to revive due to lack of lives or random chance. Note that there are risks with using this as there is a chance that this interacts poorly with other on death effects:
  - deleteOnFailedRevive : Default (False) : Destroys the corpse on final death and checks for things to spawn and special sounds from the below tags
- - extraDeathSound : Creates a sound centered on the dead pawn's location
- - thingSpawn : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
- - thingsToSpawn : List version of thingSpawn
+ - failSound : Creates a sound centered on the dead pawn's location
+ - thingSpawnOnFail : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
+ - thingsToSpawn : List version of thingsToSpawnOnFail
 
 
 And the last thing only matters to those who want to remove the tooltip additions. By default, hovering over the hediff in the health tab will tell the player the progress (if the pawn is reviving or regaining a life), and how many lives are left (or say they have infinite lives)
