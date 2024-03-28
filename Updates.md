@@ -7,9 +7,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+ - Q2 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
+   - [Coma Sleep Genes]() : Create genes similar to deathrest
+
  - Q2 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now check need levels and properly notifies if the target should be a pawn
-   - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) gains onlyMelee and onlyRanged
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
      - [And a DRG variant of it](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Fly-to-Map-Tile)
@@ -21,6 +23,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts) : Thought worker with a stage based on the need level
    - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) : Customizable variant of the kill thirst need
    - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
+   - Various minor bug fixes
  
  - March 15, 2024 : 1.5 Update
    - Removed [EBSG_JoyFallRate](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) due to vanilla gaining JoyFallRateFactor
