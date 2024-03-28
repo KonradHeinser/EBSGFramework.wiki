@@ -12,7 +12,7 @@ This page will record the latest updates to the framework, and what said updates
    - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained 
 
 
- - March 27, 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
+ - March 28, 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now check need levels and properly notifies if the target should be a pawn
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) gains onlyMelee and onlyRanged
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
