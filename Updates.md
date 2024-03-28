@@ -9,8 +9,6 @@ This page will record the latest updates to the framework, and what said updates
 
  - Q2 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
    - [Coma Sleep Genes]() : Create genes similar to deathrest
-   - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) gained 
-
 
  - March 28, 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now check need levels and properly notifies if the target should be a pawn
