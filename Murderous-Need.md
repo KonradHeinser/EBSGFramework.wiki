@@ -16,6 +16,8 @@ These are the options available within the extension:
  - increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
  - increasePerMeleeKill : Default (0) : Increase when the pawn kills any valid target with a melee weapon or body part
  - increasePerRangedKill : Default (1) : Increase when the pawn kills any valid target with a ranged weapon
+ - thresholdPercentages : Default ([0.3]) : A list of percentages to place a small marker at
+ - displayLowAlert : Default (False) : If false and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
 
 Conditionals
 
