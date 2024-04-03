@@ -13,7 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Dynamic Resource Genes]() can consume non-ingestible things for resource
    - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) : Allows for the creation of generic needs that can be assigned a fall rate stat and a hediff to apply when empty
-   - [Need Recharge Buildings]() : Alters needs similar to how mech energy can be recharged
+   - [Need Recharge Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers) : Alters needs similar to how mech energy can be recharged
      - [Can be used for DRGs](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
    - [Offset needs abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) now have separate caster and target need offsets
 
