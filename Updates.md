@@ -1,4 +1,6 @@
-This page will record the latest updates to the framework, and what said updates contain. If I'm presently working on a major update, that update will appear on the top of the list, and will expand based on what the update is almost guaranteed to contain. To make it a bit easier to read, each major update will also start a new section on this list.
+This page will record the latest updates to the framework, and what said updates contain. If I'm presently working on a major update, that update will appear on the top of the list, and will expand based on what the update is almost guaranteed to contain. To make it a bit easier to read, each major update will also start a new section on this list. 
+
+Please note that if an item listed in the ongoing update doesn't have a page, then it is still a work in progress or I plan on creating it in the future. I can't guarantee that I will be able to complete it before I think the update is too big to add more stuff to, in which cases I will move it to a future update. If there is an item that you are interested in listed here without a page, I recommend checking back in when I make update announcements to see if I managed to complete it before the update grew too big.
 
 ---
 
