@@ -4,7 +4,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q2 2024 : Major Update 4 : Thinking about abilities
+ - Q2 2024 : Major Update 3.5 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
 ---
