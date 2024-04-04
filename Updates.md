@@ -12,9 +12,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
    - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Dynamic Resource Genes]() can consume non-ingestible things for resource
+   - Minor efficiency increase for [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
    - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) : Allows for the creation of generic needs that can be assigned a fall rate stat and a hediff to apply when empty
    - [Need Recharge Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers) : Alters needs similar to how mech energy can be recharged
-     - [Can be used for DRGs](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
+     - [Can be used for DRGs](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes-Things)
    - [Offset needs abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) now have separate caster and target need offsets
 
  - March 28, 2024 : The rest of Major update 3 : Guess it's all in 1.5 now
