@@ -7,8 +7,13 @@ These are just generic stats created within the framework that can be attached a
  - EBSG_DeathrestFallRate : Default (1) : How quickly the deathrest need falls (1 is normal pace, 2 is double speed). No related EBSG genes for this one due to the balance complications that I didn't want to deal with
  - EBSG_GrowthPointRate : Default (1) : Min (0) : Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.
  - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage
- - EBSG_PsyfocusFallRateOffset : Default (0) : Min (-999999) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
+
+---
+
+ - EBSG_PsyfocusFallRateOffset : Default (0) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
  - EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
+ - EBSG_HemogenMaxOffset : Default (0) : An offset on the maximum amount of hemogen a pawn can store. This takes effect before EBSG_HemogenMaxFactor
+ - EBSG_HemogenMaxFactor : Default (1) : Min (0) : A multiplier on the maximum amount of hemogen a pawn can store. This takes effect after EBSG_HemogenMaxOffset
 
 ---
 
