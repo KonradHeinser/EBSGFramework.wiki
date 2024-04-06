@@ -34,6 +34,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts) : Thought worker with a stage based on the need level
    - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) : Customizable variant of the kill thirst need
    - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
+   - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) for hemogen max added, namely EBSG_HemogenMaxOffset and EBSG_HemogenMaxFactor
    - Various minor bug fixes
  
  - March 15, 2024 : 1.5 Update
