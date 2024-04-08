@@ -1,4 +1,4 @@
-This is a list of all the lists the EBSG recorder has. At the moment, there's only one item on the list, but in the future more may be added as I find or make more things that I want to make easy for modders to add to the EBSG record. Add this to your patches file, and replace the InsertListHere with whichever list you're looking to add too, and the InsertGeneDefNameHere with the defName of the gene you want to add to the list:
+The EBSG Recorder is a special def added by the framework that makes it easier for me to create lists of modded genes that are supposed to perform a specific function. For example, want to make a custom bloodfeeder gene? Normally that would require each mod makes a harmony patch on Rimworld's GeneUtility, but with one xml patch you can make the EBSG Framework handle that for you. Add this to your patches file, and replace the InsertListHere with whichever list you're looking to add to, and the InsertGeneDefNameHere with the defName of the gene you want to add to the list:
 
 ```
     <Operation Class="PatchOperationAdd">
@@ -11,6 +11,6 @@ This is a list of all the lists the EBSG recorder has. At the moment, there's on
 
 ---
 
-### The Lists
+### The List : Maybe I'll add an s to that in the future
 
  - bloodfeederGenes : Cause the Rimworld's gene utility to flag pawns with any of the genes in this list as bloodfeeders
