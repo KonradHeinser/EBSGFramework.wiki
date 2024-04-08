@@ -13,3 +13,11 @@ Despite genes being the main thing I work with, and being part of the framework'
  - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) : Create genes that alter the passion and level of skills you choose, or completely random ones. This allows for skill changes to be added directly to individual genes so you don't have to rely on the template system
  - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Forces any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of the desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
  - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene) : Simple gene comp that makes the gene remove itself after 30 ticks. Not much use, but I was amused by the idea when I made it
+
+---
+
+## [The EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
+
+In some cases, there are more minor things that this framework may offer for adding things to various other lists to get recorded properly. For example, the vanilla C# code for checking for bloodfeeders only actually checks for the bloodfeeder gene specifically, meaning if you want to make your own variant, you would normally need to do a harmony patch for bloodfeeder revering pawns to revere your bloodfeeder variant, along with other things. 
+
+Any time I find a situation like that to rectify, the EBSG Recorder will come in use. All this does is accept lists of genes, and with a single patch operation add you can add your own genes to the list to use whatever feature that list is intended to provide.
