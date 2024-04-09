@@ -13,6 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q2 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
+   - Bloodfeeder genes can now be made without having to make a harmony patch for IsBloodfeeder using the [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
    - Minor efficiency increase for [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
    - [Dynamic Resource Genes]() can consume non-ingestible things for resource
    - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) : Allows for the creation of generic needs that can be assigned a fall rate stat and a hediff to apply when empty
