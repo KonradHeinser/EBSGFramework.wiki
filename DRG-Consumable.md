@@ -1,3 +1,7 @@
+If you're looking to ingestible resource packs similar to the hemogen pack, you actually need [Resource Packs](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs) instead.
+
+---
+
 This thing comp allows you to designate ThingDefs as items that can be consumed by people with the DRG and grants them a resource offset for each one consumed. Because this is just a thing comp instead of a full thing, I'll be showing all of it in my more normal thing comp explain mod rather than the full explainathon I use for most things added by DRG. The only thing to note is that if you want pawns to treat this like a standard resource pack and automatically consume/deliver it, you will need to add it to the main resource gene's resourcePacks tag.
 
 For your basic comp, you'll need something like this:
