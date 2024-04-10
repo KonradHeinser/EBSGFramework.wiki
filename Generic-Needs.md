@@ -18,7 +18,7 @@ These are the tags available with the extension:
  - risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
  - fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
  - thresholdPercentages : Default ( [0.3] ) : A list of percentages to place a small marker at
- - displayLowAlert : Default (False) : If false and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
+ - displayLowAlert : Default (False) : If true and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
 
 
 For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts).
