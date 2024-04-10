@@ -31,7 +31,7 @@ This example creates a "maintenance" need gene that will cause the pawn to go in
     <GeneDef ParentName="EBSG_TestGeneBase">
         <defName>MaintenanceNeed</defName>
         <label>maintenance</label>
-        <description>Every 10 days, this pawn needs the maintain ability used on them, by another pawn with the maintenance need. Failure to do so will result in the pawn falling into a coma ue to a malfunction.</description>
+        <description>Every 10 days, this pawn needs the maintain ability used on them, by another pawn with the maintenance need. Failure to do so will result in the pawn falling into a coma due to a malfunction.</description>
         <causesNeed>MaintenanceNeed</causesNeed>
         <biostatMet>4</biostatMet>
         <minAgeActive>13</minAgeActive>
@@ -67,7 +67,7 @@ This example creates a "maintenance" need gene that will cause the pawn to go in
     <HediffDef>
         <defName>MaintenanceNeed_Shutdown</defName>
         <label>shutdown</label>
-        <description>After a malfunction caused by going too long without being maintained, this pawn will remain shutdown for at least 24 hours while it recalibrates, longer if it does not receive maintenance refularly while recalibrating.</description>
+        <description>After a malfunction caused by going too long without being maintained, this pawn will remain shutdown for at least 24 hours while it recalibrates, longer if it does not receive maintenance while recalibrating.</description>
         <stages>
             <li>
                 <capMods>
