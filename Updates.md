@@ -7,10 +7,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : Major Update 4 : I don't have a theme this time. Or any other time really
    - [Coma Sleep Genes]() : Create genes similar to deathrest
 
----
-
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
+
+---
 
  - April 10, 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
    - Bloodfeeder genes can now be made without having to make a harmony patch for IsBloodfeeder using the [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
