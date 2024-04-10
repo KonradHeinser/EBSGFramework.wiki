@@ -7,8 +7,10 @@ Please note that this wiki assumes that you have a basic understanding of how to
 If you have questions or things you'd like added, please take them to [the Discord server](https://discord.gg/7CSmJ28yTu) or [the Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163). 
 
  - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
+ - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) - Method that the Framework uses for gathering information on what belongs in certain categories, like a list of bloodfeeder genes
  - [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
  - [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
+ - [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs) - Need classes added to the framework
  - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
  - [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things) - While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
  - [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
