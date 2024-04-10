@@ -1,4 +1,4 @@
-If you're looking to only make resource packs that can't be ingested, you actually need the [DRG Consumable comp](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Consumable) instead. This page assumes you're just looking for something similar to hemogen packs
+If you're looking to only make resource packs that can't be ingested, you actually need the [DRG Consumable comp](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Consumable) instead. This page assumes you're just looking for something similar to hemogen packs.
 
 ---
 
