@@ -17,7 +17,7 @@ These are the tags available with the extension:
  - initialSeverity : Default (0.001) : Severity to apply when the hediff is first added
  - risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
  - fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
- - thresholdPercentages : Default ([0.3]) : A list of percentages to place a small marker at
+ - thresholdPercentages : Default ( [0.3] ) : A list of percentages to place a small marker at
  - displayLowAlert : Default (False) : If false and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
 
 
