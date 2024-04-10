@@ -12,6 +12,7 @@
 - [Charge Battery](https://github.com/KonradHeinser/EBSGFramework/wiki/Charge-Battery)
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items)
 - [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
+- [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile)
 - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
 - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
 - [Learn Skill](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill)
@@ -23,15 +24,22 @@
 - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes)
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition)
 
+# [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
+ - bloodfeederGenes
+
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes)
 - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age)
 - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes)
+- [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting)
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age)
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance)
 - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder)
+- [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age)
+- [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age)
 - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes)
 - [Mutating Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Mutating-Genes)
+- [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age)
 - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes)
 - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter)
 - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
@@ -69,10 +77,15 @@
   - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities)
   - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day)
 
+# [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs)
+- [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs)
+- [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need)
+
 # [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
 
 # [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things)
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity)
+- [Need Charger Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers)
 - [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things)
 
 # [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts)
