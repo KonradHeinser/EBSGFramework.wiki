@@ -25,7 +25,7 @@ For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser
 
 ---
 
-This example creates a "maintenance" need gene that will cause the pawn to go into a coma if another pawn with the same gene does not regularly come by to "maintain" them. The ability uses the [offset need ability comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability), and the hediff in question starts at a higher value to add a penalty for not keeping up on your maintenance. The EBSG Framework won't gain think tree stuff until [Major Update 3.5](https://github.com/KonradHeinser/EBSGFramework/wiki/Updates):
+This example creates a "maintenance" need gene that will cause the pawn to go into a coma if another pawn with the same gene does not regularly come by to "maintain" them. The ability uses the [offset need ability comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability), and the hediff in question starts at a higher value to add a penalty for not keeping up on your maintenance. The EBSG Framework won't gain think tree stuff until [Major Update 3.5](https://github.com/KonradHeinser/EBSGFramework/wiki/Updates), but you should be able to set up your own think tree stuff using RimWorld's ThinkNode_ConditionalNeedPercentageAbove to help with auto-casting on themselves:
 
 ```
     <GeneDef ParentName="EBSG_TestGeneBase">
