@@ -48,6 +48,8 @@ The offsets can be multiplied by a stat individually, so, for example, you want 
         </comps>
 ```
 
+While needoffsets change the need levels of the target, it is also possible change the caster's needs with the casterNeedOffsets tag. All of the options within it are the same, but it alter's the caster's needs whether they are the target or not. Note that if both are in use and the caster is the target, then they will be affected by both the needOffsets list and the casterNeedOffsets list (in that order for those interested).
+
 ---
 
 Really simplistic examples of abilities that generate or burn joy(recreation). The parent just contains some basic stuff to allow the pawn to cast it only on themselves
