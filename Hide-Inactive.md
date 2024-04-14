@@ -18,7 +18,7 @@ For xenotypes you have three options, one global and one for each hair and skin 
 
 ---
 
-One of the settings for the EBSG Framework hide inactive hair color genes by adding this extension to the base when the setting is enabled:
+One of the settings for the EBSG Framework hide inactive hair color genes by adding this extension to the base GeneDef when the setting is enabled:
 
 ```
         <modExtensions>
