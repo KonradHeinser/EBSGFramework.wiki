@@ -12,6 +12,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - April 13, 2024 : CHECK YOUR SETTINGS (i added some stuff)
+   - [Hide Inactive](https://github.com/KonradHeinser/EBSGFramework/wiki/Hide-Inactive) : Allows for hiding individual genes when they are inactive, or for making xenotypes hide their inactive genes, either in bulk or just the hair and/or skin color genes
+   - Some clarification on some stat descriptions
+
  - April 10, 2024 : The Actual rest of Major Update 3 : There was a notable bug, so I burned down any hope of an intact update
    - Bloodfeeder genes can now be made without having to make a harmony patch for IsBloodfeeder using the [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
    - Minor efficiency increase for [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
