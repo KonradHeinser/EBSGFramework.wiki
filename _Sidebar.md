@@ -36,6 +36,7 @@
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance)
 - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder)
 - [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age)
+- [Hide Inactive](https://github.com/KonradHeinser/EBSGFramework/wiki/Hide-Inactive)
 - [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age)
 - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes)
 - [Mutating Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Mutating-Genes)
