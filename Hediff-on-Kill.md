@@ -17,6 +17,7 @@ These are the additional options available for this comp:
  - allowDryads : Default (True) : Killing dryads triggers this hediff. This is separate from animals
  - allowInsects : Default (True) : Killing insects triggers this hediff. This is separate from animals
  - allowAnimals : Default (True) : Killing animals triggers this hediff
+ - allowEntities : Default (True) : Killing entities triggers this hediff
 
  - onlyMaleVictims : Default (False) : Only triggers the effects if the killed target is male. Things with no gender will be automatically excluded
  - onlyFemaleVictims : Default (False) : Only triggers the effects if the killed target is female. Things with no gender will be automatically excluded
