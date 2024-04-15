@@ -12,6 +12,11 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+
+ - Soonish, 2024 : Anomaly stuff
+   - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) can now designate if anything the game recognizes as Anomaly entities is valid
+   - [Murderous Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) can now designate if anything the game recognizes as Anomaly entities is valid
+
  - April 13, 2024 : CHECK YOUR SETTINGS (i added some stuff)
    - [Hide Inactive](https://github.com/KonradHeinser/EBSGFramework/wiki/Hide-Inactive) : Allows for hiding individual genes when they are inactive, or for making xenotypes hide their inactive genes, either in bulk or just the hair and/or skin color genes
    - Some clarification on some stat descriptions
