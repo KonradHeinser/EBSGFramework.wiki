@@ -26,6 +26,8 @@ Conditionals
  - allowDryads : Default (True) : Killing dryads satisfies the need. This is separate from animals
  - allowInsects : Default (True) : Killing insects satisfies the need. This is separate from animals
  - allowAnimals : Default (True) : Killing animals satisfies the need
+ - allowEntities : Default (True) : Killing entities satisfies the need
+
 
 For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts).
 
