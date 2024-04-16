@@ -4,13 +4,13 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q2 2024 : Major Update 4 : I don't have a theme this time. Or any other time really
+ - Q2-Q3 2024 : Major Update 4 : I don't have a theme this time. Or any other time really
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+
+---
 
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
-
----
 
 
  - Soonish, 2024 : Anomaly stuff
