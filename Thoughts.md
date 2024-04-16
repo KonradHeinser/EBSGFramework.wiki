@@ -15,6 +15,6 @@ These classes can be applied to ThoughtDefs to apply various moods and effects. 
  - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Causes thoughts to receive multipliers to their values based on the gene
  - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : Sets stage based on the amount of nearby water
  - [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept) : Creates moods based on the trees the pawn sees without making them care about trees being chopped down
-
+ - [Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts) : Create thoughts where an individual has opinions about other genes or xenotypes
 
 
