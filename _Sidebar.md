@@ -98,6 +98,7 @@
 - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes)
 - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water)
 - [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept)
+- [Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts)
 
 # [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 
