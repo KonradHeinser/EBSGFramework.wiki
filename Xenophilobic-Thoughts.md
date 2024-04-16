@@ -16,8 +16,8 @@ These are the tags available for the worker:
 - nullifyingGenes : If the target has any of these genes, the pawn won't have an opinion of them. If this is attached to a gene, that gene needs to be included on this list to make it work properly
 - xenophilobic : Default (True) : When deciding on opinions of all others, nullify the thought if the other is the same xenotype. This is to allow xenotypes to use the same xenophile/xenophobe gene without having it included in the nullifyingGenes list
 - checkedGenes : A list of genes that causes the pawn to only have pawns with any one of these genes
- - compoundingHatred : Default (False) : Named as such because this was initially for negative opinions, this causes the thought stage to increase based on how many of the checked genes are present. If you aren't using checkedGenes, or only have one checkedGene, then this should remain false
-    - For example, if you have a ThoughtDef with 3 stages and 5 genes to check. A target that only has 2 of those genes will activate stage 2, while a target with all 5 will activate stage 3 (the maximum stage). 
+ - compoundingHatred : Default (False) : Named as such because this was initially for negative opinions, this causes the thought stage to increase based on how many of the checked genes are present. If you aren't using checkedGenes, or only have one checkedGene, then this should remain false. The first stage is used if the target has none of the checkedGenes, and for each found gene, the worker will try to add one more stage 
+    - For example, if you have a ThoughtDef with 5 stages and 7 genes to check. A target that only has 2 of those genes will activate stage 3, while a target with all 7 will activate stage 5 (the maximum stage). If they have none of the genes, stage 1 is used
 
 Note: This worker doesn't require you use the requiredGenes tag from the extension. Any method used for requiring something, like  requiredTraits, should also work to restrict who experiences the thought.
 
