@@ -51,29 +51,4 @@ Below is an example of what a xenophile thought would look like. The xenophile g
             </li>
         </modExtensions>
     </ThoughtDef>
-
-    <ThoughtDef>
-        <defName>Xenophile</defName>
-        <thoughtClass>Thought_SituationalSocial</thoughtClass>
-        <workerClass>EBSGFramework.ThoughtWorker_Gene_GeneSocial</workerClass>
-        <validWhileDespawned>true</validWhileDespawned>
-        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
-        <requiredGenes>
-            <li>Xenophile</li>
-        </requiredGenes>
-        <stages>
-            <li>
-                <label>xenophile</label>
-                <baseOpinionOffset>10</baseOpinionOffset>
-            </li>
-        </stages>
-        <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
-                <opinionOfAllOthers>True</opinionOfAllOthers>
-                <nullifyingGenes>
-                    <li>SHG_Psionist_UniversallyLiked</li>
-                </nullifyingGenes>
-            </li>
-        </modExtensions>
-    </ThoughtDef>
 ```
