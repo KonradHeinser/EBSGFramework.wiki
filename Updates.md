@@ -12,8 +12,13 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
+ - Soonish, 2024 : More resources and murder
+   - [DRG Gain on Kill]() : Hediff comp similar to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that works for any DRG
+   - [Hemogen Regeneration]() : Hediff comp that offsets hemogen over time
+     - And a [DRG]() variant of it
+   - Various outgoing damage stat variants, with instructions on making new ones using this framework
 
- - Soonish, 2024 : Anomaly stuff
+ - April 17, 2024 : Anomaly stuff
    - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) can now designate if anything the game recognizes as Anomaly entities is valid
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) : While severity is at specified levels, gain hemogen every time the pawn kills something within range
    - [Murderous Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) can now designate if anything the game recognizes as Anomaly entities is valid
