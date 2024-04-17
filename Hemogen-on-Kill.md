@@ -19,8 +19,11 @@ Tags available in this comp for specifying when it can activate:
  - allowAnimals : Default (True) : Killing animals triggers this hediff
  - allowEntities : Default (True) : Killing entities triggers this hediff
 
+---
+
 There are two methods for dictating how much hemogen is gained. The static method gives the same amount of hemogen each time:
  - staticHemogenGain : Default (0) : If not 0, this is used instead of a portion of the remaining blood in a corpse
+
 
 The dynamic method provides hemogen based on the amount of blood the target has left. It will add bloodloss to the corpse in relation to however much hemogen was added to the pawn's hemogen levels
  - hemogenEfficiency : Default (1) : % efficiency. At 1, for every 10% of bloodloss added to the corpse, gain 0.1 hemogen, or 10 in game, while an efficiency of 2, would result in a gain of 0.2
