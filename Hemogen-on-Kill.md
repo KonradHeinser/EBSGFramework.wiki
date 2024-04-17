@@ -21,7 +21,7 @@ Tags available in this comp for specifying when it can activate:
 
 ---
 
-There are two methods for dictating how much hemogen is gained. The static method gives the same amount of hemogen each time:
+There are two methods for dictating how much hemogen is gained. The static method gives the same amount of hemogen each time, and only requires you set the following tag to any non-zero number:
  - staticHemogenGain : Default (0) : If not 0, this is used instead of a portion of the remaining blood in a corpse
 
 
