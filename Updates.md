@@ -18,6 +18,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
      - And a [DRG]() variant of it
    - Various outgoing damage stat variants, with instructions on making new ones using this framework
 
+ - April 18, 2024
+   - Added the EBSG_DeathrestRiseRate [Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats), which stacks with efficiency
+   - Bugs made me release early. Kill them for freedom! Wait, wrong game.
+
  - April 17, 2024 : Anomaly stuff
    - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) can now designate if anything the game recognizes as Anomaly entities is valid
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) : While severity is at specified levels, gain hemogen every time the pawn kills something within range
