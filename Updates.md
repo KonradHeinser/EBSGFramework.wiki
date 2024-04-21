@@ -12,7 +12,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
     - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
- - Soonish, 2024 : More resources and murder
+ - April 21, 2024 : More resources and murder
    - Added ability to make propagate genes events with the help of the [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
    - [DRG Gain on Kill]() : Hediff comp similar to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that works for any DRG
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) can now go from one world map tile to another
