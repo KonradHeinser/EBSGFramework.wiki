@@ -26,6 +26,7 @@
 
 # [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
  - bloodfeederGenes
+ - geneEvents
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes)
