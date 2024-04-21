@@ -14,11 +14,11 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - April 21, 2024 : More resources and murder
    - Added ability to make propagate genes events with the help of the [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
-   - [DRG Gain on Kill]() : Hediff comp similar to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that works for any DRG
+   - [DRG Gain on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-on-Kill) : Hediff comp similar to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that works for any DRG
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) can now go from one world map tile to another
-   - [Hemogen Regeneration]() : Hediff comp that offsets hemogen over time
-     - And a [DRG]() variant of it
-   - New outgoing damage [stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) variants
+   - [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) : Hediff comp that offsets hemogen over time
+     - And a [DRG](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Regeneration) variant of it
+   - New [outgoing damage stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) variants
 
  - April 18, 2024
    - Added the EBSG_DeathrestRiseRate [Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats), which stacks with efficiency
