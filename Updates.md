@@ -18,7 +18,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) can now go from one world map tile to another
    - [Hemogen Regeneration]() : Hediff comp that offsets hemogen over time
      - And a [DRG]() variant of it
-   - Various outgoing damage stat variants, with instructions on making new ones using this framework
+   - New outgoing damage [stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) variants
 
  - April 18, 2024
    - Added the EBSG_DeathrestRiseRate [Stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats), which stacks with efficiency
