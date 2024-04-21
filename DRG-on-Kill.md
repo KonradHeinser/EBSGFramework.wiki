@@ -27,3 +27,5 @@ Each li has these tags within it:
 - allowInsects : Default (True) : Killing insects triggers this hediff. This is separate from animals
 - allowAnimals : Default (True) : Killing animals triggers this hediff
 - allowEntities : Default (True) : Killing entities triggers this hediff
+
+---
