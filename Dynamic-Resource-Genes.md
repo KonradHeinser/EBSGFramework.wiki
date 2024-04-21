@@ -18,3 +18,4 @@ Basic Mod Extension for genes
  - [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities) : Make abilities that use(or give) the resource
  - [Converting Resources](https://github.com/KonradHeinser/EBSGFramework/wiki/Converting-Resources) : Make abilities that convert one DRG resource into another
  - [Special DRG Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Abilities) : Make abilities similar to non-DRG ones that scale based on a variable amount of the consumed resource
+ - [Special DRG Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Hediffs) : Make hediffs that do various things and usually allow for more interaction between DRGs than normal
