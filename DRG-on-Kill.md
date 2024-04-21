@@ -15,7 +15,7 @@ A DRG equivalent to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFrame
 Each li has these tags within it:
 - mainResourceGene : The resource gene to offset
 - amount : The amount to offset
-- usesGainStat : Default (False) : If true and the resource gene has a gainStat set, the amount is multiplied by that
+- usesGainStat : Default (False) : If true and the resource gene has a gainStat set, the amount is multiplied by its value
 
 - minSeverity : Default (0) : Minimum severity the parent needs to activate this effect
 - maxSeverity : Default (99999) : Minimum severity the parent can have to activate this effect
