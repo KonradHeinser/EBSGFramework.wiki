@@ -7,7 +7,16 @@ These are just generic stats created within the framework that can be attached a
  - EBSG_DeathrestRiseRate : Default (1) : How quickly the deathrest need rises (1 is normal pace, 2 is double speed). No related EBSG genes for this one due to the balance complications that I didn't want to deal with
  - EBSG_DeathrestFallRate : Default (1) : How quickly the deathrest need falls (1 is normal pace, 2 is double speed). No related EBSG genes for this one due to the balance complications that I didn't want to deal with
  - EBSG_GrowthPointRate : Default (1) : Min (0) : Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.
+
+---
+
  - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage
+ - EBSG_OutgoingDamageFactor_Humanlike : Default (1) : Min (0.0001) : Multiplier on outgoing damage against humanlike targets
+ - EBSG_OutgoingDamageFactor_Dryad : Default (1) : Min (0.0001) : Multiplier on outgoing damage against dryad targets
+ - EBSG_OutgoingDamageFactor_Insect : Default (1) : Min (0.0001) : Multiplier on outgoing damage against insect targets
+ - EBSG_OutgoingDamageFactor_Animal : Default (1) : Min (0.0001) : Multiplier on outgoing damage against animal targets
+ - EBSG_OutgoingDamageFactor_Mechanoid : Default (1) : Min (0.0001) : Multiplier on outgoing damage against mechanoid targets
+ - EBSG_OutgoingDamageFactor_Entity : Default (1) : Min (0.0001) : Multiplier on outgoing damage against anomaly targets
 
 ---
 
