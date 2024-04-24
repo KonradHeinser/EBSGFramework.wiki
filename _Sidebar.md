@@ -86,6 +86,7 @@
 - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need)
 
 # [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
+  - [Making Your Own Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats)
 
 # [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things)
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity)
