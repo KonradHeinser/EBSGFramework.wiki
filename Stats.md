@@ -59,6 +59,10 @@ Example of one of the stats in use. This doesn't really require extra work on yo
 
 ---
 
+General instructions for [Making Your Own Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats)
+
+---
+
 \* While I have tested the stat as much as I can, there is a high chance that I missed something, or that certain mods don't like what I'm doing, or that my tests lied to me. Make sure you test thoroughly to ensure neither situation causes you issues.
 
 ---
