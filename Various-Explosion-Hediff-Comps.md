@@ -15,7 +15,7 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
                 <radius>10</radius> <!--This is separate from the ability radius, so your abilities can apply an effect in one area, and an explosion in a differently sized area-->
                 <statRadius>InsertStatDefNameHere</statRadius> <!--Overrides radius with whatever stat value is found-->
                 <excludeRadius>1</excludeRadius> <!--Area around the caster that should be ignored-->
-                <cooldownTicks>120</cooldownTicks> <!--Default (120), it is recommended to always leave this above 60 at least to avoid performance issues-->
+                <cooldownTicks>120</cooldownTicks> <!--Default (60), it is recommended to always leave this at or above 60 to avoid performance issues-->
 
 		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here as long as it is different from the damage def of the attack itself-->
 		<injureSelf>false</injureSelf> <!--Default (False), it is strongly recommended this one remains this way-->
