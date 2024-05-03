@@ -13,7 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
  - Soonish, 2024
-   - [Explosive Retaliation and Explode When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) hediff comps now have a cooldown ticks field
+   - [Explosive Retaliation and Explode When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) hediff comps now have a cooldown ticks field to help with potential performance issues
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) can factor in relative body size
    - And some bug fixes too
 
