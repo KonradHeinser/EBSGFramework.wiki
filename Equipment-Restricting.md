@@ -43,13 +43,13 @@ These categories can be mixed as desired, though if you use multiple lists test 
 ---
 
 # Adding the extension to Genes and Xenotypes
-These categories don't really mix well together (apparels and weapons can if you really, really want to). The mod first checks the pawn's xenotype, then their genes. This was not tested as in-depth as Things, so please let me know on [the Discord server](https://discord.gg/qcFqMh4KT6) if you encounter an issue. The categories that can be attached to genes and xenotypes are:
+These categories don't really mix well together (apparels and weapons can if you really, really want to). The mod first checks the pawn's xenotype, then their genes. The categories that can be attached to genes and xenotypes are:
  - limitedToEquipments : The only equipment the pawn can use at all are items on this list. If you want them to be able to equip it, it must be on this list
  - limitedToApparels : The only apparel the pawn can use are items on this list
  - limitedToWeapons : The only weapons the pawn can use are items on this list
  - forbiddenEquipments : The pawn cannot equip items on this list
 
-These last few completely disable equipping anything in that category. Only use these if you never want the pawn to equip any of the covered equipment. It is recommended that any pawn that uses these spawn with a special pawn kind that lacks the related equipment as the only time the code is capable of checking these is when the pawn is actively trying to equip something, and only that something will be checked
+These last few completely disable equipping anything in that category. Only use these if you never want the pawn to equip any of the covered equipment:
  - noEquipment : Default (False) : Completely stops the pawn from equipping anything
  - noApparel : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls apparel
  - noWeapons : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a weapon
