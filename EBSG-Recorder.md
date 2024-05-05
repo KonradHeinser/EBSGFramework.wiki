@@ -23,7 +23,7 @@ The EBSG Recorder is a special def added by the framework that makes it easier f
 
 ---
 
-Examples of adding items while also checking to make sure nobody before you has added it already. These examples are specifically for hiddenGenes and hiddenTemplates, and hide the deathless gene and any strong aptitude gene:
+Examples of adding items while also checking to make sure nobody before you has added it already. These examples are specifically for hiddenGenes and hiddenTemplates, and hide the deathless gene and any strong aptitude gene from the xenotype creation menu:
 
 ```
     <Operation Class="PatchOperationConditional">
