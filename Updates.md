@@ -13,6 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
  - Soonish, 2024
+   - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) added to the EBSG Extension, which allows for making genes conflict with specific genes without making a dedicated exclusion tag
    - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) gains the hiddenGenes and hiddenTemplates tags
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now properly check the pawn as it's being spawned 
    - [Explosive Retaliation and Explode When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) hediff comps now have a cooldown ticks field to help with potential performance issues
