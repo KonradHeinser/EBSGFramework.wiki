@@ -13,9 +13,35 @@ The EBSG Recorder is a special def added by the framework that makes it easier f
 
 ---
 
-### The List : Maybe I'll add an s to that in the future
+### The Lists
 
  - bloodfeederGenes : Cause the Rimworld's gene utility to flag pawns with any of the genes in this list as bloodfeeders
+ - hiddenGenes : Hides genes in the xenotype creation menu. If hiding a gene that is not within your own mod it is recommended to add a conditional to the patch to check if someone else loaded before you is already adding it to the list
+ - hiddenTemplates : Hides all genes created from the template in the xenotype creation menu
+
+
+
+---
+
+Examples of adding items while also checking to make sure nobody before you has added it already. These examples are specifically for hiddenGenes and hiddenTemplates, and hide the deathless gene and any strong aptitude gene:
+
+```
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/hiddenGenes/li[text()="Deathless"]</xpath>
+        <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/hiddenGenes</xpath>
+            <value><li>Deathless</li></value>
+        </nomatch>
+    </Operation>
+
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/hiddenTemplates/li[text()="AptitudeStrong"]</xpath>
+        <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/hiddenTemplates</xpath>
+            <value><li>AptitudeStrong</li></value>
+        </nomatch>
+    </Operation>
+```
 
 ---
 
