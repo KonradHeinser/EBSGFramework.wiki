@@ -18,6 +18,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now properly check the pawn as it's being spawned 
    - [Explosive Retaliation and Explode When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) hediff comps now have a cooldown ticks field to help with potential performance issues
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) can factor in relative body size
+   - [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) : Alters severity when the pawn is hit assuming conditions are met
    - And some bug fixes too
 
  - April 21, 2024 : More resources and murder
