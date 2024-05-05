@@ -43,7 +43,7 @@ These categories can be mixed as desired, though if you use multiple lists test 
 ---
 
 # Adding the extension to Genes and Xenotypes
-These categories don't really mix well together (apparels and weapons can if you really, really want to). The mod first checks the pawn's xenotype, then their genes. The categories that can be attached to genes and xenotypes are:
+These categories don't really mix well together (apparels and weapons can if you really, really want to). The mod first checks the pawn's xenotype, then their genes. Note that if you are using this on a gene, it's recommended to add the [Hediff Adder geneClass](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) if possible so it can check some edge case scenarios when the gene is added. If your gene is using a geneClass not from this framework it should still be fine as the issue in question is just a bug where pawns won't remove clothing/weapons if they gain the gene mid-game, which is something you can warn players about. The categories that can be attached to genes and xenotypes are:
  - limitedToEquipments : The only equipment the pawn can use at all are items on this list. If you want them to be able to equip it, it must be on this list
  - limitedToApparels : The only apparel the pawn can use are items on this list
  - limitedToWeapons : The only weapons the pawn can use are items on this list
