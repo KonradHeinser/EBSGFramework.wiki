@@ -1,4 +1,4 @@
-![Preview](https://github.com/KonradHeinser/EBSGFramework/assets/128163141/890722e8-3eb9-4327-bebb-16fa23b9b204)
+![Preview](https://github.com/KonradHeinser/EBSGFramework/blob/main/About/Preview.png)
 
 The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the code that was made for the Biotech Style Genes and Superhero Genes series. Having it in one framework like this makes it easy for me to use the code across multiple EBSG mods, and, on the off chance anyone is actually interested, it allows people to use this code in their own mods. My goal with this wiki is to help other people use this code, and to help me use this code in a couple weeks when I've forgotten what I added.
 
