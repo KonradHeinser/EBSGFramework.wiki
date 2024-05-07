@@ -3,6 +3,7 @@ Despite genes being the main thing I work with, and being part of the framework'
   - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) : Genes that grant abilities based on certain genes that the pawn does or does not have
   - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age) : Adds an additional multiplier to fertility based on more curves. Read [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) first
  - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes)
+ - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) : Tag in the EBSG Extension which allows for making genes conflict with specific genes without making a dedicated exclusion tag
  - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) : Create basic resource genes similar to the Hemogenic one without having to learn C#
  - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) : Makes it so the pawn uses these curves for their fertility instead of the normal one. HAR compatibility is unknown
