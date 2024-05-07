@@ -34,6 +34,7 @@
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes)
 - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age)
 - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes)
+- [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes)
 - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting)
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age)
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance)
