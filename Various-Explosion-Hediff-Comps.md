@@ -23,7 +23,7 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
 		<injureNonHostiles>true</injureNonHostiles> <!--Default (True), when false, only pawns Rimworld recognizes as hostile are not added to the ignore list-->
 		<damageAmount>40</damageAmount>
                 <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
-                <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to no penetration, so you'll need to set this manually-->
+                <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to whatever the DamageDef uses-->
                 <damageFalloff>True</damageFalloff> <!--Default (False). While true, targets further from the center are less impacted-->
 
                 <extraGasType>None</extraGasType> <!--Creates a gas around the caster after casting. The options are None, Smoke, Tox, and Rot-->
