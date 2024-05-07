@@ -29,6 +29,7 @@ The dynamic method provides hemogen based on the amount of blood the target has 
  - hemogenEfficiency : Default (1) : % efficiency. At 1, for every 10% of bloodloss added to the corpse, gain 0.1 hemogen, or 10 in game, while an efficiency of 2, would result in a gain of 0.2
  - maxGainableHemogen : Default (1) : Max hemogen gainable from one corpse, the default translating to 100 in-game. Max bloodloss is this divided by efficiency 
     - For example, if maxGainableHemogen is 0.1, then a hemogenEfficiency of 1 causes a maximum bloodloss of 10%, an efficiency of 2 has a max bloodloss of 5%, and an efficiency of 0.5 has a max bloodloss of 20%
+ - useRelativeBodySize : Default (True) : Creates an additional efficiency factor that accounts for body size differences between the killer and the victim
 
 Due to the way the dynamic method works, I recommend trying various values to find what feels right for your goal
 
