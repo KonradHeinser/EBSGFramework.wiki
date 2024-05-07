@@ -23,7 +23,7 @@ This ability comp allows you to create an explosion at a target location/pawn wi
 ```
 
 These last tags (which I'm just going to be listing instead of creating full tags for), allow you to customize the appearance, sound, and thing creation:
-  - explosionSound - The sound the explosion makes
+  - explosionSound : The sound the explosion makes
   - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
   - screenShakeFactor : Default (0) : Shake that screen
 
