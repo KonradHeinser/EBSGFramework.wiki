@@ -12,7 +12,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
    - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
- - Soonish, 2024
+ - May 7, 2024
    - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) added to the EBSG Extension, which allows for making genes conflict with specific genes without making a dedicated exclusion tag
    - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) gains the hiddenGenes and hiddenTemplates tags
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now properly check the pawn as it's being spawned 
@@ -20,6 +20,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) can factor in relative body size
    - [Orbital Strike Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) : Allows for the creation of bombardment type abilities with a lot of the same customization as [burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) and [blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks
    - [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) : Alters severity when the pawn is hit assuming conditions are met
+   - Added setting to allow custom recipes that have a product to still make use of uiIconPath
    - And some bug fixes too
 
  - April 21, 2024 : More resources and murder
