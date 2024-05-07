@@ -22,7 +22,6 @@
 - [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike)
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory)
-- [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes)
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition)
 
 # [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
