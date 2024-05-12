@@ -10,6 +10,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
+   - Added Xenotypes to [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator)
    - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
  - May 7, 2024
