@@ -17,7 +17,7 @@ These classes can be applied to ThoughtDefs to apply various moods and effects. 
 
 ---
 
-### Precept Stuff
+### Precept Stuff : [Example of a precept similar to the bloodfeeder ones](https://github.com/KonradHeinser/EBSGFramework/wiki/Revered-Meme-Example)
 
  - [Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept) : Make precept opinions/moods for someone having or missing specific genes
  - [Gene in Colony Mood Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept) : Make precept moods that for having or missing specific genes
