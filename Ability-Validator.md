@@ -56,10 +56,15 @@ Caster checking tags:
 Target checking tags:
  - minTargetLightLevel : Default (0) : Minimum light level in the area the target is standing in
  - maxTargetLightLevel : Default (1) : Maximum light level in the area the target is standing in
+ - minBodySize : Default (0) : Minimum body size the target needs to have for the ability to be usable
+ - maxBodySize : Default (999) : Maximum body size the target can be for the ability to be usable
 
  - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
  - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
  - targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
+
+ - targetIsOneOfXenotype : List of XenotypeDefs that can be targeted. Doesn't work so well with the gene options due to how xenotypes are handled
+ - targetIsNoneOfXenotype : List of XenotypeDefs that cannot be targeted. Ideally a specific gene would be used in place of this due to how inheritance and xenotypes are handled, but this can be used if you only want certain groups of pawns with the gene to be immune
 
  - targetHasAnyOfGenes : List of GeneDefs that the target requires at least one of for the ability to be usable
  - targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
