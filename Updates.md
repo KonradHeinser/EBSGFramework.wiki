@@ -12,6 +12,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
    - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
 
+ - May 19, 2024
+   - Fixed issue in [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) where the hediff wasn't falling without a really really ridiculous value set
+
  - May 14, 2024
    - Added Xenotypes and body size to [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator)
    - Fixed bug with [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies) while it's on non-player controlled pawns
