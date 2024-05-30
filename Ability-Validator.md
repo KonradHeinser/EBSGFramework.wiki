@@ -92,12 +92,18 @@ Target checking tags:
 These are examples from SHG - Just the Radiomancer. The first one is impossible to cast on pawns that have the radiomancer gene (a prerequisite for the cellular destabilization gene), and the second one is impossible to cast on pawns that already have the related hediff
 
 ```
-    <AbilityDef ParentName="SHG_JtR_PowerAbilitiesBase">
+    <AbilityDef>
         <defName>SHG_Radiomancer_CellularDestabilization</defName>
         <label>cellular destabilization</label>
         <description>There was a description here.</description>
         <iconPath>Radiomancer/Decay/Gene_Radiomancer_CellularDestabilization</iconPath>
+        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
+        <aiCanUse>True</aiCanUse>
+        <cooldownTicksRange>100</cooldownTicksRange>
+        <hostile>true</hostile>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
             <range>10</range>
         </verbProperties>
         <comps>
@@ -117,14 +123,20 @@ These are examples from SHG - Just the Radiomancer. The first one is impossible 
         </comps>
     </AbilityDef>
 
-    <AbilityDef ParentName="SHG_JtR_PowerAbilitiesBase">
+    <AbilityDef>
         <defName>SHG_Radiomancer_LimitlessPotential</defName>
         <label>limitless potential</label>
         <description>There was a description here.</description>
         <iconPath>Radiomancer/Emission/Gene_Radiomancer_LimitlessPotential</iconPath>
         <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
+        <aiCanUse>True</aiCanUse>
+        <cooldownTicksRange>100</cooldownTicksRange>
+        <hostile>false</hostile>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
             <range>10</range>
             <targetParams>
                 <canTargetSelf>True</canTargetSelf>
