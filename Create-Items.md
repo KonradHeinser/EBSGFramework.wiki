@@ -36,21 +36,24 @@ The second part is the settings, which for readability is recommended to all be 
 
 ---
 
-Example from SHG - Just the Radiomancer. All this ability does is create 10 radiation orbs on the target location. The parent just told the ability it was an ability
+Example from SHG - Just the Radiomancer. All this ability does is create 10 radiation orbs on the target location
 
 ```
-    <AbilityDef ParentName="SHG_JtR_PowerAbilitiesBase">
+    <AbilityDef>
         <defName>SHG_Radiomancer_CondenseRadiation</defName>
         <label>condense radiation</label>
         <description>There was a description here.</description>
         <iconPath>Radiomancer/RadiationOrb/RadiationOrb_A</iconPath>
         <aiCanUse>False</aiCanUse>
+        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
         <cooldownTicksRange>100</cooldownTicksRange>
         <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
         <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
         <hostile>false</hostile>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
             <range>24.9</range>
             <targetParams>
                 <canTargetPawns>False</canTargetPawns>
