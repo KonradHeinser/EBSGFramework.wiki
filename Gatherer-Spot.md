@@ -110,7 +110,9 @@ Both examples also include their work givers, both in this case using the "craft
             </li>
         </modExtensions>
     </WorkGiverDef>
+```
 
+```
     <ThingDef ParentName="BuildingBase">
         <defName>BeachForagingSpot</defName>
         <label>beach foraging spot</label>
