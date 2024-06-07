@@ -10,7 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
-   - Port over all the stuff from SHG's ability AI into something a bit easier for anyone to use
+   - [Gatherer Spot]() : A spot for setting up various types of material gathering, from food to gold to pretty much any other ThingDef
+   - [Think Tree Stuff]() : Think tree stuff designed to hopefully make it a bit easier to set up abilities to be autocast
+   - [Unbugger]() : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
 
