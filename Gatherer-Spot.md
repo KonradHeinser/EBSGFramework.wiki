@@ -2,9 +2,15 @@ The Gatherer Spot comp (not to be confused with vanilla's Gather Spot comp), all
 
 I had to put this page on a temporary hold due to IRL stuff. I'll be putting more explanations here when I get back to it. For now, the examples are all I have.
 
+### Basic Options and Work Giving
+
+### Giving Options Conditions
+
+### Conditions for Building Placement
+
 ---
 
-These two example showcase most of the things available with this comp. If you plan on using them as a more direct reference for your own spots, please remember that these ones are only set up to check for vanilla terrains, so you may need to make additional compatibility patches.
+These two example contain most of the things available with this comp. If you plan on using them as a more direct reference for your own spots, please remember that these ones are only set up to check for vanilla terrains, so you may need to make additional compatibility patches.
 
 The first example is a "gold panning spot", which must be placed next to any water's edge that is not an ocean, and must be placed on or next to soil, rich soil, or sand. After spending some time wandering around in the nearby water, the pawn has a 10% chance to find 1-10 gold.
 
