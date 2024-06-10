@@ -1,10 +1,118 @@
-The Gatherer Spot comp (not to be confused with vanilla's Gather Spot comp), allows a spot to be designated which colonists can use as a central point for looking around the area to magically find the things you specify. These spots also have special placeworkers available to restrict where they can be placed, if so desired.
+The Gatherer Spot comp (not to be confused with vanilla's Gather Spot comp), allows a spot to be designated which colonists can use as a central point for looking around the area to magically find the things you specify. These spots also have special placeworkers available to restrict where they can be placed, if so desired. Almost all of the settings for this comp, including for the job, reside within this comp on the building's ThingDef:
 
-I had to put this page on a temporary hold due to IRL stuff. I'll be putting more explanations here when I get back to it. For now, the examples are all I have.
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_GathererSpot">
+                <options>
+                    <li>
+                        <amountOnFind>#~#</amountOnFind>
+                        <thing>InsertDefNameHere</thing>
+                    </li>
+                    <li>
+                        <amountOnFind>#~#</amountOnFind>
+                        <thing>InsertDefNameHere</thing>
+                    </li>
+                    <li>
+                        <amountOnFind>#~#</amountOnFind>
+                        <thing>InsertDefNameHere</thing>
+                    </li>
+                </options>
+            </li>
+        </comps>
+```
 
 ### Basic Options and Work Giving
 
+While the options section is all you technically need to fill in, there's also additional options that can be filled in that the job will use
+
+ - options : Contains the options for what is created when the pawn is finally done working. This can be limited to one option, or extended to include a myriad of options. Each thing to create requires its own li, which has the following tags available
+   - amountOnFind : A range of numbers to pick from when generating the items. If numbers below 1 are included, then any time those are picked, nothing is found (i.e. putting 0~1 will cause a 50% chance to find 1 item.)
+   - thing : The ThingDef to create
+   - stuff : The stuff to make the ThingDef out of. If the ThingDef is not stuffable, don't include this as it will cause errors
+   - weight : Default (1) : Alters the chance that this option will be picked. If there's only one option, this doesn't have an impact
+
+Next is setting up the WorkGiver. The only hard requirements for this are the giverClass (EBSGFramework.WorkGiver_Gatherer) and a relatedThing specified in the EBSGExtension, so in theory the rest should be completely customizable:
+
+```
+    <WorkGiverDef>
+        <defName>EBSG_GoldPanning</defName>
+        <label>pan at gold panning spot</label>
+        <giverClass>EBSGFramework.WorkGiver_Gatherer</giverClass>
+        <workType>Crafting</workType>
+        <priorityInType>200</priorityInType>
+        <verb>pan</verb>
+        <gerund>panning at</gerund>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+        <prioritizeSustains>true</prioritizeSustains>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <relatedThing>EBSG_GoldPanningSpot</relatedThing>
+            </li>
+        </modExtensions>
+    </WorkGiverDef>
+```
+
+You can also change the job report string by setting a relatedJob in the extension attached to the WorkGiverDef. The only requirement for the JobDef is that it uses the EBSGFramework.JobDriver_Gatherer driverClass. This will default to EBSG_GathererJob
+
+```
+    <JobDef>
+        <defName>EBSG_GathererJob</defName>
+        <driverClass>EBSGFramework.JobDriver_Gatherer</driverClass>
+        <reportString>Finding things near TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+```
+
 ### Giving Options Conditions
+
+When you're setting up options, you can set terrain conditions that cause them to only be available when those conditions are met. These conditions are in relation to the building itself, not the cells that the pawns will be wandering. While less than ideal, it's set up this way to make it significantly less performance heavy to check the conditions. 
+
+In cases where the terrain around the building changes, it may take a while for the building to register these changes and update the viable options list. Saving and reloading should cause the list to be remade either way, so if the building keeps refusing to update the list, I recommend trying that.
+
+These tags can be added to any of the li's in the options:
+
+   - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
+   - maxWaterDistance : Default (1.9) : How far to look for water
+   - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below. For another thing that uses the same concept, look at the requireOne tag that many MemeDefs use
+     - li : This is the only tag available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
+       - li : Condition to check
+         - terrain : The TerrainDef to check for
+         - count : Default (1) : How many need to be in the area. If set to 0 or lower, then this will check that none of the terrain is in the area
+         - maxDistance : Default (10) : The size of the area to check
+
+
+This is an example of a nearbyTerrainsNeeded
+
+```
+                <nearbyTerrainsNeeded>
+                    <li>
+                        <li> <!--Can't be near an ocean-->
+                            <terrain>WaterOceanShallow</terrain>
+                            <count>0</count>
+                            <maxDistance>5</maxDistance>
+                        </li>
+                    </li>
+                    <li> <!--Needs to be on or next to certain types of terrain-->
+                        <li>
+                            <terrain>Soil</terrain>
+                            <count>1</count>
+                            <maxDistance>0.9</maxDistance>
+                        </li>
+                        <li>
+                            <terrain>SoilRich</terrain>
+                            <count>1</count>
+                            <maxDistance>0.9</maxDistance>
+                        </li>
+                        <li>
+                            <terrain>Sand</terrain>
+                            <count>1</count>
+                            <maxDistance>0.9</maxDistance>
+                        </li>
+                    </li>
+                </nearbyTerrainsNeeded>
+```
 
 ### Conditions for Building Placement
 
