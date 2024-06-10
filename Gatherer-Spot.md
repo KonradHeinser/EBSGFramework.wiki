@@ -379,7 +379,7 @@ Both examples also include their work givers, both in this case using the "craft
                                 </li>
                             </li>
                             <li>
-                                <li> <!--Designates type of terrain it needs to be in. This is picking between one of the types of sand.-->
+                                <li>
                                     <terrain>Sand</terrain>
                                     <count>1</count>
                                     <maxDistance>0</maxDistance>
@@ -411,7 +411,7 @@ Both examples also include their work givers, both in this case using the "craft
                                 </li>
                             </li>
                             <li>
-                                <li> <!--Designates type of terrain it needs to be in. This is picking between one of the types of sand.-->
+                                <li>
                                     <terrain>Sand</terrain>
                                     <count>1</count>
                                     <maxDistance>0</maxDistance>
@@ -443,7 +443,7 @@ Both examples also include their work givers, both in this case using the "craft
                                 </li>
                             </li>
                             <li>
-                                <li> <!--Designates type of terrain it needs to be in. This is picking between one of the types of sand.-->
+                                <li>
                                     <terrain>Sand</terrain>
                                     <count>1</count>
                                     <maxDistance>0</maxDistance>
