@@ -5,14 +5,14 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q2-Q3 2024 : Major Update 4 : I don't have a theme this time. Or any other time really
-   - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Coma Sleep Genes]()? : Create genes similar to deathrest
+   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
 
  - Q2 2024 : Major Update 3.5 : Thinking about abilities
    - [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot) : A spot for setting up various types of material gathering, from food to gold to pretty much any other ThingDef
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) : Think tree stuff designed to hopefully make it a bit easier to set up abilities to be autocast
-   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
 
