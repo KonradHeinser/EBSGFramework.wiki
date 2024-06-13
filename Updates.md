@@ -16,6 +16,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - June 13, 2024
+   - Fixed issue where pawns that used [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept) would throw errors when put in a cryptosleep casket
+   - Found out the hard way that the hediff [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) uses got a surprise update that broke stuff. This has been corrected
+
  - May 19, 2024
    - Fixed issue in [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) where the hediff wasn't falling without a really really ridiculous value set
 
