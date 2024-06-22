@@ -106,6 +106,8 @@ Sample think node:
                     </subNodes>
 ```
 
+IMPORTANT NOTE : The EBSG Framework has two settings. The first is one sets the entire tree to be active or inactive, and the second is one that specifically enables/disables the colonist portion of the tree. While the tree is active by default, the colonist portion is inactive by default, so if you set up colonist auto-casting, you need to make a note for users that it will only be available if they enable it in the settings. Without activating it, only non-colonists will auto-cast. These settings only impact the EBSG_BasicThinkTree ThinkTreeDef and any tree that uses one of its insertTags
+
 ---
 
 ### Insert Tags
@@ -125,7 +127,35 @@ insertTags are something ThinkTreeDefs use to make it easier for other think tre
     </ThinkTreeDef>
 ```
 
-If you have a tree like this set up and spawn an enemy (I usually use ancient soldiers or drifters), you should now be abl
+If you have a tree like this set up and spawn an enemy (I usually use ancient soldiers or drifters), you should now see the occasional message about that pawn passing point A. As the insertTag implies, this tree takes place for all non-colonists when the EBSG tree is reached. The vanilla humanlike tree has 4 insert tags:
+
+ - Humanlike_PostMentalState : Happens before most voluntary actions, like satisfying needs, self tending, and drafted orders. The EBSG Think tree inserts here, but includes a check to ensure that drafted pawns don't have a current order
+ - Humanlike_PostDuty : Happens after draft orders, npc self tending, and lord duty stuff, but before everything else
+ - Humanlike_PreMain : Happens after prisoner stuff (i.e. escaping), emergency work, and eating
+ - Humanlike_PostMain : Happens after pretty much everything. Most things from this point on are for idle pawns
+
+As mentioned previously, the EBSG Think Tree is intended more for emergency stuff, like combat abilities. It's put before self tending to allow for healing abilities to be prioritized, and before general drafted stuff to allow for combat abilities to occasionally be used. In some cases, it may be better to use this more as a guide of making your own tree completely separate from the EBSG one. For example, if your ability is for something like [satisfying needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability), it would be better to make a tree that uses the insertTag Humanlike_PreMain instead.
+
+The EBSG_BasicThinkTree has 19 insertTags that can be used, which are encountered in the below order. Indentation indicates that if the previous condition failed, the specified tag will not be reached:
+ - EBSGAI_Colonist : Just checks if the pawn is a colonist
+   - EBSGAI_UndraftedAndFreeColonist : Checks if the pawn can "do a constant think tree job now"
+     - EBSGAI_UndraftedColonist_NoEnemyOnMap : Checks that there aren't any active enemies in the map
+     - EBSGAI_UndraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
+     - EBSGAI_UndraftedColonist_EnemyOnMap : Checks if there is an active enemy on the map
+       - EBSGAI_UndraftedColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
+       - EBSGAI_UndraftedColonist_NearbyEnemy : Checks if there is any enemy pawn within a range of 40
+       - EBSGAI_UndraftedColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
+   - EBSGAI_DraftedAndFreePawn : Checks if the pawn is drafted and not doing something else
+     - EBSGAI_DraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
+     - EBSGAI_DraftedColonist_EnemyOnMap : Checks if there is an active enemy on the map
+       - EBSGAI_DraftedColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
+       - EBSGAI_DraftedColonist_NearbyEnemy : Checks if there is any enemy pawn within a range of 40
+       - EBSGAI_DraftedColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
+ - EBSGAI_NonColonist : Checks that the pawn is not a colonist
+   - EBSGAI_NonColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
+   - EBSGAI_NonColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
+   - EBSGAI_NonColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
+   - EBSGAI_NonColonist_NearbyEnemy : Checks if there is any enemy pawn within a range of 40
 
 ---
 
