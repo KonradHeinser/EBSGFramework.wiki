@@ -21,6 +21,8 @@ The Gatherer Spot comp (not to be confused with vanilla's Gather Spot comp), all
         </comps>
 ```
 
+---
+
 ### Basic Options and Work Giving
 
 While the options section is all you technically need to fill in, there's also additional options that can be filled in that the job will use
@@ -70,6 +72,8 @@ You can also change the job report string by setting a relatedJob in the extensi
     </JobDef>
 ```
 
+---
+
 ### Giving Options Conditions
 
 When you're setting up options, you can set terrain conditions that cause them to only be available when those conditions are met. These conditions are in relation to the building itself, not the cells that the pawns will be wandering. While less than ideal, it's set up this way to make it significantly less performance heavy to check the conditions. 
@@ -118,6 +122,8 @@ This is an example of a nearbyTerrainsNeeded
                     </li>
                 </nearbyTerrainsNeeded>
 ```
+
+---
 
 ### Conditions for Building Placement
 
