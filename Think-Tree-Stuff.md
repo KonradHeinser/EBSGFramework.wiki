@@ -2,7 +2,9 @@ Think trees govern everything that a pawn may decide to do, from satisfying need
 
 Most of this stuff will only help with setting up ability casting for both non-colonists and colonists, though a few of the things do have use outside of ability autocasting, the most important of which is the record passage ThinkNode.
 
-WARNING : The EBSG think tree takes effect before the pawn satisfies needs, self tending, and most other things that a pawn will voluntarily do. This means that if you have something isn't designed for more emergency type situations, you should probably set up your own little tree to handle it. This page will briefly discuss that topic later
+WARNING : The EBSG think tree takes effect before the pawn satisfies needs, self tending, and most other things that a pawn will voluntarily do. This means that if you have something isn't designed for more emergency type situations, you should probably set up your own tree to handle it. This page will briefly discuss that topic later
+
+---
 
 ### Record Passage
 
@@ -29,9 +31,29 @@ The node also has additional options that are disabled by default:
 
 ### Handling Settings
 
+While I doubt that this is something that you'd be thinking about this early in the process, this is important for those who want to use the EBSG Think Tree because one of the things it checks for is that there is any mod other than the framework registered in the EBSG Recorder. It does this so that if there is no other mod registered, it doesn't keep making the game process everything in the tree.
 
+Settings added to the EBSG Recorder allow you to set points in your tree that completely disable everything after it if the setting is set to false. For example, EBSG_BasicThinkTree has one set up that will completely disable the entire tree (which can disable yours if you're using one of the insert tags) so people with performance issues or bugs can stop them:
 
-No desired settings:
+```
+    <ThinkTreeDef>
+        <defName>EBSG_BasicThinkTree</defName>
+        <insertTag>Humanlike_PostMentalState</insertTag>
+        <insertPriority>100</insertPriority>
+        <thinkRoot Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="EBSGFramework.ThinkNode_ConditionalEBSGSetting">
+                    <uniqueID>EBSGFramework</uniqueID>
+                    <settingID>EBSGThinkTree</settingID>
+                    <subNodes>
+                    </subNodes>
+                </li>
+            </subNodes>
+        </thinkRoot>
+    </ThinkTreeDef>
+```
+
+If you don't want settings, or just aren't sure yet, set up a patch operation like this so you can continue on. Think of the uniqueID as being similar to a defName, if someone else has the same one things may go downhill very fast:
 
 ```
     <Operation Class="PatchOperationAdd">
@@ -44,7 +66,7 @@ No desired settings:
     </Operation>
 ```
 
-With settings:
+If you already know some of the settings you want (i.e. a complete disable setting for just your stuff), you can expand upon the patch to include all the stuff you're looking to add. Two important notes. First, while the description is optional, the label is required. Without the label, errors will pop up whenever the mod menu is opened. Second, the setting you make will always default to being active unless you set defaultSetting to be false for the individual setting. The below code gives all the stuff you need to make settings. If you're looking to have more than two settings, just copy and paste another li under individualSettings:
 
 ```
     <Operation Class="PatchOperationAdd">
@@ -70,6 +92,16 @@ With settings:
             </li>
         </value>
     </Operation>
+```
+
+Sample think node:
+
+```
+                <li Class="EBSGFramework.ThinkNode_ConditionalEBSGSetting">
+                    <uniqueID>InsertYourUniqueIDHere</uniqueID>
+                    <settingID>settingA</settingID>
+                    <subNodes>
+                    </subNodes>
 ```
 
 ---
