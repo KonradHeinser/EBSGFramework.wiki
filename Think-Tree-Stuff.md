@@ -8,19 +8,21 @@ WARNING : The EBSG think tree takes effect before the pawn satisfies needs, self
 
 ### Record Passage
 
-For those who aren't very familiar with think trees, this section won't be of much help until later. This section can still be of help though as ThinkNode_RecordPassage is something designed to help with debugging issues. Its most basic appearance looks like this:
+For those who aren't very familiar with think trees, this section won't make too much sense until later. This section can still be of help though as ThinkNode_RecordPassage is something designed to help with debugging issues. Its most basic appearance looks like this:
 
 ```
 <li Class="EBSGFramework.ThinkNode_RecordPassage" />
 ```
 
-This will create a log message every time a pawn reaches that point in the tree with the default text of "Point A has been passed - thinking pawn's name: " followed by the pawn's name. This is designed to make it easy to know who is even reaching this point in your tree, and should work even in trees outside of ones branching from the one in this framework. You can change the "Point A has been passed" portion of the message like so:
+This will create a log message every time a pawn reaches that point in the tree with the default text of "Point A has been passed - thinking pawn's name: " followed by the pawn's name. This is designed to make it easy to know who is even reaching this point in your tree, and will work even in trees outside of ones branching from the one in this framework. You can change the "Point A has been passed" portion of the message like so:
 
 ```
 <li Class="EBSGFramework.ThinkNode_RecordPassage">
     <output>This is a new message</output>
 </li>
 ```
+
+That would change the message to be "This is a new message - thinking pawn's name: " followed by the pawn's name.
 
 The node also has additional options that are disabled by default:
  - reportJob : Default (False) : Checks if the pawn has a current job def, and if it does it reports the defName it finds
