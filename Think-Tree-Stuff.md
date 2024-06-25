@@ -159,7 +159,65 @@ The EBSG_BasicThinkTree has 19 insertTags that can be used, which are encountere
 
 ---
 
-### Think Nodes
+### Think Node Conditionals
+
+Think nodes are a topic so broad I wouldn't really be able to cover everything on this page if I wanted to, and even when I limit it to just conditionals, it's still too broad a category to talk about every one. Because of those issues, this section will actually be rather short because your best bet is to have a perusal through some vanilla think trees to find examples of some of them in use. I'm not planning on leaving you completely unprepared for this one though. 
+
+First, up in [Handling Settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#handling-settings) we actually use two think nodes, ThinkNode_Priority and EBSGFramework.ThinkNode_ConditionalEBSGSetting. Most think nodes (though not all), have subNodes which can link to other think nodes (like more conditions) and the final job driver stuff (topic for later). Conditionals also have a few more tags within them beyond the subNodes tag. <invert>true</invert> is the one you will encounter the most because this is makes it so a conditional will only allow things to go through when it is NOT true. There are usually other tags available that depend on the conditional in question that sets up how it works, like the uniqueID and settingID tags from EBSGFramework.ThinkNode_ConditionalEBSGSetting.
+
+Second, this is a list of some of the vanilla conditionals that may be useful. This list is far from extensive, but may help with setting up auto-casts. It has both the class and all of the specific tags for that conditional
+ - ThinkNode_ConditionalHashIntervalTick : Sets how often it can be attempted. Allows you to stop the pawn from trying to cast the ability constantly when its not on cooldown
+   - interval : Default (0) : How many ticks you want?
+ - ThinkNode_ConditionalHasAbility : Checks to make sure the pawn has the ability you are trying to make them cast
+   - ability : The AbilityDef in question. Must be filled out with an AbilityDef because there is no default
+ - ThinkNode_ConditionalShotRecently : Checks if the pawn has been shot recently
+   - thresholdTicks : Default (2500) : How recently the pawn was shot in ticks
+ - ThinkNode_ConditionalHasHediff : Checks if the pawn has the hediff
+   - hediff : The HediffDef in question. Must be filled out with a HediffDef because there is no default
+   - severityRange : Default (0) : Range of minimum float values for severity. If not filled in, severity doesn't matter. If filled in, picks a random number in the range to see if the hediff severity is higher
+ - ThinkNode_ConditionalAbilityCastLastTick : Ticks since the ability was last cast. Mostly useful for stopping the checks the subNodes do when the ability is on cooldown, or for stopping an ability with charges from expending all of them in quick succession
+   - ability : The AbilityDef in question. Must be filled out with an AbilityDef because there is no default
+   - minTicksAgo : Default (0) : Does as it promises. Usually set to the cooldown of the ability, but can be any integer
+   - maxTicksAgo : Only really useful if the ability is intended to be used in quick succession with itself or another ability
+ - ThinkNode_ConditionalNeedPercentageAbove : Checks the level of a specific need to make sure it is above the threshold. Only included in case the ability you're trying to set up changes need levels, be it with [this framework's comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) or through any other comp
+   - need : The NeedDef to check for. Must be filled out with a NeedDef because there is no default
+   - threshold : Default (0.0) : The minimum percentage as a decimal value (i.e. 10% becomes 0.1)
+ - ThinkNode_ConditionalTotalDamage : Compares the total damage on all of the pawn's parts with the lethal damage threshold, and if higher than the threshold the condition is met
+   - thresholdPercent : Default (0.25) : The percentage of the pawn's lethal damage threshold that they need to have taken to continue this branch. The float represents the percentage (i.e. 0.25 = 25%)
+
+Keep in mind that the above list is not remotely close to being robust. It only contains conditionals that I have personally found useful for AI stuff, but you may find others that can help your particular case. Looking through various think trees that handle abilities may help you find some others, or if you're feeling particularly dangerous you can [decompile the vanilla code to try to find some other options](https://www.rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
+
+And finally, this framework adds a few more conditionals that you can use that were missing from vanilla, or not as robust as I like. [You can find a full list here](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Specific-Think-Nodes).
 
 ---
 
+### Job Givers
+
+All the conditions are right, and now it's time for the final question. What do we do? Job Givers are even more varied than the think nodes, making it even more impossible to cover in any notable depth within this little guide. The short version, job givers in think trees are what tell the pawn to do something. They are added to the tree in subNodes similar to how a think node is added, but don't have subNodes themselves because they are the final product of what the introduction promises. "Think trees govern everything that a pawn may decide to do, from satisfying needs to punching things to using abilities".
+
+The jobGivers I mention here only have one tag, ability, and this is because this guide isn't really intended to be a good example for anything beyond auto-casting abilities. Any of the jobGivers mentioned here that don't have "EBSGFramework." in front of them are vanilla jobGivers, and as such don't care if this framework is enabled:
+ - JobGiver_AICastAbilityOnSelf : Cast the ability on the caster. This only works if the ability is either able to be applied on the caster through the targeting parameters, or has targetRequired set to false
+ - JobGiver_AICastAnimalWarcall : Attempts to cast the ability on the nearest animal with no faction that doesn't have the BerserkWarcall MentalStateDef. The utility of this one is very limited, but listed here just in case someone finds a use for it
+ - JobGiver_AIJumpEscapeEnemies : Targets a location as far away from hostiles as feasibly possible. Personally, I've only made this work with Verb_CastAbilityJump, but other ability verbs can likely work for this as well. As far as I know, escape abilities that rely on comps (like most teleportation abilities) generally will not work well for this, though there may be exceptions. Experimentation is your friend for this one
+ - To Be continued
+
+
+Partial example from one of the superhero genes. Blood Infusement is a hediff that applies benefits to the caster, and this portion of the think tree made the pawn automatically refresh the hediff with their ability (assuming they had it) whenever it dropped below a severity of 3.5 (normally checks for above, but invert causes it to check for below 3.5 severity)
+
+```
+                                    <li Class="ThinkNode_ConditionalHasAbility">
+                                        <ability>SHG_Hemomancer_BloodInfusement</ability>
+                                        <subNodes>
+                                            <li Class="ThinkNode_ConditionalHasHediff">
+                                                <hediff>SHG_Hemomancer_BloodInfusement</hediff>
+                                                <severityRange>3.5</severityRange>
+                                                <invert>true</invert>
+                                                <subNodes>
+                                                    <li Class="JobGiver_AICastAbilityOnSelf">
+                                                        <ability>SHG_Hemomancer_BloodInfusement</ability>
+                                                    </li>
+                                                </subNodes>
+                                            </li>
+                                        </subNodes>
+                                    </li>
+```
