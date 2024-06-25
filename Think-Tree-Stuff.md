@@ -205,19 +205,19 @@ The jobGivers I mention here only have one tag, ability, and this is because thi
 Partial example from one of the superhero genes. Blood Infusement is a hediff that applies benefits to the caster, and this portion of the think tree made the pawn automatically refresh the hediff with their ability (assuming they had it) whenever it dropped below a severity of 3.5 (normally checks for above, but invert causes it to check for below 3.5 severity)
 
 ```
-                                    <li Class="ThinkNode_ConditionalHasAbility">
-                                        <ability>SHG_Hemomancer_BloodInfusement</ability>
-                                        <subNodes>
-                                            <li Class="ThinkNode_ConditionalHasHediff">
-                                                <hediff>SHG_Hemomancer_BloodInfusement</hediff>
-                                                <severityRange>3.5</severityRange>
-                                                <invert>true</invert>
-                                                <subNodes>
-                                                    <li Class="JobGiver_AICastAbilityOnSelf">
-                                                        <ability>SHG_Hemomancer_BloodInfusement</ability>
-                                                    </li>
-                                                </subNodes>
-                                            </li>
-                                        </subNodes>
-                                    </li>
+        <li Class="ThinkNode_ConditionalHasAbility">
+            <ability>SHG_Hemomancer_BloodInfusement</ability>
+            <subNodes>
+                <li Class="ThinkNode_ConditionalHasHediff">
+                    <hediff>SHG_Hemomancer_BloodInfusement</hediff>
+                    <severityRange>3.5</severityRange>
+                    <invert>true</invert>
+                    <subNodes>
+                        <li Class="JobGiver_AICastAbilityOnSelf">
+                            <ability>SHG_Hemomancer_BloodInfusement</ability>
+                        </li>
+                    </subNodes>
+                </li>
+            </subNodes>
+        </li>
 ```
