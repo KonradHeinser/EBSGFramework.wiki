@@ -13,6 +13,7 @@ If you have questions or things you'd like added, please take them to [the Disco
  - [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs) - Need classes added to the framework
  - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
  - [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things) - While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
+ - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) - Set up think trees. The page can help some with any think trees, though much like the EBSG Think Tree, is mostly focused on allowing colonists and non-colonists to auto-cast abilities
  - [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
  - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
 
