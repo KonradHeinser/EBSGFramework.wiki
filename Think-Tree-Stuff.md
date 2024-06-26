@@ -187,7 +187,42 @@ Second, this is a list of some of the vanilla conditionals that may be useful. T
 
 Keep in mind that the above list is not remotely close to being robust. It only contains conditionals that I have personally found useful for AI stuff, but you may find others that can help your particular case. Looking through various think trees that handle abilities may help you find some others, or if you're feeling particularly dangerous you can [decompile the vanilla code to try to find some other options](https://www.rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
 
-And finally, this framework adds a few more conditionals that you can use that were missing from vanilla, or not as robust as I like. [You can find a full list here](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Specific-Think-Nodes).
+And finally, this framework adds a few more conditionals that you can use that were missing from vanilla, or not as robust as I like. While the think nodes included above are usable without this framework, these ones will require the framework be enabled. These ones are structured the same as the ones I mentioned above, but by this point I'm going to assume that you understand how to deal with things like thresholds and null defaults that obviously need to be filled:
+ - EBSGFramework.ThinkNode_ConditionalAboveMood : Checks if the pawn's mood is above the threshold
+   - minMood : Default (0.5) : The minimum threshold mood needs to be at to allow this condition to pass
+ - EBSGFramework.ThinkNode_ConditionalAnyActiveEnemyInMap : Passes if any active hostile is on the map
+ - EBSGFramework.ThinkNode_ConditionalColonistShouldFlee : Checks if the pawn should flee automatically. This is determined by checking things like invisibility (if invisible, the pawn assumes they are safe), forced jobs/drafting, and hostility response settings (if set to ignore or attack threats, then no fleeing abilities needed). This is intended for checking if a non-combatant should use an escape ability due to a nearby threat
+ - EBSGFramework. ThinkNode_ConditionalConcerningBleeding : Checks if the current bleed rate total is over the threshold
+   - bleedThreshold : Default (0.01) : The threshold
+ - EBSGFramework.ThinkNode_ConditionalHasAnyOfHediff : Checks if the pawn has any of the listed hediffs at any severity level
+   - hediffs : The list of HediffDefs
+ - EBSGFramework.ThinkNode_ConditionalHasTargetNoFriendlyFire : Checks if the target the pawn has doesn't have any non-hostiles around. This will not check if the target themselves are a valid target
+   - ability : The AbilityDef in quesiton. If left blank, other fields need to be filled in to provide parameters. Note that this conditional will not accept abilities with a warmup time over 5 due to the lack of predictability
+   - minRadius : Default (-1) : The area to check. If ability is not filled in, this needs to be set, and if ability is set
+   - minEnemies : Default (1) : While checking for non-hostiles the code also keeps track of how many hostiles it finds. If that total is below this number, it will not pass even if there weren't non-hostiles
+   - noTarget : Default (False) : If a specific ability is not referenced, this will tell the code that the assumed target is the caster's position
+   - avoidSelfHit : Default (True) : If noTarget is false, then this will try to make sure the pawn is not going to accidentally hit themselves
+ - EBSGFramework.ThinkNode_ConditionalHighResourceLevels : Checks if a resource gene is above a certain value. Should work with any type of resource gene, including [DRGs](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
+   - gene : The GeneDef in question
+   - useTargetValue : Default (True) : Uses whatever the player set as the target value for the threshold
+   - minLevel : Default (0.9) : If not using the target value, this is used as the threshold
+ - EBSGFramework.ThinkNode_ConditionalNearbyEnemyTarget : Checks if there is a hostile pawn nearby. This only checks the pawn's immediate target, so if they are targeting an ally with something, they will ignore the enemy
+   - searchRadius : Default (40) : The area around the pawn to check
+ - EBSGFramework.ThinkNode_ConditionalNeedTending : Checks if the pawn has a hediff that needs tending
+ - EBSGFramework.ThinkNode_ConditionalPawnDraftedAndFree : Checks if the pawn is drafted and doesn't have a forced job
+ - EBSGFramework.ThinkNode_ConditionalTargetIsMechanoid : Checks if the current target is a mechanoid, or if the pawn isn't currently targeting something it checks the nearest hostile
+ - EBSGFramework.ThinkNode_ConditionalTendableAlly : Checks if any pawn in the faction on the same map have tendable hediffs
+ - EBSGFramework.ThinkNode_ConditionalTooManyNearbyThreats : Checks if there are too many hostiles nearby
+   - dangerRadius : Default (5) : How far to search
+   - minCount : Default (1) : How many hostiles need to be found for the condition to be met. 1 means any hostile nearby will trigger this
+ - EBSGFramework.ThinkNode_ConditionalUsingRangedWeapon : Checks if the pawn is using a ranged
+   - onlyPassIfDraftedOrAttacker : Default (True) : Causes player pawns to only meet this condition if they are either drafted or set to auto-attack nearby enemies
+ - EBSGFramework.ThinkNode_ConditionalValidTargetForAbility : Checks if the target in question is valid for the target parameters and the ability's comps. If the pawn has an active target due to a job or similar effect, that target is always the checked target. This is mainly for abilities that have specific conditions that must be met that don't require think nodes because they are part of the ability itself
+   - ability : The AbilityDef in question
+   - onlyHostiles : Default (True) : Only allows pawns that are hostile to this pawn
+   - onlyInFaction : Default (False) : Only allows pawns that are not hostile to this pawn. Does not work with onlyHostiles
+   - autoSearch : Default (True) : If the pawn is not currently targeting something, this will cause the pawn to look at the closest viable pawn
+
 
 ---
 
