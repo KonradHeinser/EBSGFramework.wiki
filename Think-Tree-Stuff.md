@@ -166,6 +166,7 @@ Think nodes are a topic so broad I wouldn't really be able to cover everything o
 First, up in [Handling Settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#handling-settings) we actually use two think nodes, ThinkNode_Priority and EBSGFramework.ThinkNode_ConditionalEBSGSetting. Most think nodes (though not all), have subNodes which can link to other think nodes (like more conditions) and the final job driver stuff (topic for later). Conditionals also have a few more tags within them beyond the subNodes tag. <invert>true</invert> is the one you will encounter the most because this is makes it so a conditional will only allow things to go through when it is NOT true. There are usually other tags available that depend on the conditional in question that sets up how it works, like the uniqueID and settingID tags from EBSGFramework.ThinkNode_ConditionalEBSGSetting.
 
 Second, this is a list of some of the vanilla conditionals that may be useful. This list is far from extensive, but may help with setting up auto-casts. It has both the class and all of the specific tags for that conditional
+
  - ThinkNode_ConditionalHashIntervalTick : Sets how often it can be attempted. Allows you to stop the pawn from trying to cast the ability constantly when its not on cooldown
    - interval : Default (0) : How many ticks you want?
  - ThinkNode_ConditionalHasAbility : Checks to make sure the pawn has the ability you are trying to make them cast
@@ -188,6 +189,7 @@ Second, this is a list of some of the vanilla conditionals that may be useful. T
 Keep in mind that the above list is not remotely close to being robust. It only contains conditionals that I have personally found useful for AI stuff, but you may find others that can help your particular case. Looking through various think trees that handle abilities may help you find some others, or if you're feeling particularly dangerous you can [decompile the vanilla code to try to find some other options](https://www.rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
 
 And finally, this framework adds a few more conditionals that you can use that were missing from vanilla, or not as robust as I like. While the think nodes included above are usable without this framework, these ones will require the framework be enabled. These ones are structured the same as the ones I mentioned above, but by this point I'm going to assume that you understand how to deal with things like thresholds and null defaults that obviously need to be filled:
+
  - EBSGFramework.ThinkNode_ConditionalAboveMood : Checks if the pawn's mood is above the threshold
    - minMood : Default (0.5) : The minimum threshold mood needs to be at to allow this condition to pass
  - EBSGFramework.ThinkNode_ConditionalAnyActiveEnemyInMap : Passes if any active hostile is on the map
@@ -223,19 +225,31 @@ And finally, this framework adds a few more conditionals that you can use that w
    - onlyInFaction : Default (False) : Only allows pawns that are not hostile to this pawn. Does not work with onlyHostiles
    - autoSearch : Default (True) : If the pawn is not currently targeting something, this will cause the pawn to look at the closest viable pawn
 
-
 ---
 
 ### Job Givers
 
 All the conditions are right, and now it's time for the final question. What do we do? Job Givers are even more varied than the think nodes, making it even more impossible to cover in any notable depth within this little guide. The short version, job givers in think trees are what tell the pawn to do something. They are added to the tree in subNodes similar to how a think node is added, but don't have subNodes themselves because they are the final product of what the introduction promises. "Think trees govern everything that a pawn may decide to do, from satisfying needs to punching things to using abilities".
 
-The jobGivers I mention here only have one tag, ability, and this is because this guide isn't really intended to be a good example for anything beyond auto-casting abilities. Any of the jobGivers mentioned here that don't have "EBSGFramework." in front of them are vanilla jobGivers, and as such don't care if this framework is enabled:
+The jobGivers I mention here only have one tag, ability, and this is because this guide isn't really intended to be a good example for anything beyond auto-casting abilities. Any of the jobGivers mentioned here that don't have "EBSGFramework." in front of them are vanilla jobGivers, and as such don't care if this framework is enabled. If a job giver can't be used by a pawn, then the tree will act the same as it would with a failed conditional, and continue to the next node it can find:
+
  - JobGiver_AICastAbilityOnSelf : Cast the ability on the caster. This only works if the ability is either able to be applied on the caster through the targeting parameters, or has targetRequired set to false
  - JobGiver_AICastAnimalWarcall : Attempts to cast the ability on the nearest animal with no faction that doesn't have the BerserkWarcall MentalStateDef. The utility of this one is very limited, but listed here just in case someone finds a use for it
  - JobGiver_AIJumpEscapeEnemies : Targets a location as far away from hostiles as feasibly possible. Personally, I've only made this work with Verb_CastAbilityJump, but other ability verbs can likely work for this as well. As far as I know, escape abilities that rely on comps (like most teleportation abilities) generally will not work well for this, though there may be exceptions. Experimentation is your friend for this one
- - To Be Continued
-
+ - EBSGFramework.JobGiver_AICastAbilityGoToTarget : Causes the pawn to use a movement ability to get to a target. This should work with both the vanilla jumps and with teleportation comps
+   - safeJumpsOnly : Default (True) : Causes pawns to only use half the range to avoid having them jump too far from their allies
+   - onlyWhileWieldingMeleeWeapon : Default (True) : Causes pawns to only use the ability if they are armed and not using a ranged weapon
+ - EBSGFramework.JobGiver_AICastAnyOfAbilityOnEnemyTarget : Casts any of the abilities on the nearest (or currently targeted) enemy. If the pawn doesn't have any of the abilities or they are all on cooldown, this will be skipped
+   - abilities : The list of abilities to check for. ability will NOT work for this one
+   - hashInterval : Default (10) : Places a hash interval limiter similar to ThinkNode_ConditionalHashIntervalTick
+ - EBSGFramework.JobGiver_AICastBerserkAbility : Casts the ability on a semi-random target in range. While it was originally designed for berserk type abilities, it should work with any ability that uses CompProperties_AbilityGiveMentalState 
+ - EBSGFramework.JobGiver_AICastHealingAbility : Casts the ability on a pawn in the same faction as the caster that needs healing. If the target is too far, the pawn will move closer to try to use the ability. If it is a self-healing ability, JobGiver_AICastAbilityOnSelf is what you are looking for
+   - bleedThreshold : Default (0.1) : How much the pawn needs to be bleeding to use the ability. If allTendable is true, then this is used as the priority threshold. The closest target is always the prioritized one
+   - allTendable : Default (True) : Causes the ability to be used on anyone with a tendable bleeding hediff. Having this true allows for the creation of two levels of importance, with anyone over the bleedThreshold always being prioritized
+ - EBSGFramework.JobGiver_AIResurrectHumanoid : Automatically uses the ability on a humanlike target in the pawn's faction that can be resurrected
+   - expiryInterval : Default (500) : How long until the job expires automatically. Unless you have a long warmup time, this probably shouldn't be touched
+   - maxRegions : Default (50) : The max regions for the cast position request. Unless you are really confident this needs changed, this should probably remain at the default
+ - EBSGFramework.JobGiver_AITeleportEscapeEnemies : Variation of JobGiver_AIJumpEscapeEnemies that uses with the vanilla teleport comp instead of the jump verb
 
 Partial example from one of the superhero genes. Blood Infusement is a hediff that applies benefits to the caster, and this portion of the think tree made the pawn automatically refresh the hediff with their ability (assuming they had it) whenever it dropped below a severity of 3.5 (normally checks for above, but invert causes it to check for below 3.5 severity)
 
