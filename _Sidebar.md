@@ -96,6 +96,9 @@
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity)
 - [Need Charger Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers)
 - [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things)
+- [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot)
+
+# [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff)
 
 # [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts)
 - [Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept)
