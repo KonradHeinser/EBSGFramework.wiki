@@ -24,13 +24,23 @@ This example causes the pawn to fly over to another map tile, with their take of
 
 
 ```
-    <AbilityDef ParentName="EBSG_TestAbilityBase">
+    <AbilityDef>
         <defName>Launch</defName>
         <label>go launch yourself</label>
         <description>Fly to another world tile.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <targetWorldCell>True</targetWorldCell>
         <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+        <category>Psychic</category>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_Launch">
                 <maxDistance>30</maxDistance>
