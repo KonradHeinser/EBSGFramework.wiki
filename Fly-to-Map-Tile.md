@@ -37,7 +37,7 @@ This example causes the pawn to fly over to another map tile, with their take of
         <hostile>false</hostile>
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
-            <range>30</range>
+            <range>0.9</range>
             <warmupTime>0.5</warmupTime>
             <requireLineOfSight>False</requireLineOfSight>
         </verbProperties>
