@@ -61,7 +61,7 @@ This example causes the pawn to fly over to another map tile, with their take of
         <expandingIconTexture>Things/Special/DropPodMechanoid</expandingIconTexture>
         <expandingIconPriority>60</expandingIconPriority>
         <expandMore>true</expandMore>
-        <allowCaravanIncidentsWhichGenerateMap>true</allowCaravanIncidentsWhichGenerateMap>
+        <allowCaravanIncidentsWhichGenerateMap>false</allowCaravanIncidentsWhichGenerateMap>
     </WorldObjectDef>
 
     <ThingDef ParentName="SkyfallerBase">
