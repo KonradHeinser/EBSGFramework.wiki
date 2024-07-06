@@ -10,7 +10,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q2 2024 : Major Update 4 : Thinking about abilities
+ - July 6,2024
+   - Bug fix for the xenotype portion of [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting). Credit to Matsay for finding what was causing the issue
+
+ - June 26, 2024 : Major Update 4 : Thinking about abilities
    - [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot) : A spot for setting up various types of material gathering, from food to gold to pretty much any other ThingDef
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) : Think tree stuff designed to hopefully make it a bit easier to set up abilities to be autocast
 
