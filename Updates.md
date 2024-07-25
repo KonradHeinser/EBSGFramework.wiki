@@ -10,7 +10,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Soonish, 2024
+ - July 25, 2024
    - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) now has related hydrophobia mental break stuff
    - Increased the efficiency of some of the existing stuff
      - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is better at recognizing when there aren't genes
