@@ -69,10 +69,13 @@ You can make the thought use multiple levels by adding a list of thresholds in t
 You can also make hydrophobia mental breaks similar to how vanilla's fireterror works. It uses most of the same xml as pyrophobia, just with different classes and distance deciders (pyrophobia uses a static 19.9 while these classes either use 0 or the same maxWaterDistance in the extension that is mentioned above)
 
 ```
-        <workerClass>EBSGFramework.MentalBreakWorker_Hydrophobia</workerClass> <!--The workerClass for the MentalBreakDef-->
-        <stateClass>EBSGFramework.MentalState_PanicFleeWater</stateClass> <!--The stateClass for the MentalStateDef-->
+        <workerClass>EBSGFramework.MentalBreakWorker_Hydrophobia</workerClass> 
+        <!--The workerClass for the MentalBreakDef-->
+        <stateClass>EBSGFramework.MentalState_PanicFleeWater</stateClass> 
+        <!--The stateClass for the MentalStateDef-->
 
-        <modExtensions> <!--Needs to be in both the break and the state defs. I recommend making the state use a higher number to avoid having pawns repeatedly charge the water so much-->
+<!--Needs to be in both the break and the state defs. I recommend making the state use a higher number to avoid having pawns repeatedly charge the water so much-->
+        <modExtensions> 
             <li Class="EBSGFramework.EBSGExtension">
                 <maxWaterDistance>19.9</maxWaterDistance>
             </li>
