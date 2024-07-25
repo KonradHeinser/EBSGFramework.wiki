@@ -14,8 +14,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) now has related hydrophobia mental break stuff
    - Increased the efficiency of some of the existing stuff
      - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is better at recognizing when there aren't genes
+     - [Explosive Attack Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) should do a better job of giving up when there's nothing to find
      - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) is better at knowing when to stop doing math
      - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) trigger is only attempted if at least one murderous NeedDef exists
+     - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) uses a slightly better method for determining indestructible corpses
 
  - July 6,2024
    - Bug fix for the xenotype portion of [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting). Credit to Matsay for finding what was causing the issue
