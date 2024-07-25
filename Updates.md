@@ -15,6 +15,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - Increased the efficiency of some of the existing stuff
      - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is better at recognizing when there aren't genes
      - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) is better at knowing when to stop doing math
+     - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) trigger is only attempted if at least one murderous NeedDef exists
 
  - July 6,2024
    - Bug fix for the xenotype portion of [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting). Credit to Matsay for finding what was causing the issue
