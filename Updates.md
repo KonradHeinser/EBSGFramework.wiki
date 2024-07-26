@@ -4,8 +4,8 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q2-Q3 2024 : Major Update 5 : I don't have a theme this time. Or any other time really
-   - [Coma Sleep Genes]()? : Create genes similar to deathrest
+ - Q2-Q3 2024 : Major Update 5 : Debugging Your Comas
+   - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
