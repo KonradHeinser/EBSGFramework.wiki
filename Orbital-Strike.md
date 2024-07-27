@@ -49,10 +49,14 @@ Note: The orbital strike saves the data when it is started, so if you save mid-b
 These three examples create different types of bombardment type abilities. The first one is a more normal bombardment that drops bombs on the area. The second one drops a bunch of smoke bombs that don't deal damage, but instead create a rapidly expanding cloud of smoke. The third one removes the appearance of a bombardment entirely by using the clear/colorless marker and making the projectiles invisible, and instead starts fires randomly in a small area:
 
 ```
-    <AbilityDef ParentName="EBSG_TestAbilityBase">
+    <AbilityDef>
         <defName>Bombardment_Normal</defName>
         <label>bombardment</label>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
             <targetParams>
                 <canTargetLocations>true</canTargetLocations>
                 <canTargetSelf>false</canTargetSelf>
@@ -68,12 +72,21 @@ These three examples create different types of bombardment type abilities. The f
                 <damageFalloff>True</damageFalloff>
             </li>
         </comps>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+
     </AbilityDef>
 
-    <AbilityDef ParentName="EBSG_TestAbilityBase">
+    <AbilityDef>
         <defName>Bombardment_Smoke</defName>
         <label>bombardment (smoke)</label>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
             <targetParams>
                 <canTargetLocations>true</canTargetLocations>
                 <canTargetSelf>false</canTargetSelf>
@@ -91,12 +104,20 @@ These three examples create different types of bombardment type abilities. The f
                 <fireChance>0</fireChance>
             </li>
         </comps>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
     </AbilityDef>
 
-    <AbilityDef ParentName="EBSG_TestAbilityBase">
+    <AbilityDef>
         <defName>Bombardment_FireStarter</defName>
         <label>bombardment (firestarter)</label>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
             <targetParams>
                 <canTargetLocations>true</canTargetLocations>
                 <canTargetSelf>false</canTargetSelf>
@@ -114,5 +135,9 @@ These three examples create different types of bombardment type abilities. The f
                 <explosionRadius>3~4</explosionRadius>
             </li>
         </comps>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
     </AbilityDef>
 ```
