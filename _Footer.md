@@ -1,1 +1,1 @@
-[the Discord server](https://discord.gg/7CSmJ28yTu) and [the Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163)
+[The Discord server](https://discord.gg/7CSmJ28yTu) and [The Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163)
