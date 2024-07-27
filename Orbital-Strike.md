@@ -28,7 +28,7 @@ These tags alter the more direct impacts of the explosions:
  - extraGasType : Default (None) : The type of gas to create post-explosion. The options are None, Smoke, Tox, and Rot
 
 These final tags alter the less direct impacts of the explosions, like sounds and things created:
-  - explosionSound : The sound the explosion makes
+  - explosionSound : The sound the explosion makes. If left blank or not included, the damageDef determines the explosionSound
   - screenShakeFactor : Default (0) : Shake that screen
   - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
 
