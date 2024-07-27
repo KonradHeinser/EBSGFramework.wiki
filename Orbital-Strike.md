@@ -75,7 +75,6 @@ These three examples create different types of bombardment type abilities. The f
         <description>.</description>
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
-        <hostile>false</hostile>
     </AbilityDef>
 
     <AbilityDef>
@@ -106,7 +105,6 @@ These three examples create different types of bombardment type abilities. The f
         <description>.</description>
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
-        <hostile>false</hostile>
     </AbilityDef>
 
     <AbilityDef>
@@ -137,6 +135,5 @@ These three examples create different types of bombardment type abilities. The f
         <description>.</description>
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
-        <hostile>false</hostile>
     </AbilityDef>
 ```
