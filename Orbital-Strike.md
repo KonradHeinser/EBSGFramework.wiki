@@ -76,7 +76,6 @@ These three examples create different types of bombardment type abilities. The f
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
         <hostile>false</hostile>
-
     </AbilityDef>
 
     <AbilityDef>
