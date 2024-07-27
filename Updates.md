@@ -6,6 +6,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q2-Q3 2024 : Major Update 5 : Debugging Your Comas
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [No Initial Relationships](https://github.com/KonradHeinser/EBSGFramework/wiki/No-Initial-Relationships) : Mod extension that can be added to a PawnKindDef to cause that pawn kind to never generate initial relationships, both familiar and non-familial
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
