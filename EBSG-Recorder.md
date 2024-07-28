@@ -18,7 +18,7 @@ The EBSG Recorder is a special def added by the framework that makes it easier f
  - bloodfeederGenes : Cause the Rimworld's gene utility to flag pawns with any of the genes in this list as bloodfeeders
  - hiddenGenes : Hides genes in the xenotype creation menu. If hiding a gene that is not within your own mod it is recommended to add a conditional to the patch to check if someone else loaded before you is already adding it to the list
  - hiddenTemplates : Hides all genes created from the template in the xenotype creation menu
-
+ - pawnKindsWithoutIntialRelationships : PawnKindDefs added to this list won't generate any initial relationships when they are first made. This won't prevent them from forming new ones
 
 
 ---
