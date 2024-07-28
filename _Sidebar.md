@@ -29,6 +29,7 @@
  - geneEvents
  - hiddenGenes
  - hiddenTemplates
+ - pawnKindsWithoutIntialRelationships
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes)
