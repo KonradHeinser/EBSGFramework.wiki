@@ -6,10 +6,13 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q2-Q3 2024 : Major Update 5 : Debugging Your Comas
    - [Coma Sleep Genes]() : Create genes similar to deathrest
-   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) has a new tag that attempts to stop certain PawnKindDefs from ever generating initial relationships. Covers both familial and non-familial relationships, and doesn't stop future relationships from being created
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
+
+ - July 28, 2024
+   - Attempted compatibility fix between [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) and the Metamorphosis gene from [Cyanobot's Genes](https://steamcommunity.com/sharedfiles/filedetails/?id=2889844371)
+   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) has a new tag that attempts to stop certain PawnKindDefs from ever generating initial relationships. Covers both familial and non-familial relationships, and doesn't stop future relationships from being created
 
  - July 25, 2024
    - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) now has related hydrophobia mental break stuff
