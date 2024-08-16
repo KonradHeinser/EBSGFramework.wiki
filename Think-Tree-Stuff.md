@@ -270,3 +270,21 @@ Partial example from one of the superhero genes. Blood Infusement is a hediff th
             </subNodes>
         </li>
 ```
+
+---
+
+# Important Reminder
+
+If you did not add any [settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#handling-settings) earlier and your tree is branching off of the EBSG one, make sure to add the smaller patch operation to your mod, with InsertYourUniqueIDHere replaced with your own id. The EBSG tree is set up to remain inactive unless at least one other mod is listed in the recorder to avoid pointless performance costs:
+
+
+```
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/thinkTreeSettings</xpath>
+        <value>
+            <li>
+                <uniqueID>InsertYourUniqueIDHere</uniqueID>
+            </li>
+        </value>
+    </Operation>
+```
