@@ -18,6 +18,7 @@ Despite genes being the main thing I work with, and being part of the framework'
  - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) : When the pawn passes the specified age the gene is removed
  - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) : Create genes that alter the passion and level of skills you choose, or completely random ones. This allows for skill changes to be added directly to individual genes so you don't have to rely on the template system
  - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Forces any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of the desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
+ - [Terrain Conditional Stat Effecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Effecter) : Allows for changing stats based on what type of terrain the pawn is standing on, from a generic in/not in water to something far more specific, like a move speed penalty in any water that isn't swamp, or a move speed boost in any type of water plus wet lands like marshy soil
  - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene) : Simple gene comp that makes the gene remove itself after 30 ticks. Not much use, but I was amused by the idea when I made it
 
 ---
