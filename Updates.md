@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - August 16, 2024
+   - Minor efficiency update for [JobGiver_AICastAnyOfAbilityOnEnemyTarget](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#job-givers)
+
  - August 12, 2024
    - [Terrain Based Place Worker](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Based-Place-Worker) : An independent version of the place worker from [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot) which acts the same, but uses different comp and place worker names
    - Fixed a bug where [Gene in Colony Mood Precept Worker](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept) would always be inactive for bloodfeeders
