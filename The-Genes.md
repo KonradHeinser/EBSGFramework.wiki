@@ -49,10 +49,10 @@ Next up will be demonstrating the tags that alter the maximum values the stat ca
                 <maximum>10</maximum> <!--The maximum shown in game is 100 times this, so a value of 10 is a maximum of 1,000-->
                 <maxStat>maxStatDefName</maxStat> <!--Multiplies the stat value here by 100 to set the maximum-->
                 <maxFactorStat>maxFactorStatDefName</maxFactorStat> <!--Multiplies whatever maximum is set above by the value of this stat-->
-                <cravingHediff>cravingHediffDefName</cravingHediff> <!--When the resource is out, this hediff starts climbing-->
-                <overchargeHediff>overchargeHediffDefName</overchargeHediff><!--When the resource is at the max, this hediff starts climbing-->
-                <gainStat>gainStatDefName</gainStat> <!--Multiplies any resource gains from non-gene, non-ability sources-->
-                <passiveFactorStat>passiveStatDefName</passiveFactorStat> <!--Multiplies the effects of resource genes and resource drain genes-->
+                <cravingHediff>cravingHediffDefName</cravingHediff> <!--Optional. When the resource is out, this hediff starts climbing-->
+                <overchargeHediff>overchargeHediffDefName</overchargeHediff><!--Optional. When the resource is at the max, this hediff starts climbing-->
+                <gainStat>gainStatDefName</gainStat> <!--Optional. Multiplies any resource gains from non-gene, non-ability sources-->
+                <passiveFactorStat>passiveStatDefName</passiveFactorStat> <!--Optional. Multiplies the effects of resource genes and resource drain genes-->
 
             </li>
 	</modExtensions>
