@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - August 23, 2024
+   - Fixed a bug with the [EBSG AI](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) where anything that referenced nearby targets would get confused by a current target that's too far
+
  - August 16, 2024
    - [Terrain Conditional Stat Effecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Effecter) : Allows for changing stats based on what type of terrain the pawn is standing on, from a generic in/not in water to something far more specific, like a move speed penalty in any water that isn't swamp, or a move speed boost in any type of water plus wet lands like marshy soil
    - Minor efficiency update for [JobGiver_AICastAnyOfAbilityOnEnemyTarget](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#job-givers)
