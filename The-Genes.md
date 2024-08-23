@@ -82,18 +82,18 @@ And the final, but probably most important, thing to deal with is telling the ge
 
                 <!--Resource Packs-->
                 <resourcePacksAllowed>True</resourcePacksAllowed> <!--True is the default value for this, and you should only set it to false if you don't have resource packs-->
-                <resourcePacks> <!--This should only include items that actually have a related outcome doer-->
+                <resourcePacks> <!--Optional. This should only include items that actually have a related outcome doer-->
                     <li>ResourcePackDefName</li>
                 </resourcePacks>
                 <gainStat>gainStatDefName</gainStat> <!--Optional. Increases resources gained from packs-->
 
                 <!--Ingestion Effects-->
                 <checkIngestion>True</checkIngestion> <!--If this is not manually set to true, then the code just assumes there aren't special effects-->
-                <eggIngestionEffect>0.04</eggIngestionEffect> <!--As far as I know, it only counts what Rimworld knows is a raw egg-->
-                <drugIngestionEffect>0.04</drugIngestionEffect> <!--Probably won't do much since most drugs don't have nutrition, and aren't consumed in massive quantities-->
-                <corpseIngestionEffect>0.04</corpseIngestionEffect> <!--Still not 100% sure if this works, but it should activate if someone picks up a corpse to eat it-->
-                <humanlikeIngestionEffect>0.04</humanlikeIngestionEffect> <!--Hemogen uses 0.0375 for this. Only covers raw meat from a humanlike source-->
-                <genericMeatIngestionEffect>0.04</genericMeatIngestionEffect> <!--Non-human raw meat. If you want all meat to be covered, set both to the same value-->
+                <eggIngestionEffect>0.04</eggIngestionEffect> <!--Optional. As far as I know, it only counts what Rimworld knows is a raw egg-->
+                <drugIngestionEffect>0.04</drugIngestionEffect> <!--Optional. Probably won't do much since most drugs don't have nutrition, and aren't consumed in massive quantities-->
+                <corpseIngestionEffect>0.04</corpseIngestionEffect> <!--Optional. Still not 100% sure if this works, but it should activate if someone picks up a corpse to eat it-->
+                <humanlikeIngestionEffect>0.04</humanlikeIngestionEffect> <!--Optional. Hemogen uses 0.0375 for this. Only covers raw meat from a humanlike source-->
+                <genericMeatIngestionEffect>0.04</genericMeatIngestionEffect> <!--Optional. Non-human raw meat. If you want all meat to be covered, set both to the same value-->
             </li>
 	</modExtensions>
 ```
