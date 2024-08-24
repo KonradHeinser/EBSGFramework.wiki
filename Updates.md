@@ -10,6 +10,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - August 24, 2024
+   - Added hideGizmo to [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator)
+   - Added success chance stuff to [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
+
  - August 23, 2024
    - Fixed a bug with the [EBSG AI](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) where anything that referenced nearby targets would get confused by a current target that's too far
 
