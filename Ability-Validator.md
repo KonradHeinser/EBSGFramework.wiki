@@ -4,6 +4,7 @@ This ability comp allows you to set up abilities that can only be used in certai
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
                 <disableGizmo>True</disableGizmo> <!--Default (True). Disables the gizmo if the caster or map prevents using-->
+                <hideGizmo>True</hideGizmo> <!--Default (False). When the gizmo is disabled it is temporarily removed from the bar-->
             </li>
         </comps>
 ```
