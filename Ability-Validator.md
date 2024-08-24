@@ -87,6 +87,8 @@ Target checking tags:
    - minNeedLevel : Default (0)
    - maxNeedLevel : Default (1)
 
+IMPORTANT NOTE: I have yet to find a reliable way to figure out when a certain stat is disabled, so please make sure that any stat checks you do are on stats that have neverDisabled set to true. The Rimworld code is set up to just throw errors any time a disabled stat is retrieved
+
 ---
 
 These are examples from SHG - Just the Radiomancer. The first one is impossible to cast on pawns that have the radiomancer gene (a prerequisite for the cellular destabilization gene), and the second one is impossible to cast on pawns that already have the related hediff
