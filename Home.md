@@ -1,6 +1,6 @@
 ![Preview](https://github.com/KonradHeinser/EBSGFramework/blob/main/About/Preview.png)
 
-The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the code that was made for the Biotech Style Genes and Superhero Genes series. Having it in one framework like this makes it easy for me to use the code across multiple EBSG mods, and, on the off chance anyone is actually interested, it allows people to use this code in their own mods. My goal with this wiki is to help other people use this code, and to help me use this code in a couple weeks when I've forgotten what I added.
+The Expanded Biotech Style Genes(EBSG) Framework is a collection of a lot of the code that was made for the Biotech Style Genes and Superhero Genes series. Having it in one framework like this makes it easy for me to use the code across multiple EBSG mods, and, on the off chance anyone is actually interested, it allows people to use this code in their own mods. My goal with this wiki is to help other people use this code, and to help me use this code in a couple weeks when I've forgotten what I added. Contrary to what the name and its origins imply, about half of this framework does not require any of the DLCs to work.
 
 Please note that this wiki assumes that you have a basic understanding of how to code in Rimworld, so if anything doesn't make sense please make sure you first take a [look at the modding wiki](https://www.rimworldwiki.com/wiki/Modding_Tutorials) to be walked through various basic modding concepts.
 
