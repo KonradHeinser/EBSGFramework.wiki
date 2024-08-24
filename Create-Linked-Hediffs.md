@@ -15,7 +15,7 @@ These are the tags available for use:
  - targetHediffOnBrain : Default (False) : Apply the hediff to the brain instead of the full body
 
 
-It is important to note that while I keep saying "until x dies", these hediffs follow standard hediff rules, so things like HediffCompProperties_Disappears will function as normal. The hediffs themselves aren't linked, so it is possible to have the target's hediff go away before the casters, or the reverse
+It is important to note that while I keep saying "until x dies", these hediffs follow standard hediff rules, so things like HediffCompProperties_Disappears will function as normal. The hediffs themselves aren't linked, so it is possible to have the target's hediff go away before the casters, or the reverse. The death of one of the pawns is just another way of causing 
 
 ---
 
