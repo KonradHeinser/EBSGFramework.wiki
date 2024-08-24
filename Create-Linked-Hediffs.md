@@ -14,8 +14,17 @@ These are the tags available for use:
  - hediffOnTarget : Hediff applied to the target. Technically not required if you want to make an ability that only applies a hediff to the caster while the target is alive
  - targetHediffOnBrain : Default (False) : Apply the hediff to the brain instead of the full body
 
+ - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%. This and the below tags aren't needed if you don't want success chance stuff. This only impacts the success of this comp, so if there are other comps attached to the ability they will still take effect, regardless of whether this passes or fails
+ - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
+ - casterStatDivides : Default (False) : Normally casterStatChance causes a higher success chance when over 1, but if this is set to true it causes it to do the reverse
+ - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
+ - targetStatMultiplies : Default (False) : Normally targetStatMultiplies causes a lower success chance when over 1, but if this is set to true it causes it to do the reverse
+ - successMessage : Optional. Message given if this comp succeeds
+ - failureMessage : Optional. Message given if this comp fails
 
 It is important to note that while I keep saying "until x dies", these hediffs follow standard hediff rules, so things like HediffCompProperties_Disappears will function as normal. The hediffs themselves aren't linked, so it is possible to have the target's hediff go away before the casters, or the reverse. The death of one of the pawns is just another way of causing 
+
+IMPORTANT STAT NOTE: I have yet to find a reliable way to figure out when a certain stat is disabled, so please make sure that any stat checks you do are on stats that have neverDisabled set to true. The Rimworld code is set up to just throw errors any time a disabled stat is retrieved
 
 ---
 
@@ -74,4 +83,116 @@ This example from SHG - Just the Radiomancer would create a link between the rad
         <description>There was a description here.</description>
         <stages />
     </HediffDef>
+```
+
+---
+
+This example is far more in-depth, and shows both how basic success chance stuff works and how you can use this comp to change opinions and moods. In this case, the ability has a 75% base chance to succeed, which becomes higher when the social impact of the caster is high, and lower when the target's social impact is high. If it succeeds, the target will have a higher opinion of the caster for however long the hediff lasts, and the caster will have a higher mood
+
+```
+    <AbilityDef>
+        <defName>DevilsBargain_Might</defName>
+        <label>devil's bargain (might)</label>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60000</cooldownTicksRange>
+        <hostile>false</hostile>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>10</range>
+            <warmupTime>5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetAnimals>false</canTargetAnimals>
+                <canTargetSelf>false</canTargetSelf>
+                <canTargetBuildings>false</canTargetBuildings>
+                <canTargetMechs>false</canTargetMechs>
+                <canTargetMutants>false</canTargetMutants>
+                <onlyTargetColonistsOrPrisonersOrSlaves>true</onlyTargetColonistsOrPrisonersOrSlaves>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+                <disableGizmo>True</disableGizmo>
+                <casterHasNoneOfHediffs>
+                    <li>DevilsBargain_Might</li>
+                </casterHasNoneOfHediffs>
+            </li>
+            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
+                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
+                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
+                <baseSuccessChance>0.75</baseSuccessChance>
+                <casterStatChance>SocialImpact</casterStatChance>
+                <targetStatChance>SocialImpact</targetStatChance>
+                <successMessage>The bargain was accepted</successMessage>
+                <failureMessage>The bargain was rejected</failureMessage>
+            </li>
+        </comps>
+    </AbilityDef>
+
+    <HediffDef Name="DevilsBargainHediff" Abstract="True">
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>1</initialSeverity>
+        <hediffClass>HediffWithTarget</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
+        <maxSeverity>1.0</maxSeverity>
+        <comps>
+            <li Class="HediffCompProperties_DisappearsOnDeath"/>
+        </comps>
+    </HediffDef>
+
+    <HediffDef ParentName="DevilsBargainHediff">
+        <defName>DevilsBargain_Might</defName>
+        <label>devil's bargain (might)</label>
+        <description>.</description>
+        <stages>
+            <li>
+                <statFactors>
+                    <MeleeDamageFactor>0.85</MeleeDamageFactor>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <ThoughtDef>
+        <defName>DevilsBargain_Might</defName>
+        <workerClass>ThoughtWorker_Hediff</workerClass>
+        <hediff>DevilsBargain_Might</hediff>
+        <validWhileDespawned>true</validWhileDespawned>
+        <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+        <stages>
+            <li>
+                <label>devil's bargain (might)</label>
+                <description>A fool has accepted my bargain, and more servants means less work for me.</description>
+                <baseMoodEffect>10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <HediffDef ParentName="DevilsBargainHediff">
+        <defName>DevilsBargain_MightBuff</defName>
+        <label>devil's bargain (might)</label>
+        <description>.</description>
+        <stages>
+            <li>
+                <statFactors>
+                    <MeleeDamageFactor>1.1</MeleeDamageFactor>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <ThoughtDef>
+        <defName>DevilsBargain_MightBuff</defName>
+        <thoughtClass>Thought_SituationalSocial</thoughtClass>
+        <workerClass>ThoughtWorker_HediffWithTarget</workerClass>
+        <hediff>DevilsBargain_MightBuff</hediff>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>devil's bargain (might)</label>
+                <baseOpinionOffset>20</baseOpinionOffset>
+            </li>
+        </stages>
+    </ThoughtDef>
 ```
