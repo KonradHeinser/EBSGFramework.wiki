@@ -1,8 +1,8 @@
-This gene conditional stat effecter causes the gene to have certain impacts when the pawn is standing in certain terrains. This can be added multiple times to the same gene to create more variance. The following sample shows both statFactor and statOffset, though you can delete one of them if you aren't planning on using it. Those familiar with other conditionals like InSunlight and Clothed are already familiar with the more basic aspects of this class:
+This gene conditional stat affecter causes the gene to have certain impacts when the pawn is standing in certain terrains. This can be added multiple times to the same gene to create more variance. The following sample shows both statFactor and statOffset, though you can delete one of them if you aren't planning on using it. Those familiar with other conditionals like InSunlight and Clothed are already familiar with the more basic aspects of this class:
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatEffecter_Terrain">
+            <li Class="EBSGFramework.ConditionalStatAffecter_Terrain">
                 <statFactors>
 
                 </statFactors>
@@ -32,7 +32,7 @@ This example creates a gene that gives a move speed penalty when out of water or
         <defName>EBSG_MostlyAquatic</defName>
         <label>mostly aquatic</label>
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatEffecter_Terrain">
+            <li Class="EBSGFramework.ConditionalStatAffecter_Terrain">
                 <anyWater>True</anyWater>
                 <label>in non-swampy water</label>
                 <hateTerrains>True</hateTerrains>
@@ -43,7 +43,7 @@ This example creates a gene that gives a move speed penalty when out of water or
                     <MoveSpeed>2</MoveSpeed>
                 </statFactors>
             </li>
-            <li Class="EBSGFramework.ConditionalStatEffecter_Terrain">
+            <li Class="EBSGFramework.ConditionalStatAffecter_Terrain">
                 <anyNonWater>True</anyNonWater>
                 <label>on land or in swampy water</label>
                 <terrains>
