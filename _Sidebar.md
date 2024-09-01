@@ -48,7 +48,7 @@
 - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age)
 - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes)
 - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter)
-- [Terrain Conditional Stat Effecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Effecter)
+- [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Effecter)
 - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
 
 # [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs)
