@@ -11,6 +11,8 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Thinking and Comas
    - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - [Gene Conditional Stat Affecter]() : Causes the stat to only be active based on other genes the pawn has
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
    - Fixing typo in the class for [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter), which will require an update in any xml code that happens to be using it
 
 ---
