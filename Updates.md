@@ -4,9 +4,14 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q2-Q3 2024 : Major Update 5 : Debugging Your Comas
-   - [Coma Sleep Genes]() : Create genes similar to deathrest
+ - Q3-Q4 2024 : Major Update 6 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
+
+---
+
+ - Q3 2024 : Major Update 5 : Thinking and Comas
+   - [Coma Sleep Genes]() : Create genes similar to deathrest
+   - Fixing typo in the class for [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter), which will require an update in any xml code that happens to be using it
 
 ---
 
