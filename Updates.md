@@ -13,8 +13,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Hediff Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
    - [Gene Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on other genes the pawn has
-   - [Light Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on based on whether the pawn is standing in an area with light levels in your set range of light values
+   - [Light Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the light level of the area around the pawn
    - [Map Condition Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
+   - [Temperature Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
    - [Time Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the time of day
    - [Weather Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current weather of the map
