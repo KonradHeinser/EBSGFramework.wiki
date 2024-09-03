@@ -10,6 +10,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q3 2024 : Major Update 5 : Thinking and Comas
+   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gained checkRoofForRainSnowRate
    - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Hediff Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
    - [Gene Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on other genes the pawn has
