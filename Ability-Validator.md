@@ -19,6 +19,7 @@ These are the options for checking the conditions on the caster's map:
  - maximumRainRate : Default (9999) : Requires the map's active WeatherDef has a rain rate below this
  - minimumSnowRate : Default (0) : Requires the map's active WeatherDef has a snow rate above this
  - maximumSnowRate : Default (9999) : Requires the map's active WeatherDef has a snow rate below this
+ - checkRoofForRainSnowRate : Default (False) : When set to true, the ability can't be cast if the pawn is under a roof and needs some rain, and will be able to ignore max snow/rain when under a roof
 
  - requireOneOfWeather : List of WeatherDefs that allow the ability to be used
  - forbiddenWeather : List of WeatherDefs that prevent the ability from being used
