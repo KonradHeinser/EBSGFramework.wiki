@@ -11,12 +11,17 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Thinking and Comas
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gained checkRoofForRainSnowRate
+   - [Capacity Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
    - [Coma Sleep Genes]() : Create genes similar to deathrest
    - [Hediff Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
    - [Gene Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on other genes the pawn has
    - [Light Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the light level of the area around the pawn
    - [Map Condition Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
+   - [Multi Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals
    - [Push Target]() : New ability that combines jumping with teleportation to make it possible to throw pawns around. Will not work on non-pawns
+   - [Rain Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right rain rate
+   - [Snow Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right snow rate
+   - [Skill Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the pawn's skllls
    - [Temperature Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
    - [Time Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the time of day
