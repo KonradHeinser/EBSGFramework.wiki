@@ -19,8 +19,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Map Condition Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
    - [Multi Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals
    - [Push Target]() : New ability that combines jumping with teleportation to make it possible to throw pawns around. Will not work on non-pawns
-   - [Rain Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right rain rate
-   - [Snow Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right snow rate
+   - [Rain/Snow Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right rain and/or snow rate rate
    - [Skill Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the pawn's skllls
    - [Temperature Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
