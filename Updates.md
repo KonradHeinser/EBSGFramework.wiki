@@ -25,6 +25,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
    - [Time Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the time of day
    - [Weather Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current weather of the map
+
+ - September 11, 2024
+   - Fixed bug with recreation rise rate where it wouldn't properly account for chemical tolerances
    - Fixing typo in the class for [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter), which will require an update in any xml code that happens to be using it
 
 ---
