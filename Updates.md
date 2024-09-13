@@ -10,23 +10,23 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q3 2024 : Major Update 5 : Conditionally Comatose
-   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gained checkRoofForRainSnowRate
-   - [Capacity Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
+   - [Capacity Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
    - [Coma Sleep Genes]() : Create genes similar to deathrest
-   - [Hediff Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
-   - [Gene Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on other genes the pawn has
-   - [Light Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the light level of the area around the pawn
-   - [Map Condition Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
-   - [Multi Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals
+   - [Hediff Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
+   - [Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on other genes the pawn has
+   - [Light Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the light level of the area around the pawn
+   - [Map Condition Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Condition-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
+   - [Multi Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Multi-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals
    - [Push Target]() : New ability that combines jumping with teleportation to make it possible to throw pawns around. Will not work on non-pawns
-   - [Rain/Snow Rate Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active when the map has the right rain and/or snow rate rate
-   - [Skill Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the pawn's skllls
-   - [Temperature Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
+   - [Rain/Snow Rate Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when the map has the right rain and/or snow rate rate
+   - [Skill Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's skllls
+   - [Temperature Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Temperature-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
-   - [Time Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the time of day
-   - [Weather Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current weather of the map
+   - [Time Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Time-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the time of day
+   - [Weather Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Weather-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current weather of the map
 
  - September 11, 2024
+   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gained checkRoofForRainSnowRate
    - Added effecter stuff to [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) and [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
    - Fixed bug with [mood rate stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) where they were being applied twice
    - Fixed bug with [recreation rise rate stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) where it wouldn't properly account for chemical tolerances
