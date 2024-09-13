@@ -13,7 +13,7 @@ This gene conditional stat affecter causes the gene to have certain impacts when
         </conditionalStatAffecters>
 ```
 
-Unlike most conditionals, this does not have default checks, so you'll have to set them up within the li. :
+Unlike most conditionals, this does not have default checks, so you'll have to set them up within the li:
  - anyWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
  - anyNonWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated non-water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
  - terrains : A list of TerrainDefs to check for. Whether this causes the condition to become active or not is based on hateTerrains
