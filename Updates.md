@@ -27,6 +27,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Weather Conditional Stat Affecter]() : Causes the stat factors/offsets to only be active based on the current weather of the map
 
  - September 11, 2024
+   - Added effecter stuff to [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) and [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
    - Fixed bug with [mood rate stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) where they were being applied twice
    - Fixed bug with [recreation rise rate stat](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) where it wouldn't properly account for chemical tolerances
    - Fixing typo in the class for [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter), which will require an update in any xml code that happens to be using it
