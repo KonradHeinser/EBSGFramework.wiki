@@ -16,7 +16,8 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) : Upgraded version of the vanilla farskip
 - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster) : Works similar to word of love, but only makes the target feel opinions about the caster
 - [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) : Ability comp that offsets the need level of all need defs you specify. Includes option for multiplying specific offsets by a stat value
- - [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) : Bombardment type ability with a lot of the same customization as [burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) and [blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks
+- [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) : Bombardment type ability with a lot of the same customization as [burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) and [blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks
+- [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) : Ability that acts like a mix of jumping and teleportation to make it possible to throw pawns around. Will not work on non-pawns
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs) : Remove more than one hediff at a time
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Removes an item directly from a pawn's inventory
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
