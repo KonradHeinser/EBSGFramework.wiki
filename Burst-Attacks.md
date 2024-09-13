@@ -48,6 +48,9 @@ Turns out explosions have a lot of options available, as those are just the util
   - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
   - preExplosionSpawnThingCount : Default (1) : Number of things created
 
+  - effecter : The EffecterDef created at the start of the explosion
+  - effecterTicks : If given a value above 0, the map will maintain the effecter for a number of ticks equal to this value. If it isn't added, then it's handled by the EffecterDef itself
+
 ---
 
 Slightly altered example from SHG - Only the Hemomancer. This ability create a burst around the caster with a radius of 10 that combined this comp with the [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) ability comp to create an "evaporating blood" effect:
