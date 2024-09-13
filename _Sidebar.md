@@ -50,7 +50,7 @@
 - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter)
 - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
 - Conditionals
- - [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter)
+  - [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter)
 
 # [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs)
 - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff)
