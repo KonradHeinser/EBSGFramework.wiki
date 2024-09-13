@@ -35,6 +35,9 @@ These last tags (which I'm just going to be listing instead of creating full tag
   - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
   - preExplosionSpawnThingCount : Default (1) : Number of things created
 
+  - effecter : The EffecterDef created at the start of the explosion
+  - effecterTicks : If given a value above 0, the map will maintain the effecter for a number of ticks equal to this value. If it isn't added, then it's handled by the EffecterDef itself
+
 ---
 
 Mutated example from SHG - Only the Hemomancer. The original ability would [create a burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) around the caster with a radius of 10 that combined this comp with the [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) ability comp to create an "evaporating blood" effect. This version just changes it to be cast on a target that doesn't need to be the caster, though still could as the caster is immune:
