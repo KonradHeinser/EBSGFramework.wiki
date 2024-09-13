@@ -20,6 +20,7 @@
 - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
 - [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability)
 - [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike)
+- [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target)
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory)
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition)
