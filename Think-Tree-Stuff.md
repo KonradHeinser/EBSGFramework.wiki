@@ -209,6 +209,9 @@ And finally, this framework adds a few more conditionals that you can use that w
    - gene : The GeneDef in question
    - useTargetValue : Default (True) : Uses whatever the player set as the target value for the threshold
    - minLevel : Default (0.9) : If not using the target value, this is used as the threshold
+ - EBSGFramework.ThinkNode_ConditionalNearbyAllies : Checks if there is a certain number of allies close to the current position. Allies are humanlike pawns in the same faction, so this won't be randomly triggered by pets, though pawns that don't have a faction are unable to recognize pawns that came into the map with them
+   - radius : Default (5) : The radius around the pawn to check
+   - minCount : Default (1) : The number of allies required to pass. The caster is not included
  - EBSGFramework.ThinkNode_ConditionalNearbyEnemyTarget : Checks if there is a hostile pawn nearby. This only checks the pawn's immediate target, so if they are targeting an ally with something, they will ignore the enemy
    - searchRadius : Default (40) : The area around the pawn to check
  - EBSGFramework.ThinkNode_ConditionalNeedTending : Checks if the pawn has a hediff that needs tending
