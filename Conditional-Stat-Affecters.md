@@ -5,7 +5,7 @@ Conditional Stat Affecters are things that can be added to genes that cause stat
 - [Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Active based on other genes the pawn has
 - [Light Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Active based on the light level of the area around the pawn
 - [Map Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Condition-Conditional-Stat-Affecter) : Active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
-- [Need Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on need levels of the pawn
+- [Need Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Active based on need levels of the pawn
 - [Terrains](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter) : Active based on the terrain the pawn is standing on, including generic checks for if it is a type of water or not
 - [Rain/Snow Rate](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : Active when the map has the right rain and/or snow rate rate
 - [Skill](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Conditional-Stat-Affecter) : Active based on the pawn's sklll levels
