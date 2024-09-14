@@ -67,9 +67,9 @@ Some examples of how the code is set up. While the specific tags may change, the
                     <li>Hemogenic</li>
                 </anyOfGenes>
                 <label>hemogenic</label>
-                <statFactors>
+                <statOffsets>
                     <MoveSpeed>2</MoveSpeed>
-                </statFactors>
+                </statOffsets>
             </li>
         </conditionalStatAffecters>
     </GeneDef>
