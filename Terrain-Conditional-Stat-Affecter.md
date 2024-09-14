@@ -1,4 +1,4 @@
-This gene conditional stat affecter causes the gene to have certain impacts when the pawn is standing in certain terrains. This can be added multiple times to the same gene to create more variance. The following sample shows both statFactor and statOffset, though you can delete one of them if you aren't planning on using it. Those familiar with other conditionals like InSunlight and Clothed are already familiar with the more basic aspects of this class:
+This gene conditional stat affecter causes the gene to have certain impacts when the pawn is standing in certain terrains. This can be added multiple times to the same gene to create more variance:
 
 ```
         <conditionalStatAffecters>	
