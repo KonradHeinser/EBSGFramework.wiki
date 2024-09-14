@@ -2,7 +2,7 @@ This gene conditional stat affecter causes stat changes based on the time of the
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_MapCondition">
+            <li Class="EBSGFramework.ConditionalStatAffecter_Time">
                 <label>label</label>
                 <statFactors>
 
