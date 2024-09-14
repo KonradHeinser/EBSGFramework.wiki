@@ -6,6 +6,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3-Q4 2024 : Major Update 6 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location near the caster/target
 
 ---
 
@@ -22,7 +23,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Rain/Snow Rate Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when the map has the right rain and/or snow rate rate
    - [Skill Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's skllls
    - [Temperature Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Temperature-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
-   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a couple job givers, one to teleport a target to the caster, and another to cast on a location near the caster/target
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a job giver to teleport a target to the caster
    - [Time Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Time-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the time of day
    - [Weather Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Weather-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current weather of the map
 
