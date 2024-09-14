@@ -1,4 +1,4 @@
-This gene conditional stat affecter causes stat changes when a pawn's health capacities meet the specified conditions. For those familiar with the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator), it uses the same method as casterCapLimiters:
+This gene conditional stat affecter causes stat changes when the pawn's health capacities meet the specified conditions. For those familiar with the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator), it uses the same method as casterCapLimiters:
 
 ```
         <conditionalStatAffecters>	
