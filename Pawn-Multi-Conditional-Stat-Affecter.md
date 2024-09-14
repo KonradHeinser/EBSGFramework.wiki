@@ -16,6 +16,8 @@ This conditional can check various things related to the pawn themselves, like h
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
 
+---
+
 - capLimiters : Special list of items that check the pawn's capacities
   - capacity : The PawnCapacityDef to check for
   - minCapValue : Default (0) : The minimum level required. 1 is 100%
