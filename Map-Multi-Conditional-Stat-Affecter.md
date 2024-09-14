@@ -17,6 +17,8 @@ This conditional can check various things related to the area around the pawn, l
 - label : A label to override the default
 - defaultActive : Default (True) : If the pawn isn't spawned or in a map, this determines whether to apply the stat changes or not
 
+---
+
 - minPartOfDay : Default (0) : Minimum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and maxPartOfDay remains at 1, then this would be active in the afternoon and early night
 - maxPartOfDay : Default (1) : Maximum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and minPartOfDay remains at 0, then this would be active in the late night and morning hours
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
