@@ -2,7 +2,7 @@ This gene conditional stat affecter causes stat changes when a pawn's health cap
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_Terrain">
+            <li Class="EBSGFramework.ConditionalStatAffecter_Capacities">
                 <label>label</label>
                 <statFactors>
 
