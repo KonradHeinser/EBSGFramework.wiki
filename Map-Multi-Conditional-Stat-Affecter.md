@@ -1,4 +1,4 @@
-This conditional can check various things related to the area around the pawn, like the temperature, weather, and map condition. This should only be used if you need to :
+This conditional can check various things related to the area around the pawn, like the temperature, weather, and map condition. This should only be used if you need to use multiple conditionals at the same time:
 
 ```
         <conditionalStatAffecters>	
