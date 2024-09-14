@@ -2,7 +2,7 @@ This gene conditional stat affecter causes stat changes when the rain and/or sno
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_MapCondition">
+            <li Class="EBSGFramework.ConditionalStatAffecter_RainSnowRate">
                 <label>label</label>
                 <statFactors>
 
