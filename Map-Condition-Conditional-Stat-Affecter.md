@@ -2,7 +2,7 @@ This gene conditional stat affecter causes stat changes when the pawn is in a ma
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_Capacities">
+            <li Class="EBSGFramework.ConditionalStatAffecter_MapCondition">
                 <label>label</label>
                 <statFactors>
 
