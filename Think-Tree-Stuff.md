@@ -246,7 +246,7 @@ The jobGivers I mention here usually only have one tag in common, ability, and t
  - EBSGFramework.JobGiver_AICastAnyOfAbilityOnEnemyTarget : Casts any of the abilities on the nearest (or currently targeted) enemy. If the pawn doesn't have any of the abilities or they are all on cooldown, this will be skipped
    - abilities : The list of abilities to check for. ability will NOT work for this one
    - hashInterval : Default (10) : Places a hash interval limiter similar to ThinkNode_ConditionalHashIntervalTick
- - EBSGFramework.JobGiver_AICastAbilityTargetToCaster : Casts the ability with destination with a close enemy as the target, and the caster's position as the target
+ - EBSGFramework.JobGiver_AICastAbilityTargetToCaster : Casts the ability with destination with a close enemy as the target, and the caster's position as the target. This will only work with abilities that don't use RandomInRange or randomRange
    - ability : The AbilityDef to use
    - maxBodySize : Default (1) : Used to limit body size of the target to avoid situations where something like an angry muffalo is pulled to the caster
  - EBSGFramework.JobGiver_AICastBerserkAbility : Casts the ability on a semi-random target in range. While it was originally designed for berserk type abilities, it should work with any ability that uses CompProperties_AbilityGiveMentalState 
