@@ -8,7 +8,7 @@ This example creates a special type of tree that starts uncontrollably creating 
     <ThingDef ParentName="DeciduousTreeBase">
         <defName>EBSG_HussarTree</defName>
         <label>hussar tree</label>
-        <description>A hardwood tree. Oaks take a long time to grow, but their wood is so strong that 'oak' is used as a metaphor for strength across many cultures.</description>
+        <description>Murder tree.</description>
         <tickerType>Normal</tickerType>
         <graphicData>
           <texPath>Things/Plant/TreeOak</texPath>
