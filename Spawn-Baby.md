@@ -40,4 +40,39 @@ This example creates a special type of tree that starts uncontrollably creating 
             </li>
         </comps>
     </ThingDef>
+
+    <AbilityDef>
+        <defName>EBSG_MakeHussarTree</defName>
+        <label>make hussar tree</label>
+        <description>There was a description here.</description>
+        <iconPath>UI/Abilities/Resurrect</iconPath>
+        <aiCanUse>False</aiCanUse>
+        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
+        <cooldownTicksRange>100</cooldownTicksRange>
+        <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
+        <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
+        <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+        <hostile>false</hostile>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
+            <range>24.9</range>
+            <targetParams>
+                <canTargetPawns>False</canTargetPawns>
+                <canTargetBuildings>False</canTargetBuildings>
+                <canTargetLocations>True</canTargetLocations>
+                <canTargetPlants>False</canTargetPlants>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityCreateItems">
+                <thingPattern>
+                    <li>
+                        <thing>EBSG_HussarTree</thing>
+                        <count>1</count>
+                    </li>
+                </thingPattern>
+            </li>
+        </comps>
+    </AbilityDef>
 ```
