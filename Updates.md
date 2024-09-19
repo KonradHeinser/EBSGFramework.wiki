@@ -12,7 +12,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Sleep Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Genes) : Create genes similar to deathrest
-   - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-Hediff) : A hediff comp that creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
+   - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : A hediff comp that creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
    - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) : A thing comp that causes the item to spawn babies after some time, along with an expansion of [Create Items (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) to spawn the thing
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a job giver to teleport a target to the caster
 
