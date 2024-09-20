@@ -55,6 +55,7 @@
 
 # [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs)
 - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff)
+- [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff))
 - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs)
 - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time)
 - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death)
