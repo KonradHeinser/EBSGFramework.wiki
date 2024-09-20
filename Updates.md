@@ -12,9 +12,6 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Sleep Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Genes) : Create genes similar to deathrest
-   - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : A hediff comp that creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
-   - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) : A thing comp that causes the item to spawn babies after some time, along with an expansion of [Create Items (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) to spawn the thing
-   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a job giver to teleport a target to the caster
 
    - Conditional Stat Affecters
      - [Capacity Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
@@ -32,6 +29,11 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
      - [Time Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Time-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the time of day
      - [Weather Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Weather-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current weather of the map
 
+ - September 20, 2024
+   - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : A hediff comp that creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
+   - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) can now check for multiple stats on the same pawn
+   - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) : A thing comp that causes the item to spawn babies after some time, along with an expansion of [Create Items (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) to spawn the thing
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new conditional to check for nearby allies, and a job giver to teleport a target to the caster
 
  - September 11, 2024
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gained checkRoofForRainSnowRate
