@@ -34,6 +34,9 @@ The second part is the settings, which for readability is recommended to all be 
  - noPushing : Default (False) : Normally this ability comp tries to just move loose items out of the way, but if this is true, loose items will just block the li
  - noBuildings : Default (True) : Blocks the li if anything Rimworld recognized as a building is already there. It's recommended to leave this as true
 
+If the [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) is in use, you have one additional tag for use:
+- linkingHediff : A HediffDef that points to the other parent
+
 ---
 
 Example from SHG - Just the Radiomancer. All this ability does is create 10 radiation orbs on the target location
