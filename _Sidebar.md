@@ -98,6 +98,7 @@
   - [Making Your Own Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats)
 
 # [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things)
+- [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 - [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot)
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity)
 - [Need Charger Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers)
