@@ -12,9 +12,11 @@ Basic extension for the gene:
 Options available:
 
  - carrierStat : Stat on the carrier that multiplies the chance of successful romancing
+ - carrierStats : A list of stats on the carrier that multiply the chance of successful romancing
  - onlyWhileLoweredCarrier : Cause the stat to only have impact when it is below 1. For obvious reasons, not compatible with raised
  - onlyWhileRaisedCarrier : Cause the stat to only have an impact when it it above 1. For obvious reasons, not compatible with the lowered
  - otherStat : Stat on the target pawn that multiplies the chance of successful romancing
+ - otherStats : A list of stats on the target pawn that multiply the chance of successful romancing
  - onlyWhileLoweredOther : Cause the stat to only have impact when it is below 1. For obvious reasons, not compatible with raised
  - onlyWhileRaisedOther : Cause the stat to only have an impact when it it above 1. For obvious reasons, not compatible with the lowered
 
