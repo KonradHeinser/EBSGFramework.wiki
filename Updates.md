@@ -12,7 +12,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Sleep Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Genes) : Create genes similar to deathrest
-   - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Create hediffs that spawn humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
+   - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
 
    - Conditional Stat Affecters
      - [Capacity Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
