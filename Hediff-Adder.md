@@ -32,7 +32,7 @@ The only exception is the spawn age limiter because the HediffAdder inherits fro
 
 Important note: If you leave onlyIfNew as false, make sure to test that the hediff itself is fine with that. If, for whatever reason, errors are thrown, let me know so I can take a look at it.
 
-Other Important Note: If you're finding that the hediffs are not being added, double-check your geneClass. If the gene class is not added, or is not one from this framework, then the hediffs won't be added. EBSGFramework.HediffAdder is usually the safest one to add.
+Other Important Note: If you're finding that the hediffs are not being added, double-check your geneClass. If the gene class is not added, or is not one from this framework, then the hediffs won't be added. EBSGFramework.HediffAdder is usually the one you're looking for.
 
 ---
 
