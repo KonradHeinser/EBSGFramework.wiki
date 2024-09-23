@@ -10,6 +10,8 @@ This thing comp causes the thing in question to spawn new baby humans periodical
         </comps>
 ```
 
+---
+
 These are the basic spawn setup options available:
  - maxTotalSpawn : Default (1) : The total number of children that can be spawned. If set to -1, it will spawn indefinitely. If this is attached to a fuel using building, -1 is usually what you want unless you want the building to disappear after it makes a certain number of pawns
  - spawnPerCompletion : Default (1~1) : How many pawns to try to spawn. This number will be limited by how many total spawns are left
@@ -20,6 +22,8 @@ These are the basic spawn setup options available:
  - staticXenotype : Causes the pawn to always be born with this xenotype's genes
  - xenotypeSource : Default (Hybrid) : If there is no static xenotype, then this will attempt to inherit genes from the related parent(s). The options are Hybrid, Mother, and Father. If staticXenotype is empty and this fails, the child will be born as a baseliner
  - staticPawnKind : A static PawnKindDef to use. If not filled in, the game will attempt to use the mother's pawn kind def, followed by the fathers, followed by colonist if both of those fail
+
+---
 
 Some miscellaneous things that apply post-"birth":
  - filthOnCompletion : ThingDef to create for every spawn. If left empty, nothing is made
