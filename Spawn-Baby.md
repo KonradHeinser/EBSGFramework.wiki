@@ -19,7 +19,7 @@ These are the basic spawn setup options available:
  - deleteOnFinalSpawn : Default (True) : When it runs out of the spawns listed in maxTotalSpawn, the thing is destroyed
  - sendLetters : Default (True) : Send standard birth letters for each pawn made
  - letterLabelNote : Default (born) : The label of the letter is the pawn's name followed by whatever is put here
- - staticXenotype : Causes the pawn to always be born with this xenotype's genes
+ - staticXenotype : XenotypeDef to always apply to the pawn
  - xenotypeSource : Default (Hybrid) : If there is no static xenotype, then this will attempt to inherit genes from the related parent(s). The options are Hybrid, Mother, and Father. If staticXenotype is empty and this fails, the child will be born as a baseliner
  - staticPawnKind : A static PawnKindDef to use. If not filled in, the game will attempt to use the mother's pawn kind def, followed by the fathers, followed by colonist if both of those fail
 
