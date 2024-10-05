@@ -11,8 +11,6 @@ These are just generic stats created within the framework that can be attached a
 ---
 
  - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage
-
-Specialized damage factors can be used both by pawns (with standard statOffset/statFactor things) and by weapons (by putting it in statBases). Weapons will not display the increased damage in their stats menu due to how stat displays are handled, but you can test them by setting it to extreme values and attacking something. Alternatively, [you can make new stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats) intended exclusively for weapons
  - EBSG_OutgoingDamageFactor_Humanlike : Default (1) : Min (0.0001) : Multiplier on outgoing damage against humanlike targets
  - EBSG_OutgoingDamageFactor_Dryad : Default (1) : Min (0.0001) : Multiplier on outgoing damage against dryad targets
  - EBSG_OutgoingDamageFactor_Insect : Default (1) : Min (0.0001) : Multiplier on outgoing damage against insect targets
@@ -39,6 +37,16 @@ All of these change the rate that various needs change, assuming the pawn has sa
  - EBSG_MoodRiseRate : Changes the rate that the pawn's mood rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
  - EBSG_MoodFallRate : Changes the rate that the pawn's mood falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
  - EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+
+---
+
+These stats are for ThingDefs rather than pawns, meaning they are assigned using statBases instead of statOffsets/statFactors
+ - EBSG_DamageFactor_Humanlike : Default (1) : Min (0.0001) : Multiplier on outgoing damage against humanlike targets
+ - EBSG_DamageFactor_Dryad : Default (1) : Min (0.0001) : Multiplier on outgoing damage against dryad targets
+ - EBSG_DamageFactor_Insect : Default (1) : Min (0.0001) : Multiplier on outgoing damage against insect targets
+ - EBSG_DamageFactor_Animal : Default (1) : Min (0.0001) : Multiplier on outgoing damage against animal targets
+ - EBSG_DamageFactor_Mechanoid : Default (1) : Min (0.0001) : Multiplier on outgoing damage against mechanoid targets
+ - EBSG_DamageFactor_Entity : Default (1) : Min (0.0001) : Multiplier on outgoing damage against anomaly targets
 
 ---
 
