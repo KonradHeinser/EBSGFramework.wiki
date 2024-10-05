@@ -12,7 +12,7 @@ These are just generic stats created within the framework that can be attached a
 
  - EBSG_OutgoingDamageFactor : Default (1) : Min (0.0001) : Multiplier on all* outgoing damage
 
-These can be used both by pawns (with standard statOffset/statFactor things) and by weapons (by putting it in statBases). Weapons will not display the increased damage in their stats menu due to how stat displays are handled, but you can test them by setting it to extreme values and attacking something
+Specialized damage factors can be used both by pawns (with standard statOffset/statFactor things) and by weapons (by putting it in statBases). Weapons will not display the increased damage in their stats menu due to how stat displays are handled, but you can test them by setting it to extreme values and attacking something. Alternatively, [you can make new stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats) intended exclusively for weapons
  - EBSG_OutgoingDamageFactor_Humanlike : Default (1) : Min (0.0001) : Multiplier on outgoing damage against humanlike targets
  - EBSG_OutgoingDamageFactor_Dryad : Default (1) : Min (0.0001) : Multiplier on outgoing damage against dryad targets
  - EBSG_OutgoingDamageFactor_Insect : Default (1) : Min (0.0001) : Multiplier on outgoing damage against insect targets
