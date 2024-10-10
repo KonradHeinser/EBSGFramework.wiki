@@ -1,8 +1,8 @@
-This comp allows you to make a weapon that gives an ability when equipped that has a limited number of uses. It is important to note that if you are inheriting from a basic equipment parent, you will need to stop comps from inheriting from the parent because this is a replacement for CompEquippable. This also means you will need to add things like forbiddable, biocodeable, styleable, etc:
+This comp allows you to make equipment that gives an ability when equipped that has a limited number of uses:
 
 ```
         <comps Inherit="False">
-            <li Class="EBSGFramework.CompProperties_EquippableAbilityLimitedCharges">
+            <li Class="EBSGFramework.CompProperties_AbilityLimitedCharges">
                 <abilityDef>InsertAbilityDefNameHere</abilityDef>
             </li>
         </comps>
@@ -96,25 +96,14 @@ This example is a cheap variation of the Anomaly Hellcat Rifle. Much like the no
             <cooldownTime>2</cooldownTime>
           </li>
         </tools>
-        <comps Inherit="False">
-            <li Class="EBSGFramework.CompProperties_EquippableAbilityLimitedCharges">
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityLimitedCharges">
                 <abilityDef>HellcatBurner</abilityDef>
                 <maxCharges>3</maxCharges>
                 <chargeNoun>burner charge</chargeNoun>
                 <filthOnFinalUse>Filth_Ash</filthOnFinalUse>
                 <filthCount>3</filthCount>
-              </li>
-          <li Class="CompProperties_Forbiddable"/>
-          <li Class="CompProperties_Styleable"/>
-          <li Class="CompProperties_Biocodable"/>
-          <li>
-            <compClass>CompQuality</compClass>
-          </li>
-          <li Class="CompProperties_Art">
-            <nameMaker>NamerArtWeaponGun</nameMaker>
-            <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
-            <minQualityForArtistic>Excellent</minQualityForArtistic>
-          </li>
+            </li>
         </comps>
     </ThingDef>
 ```
