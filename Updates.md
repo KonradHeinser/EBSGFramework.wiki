@@ -12,7 +12,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q3 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest
-   - [Equippable Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Limited-Charges) : Weapon comp that grants an ability that has limited charges. These charges can't be recharged, and the equipment can be set to become destroyed after all charges are consumed
+   - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) : Equipment comp that grants an ability that has limited charges. These charges can't be recharged, and the equipment can be set to become destroyed after all charges are consumed
    - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
    - [Type Specific Damage Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) can be added to weapons. The stat won't display in the standard information menu due to how Rimworld handles stats. Add the stat to statBases to make the weapon deal different damage amounts to certain things
 
