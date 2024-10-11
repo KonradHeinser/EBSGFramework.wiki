@@ -1,4 +1,4 @@
-This comp allows you to make equipment that gives an ability when equipped that has a limited number of uses:
+This comp allows you to make any type of equippable item that gives an ability when equipped that has a limited number of uses:
 
 ```
         <comps Inherit="False">
