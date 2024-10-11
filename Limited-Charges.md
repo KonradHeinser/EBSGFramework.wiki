@@ -1,7 +1,7 @@
 This comp allows you to make any type of equippable item that gives an ability when equipped that has a limited number of uses. While it is possible to link them to vanilla abilities (as both examples will show later), it's generally recommended that each equipment has its own unique AbilityDef to reference to minimize the risk of weird interactions:
 
 ```
-        <comps Inherit="False">
+        <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLimitedCharges">
                 <abilityDef>InsertAbilityDefNameHere</abilityDef>
             </li>
