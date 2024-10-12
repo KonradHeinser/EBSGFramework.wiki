@@ -45,6 +45,14 @@ Remaining stuff:
 
 ---
 
+# The Other Basics
+
+
+
+---
+
+### Basic Example
+
 This example creates a hibernation type gene that forces a pawn to go to sleep for an entire day or two 
 
 ```
