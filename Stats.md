@@ -40,6 +40,8 @@ All of these change the rate that various needs change, assuming the pawn has sa
 
 ---
 
+### Stats for non-pawn things
+
 These stats are for ThingDefs rather than pawns, meaning they are assigned using statBases instead of statOffsets/statFactors
  - EBSG_DamageFactor_Humanlike : Default (1) : Min (0.0001) : Multiplier on outgoing damage against humanlike targets
  - EBSG_DamageFactor_Dryad : Default (1) : Min (0.0001) : Multiplier on outgoing damage against dryad targets
