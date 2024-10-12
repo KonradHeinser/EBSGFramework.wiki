@@ -4,7 +4,9 @@ Coma Rest Genes are a type of genes that act similar to Deathrest, but have a li
 
 ### The Gene
 
-The gene contains almost all the information about how the basics of the coma rest function. While the EBSGFramework.Gene_Coma geneClass is a requirement, it can do all of the same things as the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder). The coma information and the hediff information will need to me in separate modExtensions:
+The gene contains almost all the information about how the basics of the coma rest function. While the EBSGFramework.Gene_Coma geneClass is a requirement, it can do all of the same things as the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder). The coma information and the hediff information will need to me in separate modExtensions (EBSGFramework.ComaExtension for coma information, and EBSGFramework.EBSGExtension for the hediff adding).
+
+A couple other important notes, causesNeed is required to link the gene to the need, and it is strongly recommended that you use the exclusion tag EBSG_Coma to make it not compatible with Deathrest and any other Coma Gene. While it probably wouldn't break the game when a player has both on the same pawn, and I've done some work to minimize known issues, it's better to be safe and just stop players from having multiple of them on the same pawn:
 
 ```
         <geneClass>EBSGFramework.Gene_Coma</geneClass>
@@ -17,6 +19,29 @@ The gene contains almost all the information about how the basics of the coma re
             </li>
         </modExtensions>
 ```
+
+Required ComaExtension stuff is listed below. Some of this won't have stuff to use until the next section, but it's still good to make a note:
+- comaRestingHediff : The HediffDef to apply to the pawn when they start resting
+- comaInterruptedHediff : The HediffDef to apply if the pawn is woken up too soon after starting their rest
+- exhaustionHediff : The HediffDef to apply if the need reaches 0
+- relatedJob : The JobDef to use when resting needs to start
+- noun : What the rest is called. For example, Deathrest uses deathrest
+- gerund : What term is used when the rest is occurring. For example, Deathrest uses deathresting
+
+While the below things technically aren't required, it is still recommended that you set them where applicable:
+- gainPerDayComatose : Default (0.2) : The rate the need is recovered while comatose. A rate of 0.2 means it takes 5 days to go from completely empty to full
+- minComaTicks : Default (30000) : The minimum amount of time the pawn needs to be comatose to avoid the comaInterruptedHediff. While not enforced, this should never take longer than it would take to go from empty to full on the need 
+- usesBuildings : Default (True) : If don't plan on making special buildings tied to this gene, then it is recommended you set this to False to stop the gene from trying to look for buildings and to hide the related gizmo
+- baseBuildingMax : Default (1) : The base number of special buildings the pawn can have linked to them. Not checked if usesBuildings is False
+- wakeCommandTexPath : Default (UI/Gizmos/Wake) : The icon used for the wake gizmo
+- autoWakeTexCommandPath : Default (UI/Gizmos/DeathrestAutoWake) : The icon used for the autowake gizmo
+
+Remaining stuff:
+- needBedOutOfSunlight : Default (False) : When true, this acts similarly to Deathrest where the pawn will be woken up/can't go to sleep when 
+- restingMote : Mote created while the pawn is comatose
+- chamberName : Default ({noun} chamber) : Normally this throws the string that you put for noun in front of the word chamber, but you can overwrite it. This is only applicable if useBuildings is not False
+- fallStat : The StatDef that multiplies how quickly the need falls
+- riseStat : The StatDef that affects both how quickly the need recovers while resting and the minimum amount of time they must rest
 
 ---
 
