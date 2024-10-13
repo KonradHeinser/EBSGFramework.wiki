@@ -54,9 +54,9 @@ At this point we need to take care of the remaining basics, starting with the ne
         <defName>Hibernation</defName>
         <label>hibernation</label>
         <needClass>EBSGFramework.Need_ComaGene</needClass>
-        <description>People with the hibernation gene must hibernate every quadrum. While hibernating, the pawn will be sleeping and their wounds will heal slightly faster than they would normally.</description>
+        <description>.</description>
         <baseLevel>0.01</baseLevel>
-        <fallPerDay>0.05</fallPerDay> <!--Requires hibernation every 20 days-->
+        <fallPerDay>0.05</fallPerDay>
         <listPriority>600</listPriority>
         <major>true</major>
         <minIntelligence>ToolUser</minIntelligence>
