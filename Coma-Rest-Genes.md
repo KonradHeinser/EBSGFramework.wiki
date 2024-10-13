@@ -267,3 +267,355 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
 ---
 
 ### Buildings and Buffs
+
+In some cases you may want to expand the coma rest gene to have special buildings similar to Deathrest. The first step to doing this is to make a special bed for the gene. This is required because all other buildings for this gene will only try to activate if the pawn is sleeping in a special bed in the same room. This will not remove the pawn's ability to coma rest in a normal bed. 
+
+The first step is making a bed, which for the most part you can just copy from any other bed that only accepts one person, including the Deathrest Casket. This bed will have two additional comps and an optional placeworker attached to it to make it interact with other things properly.
+
+GeneticBed allows the bed to act like a bed, with the addition of ways to restrict what genetics someone must have to sleep in the bed. It has all the same stuff available as anything else with CompAssignableToPawn_Bed:
+- anyOfGenes : List of GeneDefs that the pawn must have at least one of to be assigned to the bed
+- allOfGenes : List of GeneDefs that the pawn must have all of to be assigned to the bed
+- noneOfGenes : List of GeneDefs that the pawn must have all of to be assigned to the bed
+
+Most common use of this comp when used for Coma Rest Genes is adding any coma types that you want to be available for this be in the anyOfGenes category:
+
+```
+            <li Class="EBSGFramework.CompProperties_GeneticBed">
+                <anyOfGenes>
+                    <li>InsertComaGeneDefNameHere</li>
+                </anyOfGenes>
+            </li>
+```
+
+ComaBindable is the comp that actually interacts with the Coma Rest Gene. 
+
+The hediff that the buildings apply to the pawn don't require anything special because the gene will handle applying them when the rest ends, and removes them when the next rest begins if the pawn still has any of them.
+
+At the moment there's only one method for players to increase the building capacity of a gene beyond the base, and that is through a comp in a usable item. This comp has two tags, offset and gene, and will require that the user has the gene to be able to use the item. For a more complete example check out the defs at the bottom of the page:
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_UseEffectOffsetComaCapacity">
+                <offset>1</offset>
+                <gene>InsertComaGeneDefNameHere</gene>
+            </li>
+        </comps>
+```
+
+---
+
+### The Chamber of Comaing
+
+Now that you have a special bed for pawns to sleep in, the game will start to recognize special coma rest chambers when rooms are populated with the related furniture. This is important for two reasons. First, you can now use chamberName in your gene if you don't like the name it generates by default, and second, you can now create a thought that triggers any time the pawn finishes resting in one of these chambers. 
+
+This ThoughtDef must use the EBSGFramework.ThoughtWorker_ComaRestChamber workerClass, a ComaExtension with the related gene and must have 11 stages. The first stage is an outdoors stage, which only triggers for those who are not considered wild, or if the stage gives a positive mood effect. The remaining stages are based on room quality, with the second stage being an awful chamber, the third stage being a dull chamber, all the way up to wondrous. If you want to skip a stage set IsNull="True" for the stage:
+
+Creates a null stage:
+
+```
+            <li IsNull="True" />
+```
+
+The worker and extension:
+
+```
+        <workerClass>EBSGFramework.ThoughtWorker_ComaRestChamber</workerClass>
+        <modExtensions>
+            <li Class="EBSGFramework.ComaExtension">
+                <relatedGene>InsertComaGeneDefNameHere</relatedGene>
+            </li>
+        </modExtensions>
+```
+
+---
+
+These examples demonstrate everything described in this section, namely a special bed, a buff giver, a building capacity changer, and a thought about the resting chamber. These are all extensions of the [previous example](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes#basic-example), so if you want to try copy pasting them into a file for your own experimentation you can. Just make sure to remove the usesBuildings line on the gene so it can properly keep track of buildings:
+
+```
+    <ThingDef ParentName="FurnitureWithQualityBase">
+        <defName>HibernationCasket</defName>
+        <label>hibernation casket</label>
+        <description>An enclosed med-casket that accelerates the process of hibernation. It can connect to other devices which confer additional bonuses on the hibernator. The number of devices that can connect depends on the person's hibernation capacity, which can be seen by selecting them.\n\nOnly those with the hibernation gene can use the hibernation casket.</description>
+        <thingClass>Building_Bed</thingClass>
+        <tickerType>Rare</tickerType>
+        <fillPercent>0.4</fillPercent>
+        <pathCost>42</pathCost>
+        <drawGUIOverlay>true</drawGUIOverlay>
+        <canOverlapZones>false</canOverlapZones>
+        <passability>PassThroughOnly</passability>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <thingCategories Inherit="False">
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <graphicData>
+            <texPath>Things/Building/Misc/DeathrestCasket/DeathrestCasket</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(2,2)</drawSize>
+        </graphicData>
+        <building>
+            <bed_showSleeperBody>true</bed_showSleeperBody>
+            <ai_chillDestination>false</ai_chillDestination>
+            <bed_healPerDay>4</bed_healPerDay>
+            <bed_canBeMedical>false</bed_canBeMedical>
+            <bed_DisplayOwnerType>false</bed_DisplayOwnerType>
+            <bed_DisplayOwnersInInspectString>false</bed_DisplayOwnersInInspectString>
+            <bed_countsForBedroomOrBarracks>false</bed_countsForBedroomOrBarracks>
+            <buildingTags>
+                <li>Bed</li>
+                <li>Biotech</li>
+            </buildingTags>
+            <relatedBuildCommands> 
+                <li>GlucosoidTuner</li>
+            </relatedBuildCommands>
+        </building>
+        <designationCategory>Biotech</designationCategory>
+        <uiOrder>2000</uiOrder>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>2500</WorkToBuild>
+            <Mass>50</Mass>
+            <Flammability>0.5</Flammability>
+            <Beauty>5</Beauty>
+            <BedRestEffectiveness>1</BedRestEffectiveness>
+            <Comfort>0.75</Comfort>
+            <ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor>
+            <SurgerySuccessChanceFactor>1</SurgerySuccessChanceFactor>
+        </statBases>
+        <size>(1,2)</size>
+        <costList>
+            <Steel>100</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_GeneticBed">
+                <drawAssignmentOverlay>false</drawAssignmentOverlay>
+                <anyOfGenes>
+                    <li>Hibernation</li>
+                </anyOfGenes>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>100</basePowerConsumption>
+                <idlePowerDraw>0</idlePowerDraw>
+                <alwaysDisplayAsUsingPower>true</alwaysDisplayAsUsingPower>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="EBSGFramework.CompProperties_ComaBindable">
+                <stackLimit>1</stackLimit>
+                <countsTowardsBuildingLimit>false</countsTowardsBuildingLimit>
+                <comaRestEffectivenessFactor>1.1</comaRestEffectivenessFactor>
+                <displayTimeActive>false</displayTimeActive>
+                <soundStart>DeathrestCasket_Enter</soundStart>
+                <soundEnd>DeathrestCasket_Exit</soundEnd>
+                <relatedGenes>
+                    <li>Hibernation</li>
+                </relatedGenes>
+            </li>
+        </comps>
+        <placeWorkers>
+            <li>EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings</li>
+        </placeWorkers>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>GlucosoidTuner</defName>
+        <label>glucosoid tuner</label>
+        <description>This device allows the hibernating pawn to move faster after hibernating. It pumps the body with extra muscle-signaling factors while cleaning waste products from muscle tissue. The effect lasts until the individual hibernates again. It must be connected to a hibernation casket to function.</description>
+        <graphicData>
+            <texPath>Things/Building/Misc/GlucosoidPump/GlucosoidPump</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(1,2)</drawSize>
+            <shadowData>
+                <volume>(0.9, 0.3, 1.8)</volume>
+            </shadowData>
+            <damageData>
+                <rect>(0.1,0.1,0.9,1.8)</rect>
+            </damageData>
+        </graphicData>
+        <castEdgeShadows>true</castEdgeShadows>
+        <fillPercent>0.4</fillPercent>
+        <pathCost>42</pathCost>
+        <tickerType>Normal</tickerType>
+        <canOverlapZones>false</canOverlapZones>
+        <passability>PassThroughOnly</passability>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <designationCategory>Biotech</designationCategory>
+        <altitudeLayer>Building</altitudeLayer>
+        <uiOrder>2000</uiOrder>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories Inherit="False">
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <descriptionHyperlinks>
+            <ThingDef>HibernationCasket</ThingDef>
+            <HediffDef>GlucosoidRush</HediffDef>
+        </descriptionHyperlinks>
+        <building>
+            <relatedBuildCommands>
+                <li>HibernationCasket</li>
+            </relatedBuildCommands>
+            <buildingTags>
+                <li>Biotech</li>
+            </buildingTags>
+        </building>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>4000</WorkToBuild>
+            <Mass>50</Mass>
+            <Flammability>0.4</Flammability>
+        </statBases>
+        <size>(1,2)</size>
+        <costList>
+            <Steel>150</Steel>
+            <ComponentIndustrial>6</ComponentIndustrial>
+        </costList>
+        <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>100</basePowerConsumption>
+                <idlePowerDraw>0</idlePowerDraw>
+                <alwaysDisplayAsUsingPower>true</alwaysDisplayAsUsingPower>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="EBSGFramework.CompProperties_ComaBindable">
+                <stackLimit>4</stackLimit>
+                <hediffToApply>GlucosoidTuned</hediffToApply>
+                <soundStart>GlucosoidPump_Start</soundStart>
+                <soundEnd>GlucosoidPump_Stop</soundEnd>
+                <soundWorking>GlucosoidPump_Ambience</soundWorking>
+                <relatedGenes>
+                    <li>Hibernation</li>
+                </relatedGenes>
+            </li>
+        </comps>
+        <placeWorkers>
+            <li>EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings</li>
+        </placeWorkers>
+    </ThingDef>
+    
+    <HediffDef>
+        <defName>GlucosoidTuned</defName>
+        <label>glucosoid tuned</label>
+        <description>Move speed is increased because this person used a glucosoid tuner while hibernating. This effect lasts until the next hibernation.</description>
+        <isBad>false</isBad>
+        <initialSeverity>1</initialSeverity>
+        <defaultLabelColor>(169, 224, 155, 255)</defaultLabelColor>
+        <extraTooltip>Lasts until the next hibernation.</extraTooltip>
+        <descriptionHyperlinks>
+            <ThingDef>GlucosoidTuner</ThingDef>
+        </descriptionHyperlinks>
+        <stages>
+            <li>
+                <multiplyStatChangesBySeverity>true</multiplyStatChangesBySeverity>
+                <statFactors>
+                    <MoveSpeed>1.12</MoveSpeed>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>HibernationCapacitySerum</defName>
+        <label>hibernation capacity serum</label>
+        <description>A serum that permanently increases the number of hibernation buildings a person can connect to during hibernation.\n\nThe serum can only be ingested by individuals with the hibernation gene.</description>
+        <descriptionHyperlinks>
+            <ThingDef>HibernationCasket</ThingDef>
+            <ThingDef>GlucosoidTuner</ThingDef>
+        </descriptionHyperlinks>
+        <stackLimit>10</stackLimit>
+        <graphicData>
+            <texPath>Things/Item/Resource/DeathrestCapacitySerum</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>60</MaxHitPoints>
+            <MarketValue>1000</MarketValue>
+            <DeteriorationRate>5</DeteriorationRate>
+            <Mass>0.50</Mass>
+            <Flammability>0.7</Flammability>
+        </statBases>
+        <thingCategories>
+            <li>Drugs</li>
+        </thingCategories>
+        <comps>
+            <li Class="CompProperties_Usable">
+                <useJob>UseArtifact</useJob>
+                <useLabel>Inject {0_label}</useLabel>
+                <showUseGizmo>true</showUseGizmo>
+            </li>
+            <li Class="EBSGFramework.CompProperties_UseEffectOffsetComaCapacity">
+                <offset>1</offset>
+                <gene>Hibernation</gene>
+            </li>
+            <li Class="CompProperties_UseEffectPlaySound">
+                <soundOnUsed>DeathrestCapacitySerum_Consume</soundOnUsed>
+            </li>
+            <li Class="CompProperties_UseEffectDestroySelf" />
+        </comps>
+        <thingSetMakerTags>
+            <li>RewardStandardHighFreq</li>
+        </thingSetMakerTags>
+    </ThingDef>
+    
+    <ThoughtDef>
+        <defName>HibernationChamber</defName>
+        <workerClass>EBSGFramework.ThoughtWorker_ComaRestChamber</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <stages>
+            <li>
+                <label>hibernated outside</label>
+                <description>I had to hibernate outdoors. It was awful.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+            <li>
+                <label>awful hibernation chamber</label>
+                <description>I had to hibernate in an awful chamber.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+            <li IsNull="True" /> <!-- dull -->
+            <li IsNull="True" /> <!-- mediocre -->
+            <li>
+                <label>decent hibernation chamber</label>
+                <description>I hibernated in a decent chamber.</description>
+                <baseMoodEffect>2</baseMoodEffect>
+            </li>
+            <li>
+                <label>good hibernation chamber</label>
+                <description>I hibernated in a slightly impressive chamber. It was nice.</description>
+                <baseMoodEffect>3</baseMoodEffect>
+            </li>
+            <li>
+                <label>great hibernation chamber</label>
+                <description>I hibernated in an impressive chamber. I feel rejuvenated.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+            <li>
+                <label>excellent hibernation chamber</label>
+                <description>I hibernated in a very impressive chamber. I feel amazing.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+            <li>
+                <label>exceptional hibernation chamber</label>
+                <description>I hibernated in an extremely impressive chamber. It was glorious.</description>
+                <baseMoodEffect>6</baseMoodEffect>
+            </li>
+            <li>
+                <label>unbelievable hibernation chamber</label>
+                <description>I hibernated in an unbelievably impressive chamber. It was spectacular.</description>
+                <baseMoodEffect>7</baseMoodEffect>
+            </li>
+            <li>
+                <label>wondrous hibernation chamber</label>
+                <description>I hibernated in such a luxurious chamber! It was wondrous.</description>
+                <baseMoodEffect>8</baseMoodEffect>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.ComaExtension">
+                <relatedGene>Hibernation</relatedGene>
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+```
