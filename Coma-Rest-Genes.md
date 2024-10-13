@@ -45,7 +45,7 @@ Remaining stuff:
 
 ---
 
-# The Other Basics
+### The Other Basics
 
 At this point we need to take care of the remaining basics, starting with the need. Most of it is just standard NeedDef stuff, with the exception of the class and a modExtension that links it back to the gene. You can copy paste this example and tweak stuff to your preference:
 
