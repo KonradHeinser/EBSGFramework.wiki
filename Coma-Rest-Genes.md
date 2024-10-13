@@ -47,7 +47,27 @@ Remaining stuff:
 
 # The Other Basics
 
+At this point we need to take care of the remaining basics, starting with the need. Most of it is just standard NeedDef stuff, with the exception of the class and a modExtension that links it back to the gene. You can copy paste this example and tweak stuff to your preference:
 
+```
+    <NeedDef>
+        <defName>Hibernation</defName>
+        <label>hibernation</label>
+        <needClass>EBSGFramework.Need_ComaGene</needClass>
+        <description>People with the hibernation gene must hibernate every quadrum. While hibernating, the pawn will be sleeping and their wounds will heal slightly faster than they would normally.</description>
+        <baseLevel>0.01</baseLevel>
+        <fallPerDay>0.05</fallPerDay> <!--Requires hibernation every 20 days-->
+        <listPriority>600</listPriority>
+        <major>true</major>
+        <minIntelligence>ToolUser</minIntelligence>
+        <onlyIfCausedByGene>true</onlyIfCausedByGene>
+        <modExtensions>
+            <li Class="EBSGFramework.ComaExtension">
+                <relatedGene>Hibernation</relatedGene>
+            </li>
+        </modExtensions>
+    </NeedDef>
+```
 
 ---
 
@@ -73,7 +93,7 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
                 <comaRestingHediff>Hibernation</comaRestingHediff>
                 <comaInterruptedHediff>InterruptedHibernation</comaInterruptedHediff>
                 <exhaustionHediff>HibernationExhaustion</exhaustionHediff>
-                <gainPerDayComatose>0.5</gainPerDayComatose>
+                <gainPerDayComatose>0.5</gainPerDayComatose> <!--Takes 2 days to go from 0 to full-->
                 <minComaTicks>60000</minComaTicks> <!--Must rest for at least one day or suffer the interrupted hediff-->
                 <!--Because no buildings have been made for this gene, we can tell the code to ignore any building related things.
                 If you do have buildings, the you won't need the usesBuildings line at all because the code assumes there are buildings by default-->
