@@ -1,4 +1,4 @@
-Coma Rest Genes are a type of genes that act similar to Deathrest, but have a little more flexibility and usually don't require C# on your part. The most basic coma gene will include 1 GeneDef, 1 NeedDef, 3 HediffDefs (resting, interrupted, and exhausted), and a JobDef.
+Coma Rest Genes are a type of genes that act similar to Deathrest, but have a little more flexibility and usually don't require C# on your part. The most basic coma gene will include 1 GeneDef, 1 NeedDef, 3 HediffDefs (resting, interrupted, and exhausted), and a JobDef. You can also add a ThoughtDef
 
 ---
 
@@ -67,6 +67,43 @@ At this point we need to take care of the remaining basics, starting with the ne
             </li>
         </modExtensions>
     </NeedDef>
+```
+
+The JobDef requires even less than the need def. The only things that are absolutely required are the driverClass and the coma extension linking to the gene. This can be copy pasted for your own use, with the defName and reportString being freely changeable
+
+```
+    <JobDef>
+        <defName>Hibernate</defName>
+        <driverClass>EBSGFramework.JobDriver_GeneComa</driverClass>
+        <reportString>hibernating.</reportString>
+        <modExtensions>
+            <li Class="EBSGFramework.ComaExtension">
+                <relatedGene>Hibernation</relatedGene>
+            </li>
+        </modExtensions>
+    </JobDef>
+```
+
+For the hediff defs, I won't be making any code here because there isn't anything special with them. The gene itself keeps track of what hediffs are correct, and handles adding and removing them. Almost everything else involving the hediffs are standard hediff things though, so you can set stat offsets and comps like normal.
+
+The only notes I have are that all three should only have 1 stage, and the comaRestingHediff should set the consciousness max to 0.1 to ensure the pawn doesn't start trying to run around. It should also have isBad and everCurableByItem set to false to be extra safe. Neither of us expect people to try to use a healer serum on a coma resting pawn, but tempting fate is ill advised.
+
+If you want a ThoughtDef associated with exhaustion, you can use the vanilla ThoughtWorker_Hediff workerClass on a thought to link a thought to that hediff. I've added an example of this below:
+
+```
+    <ThoughtDef>
+        <defName>HibernationExhaustion</defName>
+        <workerClass>ThoughtWorker_Hediff</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <hediff>HibernationExhaustion</hediff>
+        <stages>
+            <li>
+                <label>exhaustion</label>
+                <description>It's been too long since I've hibernated. I can feel my thoughts getting sluggish.</description>
+                <baseMoodEffect>-10</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
 ```
 
 ---
@@ -211,4 +248,22 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
             </li>
         </modExtensions>
     </JobDef>
+
+    <ThoughtDef>
+        <defName>HibernationExhaustion</defName>
+        <workerClass>ThoughtWorker_Hediff</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <hediff>HibernationExhaustion</hediff>
+        <stages>
+            <li>
+                <label>exhaustion</label>
+                <description>It's been too long since I've hibernated. I can feel my thoughts getting sluggish.</description>
+                <baseMoodEffect>-10</baseMoodEffect>
+            </li>
+        </stages>    
+    </ThoughtDef>
 ```
+
+---
+
+### Buildings and Buffs
