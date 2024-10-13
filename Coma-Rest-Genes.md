@@ -345,7 +345,7 @@ Now that you have a special bed for pawns to sleep in, the game will start to re
 
 This ThoughtDef must use the EBSGFramework.ThoughtWorker_ComaRestChamber workerClass, a ComaExtension with the related gene and must have 11 stages. The first stage is an outdoors stage, which only triggers for those who are not considered wild, or if the stage gives a positive mood effect. The remaining stages are based on room quality, with the second stage being an awful chamber, the third stage being a dull chamber, all the way up to wondrous. If you want to skip a stage set IsNull="True" for the stage:
 
-Creates a null stage:
+Create a null stage:
 
 ```
             <li IsNull="True" />
