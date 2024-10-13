@@ -312,7 +312,7 @@ ComaBindable options:
 - soundStart : The SoundDef played when the coma starts
 - soundEnd : The SoundDef played when the coma ends
 
-- connectionLinePath : This only applies for non-bed buildings, and must be set on those buildings instead. Requires a path linking to a non-directional texture. This tries to draw a texture from the center of the building to the bed the pawn is sleeping in. Deathrest uses Other/DeathrestBuildingConnection
+- connectionLinePath : This only applies for non-bed buildings, and must be set on those buildings instead. Requires a path linking to a non-directional texture. This tries to draw a texture from the center of the building to the bed the pawn is sleeping in. Deathrest buildings use Other/DeathrestBuildingConnection
 
 The EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings placeWorker will draw lines between the building someone is trying to place and partner buildings in the same room that has at least one related gene in common. If it is a bed, it will link to non-beds, and if it is a non-bed, it will link to beds. It is not required, so if you are noticing performance issues with your buildings caused while people are trying to build them, it can be safely ignored:
 
