@@ -138,6 +138,8 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
                 <noun>hibernation</noun> <!--What the coma state is called-->
                 <gerund>hibernating</gerund> <!--Term for entering the state-->
                 <relatedJob>Hibernate</relatedJob>
+
+                <chamberName>Hibernation cave</chamberName> <!--When usesBuildings is False, this is ignored-->
             </li>
         </modExtensions>
     </GeneDef>
