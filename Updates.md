@@ -4,7 +4,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q3-Q4 2024 : Major Update 6 : Something I'm sure
+ - Q4 2024 - Q1 2025 : Major Update 6 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location near the caster/target
 
