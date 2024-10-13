@@ -314,9 +314,15 @@ ComaBindable options:
 
 - connectionLinePath : This only applies for non-bed buildings, and must be set on those buildings instead. Requires a path linking to a non-directional texture. This tries to draw a texture from the center of the building to the bed the pawn is sleeping in. Deathrest uses Other/DeathrestBuildingConnection
 
-The EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings placeWorker will draw lines between the building someone is trying to place and any other building in the same room that has at least one related gene in common. 
+The EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings placeWorker will draw lines between the building someone is trying to place and partner buildings in the same room that has at least one related gene in common. If it is a bed, it will link to non-beds, and if it is a non-bed, it will link to beds. It is not required, so if you are noticing performance issues with your buildings caused while people are trying to build them, it can be safely ignored:
 
-Buildings other than the bed use use the same CompBindable and placeWorker as the bed. The only common differences between them and the be when if comes to the CompBindable is that they don't usually set countsTowardsBuildingLimit to false, and they can make use of the connectionLinePath thing mentioned at the bottom of the list of options
+```
+        <placeWorkers>
+            <li>EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings</li>
+        </placeWorkers>
+```
+
+Buildings other than the bed use the same CompBindable and placeWorker as the bed. The only common differences between them and the bed when it comes to the CompBindable is that they don't usually set countsTowardsBuildingLimit to false, and they can make use of the connectionLinePath thing mentioned at the bottom of the list
 
 The hediff that the buildings apply to the pawn don't require anything special because the gene will handle applying them when the rest ends, and removes them when the next rest begins if the pawn still has any of them.
 
