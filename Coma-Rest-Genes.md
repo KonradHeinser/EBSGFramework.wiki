@@ -99,7 +99,7 @@ If you want a ThoughtDef associated with exhaustion, you can use the vanilla Tho
         <stages>
             <li>
                 <label>exhaustion</label>
-                <description>It's been too long since I've hibernated. I can feel my thoughts getting sluggish.</description>
+                <description>.</description>
                 <baseMoodEffect>-10</baseMoodEffect>
             </li>
         </stages>
