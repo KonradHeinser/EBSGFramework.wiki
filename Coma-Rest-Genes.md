@@ -287,7 +287,36 @@ Most common use of this comp when used for Coma Rest Genes is adding any coma ty
             </li>
 ```
 
-ComaBindable is the comp that actually interacts with the Coma Rest Gene. 
+ComaBindable is the comp that actually interacts with the Coma Rest Gene. It handles most of the things related to the rest portion:
+
+```
+            <li Class="EBSGFramework.CompProperties_ComaBindable">
+                <relatedGenes>
+                    <li>Hibernation</li>
+                </relatedGenes>
+            </li>
+```
+
+ComaBindable options:
+- relatedGenes : Required list of GeneDefs that point the building to the right pawns. This will usually only have one item on it, but it's in list form for those who want to create multiple xenotypes that use a variety of coma rest genes, but have overlap on the buildings used
+- stackLimit : Default (1) : The limit of how many of this building can connect 
+- unbindTexPath : Default (UI/Gizmos/DeathrestAutoWake) : The icon used for the unbind gizmo. The unbind gizmo gives players an easy way to unbind a building from a pawn without any weird trickery
+- countsTowardsBuildingLimit : Default (True) : Determines whether this building contributes to the capacity listed by the gene. Beds should usually have this set to False, but it can also be toggled for any other building that you want attaching to the bed
+
+- displayTimeActive : Default (True) : Shows how much of the rest the building has been attached for. The building must be attached for at least 75% of the rest for the hediff to be applied
+- comaRestEffectivenessFactor : Default (1) : Impacts how quickly the rest progresses. A value of 1 means the building doesn't impact the rate, and a value of 2 doubles the rate
+- hediffToApply : The HediffDef to apply to the pawn when the rest is over. Additive stacking with other buildings
+- severity : Default (1) : The severity of the hediffToApply to set/add 
+
+- soundWorking : The SoundDef sustained while resting
+- soundStart : The SoundDef played when the coma starts
+- soundEnd : The SoundDef played when the coma ends
+
+- connectionLinePath : This only applies for non-bed buildings, and must be set on those buildings instead. Requires a path linking to a non-directional texture. This tries to draw a texture from the center of the building to the bed the pawn is sleeping in. Deathrest uses Other/DeathrestBuildingConnection
+
+The EBSGFramework.PlaceWorker_DrawLinesToComaRestBuildings placeWorker will draw lines between the building someone is trying to place and any other building in the same room that has at least one related gene in common. 
+
+Buildings other than the bed use use the same CompBindable and placeWorker as the bed. The only common differences between them and the be when if comes to the CompBindable is that they don't usually set countsTowardsBuildingLimit to false, and they can make use of the connectionLinePath thing mentioned at the bottom of the list of options
 
 The hediff that the buildings apply to the pawn don't require anything special because the gene will handle applying them when the rest ends, and removes them when the next rest begins if the pawn still has any of them.
 
@@ -485,6 +514,7 @@ These examples demonstrate everything described in this section, namely a specia
                 <soundStart>GlucosoidPump_Start</soundStart>
                 <soundEnd>GlucosoidPump_Stop</soundEnd>
                 <soundWorking>GlucosoidPump_Ambience</soundWorking>
+                <connectionLinePath>Other/DeathrestBuildingConnection</connectionLinePath>
                 <relatedGenes>
                     <li>Hibernation</li>
                 </relatedGenes>
