@@ -1,11 +1,11 @@
 Conditional Stat Affecters are things that can be added to genes that cause stats inside it to only be changed when conditions are met. Unlike most conditional stat affecters, the ones in this framework are more flexible than normal. They don't check for specific values, but instead let you set the list of things it checks for, or the range of values that are valid:
 
-- [Capacity Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Active based on the pawn's capacities, like sight
-- [Hediff Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Active based on the hediffs the pawn currently has
-- [Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Active based on other genes the pawn has
-- [Light Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Active based on the light level of the area around the pawn
+- [Capacity](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Active based on the pawn's capacities, like sight
+- [Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Active based on the hediffs the pawn currently has
+- [Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Active based on other genes the pawn has
+- [Light](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Active based on the light level of the area around the pawn
 - [Map Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Condition-Conditional-Stat-Affecter) : Active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
-- [Need Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Active based on need levels of the pawn
+- [Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Active based on need levels of the pawn
 - [Terrains](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter) : Active based on the terrain the pawn is standing on, including generic checks for if it is a type of water or not
 - [Rain/Snow Rate](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : Active when the map has the right rain and/or snow rate
 - [Skills](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Conditional-Stat-Affecter) : Active based on the pawn's sklll levels
@@ -14,7 +14,7 @@ Conditional Stat Affecters are things that can be added to genes that cause stat
 - [Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Weather-Conditional-Stat-Affecter) : Active based on the current weather of the map
 
 Multi Conditionals combine various conditionals into one, but should only be used if no other conditional would work. Because they have more things to check for, they can often be more taxing on performance if overused:
-- [Map Multi Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) : This only covers conditions that only relate to the area around the pawn (i.e. light levels, temperature, time, etc)
+- [Map Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) : This only covers conditions that only relate to the area around the pawn (i.e. light levels, temperature, time, etc)
 - [Pawn Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Multi-Conditional-Stat-Affecter) : This only covers conditions that only relate to the pawn themselves (i.e. hediffs, skills, genes, etc)
 - [Generic Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Multi-Conditional-Stat-Affecter) : Checks all the conditionals in this framework
 
