@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - Q4 2024
+   - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is more efficient when it's checking genes and xenotypes, and can now restrict by specific layers
+
  - October 13, 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest
    - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) : Equipment comp that grants an ability that has limited charges. These charges can't be recharged, and the equipment can be set to become destroyed after all charges are consumed
