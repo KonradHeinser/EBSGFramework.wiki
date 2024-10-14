@@ -102,6 +102,7 @@
 - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 - [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot)
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity)
+- [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges)
 - [Need Charger Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers)
 - [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things)
 - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby)
