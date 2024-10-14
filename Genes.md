@@ -21,7 +21,6 @@ Despite genes being the main thing I work with, and being part of the framework'
  - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene) : Simple gene comp that makes the gene remove itself after 30 ticks. Not much use, but I was amused by the idea when I made it
 
 [Conditional Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
- - [Terrain Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Conditional-Stat-Affecter) : Allows for changing stats based on what type of terrain the pawn is standing on, from a generic in/not in water to something far more specific, like a move speed penalty in any water that isn't swamp, or a move speed boost in any type of water plus wet lands like marshy soil
 
 ---
 
