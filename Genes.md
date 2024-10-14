@@ -20,7 +20,7 @@ Despite genes being the main thing I work with, and being part of the framework'
  - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) : Forces any pawn that gains or spawns with the gene to have their age set to a random value in a range if they are out of the desired age range. Ageless is patched with this class by default, but that can be disabled with the settings
  - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene) : Simple gene comp that makes the gene remove itself after 30 ticks. Not much use, but I was amused by the idea when I made it
 
-[Conditional Stat Affecterss](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+[Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
 - [Capacity](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
 - [Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
 - [Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on other genes the pawn has
