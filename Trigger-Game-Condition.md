@@ -39,7 +39,6 @@ Example from SHG - Just the Radiomancer that put the current map into a cold sna
         <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
         <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
         <aiCanUse>False</aiCanUse>
-        <cooldownTicksRange>100</cooldownTicksRange>
         <cooldownTicksRange>60000</cooldownTicksRange>
         <hostile>true</hostile>
         <verbProperties>
