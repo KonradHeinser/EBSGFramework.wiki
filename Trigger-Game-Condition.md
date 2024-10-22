@@ -30,15 +30,20 @@ There is also the option to make a list of conditions to try to apply:
 Example from SHG - Just the Radiomancer that put the current map into a cold snap for an entire quadrum when used. The parent just told the ability to center itself on the caster:
 
 ```
-    <AbilityDef ParentName="SHG_JtR_SelfCastBase">
+    <AbilityDef>
         <defName>SHG_Radiomancer_NuclearWinter</defName>
         <label>nuclear winter</label>
         <description>There was a description here.</description>
         <iconPath>Radiomancer/Emission/Gene_Radiomancer_NuclearWinter</iconPath>
         <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
+        <aiCanUse>False</aiCanUse>
+        <cooldownTicksRange>100</cooldownTicksRange>
         <cooldownTicksRange>60000</cooldownTicksRange>
+        <hostile>true</hostile>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
             <warmupTime>10</warmupTime>
         </verbProperties>
         <comps>
