@@ -44,6 +44,10 @@ Example from SHG - Just the Radiomancer that put the current map into a cold sna
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
             <warmupTime>10</warmupTime>
+            <range>0.9</range>
+            <targetParams>
+                <canTargetSelf>true</canTargetSelf>
+            </targetParams>
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_TriggerGameCondition">
