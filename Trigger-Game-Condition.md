@@ -40,6 +40,7 @@ Example from SHG - Just the Radiomancer that put the current map into a cold sna
         <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
         <aiCanUse>False</aiCanUse>
         <cooldownTicksRange>60000</cooldownTicksRange>
+        <targetRequired>false</targetRequired>
         <hostile>true</hostile>
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
