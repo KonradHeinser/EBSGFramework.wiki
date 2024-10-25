@@ -11,6 +11,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Q4 2024
+   - [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional) : A variation of patch operation conditional that allows for more conditions than a plain pass/fail, removing the need to nest conditionals to avoid errors
    - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : An ability comp causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
    - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is more efficient when it's checking genes and xenotypes, and can now restrict by specific layers
    - [Spawn Baby](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) thing comp gains an override of developmental stage for those who want it to spawn adults
