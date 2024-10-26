@@ -48,7 +48,6 @@ Example from SHG - Just the Radiomancer. All this ability does is create 10 radi
         <description>There was a description here.</description>
         <iconPath>Radiomancer/RadiationOrb/RadiationOrb_A</iconPath>
         <aiCanUse>False</aiCanUse>
-        <jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
         <cooldownTicksRange>100</cooldownTicksRange>
         <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
         <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
