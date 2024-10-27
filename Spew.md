@@ -10,7 +10,7 @@ This ability comp allows you to create abilities that create a cone of damage si
 The options available:
 - damage : The DamageDef to use. This is required
 - range : The maximum range of the cone. Players and AI's may choose to make smaller cones by aiming for a closer target point
-- angle : How wide to make the cone. Values under 40 often end up chopping out some points that are too close to the pawn. Test out various angles to find what works best for your ability
+- angle : How wide to make the cone. Values under 40 often end up chopping out some points that are too close to the pawn when not going in a cardinal direction. Test out various angles to find what works best for your ability
 - filthDef : The filth to create
 - amount : Default (1) : The amount of filth to make on each tile
 - effecterDef : The EffecterDef to use, with the pawn as the origin
