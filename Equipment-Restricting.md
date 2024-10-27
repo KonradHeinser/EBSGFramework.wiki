@@ -50,6 +50,8 @@ These categories don't really mix well together (apparels and weapons can if you
  - forbiddenEquipments : The pawn cannot equip items on this list
 
 These last few completely disable equipping anything in that category. Only use these if you never want the pawn to equip any of the covered equipment:
+ - restrictedLayers : A list of ApparelLayerDefs that the gene/xenotype restricts
+ - layerEquipExceptions : A list of ThingDefs that can be equipped despite the restricted layer
  - noEquipment : Default (False) : Completely stops the pawn from equipping anything
  - noApparel : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls apparel
  - noWeapons : Default (False) : Completely stops the pawn from equipping anything that Rimworld calls a weapon
