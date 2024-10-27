@@ -22,6 +22,7 @@ These are the basic spawn setup options available:
  - staticXenotype : XenotypeDef to always apply to the pawn
  - xenotypeSource : Default (Hybrid) : If there is no static xenotype, then this will attempt to inherit genes from the related parent(s). The options are Hybrid, Mother, and Father. If staticXenotype is empty and this fails, the child will be born as a baseliner
  - staticPawnKind : A static PawnKindDef to use. If not filled in, the game will attempt to use the mother's pawn kind def, followed by the fathers, followed by colonist if both of those fail
+ - developmentalStage : Default (Newborn) : The development stage new pawns should start with. Should only be added if you want to change it to Child or Adult
 
 ---
 
