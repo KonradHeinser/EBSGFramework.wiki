@@ -23,6 +23,8 @@
 - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target)
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs)
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory)
+- [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew)
+- [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic))
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition)
 
 # [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
@@ -130,6 +132,12 @@
 - [Special DRG Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Hediffs)
 
 # [Test Bases](https://github.com/KonradHeinser/EBSGFramework/wiki/Test-Bases)
+
+---
+
+# Other
+
+- [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional)
 
 ---
 
