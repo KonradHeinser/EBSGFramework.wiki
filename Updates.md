@@ -16,7 +16,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : An ability comp causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
    - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) is more efficient when it's checking genes and xenotypes, and can now restrict by specific layers
    - [Spawn Baby](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) thing comp gains an override of developmental stage for those who want it to spawn adults
-   - [EBSG Think Tree](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) now has inserts for harmed recently
+   - [EBSG Think Tree](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) now has inserts for harmed recently, and the shot recently inserts now only get reached when there is an enemy on the map
 
  - October 13, 2024 : Major Update 5 : Conditionally Comatose
    - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest
