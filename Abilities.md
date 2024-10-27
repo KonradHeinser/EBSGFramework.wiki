@@ -21,5 +21,5 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs) : Remove more than one hediff at a time
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Removes an item directly from a pawn's inventory
 - [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
-- [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : An ability comp causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
+- [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : Causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
