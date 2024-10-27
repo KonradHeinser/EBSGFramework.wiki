@@ -141,18 +141,21 @@ The EBSG_BasicThinkTree has 19 insertTags that can be used, which are encountere
  - EBSGAI_Colonist : Just checks if the pawn is a colonist
    - EBSGAI_UndraftedAndFreeColonist : Checks if the pawn can "do a constant think tree job now"
      - EBSGAI_UndraftedColonist_NoEnemyOnMap : Checks that there aren't any active enemies in the map
-     - EBSGAI_UndraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
      - EBSGAI_UndraftedColonist_EnemyOnMap : Checks if there is an active enemy on the map
+       - EBSGAI_UndraftedColonist_HarmedRecently : Checks if the pawn has been harmed in the past 120 ticks
+       - EBSGAI_UndraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
        - EBSGAI_UndraftedColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
        - EBSGAI_UndraftedColonist_NearbyEnemy : Checks if there is any enemy pawn within a range of 40
        - EBSGAI_UndraftedColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
    - EBSGAI_DraftedAndFreePawn : Checks if the pawn is drafted and not doing something else
-     - EBSGAI_DraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
      - EBSGAI_DraftedColonist_EnemyOnMap : Checks if there is an active enemy on the map
+       - EBSGAI_DraftedColonist_HarmedRecently : Checks if the pawn has been harmed in the past 120 ticks
+       - EBSGAI_DraftedColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
        - EBSGAI_DraftedColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
        - EBSGAI_DraftedColonist_NearbyEnemy : Checks if there is any enemy pawn within a range of 40
        - EBSGAI_DraftedColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
  - EBSGAI_NonColonist : Checks that the pawn is not a colonist
+   - EBSGAI_NonColonist_HarmedRecently : Checks if the pawn has been harmed in the past 120 ticks
    - EBSGAI_NonColonist_ShotRecently : Checks if the pawn has been shot in the past 600 ticks
    - EBSGAI_NonColonist_MeleeThreat : Checks if there is an enemy pawn within a range of 5
    - EBSGAI_NonColonist_ManyNearbyThreats : Checks if there are 5 enemy pawns within a range of 20
