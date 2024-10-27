@@ -184,7 +184,7 @@ Second, this is a list of some of the vanilla conditionals that may be useful. T
  - ThinkNode_ConditionalNeedPercentageAbove : Checks the level of a specific need to make sure it is above the threshold. Only included in case the ability you're trying to set up changes need levels, be it with [this framework's comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) or through any other comp
    - need : The NeedDef to check for. Must be filled out with a NeedDef because there is no default
    - threshold : Default (0.0) : The minimum percentage as a decimal value (i.e. 10% becomes 0.1)
- - ThinkNode_ConditionalTotalDamage : Compares the total damage on all of the pawn's parts with the lethal damage threshold, and if higher than the threshold the condition is met
+ - ThinkNode_ConditionalTotalDamage : Compares the total damage on all of the pawn's parts with the lethal damage threshold, and if higher than the threshold the condition is met (i.e. The default activates when the pawn has 75% health remaining or less)
    - thresholdPercent : Default (0.25) : The percentage of the pawn's lethal damage threshold that they need to have taken to continue this branch. The float represents the percentage (i.e. 0.25 = 25%)
 
 Keep in mind that the above list is not remotely close to being robust. It only contains conditionals that I have personally found useful for AI stuff, but you may find others that can help your particular case. Looking through various think trees that handle abilities may help you find some others, or if you're feeling particularly dangerous you can [decompile the vanilla code to try to find some other options](https://www.rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
