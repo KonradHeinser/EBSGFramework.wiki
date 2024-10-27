@@ -6,21 +6,25 @@ Please note that this wiki assumes that you have a basic understanding of how to
 
 If you have questions or things you'd like added, please take them to [the Discord server](https://discord.gg/7CSmJ28yTu) or [the Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163). 
 
- - [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
- - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) - Method that the Framework uses for gathering information on what belongs in certain categories, like a list of bloodfeeder genes
- - [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
- - [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
- - [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs) - Need classes added to the framework
- - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
- - [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things) - While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
- - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) - Set up think trees. The page can help some with any think trees, though much like the EBSG Think Tree, is mostly focused on allowing colonists and non-colonists to auto-cast abilities
- - [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
- - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
+- [Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities) - Comps to be added to abilities.
+- [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) - Method that the Framework uses for gathering information on what belongs in certain categories, like a list of bloodfeeder genes
+- [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes) - Gene classes/extensions that do stuff.
+- [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs) - Hediff comps from tiered regeneration to a gene randomizer.
+- [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs) - Need classes added to the framework
+- [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) - Stats added to all basic pawns that allow for more customization.
+- [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things) - While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
+- [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) - Set up think trees. The page can help some with any think trees, though much like the EBSG Think Tree, is mostly focused on allowing colonists and non-colonists to auto-cast abilities
+- [Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts) - Change moods and opinions.
+- [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
+
+### Misc Stuff
+- [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional) : A variation of patch operation conditional that allows for more conditions than a plain pass/fail, removing the need to nest conditionals to avoid errors
 
 ### Special Gene Classes
- - [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes) - Create hives that gain hediffs when your hive roles reach your specified thresholds.
- - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) - Create a dependency gene for any ingestible item
- - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
+- [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest with more customization options
+- [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
+- [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes) - Create hives that gain hediffs when your hive roles reach your specified thresholds.
+- [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) - Create a dependency gene for any ingestible item
 
 ---
 
