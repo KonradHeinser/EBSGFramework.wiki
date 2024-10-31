@@ -10,7 +10,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q4 2024
+ - October 30, 2024
+   - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) can now display the pawn instead of a static texture
+
+ - October 27, 2024
    - [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional) : A variation of patch operation conditional that allows for more conditions than a plain pass/fail, removing the need to nest conditionals to avoid errors
    - [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
    - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : An ability comp causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
