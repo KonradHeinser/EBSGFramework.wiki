@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - Soonish, 2024
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a setting for checking whether to use drafted ai or not to avoid requiring individual mod makers make their own setting for it
+
  - October 30, 2024
    - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) can now display the pawn instead of a static texture
 
