@@ -83,7 +83,7 @@ If the carrier is intended to enjoy water, you can include the gene on the relax
 Example of a gene which makes the carrier prefer wet climates and being around water. The hediffs I made for this didn't actually do anything, just had labels similar to their defName:
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>AquaticGene</defName>
         <label>aquatic preference</label>
         <description>Carriers of this gene prefer water biomes along with being around water</description>
