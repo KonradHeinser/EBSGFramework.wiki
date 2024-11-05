@@ -11,7 +11,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Soonish, 2024
-   - [Different Desiccated Body](https://github.com/KonradHeinser/EBSGFramework/wiki/Different-Desiccated-Body) : Mod extension that can be added to genes to replace the normal desiccated body with the first match it finds
+   - [Different Body and Head](https://github.com/KonradHeinser/EBSGFramework/wiki/Different-Body-and-Head) : Mod extension that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
    - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) needed a bug fix to make aptitudes properly get updated. This may result in pawns from existing saves with levels changed by one of these genes to have different levels than before
      - In rare instances the set passion can be overwritten with a value lower than it. I'm not presently sure what the source of this issue is
    - Both [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) and [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) can now use int ranges instead of being limited to just a single integer
