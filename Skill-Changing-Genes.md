@@ -26,7 +26,7 @@ The first thing to take care of is the skill. If you don't choose a skill to be 
 	</modExtensions>
 ```
 
-Finally we have skills and passions. Skills just use a change tag like this:
+Finally we have skills and passions. Skill levels just use a change tag like this, which can either have a singular number or a range (i.e. 2~3) :
 
 ```
         <modExtensions>
