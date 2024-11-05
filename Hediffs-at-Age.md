@@ -29,9 +29,12 @@ Each hediff you want added will require an additional li. These are the tags ava
 This example gene just displays a hediff based on whether the pawn is under or over 20 years old
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>YounglingOrNot</defName>
         <label>youngling or not</label>
+        <description>.</description>
+        <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath> <!--Using a generic icon that's I know will be there-->
+        <displayCategory>Miscellaneous</displayCategory>
         <geneClass>EBSGFramework.HediffAdder</geneClass>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
@@ -51,13 +54,25 @@ This example gene just displays a hediff based on whether the pawn is under or o
         </modExtensions>
     </GeneDef>
 
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>Youngling</defName>
         <label>youngling</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
     </HediffDef>
 
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>LessYoungling</defName>
         <label>less youngling</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
     </HediffDef>
 ```
