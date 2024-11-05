@@ -32,10 +32,13 @@ In this extension, you have the following options available:
 
 Part of an [Example Hive](https://github.com/KonradHeinser/EBSGHiveMindExample/blob/main/1.4/Defs/EBSG_ExampleHiveMind.xml) made to demonstrate all the options.
 ```
-    <GeneDef ParentName="EBSG_HiveMindExampleBase">
+    <GeneDef>
         <defName>EBSG_HiveCore</defName>
         <label>hive core</label>        
         <description>This is the core of the Expanded Biotech Style Genes Hive.</description>
+        <geneClass>EBSGFramework.HiveMindGene</geneClass>
+        <iconPath>UI/Icons/Genes/Gene_Coagulate</iconPath>
+        <displayCategory>Miscellaneous</displayCategory>
         <modExtensions>
 	     <li Class="EBSGFramework.HiveMindExtension">
                 <key>Core</key>
