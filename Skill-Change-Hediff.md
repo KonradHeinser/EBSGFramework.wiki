@@ -27,10 +27,15 @@ Note about passionChange, if a mod adds passions, negative changes will likely n
 This example makes a pawn have maximum intellectual and no passion in intellectual for however long the hediff is active. Additional comps could be added to it to make the hediff go away by itself
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>Smertness</defName>
         <label>smertness</label>
         <description>They're smarter now</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
                 <skillChanges>
