@@ -3,9 +3,12 @@ This gene class will cause the gene to be removed if the pawn's age becomes too 
 Enabling this only requires one tag added to the extension, as shown in this example gene that is removed at the age of 50:
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>MaxAgeGene</defName>
         <label>max age gene</label>
+        <description>.</description>
+        <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath>
+        <displayCategory>Miscellaneous</displayCategory>
         <geneClass>EBSGFramework.HediffAdder</geneClass>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
