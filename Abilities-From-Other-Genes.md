@@ -51,9 +51,13 @@ All three of the conditions work together, so, for example, you can make an abil
 This example gives one of the spew/spray abilities based on whether the pawn is hemogenic. If they are, then it gives foam spray, and if not it gives fire spew:
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>EBSG_HemoSpewing</defName>
         <label>hemo spewing</label>
+        <description>.</description>
+        <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath>
+        <displayCategory>Miscellaneous</displayCategory>
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <geneAbilities>
