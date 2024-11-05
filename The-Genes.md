@@ -158,12 +158,12 @@ If you want to have the initial or drain genes apply a specific hediff when adde
 
 Adapted Superhero Genes resource for Radiomancers, a type of superhero that uses a specialized form of radiation.
 ```
-    <GeneDef ParentName="SHG_ArchetypeBase">
+    <GeneDef>
         <defName>SHG_Archetypes_Radiomancer</defName>
         <label>radiomancer</label>
         <description>There was a lengthy description here, but I killed it for this example.</description>
+        <displayCategory>Miscellaneous</displayCategory>
         <iconPath>Archetypes/Gene_Radiomancer</iconPath>
-        <prerequisite />
         <geneClass>EBSGFramework.ResourceGene</geneClass>
         <resourceGizmoThresholds>
             <li>0.25</li>
