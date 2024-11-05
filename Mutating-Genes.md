@@ -20,10 +20,12 @@ These are all the options within the extension:
 This gene combines both the mutating effect described here with the [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter) gene class to create a gene that has a 4% chance to replace itself with an archite gene or two, while also ensuring that the pawn's age when spawning doesn't pass 30 just as a bonus
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>EBSG_ArchiteMutation</defName>
         <label>archite mutation</label>
+        <description>.</description>
         <geneClass>EBSGFramework.SpawnAgeLimiter</geneClass>
+        <displayCategory>Miscellaneous</displayCategory>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <mutationGeneSets>
