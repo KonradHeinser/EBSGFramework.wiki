@@ -6,6 +6,9 @@ Enabling this only requires one tag added to the extension, as shown in this exa
     <GeneDef ParentName="EBSG_TestGeneBase">
         <defName>MaxAgeGene</defName>
         <label>max age gene</label>
+        <description>.</description>
+        <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath>
+        <displayCategory>Miscellaneous</displayCategory>
         <geneClass>EBSGFramework.HediffAdder</geneClass>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
