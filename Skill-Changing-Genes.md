@@ -76,10 +76,12 @@ To change the skill's passion dynamically instead of statically (i.e. a +1 makes
 Examples from EBSG - Passion Genes. The first gene just removes all passion in Shooting, while the second adds one level to it. The parent just contains the display category, description, cpx, and met.
 
 ```
-    <GeneDef ParentName="EBSG_NoPassion">
+    <GeneDef>
         <defName>EBSG_NoPassion_Shooting</defName>
         <label>passionless shooting</label>
+        <description>.</description>
         <geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+        <displayCategory>Miscellaneous</displayCategory>
         <iconPath>UI/Icons/Genes/Skills/Shooting/Terrible</iconPath>
         <displayOrderInCategory>1</displayOrderInCategory>
         <exclusionTags>
@@ -98,10 +100,12 @@ Examples from EBSG - Passion Genes. The first gene just removes all passion in S
 	</modExtensions>
     </GeneDef>
 
-    <GeneDef ParentName="EBSG_Interest">
+    <GeneDef>
         <defName>EBSG_Interest_Shooting</defName>
         <label>shooting interest</label>
+        <description>.</description>
         <geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+        <displayCategory>Miscellaneous</displayCategory>
         <iconPath>UI/Icons/Genes/Skills/Shooting/Strong</iconPath>
         <displayOrderInCategory>1.3</displayOrderInCategory>
         <exclusionTags>
