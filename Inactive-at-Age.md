@@ -3,7 +3,7 @@ This gene class will cause the gene to become inactive if the pawn's age becomes
 Enabling this only requires one tag added to the extension, as shown in this example gene that becomes inactive at the age of 30:
 
 ```
-    <GeneDef ParentName="EBSG_TestGeneBase">
+    <GeneDef>
         <defName>MaxAgeGene</defName>
         <label>max age gene</label>
         <description>.</description>
