@@ -19,6 +19,7 @@ If you have questions or things you'd like added, please take them to [the Disco
 
 ### Misc Stuff
 - [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional) : A variation of patch operation conditional that allows for more conditions than a plain pass/fail, removing the need to nest conditionals to avoid errors
+- [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension for replacing bodies/heads, and a render worker for giving head attachments based on age
 
 ### Special Gene Classes
 - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest with more customization options
