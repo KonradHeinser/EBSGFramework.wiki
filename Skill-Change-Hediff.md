@@ -13,7 +13,7 @@ This hediff comp allows you to change a pawn's skills for however long they have
 
 Each additional skill you want to change will require an extra li on the list. Each li has these tags available in it:
  - skill : The skill you want to change. If it's left blank, then the code will pick a random skill that has not been altered by the comp before that point
- - skillChange : How many levels to add to the skill. If negative, the number of levels to subtract from the skill
+ - skillChange : Default (0~0) : How many levels to add to the skill. If negative, the number of levels to subtract from the skill
 
  - passionChange : Default (0) : The number of steps you want passion to change by (i.e. 1 would make None become Minor, and Minor become Major, while -1 would make Major become Minor, and Minor become None)
  - passion : The desired passion to be set to. The vanilla options are None, Minor, and Major. To use this, setPassion must be true and passionChange will be ignored
