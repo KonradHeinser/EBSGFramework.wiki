@@ -31,11 +31,11 @@ Unlike most stuff in this wiki, there isn't much explanation needed for most of 
 - desThinHead
 - desHulkHead
 - desFatHead
-- desMale
-- desFemale
 - desChild
 - desFemaleChild
 - desMaleChild
+- desMale
+- desFemale
 - desThin
 - desHulk
 - desFat
@@ -52,11 +52,11 @@ Unlike most stuff in this wiki, there isn't much explanation needed for most of 
   - hulkHead
   - fatHead
   - head
-  - male
-  - female
   - child
   - femaleChild
   - maleChild
+  - male
+  - female
   - thin
   - hulk
   - fat
@@ -113,11 +113,11 @@ To use the age based stuff for an attachment, you can use the EBSGFramework.Pawn
 
 The options available in the li. Same as before, these point to the multi-graphic that you want to use for that particular body type, and graphic acts as a default if no other option is available:
 - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
-- desMale
-- desFemale
 - desChild
 - desFemaleChild
 - desMaleChild
+- desMale
+- desFemale
 - desThin
 - desHulk
 - desFat
@@ -125,11 +125,11 @@ The options available in the li. Same as before, these point to the multi-graphi
 - ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age
   - ageRange : Default (0\~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0\~25, then a pawn that has turned 25 will no longer qualify
   - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
-  - male
-  - female
   - child
   - femaleChild
   - maleChild
+  - male
+  - female
   - thin
   - hulk
   - fat
