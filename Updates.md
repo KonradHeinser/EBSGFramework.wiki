@@ -10,7 +10,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Soonish, 2024
+ - November 8, 2024
    - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension / render node worker that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
    - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) needed a bug fix to make aptitudes properly get updated. This may result in pawns from existing saves with levels changed by one of these genes to have different levels than before
      - In rare instances set passions can be overwritten with a value lower than it. I'm not presently sure what the source of this issue is
