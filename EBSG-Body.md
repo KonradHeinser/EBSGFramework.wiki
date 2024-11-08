@@ -6,7 +6,7 @@ Due to how a pawn's graphics are handled, they usually don't update properly wit
 
 ---
 
-### Body Replacement
+### Head/Body Replacement
 
 The EBSGFramework.EBSGBodyExtension allows you to replace the body and head of pawns when it's attached to a gene. This extension can handle both desiccated body/head replacement, and a body/head visual change that is based on the age of the pawn. The desiccated replacement does not rely on ageGraphics existing, so if you use the vanilla head/body type replacement, you can still use the desiccated replacement stuff. 
 
