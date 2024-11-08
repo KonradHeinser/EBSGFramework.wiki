@@ -138,6 +138,7 @@
 # Other
 
 - [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional)
+- [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body)
 
 ---
 
