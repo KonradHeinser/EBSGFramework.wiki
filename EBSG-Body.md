@@ -1,4 +1,66 @@
+Due to how a pawn's graphics are handled, they usually don't update properly with age unless the player saves/reloads to force the game to update. Most gene classes from this framework will automatically refresh the graphic, with the easiest one to use being [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder). This will check once per in-game hour if the gene has the extension, and if it does it will force the game to redraw the pawn's body:
 
+```
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+```
+
+---
+
+### Body Replacement
+
+The EBSGFramework.EBSGBodyExtension allows you to replace the body and head of pawns when it's attached to a gene. This extension can handle both desiccated body/head replacement, and a body/head visual change that is based on the age of the pawn. The desiccated replacement does not rely on ageGraphics existing, so if you use the vanilla head/body type replacement, you can still use the desiccated replacement stuff. 
+
+Everything goes inside this extension:
+
+```
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGBodyExtension">
+            </li>
+        </modExtensions>
+```
+
+Unlike most stuff in this wiki, there isn't much explanation needed for most of the individual options. The related texture will be replaced by whatever multi-texture the code finds at the end of the path given. The ones without body types attached to them are defaults that get used when none of the other filled in types work for the pawn, or if there aren't other parts. The only exception to this are children graphics, which will only check the child graphic:
+
+- referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
+- desChildHead
+- desFemaleChildHead
+- desMaleChildHead
+- desHead
+- desMaleHead
+- desFemaleHead
+- desThinHead
+- desHulkHead
+- desFatHead
+- desMale
+- desFemale
+- desChild
+- desFemaleChild
+- desMaleChild
+- desThin
+- desHulk
+- desFat
+- desBody
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age
+  - ageRange : Default (0~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0~25, then a pawn that has turned 25 will no longer qualify
+  - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
+  - childHead
+  - femaleChildHead
+  - maleChildHead
+  - maleHead
+  - femaleHead
+  - thinHead
+  - hulkHead
+  - fatHead
+  - head
+  - male
+  - female
+  - child
+  - femaleChild
+  - maleChild
+  - thin
+  - hulk
+  - fat
+  - body
 
 ---
 
@@ -37,6 +99,51 @@ This example replaces the head of the pawn based on the age of the pawn, and whe
 ```
 
 ### Head Attachment Render Node
+
+To use the age based stuff for an attachment, you can use the EBSGFramework.PawnRenderNode_EBSGAttachmentHead nodeClass. This requires the li Class to be EBSGFramework.PawnRenderNodeProperties_EBSG, and has all the normal stuff available to head attachments plus most of the same stuff you saw in the extension:
+
+```
+        <renderNodeProperties>
+            <li Class="EBSGFramework.PawnRenderNodeProperties_EBSG">
+                <nodeClass>EBSGFramework.PawnRenderNode_EBSGAttachmentHead</nodeClass>
+                <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+            </li>
+        </renderNodeProperties>
+```
+
+The options available in the li. Same as before, these point to the multi-graphic that you want to use for that particular body type, and graphic acts as a default if no other option is available:
+- referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
+- desMale
+- desFemale
+- desChild
+- desFemaleChild
+- desMaleChild
+- desThin
+- desHulk
+- desFat
+- desGraphic
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age
+  - ageRange : Default (0~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0~25, then a pawn that has turned 25 will no longer qualify
+  - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphic are always based on gender
+  - male
+  - female
+  - child
+  - femaleChild
+  - maleChild
+  - thin
+  - hulk
+  - fat
+  - graphic
+
+
+If you are having issues with making the graphics update automatically as the pawn ages, try adding the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) gene class and adding an empty version of the body extension:
+
+```
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGBodyExtension" />
+        </modExtensions>
+```
 
 ---
 
@@ -87,5 +194,8 @@ This example causes pawns to have ears on their head that change based on age
         <exclusionTags>
             <li>Ears</li>
         </exclusionTags>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGBodyExtension" />
+        </modExtensions>
     </GeneDef>
 ```
