@@ -157,7 +157,6 @@ This example causes pawns to have ears on their head that change based on age
         <iconPath>UI/Icons/Genes/Gene_EarFloppy</iconPath>
         <displayCategory>Cosmetic</displayCategory>
         <displayOrderInCategory>71</displayOrderInCategory>
-        <geneClass>EBSGFramework.HediffAdder</geneClass> <!--This class is required for automatically refreshing the pawn's appearance as their age changes-->
         <renderNodeProperties>
             <li Class="EBSGFramework.PawnRenderNodeProperties_EBSG">
                 <nodeClass>EBSGFramework.PawnRenderNode_EBSGAttachmentHead</nodeClass>
@@ -194,8 +193,5 @@ This example causes pawns to have ears on their head that change based on age
         <exclusionTags>
             <li>Ears</li>
         </exclusionTags>
-        <modExtensions>
-            <li Class="EBSGFramework.EBSGBodyExtension" />
-        </modExtensions>
     </GeneDef>
 ```
