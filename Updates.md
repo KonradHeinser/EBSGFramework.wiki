@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - November 9, 2024
+   - [Spawn Baby](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) and [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) should be more consistent with the starting ages, and Spawn Baby should now properly send the naming letter
+
  - November 8, 2024
    - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension / render node worker that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
    - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) needed a bug fix to make aptitudes properly get updated. This may result in pawns from existing saves with levels changed by one of these genes to have different levels than before
