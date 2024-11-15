@@ -3,17 +3,19 @@ This hediff comp alters the xenotype of the pawn when the hediff is within the s
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_AlterXenotype">
-                <xenotype>InsertDefNameHere</xenotype>
+                <xenotypes>
+                    <InsertXenotypeDefNameHere>1</InsertXenotypeDefNameHere>
+                </xenotypes>
             </li>
         </comps>
 ```
 
 These are the options available in the comp:
-- xenotype : The XenotypeDef to apply to the pawn. This must be included in the comp as there is no default
+- xenotypes : A weighted list that uses xenotype defNames as the tag, and the weight as the value
 - severities : Default (0~999) : The severity range the hediff needs to be in for the hediff to activate
 - filth : A ThingDef to create around the pawn when the comp triggers
 - filthCount : Default (4-7) : How many of the filth to create, assuming one is listed
-- setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being any hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
+- setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
 - sendMessage : Default (True) : Send a message when the genes are overwritten
 
 ---
@@ -24,7 +26,7 @@ This example turns the pawn into a mix between a hussar and whatever xenotype th
     <HediffDef>
         <defName>Hussarish</defName>
         <label>hussarish</label>
-        <description>Turns the pawn into a blend of a hussar and their original xenotype after a day.</description>
+        <description>Turns the pawn into a blend of a hussar and their original xenotype after a day. Very rarely, the process fails and applies the neanderthal xenotype instead.</description>
         <everCurableByItem>false</everCurableByItem>
         <initialSeverity>0.001</initialSeverity>
         <stages />
@@ -32,7 +34,10 @@ This example turns the pawn into a mix between a hussar and whatever xenotype th
         <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_AlterXenotype">
-                <xenotype>Hussar</xenotype>
+                <xenotypes>
+                    <Hussar>0.99</Hussar>
+                    <Neanderthal>0.01</Neanderthal>
+                </xenotypes>
                 <severities>1~999</severities>
                 <setXenotype>False</setXenotype>
             </li>
