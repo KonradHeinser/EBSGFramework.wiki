@@ -22,41 +22,12 @@ These are all the tags that can be added to the comp:
  - maxSeverity : Default (999) : See above, but below this value
  - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
  - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
- - geneSets : This is the list of gene lists. The simple appearance of it looks similar to this
  - removeHediffAfterwards : Default (True) : If you can't apply multiple hediffs for some reason and need this hediff to do more, set this to false
-
-```
-                <geneSets>
-                    <li> <!--Basic-->
-                        <geneSet />
-                    </li>
-                    <li> <!--Brainiac-->
-                        <geneSet>
-                            <li>SuperIntelligence</li>
-                            <li>SuperPerception</li>
-                            <li>UnsuperHealing</li>
-                            <li>AntisuperHealing</li>
-                            <li>Body_Thin</li>
-                        </geneSet>
-                    </li>
-                    <li> <!--Influencer-->
-                        <geneSet>
-                            <li>SuperPerception</li>
-                            <li>UnsuperDurability</li>
-                            <li>UnsuperPrecision</li>
-                            <li>UnsuperStrength</li>
-                            <li>AntisuperStrength</li>
-                            <li>SuperPersuasion</li>
-                            <li>Body_Thin</li>
-                        </geneSet>
-                    </li>
-                </geneSets>
-```
-
-The more "advanced" options that can be included in each set (within the li, not the gene list) are:
- - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
- - reverseInheritence : Default (false) : This set does the reverse of what the inheritable tag says
- - alwaysRemoveGenes : Default (false) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
+- geneSets : Special list of items that determines the random options available
+  - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
+  - reverseInheritence : Default (false) : This set does the reverse of what the inheritable tag says
+  - alwaysRemoveGenes : Default (false) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
+  - geneSet : The list of GeneDefs to apply
 
 ---
 
