@@ -35,14 +35,18 @@ These are just generic stats created within the framework that can be attached a
 
 All of these change the rate that various needs change, assuming the pawn has said need. They all have a default value of 1, and a minimum value of 0.0001:
 
- - EBSG_KillThirstRate : Changes the rate that the pawn's kill satiety need moves, assuming they have one. The lower this is, the less the pawn needs to murder.
- - EBSG_ComfortRiseRate : Changes the rate that the pawn's comfort need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
- - EBSG_ComfortFallRate : Changes the rate that the pawn's comfort need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
- - EBSG_BeautyRiseRate : Changes the rate that the pawn's beauty need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
- - EBSG_BeautyFallRate : Changes the rate that the pawn's beauty need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
- - EBSG_MoodRiseRate : Changes the rate that the pawn's mood rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
- - EBSG_MoodFallRate : Changes the rate that the pawn's mood falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
- - EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+- EBSG_KillThirstRate : Changes the rate that the pawn's kill satiety need moves, assuming they have one. The lower this is, the less the pawn needs to murder.
+- EBSG_ComfortRiseRate : Changes the rate that the pawn's comfort need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+- EBSG_ComfortFallRate : Changes the rate that the pawn's comfort need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+- EBSG_BeautyRiseRate : Changes the rate that the pawn's beauty need rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+- EBSG_BeautyFallRate : Changes the rate that the pawn's beauty need falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+- EBSG_MoodRiseRate : Changes the rate that the pawn's mood rises up to its threshold, assuming it is presently below the target. The higher this is, the faster the bar moves.
+- EBSG_MoodFallRate : Changes the rate that the pawn's mood falls down to its threshold, assuming it is presently above the target. The higher this is, the faster the bar moves.
+- EBSG_JoyRiseRate : Changes the rate that the pawn's recreation need rises when engaging in recreational activities.
+- EBSG_IndoorsFallRate : Changes how quickly a pawn misses being indoors
+- EBSG_IndoorsRiseRate : Changes the rate that a pawn recovers from being outdoors for a long time
+- EBSG_OutdoorsFallRate : Changes how quickly a pawn misses being outdoors
+- EBSG_OutdoorsRiseRate : Changes the rate that a pawn recovers from being indoors for a long time
 
 ---
 
