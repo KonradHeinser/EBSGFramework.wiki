@@ -13,6 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Soonish, 2024
    - [Set Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Set-Xenotype-(Ability)) : Create abilities that override or merge with the target's current xenotype
    - [Set Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Set-Xenotype-(Hediff)) : Create hediffs that have a  xenotype to override or merge with the pawn's current xenotype
+   - Added [Indoor and Outdoor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats#need-stats)
 
  - November 9, 2024
    - [Spawn Baby](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) and [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) should be more consistent with the starting ages, and Spawn Baby should now properly send the naming letter
