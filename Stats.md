@@ -85,7 +85,7 @@ General instructions for [Making Your Own Stats](https://github.com/KonradHeinse
 
 ---
 
-\* While I have tested the stat as much as I can, there is a high chance that I missed something, or that certain mods don't like what I'm doing, or that my tests lied to me. Make sure you test thoroughly to ensure neither situation causes you issues.
+\* While I have tested the stat as much as I can, there is a high chance that I missed something, or that certain mods don't like what I'm doing, or that my tests lied to me. Make sure you test thoroughly to ensure none of those possibilities causes you issues.
 
 ---
 
