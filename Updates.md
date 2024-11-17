@@ -14,6 +14,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Alter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) : Ability Comp that allows for altering genes similar to [the gene randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
    - [Alter Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) : Create abilities that override or merge with the target's current xenotype
    - [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) : Create hediffs that have a  xenotype to override or merge with the pawn's current xenotype
+   - [Pregnancy Replacing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Pregnancy-Replacing-Genes) : Create genes that cause the standard human pregnancy hediff to be removed, and for things/other hediffs to appear instead
    - Added [Indoor and Outdoor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats#need-stats)
 
  - November 9, 2024
