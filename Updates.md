@@ -10,7 +10,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Soonish, 2024
+ - November 21, 2024
    - [Alter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) : Ability Comp that allows for altering genes similar to [the gene randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
    - [Alter Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) : Create abilities that override or merge with the target's current xenotype
    - [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) : Create hediffs that have a  xenotype to override or merge with the pawn's current xenotype
