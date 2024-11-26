@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - November 26, 2024
+   - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now be less confused by a lack of hediffs on the pawn, and should prevent pawns from automatically equipping restricted items just because they're listed in the apparel policy
+
  - November 21, 2024
    - [Alter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) : Ability Comp that allows for altering genes similar to [the gene randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
    - [Alter Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) : Create abilities that override or merge with the target's current xenotype
