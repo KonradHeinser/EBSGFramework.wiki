@@ -2,6 +2,8 @@ These ability comps allow you to perform additional functions beyond what Vanill
 
 - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
 - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to a pawn's inventory, from resources to stuffable items
+- [Alter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) : Alter genes similar to [the gene randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
+- [Alter Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) : Override or merge with the target's current xenotype
 - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) : Ability that acts like bloodfeed, but doesn't require you add a bloodfeeder mark to the target
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Create explosions at a location with the ability to customize every viable option available to explosions
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : Create explosions around the caster with the ability to customize every viable option available to explosions
