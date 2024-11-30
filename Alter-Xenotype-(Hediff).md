@@ -20,7 +20,7 @@ These are the options available in the comp:
 
 ---
 
-This example turns the pawn into a mix between a hussar and whatever xenotype they originally were. Before the hussar genes are applied after all incompatible genes are removed. It also has a 1% chance of instead applying the neanderthal xenotype:
+This example turns the pawn into a mix between a hussar and whatever xenotype they originally were after a day passes. Before the hussar genes are applied after all incompatible genes are removed. It also has a 1% chance of instead applying the neanderthal xenotype:
 
 ```
     <HediffDef>
