@@ -1,6 +1,7 @@
 Most of these hediff comps were made to be attached to genes I've made sometimes with the HediffAdder class, and sometimes with an add hediff ability, but they can be used for any hediff with comps.
 
  - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
+ - [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) : Override or merge the pawn's xenotype with another
  - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : Creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
  - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) : Adds and progresses new hediffs on the pawn when thresholds are passed
  - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) : Deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
