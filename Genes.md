@@ -7,6 +7,7 @@ Despite genes being the main thing I work with, and being part of the framework'
  - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) : Tag in the EBSG Extension which allows for making genes conflict with specific genes without making a dedicated exclusion tag
  - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) : Create basic resource genes similar to the Hemogenic one without having to learn C#
+ - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension / render node worker that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
  - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) : Makes it so the pawn uses these curves for their fertility instead of the normal one. HAR compatibility is unknown
  - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) : Multiplies the chances of a pawn romancing another by specified stats
  - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) : Class for adding hediffs that I made after encountering a major issue with VFE's
