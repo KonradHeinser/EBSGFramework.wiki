@@ -10,6 +10,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - November 29, 2024
+   - Fixed bug with [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) where it wouldn't properly change the appearance of pawns in the initial pawn selection menu
+
  - November 26, 2024
    - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now be less confused by a lack of hediffs on the pawn, and should prevent pawns from automatically equipping restricted items just because they're listed in the apparel policy
 
