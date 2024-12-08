@@ -16,6 +16,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
    - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) can now send messages and letters when revivals finish or fail to start
 
+ - December 8, 2024
+   - Fixed new issue with [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) that was causing severity to not rise
+
  - November 29, 2024
    - Fixed bug with [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) where it wouldn't properly change the appearance of pawns in the initial pawn selection menu
 
