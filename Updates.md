@@ -4,7 +4,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q4 2024 - Q1 2025 : Major Update 6 : Something I'm sure
+ - Q1-Q2 2025 : Major Update 6 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location near the caster/target
 
@@ -15,6 +15,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Hediff on Consumption](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Consumption) : Addition to the gene extension that allows you to have certain hediffs get added to a pawn when they consume certain things
    - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
    - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) can now send messages and letters when revivals finish or fail to start
+   - [Pregnancy Replacing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Pregnancy-Replacing-Genes) can now create filth
 
  - December 8, 2024
    - Fixed new issue with [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) that was causing severity to not rise
