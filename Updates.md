@@ -4,9 +4,16 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q1-Q2 2025 : Major Update 6 : Something I'm sure
+ - Q1-Q2 2025 : Major Update 7 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location near the caster/target
+
+---
+
+ - Q1 2025 : Major Update 6 : Absorbing Athena Framework Bits
+
+
+Note: I did get permission from Smartkar to absorb the parts of Athena I find interesting/get requested of me. Many mods that rely on Athena Framework in 1.5 will likely require EBSG Framework instead in 1.6 because as of time of writing, Smartkar does not have an interest in continuing to make and update mods. Due to the nature of this change, new saves may be required in certain unpredictable circumstances.
 
 ---
 
