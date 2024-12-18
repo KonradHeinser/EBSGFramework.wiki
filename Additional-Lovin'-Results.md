@@ -51,6 +51,7 @@ In this example, whenever two pawns with the WeirdLovinNonsense gene engage in l
                 <hediffsToApplySelf>
                     <li>
                         <hediff>PsychicBond</hediff>
+                        <onlyIfNew>True</onlyIfNew>
                     </li>
                     <li>
                         <hediff>BloodLoss</hediff>
@@ -60,6 +61,7 @@ In this example, whenever two pawns with the WeirdLovinNonsense gene engage in l
                 <hediffsToApplyPartner>
                     <li>
                         <hediff>PsychicBond</hediff>
+                        <onlyIfNew>True</onlyIfNew>
                     </li>
                 </hediffsToApplyPartner>
                 <spawnThings>
