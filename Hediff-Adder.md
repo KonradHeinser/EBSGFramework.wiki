@@ -1,44 +1,49 @@
-To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't always better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if a new gene is added through any other method, like a gene randomizing hediff as a wild example. 
+To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't objectively better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if any new genes are added through any other method, like a [gene randomizing hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) as a wild example. 
 
-Here's all the options you can have from a partial example. If you want the hediff to apply to the full body instead of specific parts, all you need to do is not include the body parts tag, and the code will apply it to the full body
+These are the basic stuff for the class
 
 ```
         <!--Basic gene class for genes that don't need to use another class-->
         <geneClass>EBSGFramework.HediffAdder</geneClass>
 
-        <!--Use this in place of Gene_HemogenDrain-->
+        <!--Use this in place of Gene_HemogenDrain if you need to add hediffs as well-->
         <geneClass>EBSGFramework.Gene_HemoHediffAdder</geneClass>
 
-<!--If you're using any other class within this framework, you don't need a special class.
+<!--If you're using any other class within this framework, then you can access all the hediff adding stuff listed on this page.
 The only exception is the spawn age limiter because the HediffAdder inherits from that-->
 
         <modExtensions>
 	    <li Class="EBSGFramework.EBSGExtension">
                 <hediffsToApply>
                     <li>
-                        <hediff>EBSG_DamagedKidney</hediff> <!--Each hediff you want to add requires its own li-->
-                        <bodyParts>
-                            <li>Kidney</li>
-                            <li>Kidney</li>
-                        </bodyParts>
-                        <onlyIfNew>true</onlyIfNew> <!--Default (false). If true, then it will replace an existing hediff when applicable, and if false it'll increase the severity if there is already a hediff there-->
-                        <severity>0.5</severity> <!--This is the default value-->
                     </li>
                 </hediffsToApply>
-                <vanishingGene>true</vanishingGene> <!--Makes the gene go away as soon as it's done adding the hediffs-->
 	    </li>
 	</modExtensions>
 ```
 
-Important note: If you leave onlyIfNew as false, make sure to test that the hediff itself is fine with that. If, for whatever reason, errors are thrown, let me know so I can take a look at it
+hediffsToApply is a special list of items that has the following options available to it:
+- hediff : The HediffDef to add. This is required
+- bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
+- onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
+- severity : Default (0.5) : The severity to apply/add to the hediff
+- chance : Default (1) : The chances of the hediff actually being added
+- removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless your really really sure
 
-Other Important Note: If you're finding that the hediffs are not being added, double-check your geneClass. If the gene class is not added, or is not one from this framework, then the hediffs won't be added. EBSGFramework.HediffAdder is usually the one you're looking for
-
-Third Important Note: If you are using min/max age, the hediff will not be added/removed properly. This can be solved by using [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) instead
+In addition to hediffsToApply, there is also an option to make the gene delete itself shortly after it finishes adding the hediff(s). This should go directly after the closing </hediffsToApply> or directly before the opening <hediffsToApply>
+- vanishingGene : Default (False) : When the hediff(s) are done being added, delete the gene
 
 ---
 
-Example of what the damaged kidney gene actually looks like:
+Important note: If you leave onlyIfNew as false, make sure to test that the hediff itself is fine with that
+
+Other Important Note: If you're finding that the hediffs are not being added, double-check your geneClass. If the gene class is not added, or is not one from this framework, then the hediffs won't be added. EBSGFramework.HediffAdder is usually the one you're looking for
+
+Third Important Note: If you are looking for min/max age stuff, the hediff will not be added/removed properly by this class. This can be solved by using [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) instead
+
+---
+
+This example adds a damaged kidney hediff, which causes one of the pawn's kidneys to become damaged shortly after spawning:
 
 ```
     <GeneDef>
@@ -60,4 +65,26 @@ Example of what the damaged kidney gene actually looks like:
             </li>
 	</modExtensions>
     </GeneDef>
+
+    <HediffDef>
+        <defName>EBSG_DamagedKidney</defName>
+        <label>damaging kidney</label>
+        <description>A body part will be damaged/removed once the game starts. To avoid weird errors, this needs to occur after the pawn is spawned.</description>
+        <defaultLabelColor>(0.7, 0.7, 0.7)</defaultLabelColor>
+	<hediffClass>HediffWithComps</hediffClass>
+	<scenarioCanAdd>true</scenarioCanAdd>
+	<maxSeverity>1.0</maxSeverity>
+	<isBad>false</isBad>
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
+                <bodyPartsToDamage>
+                    <li>
+                        <bodyPart>Kidney</bodyPart>
+                        <damagePercentage>0.5</damagePercentage>
+                    </li>
+                </bodyPartsToDamage>
+            </li>
+        </comps>
+    </HediffDef>
+
 ```
