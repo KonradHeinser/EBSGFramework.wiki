@@ -61,7 +61,11 @@ This example adds a damaged kidney hediff, which causes one of the pawn's kidney
         </customEffectDescriptions>
         <modExtensions>
 	    <li Class="EBSGFramework.EBSGExtension">
-                <hediffsToApply><li><hediff>EBSG_DamagedKidney</hediff></li></hediffsToApply>
+                <hediffsToApply>
+                    <li>
+                        <hediff>EBSG_DamagedKidney</hediff>
+                    </li>
+                </hediffsToApply>
             </li>
 	</modExtensions>
     </GeneDef>
