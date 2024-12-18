@@ -1,5 +1,16 @@
 This acts like Vanilla's GiveHediff, but allows for a lot more options. Each individual hediff can be assigned the same tags as what GiveHediff would give, so for example, you can make it apply buff A to both target and caster, buff B to only target, and buff C to only caster, all in one ability comp. The hediff comp accepts one input, a list of hediffsToGive. The hediff to give tags are:
 
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
+                <hediffsToGive>
+                    <li>
+                    </li>
+                </hediffsToGive>
+            </li>
+        </comps>
+```
+
 ---
 
  - hediffDef : Each desired hediff will require its own list item
@@ -18,7 +29,6 @@ Example of comp in an ability that adds those generic buffs mentioned earlier.
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
-                <compClass>EBSGFramework.CompAbilityEffect_GiveMultipleHediffs</compClass>
                 <hediffsToGive> <!--List includes most mundane injuries, excluding lost parts-->
                     <li> <!--Imaginary BuffA gives bonuses to both pawns, and starts with a severity of 10.-->
                         <hediffDef>BuffA</hediffDef>
