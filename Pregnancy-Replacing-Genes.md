@@ -15,6 +15,8 @@ The extension by itself prevents all pregnancies similar to setting fertility to
 - replacementHediffs : A list of HediffDefs that are applied to the mother. They will set the father as the "other" pawn for certain classes and comps, as listed lower on this page
 - initialSeverity : Default (1) : The severity all hediffs are set to when added
 - increaseSeverity : Default (0) : The severity to add to any hediff which the pawn already has
+- filth : The filth to make around the pawn
+- filthCount : The amount of the filth to make
 - spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef tags:
    - stuff : If the ThingDef is made of stuff, this is what to make it out of
    - count : Default (1) : How many to make
