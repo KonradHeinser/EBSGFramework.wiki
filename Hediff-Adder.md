@@ -73,7 +73,7 @@ This example adds a damaged kidney hediff, which causes one of the pawn's [kidne
     <HediffDef>
         <defName>EBSG_DamagedKidney</defName>
         <label>damaging kidney</label>
-        <description>A body part will be damaged/removed once the game starts. To avoid weird errors, this needs to occur after the pawn is spawned.</description>
+        <description>There was a description here.</description>
         <defaultLabelColor>(0.7, 0.7, 0.7)</defaultLabelColor>
 	<hediffClass>HediffWithComps</hediffClass>
 	<scenarioCanAdd>true</scenarioCanAdd>
@@ -90,5 +90,4 @@ This example adds a damaged kidney hediff, which causes one of the pawn's [kidne
             </li>
         </comps>
     </HediffDef>
-
 ```
