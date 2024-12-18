@@ -43,7 +43,7 @@ Third Important Note: If you are looking for min/max age stuff, the hediff will 
 
 ---
 
-This example adds a damaged kidney hediff, which causes one of the pawn's kidneys to become damaged shortly after spawning:
+This example adds a damaged kidney hediff, which causes one of the pawn's [kidneys to become damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) shortly after spawning:
 
 ```
     <GeneDef>
