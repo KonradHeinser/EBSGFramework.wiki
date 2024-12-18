@@ -39,6 +39,16 @@ The hediff comp also contains a built in [Destroy on Death](https://github.com/K
  - thingsToSpawn : List version of thingsToSpawnOnFail
 
 
+If you want it to send messages/letters in certain situations, you have these available to you:
+- revivalFailedMessage : Sent when the pawn is unable to revive
+- revivalFailedLetterLabel : Label of the letter sent when the pawn is unable to revive
+- revivalFailedLetterDescription : Content of the letter sent when the pawn is unable to revive
+
+- revivalSuccessMessage : Sent when the pawn is revived
+- revivalSuccessLetterLabel : Label of the letter sent when the pawn is revived
+- revivalSuccessLetterDescription : Content of the letter sent when the pawn is revived
+
+
 And the last thing only matters to those who want to remove the tooltip additions. By default, hovering over the hediff in the health tab will tell the player the progress (if the pawn is reviving or regaining a life), and how many lives are left (or say they have infinite lives)
   - includeProgressOnTooltip : Default (True) : Shows revival or life regaining progress if applicable. Display days remaining
   - includeRemainingLivesOnTooltip : Default (True) : Informs the player if the pawn is on their last life, has extra lives remaining, or if they are immortal
