@@ -29,6 +29,16 @@ If you have questions or things you'd like added, please take them to [the Disco
 
 ---
 
+### Miscellaneous Notes
+
+- Things from this framework that allow you to input message/letter information generally accept both a string directly in them or a link to a language file's xml. If you find that one of them isn't accepting something from a language file let me know so I can fix the issue
+
+- Many parts in this framework have some overlap in how their basic functions work (i.e. [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) use the same overall structure). While it's still important to read through the page if you're having issues, this design makes it generally easier to use and experiment with the framework in those cases
+
+- At some points there may be times when the xml for comps and extensions change in a way that can cause breaking. These changes are usually only forced after a major Rimworld version change (i.e. 1.4 to 1.5, or 1.5 to 1.6), and you can make the change early as soon as they pop up on the [Destructive Changes](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes) page
+
+---
+
 ## Requiring this mod
 ### To make this a hard requirement (your mod will not work if this mod isn't enabled), add the following code to your about.xml:
 
