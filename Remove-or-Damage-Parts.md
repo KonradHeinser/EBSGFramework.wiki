@@ -1,53 +1,35 @@
-I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part after 60 ticks. Important note, removing arms, legs, or eyes will cause the pawn to start bleeding a lot, but any tending, even by a poor doctor with no medicine, will get rid of this without any further issues. 
+I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part after 60 ticks. Important note, due to some weird part in Rimworld's code that I haven't been able to place, certain parts (i.e. eyes) will cause the pawn to start bleeding when removed. This bleeding can safely be stopped forever with any amount of tending regardless of doctor skill and lack of medicine
 
-The comp to remove a part looks like this:
-
-```
-        <comps>
-            <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
-                <bodyPartsToRemove>
-                    <li>Kidney</li> <!--This should be the defName of the body part you want removed-->
-                </bodyPartsToRemove>
-            </li>
-        </comps>
-```
-
-Alternatively, you can use the same comp to create a list of bodyPartsToDamage. This can either use a static amount, or a percentage of hit points. At the moment, the only usable damage type is the genetic damage added by this framework. 
+The basic comp looks like this:
 
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
-                <bodyPartsToDamage>
-                    <li>
-                        <bodyPart>Kidney</bodyPart> <!--Like with removal, this should be a defName-->
-                        <damagePercentage>0.5</damagePercentage> <!--Takes away half of the hit points-->
-                    </li>
-                </bodyPartsToDamage>
             </li>
         </comps>
 ```
 
-```
-        <comps>
-            <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
-                <bodyPartsToDamage>
-                    <li>
-                        <bodyPart>Kidney</bodyPart>
-                        <damageAmount>5</damageAmount>
-                    </li>
-                </bodyPartsToDamage>
-            </li>
-        </comps>
-```
+Within the comp you have these options:
+- bodyPartsToRemove : A list of BodyPartDefs to completely remove
+- bodyPartsToDamage : A special list of items intended to damage body parts
+   - bodyPart : The BodyPartDef that should be damaged
+   - damageAmount : A static amount of damage to take from the part. Cannot be used with damagePercentage
+   - damagePercentage : A percentage of the part's maximum health to take. Cannot be used with damageAmount
 
 ---
 
-Example of both removing one part and damaging another.
+Example of both removing one part and damaging another:
 
 ```
-    <HediffDef ParentName="EBSG_PartRemover">
+    <HediffDef>
         <defName>EBSG_MissingAndDamagedKidney</defName>
         <label>removing kidney and damaging kidney</label>
+        <description>There was a description here.</description>
+        <defaultLabelColor>(0.7, 0.7, 0.7)</defaultLabelColor>
+	<hediffClass>HediffWithComps</hediffClass>
+	<scenarioCanAdd>true</scenarioCanAdd>
+	<maxSeverity>1.0</maxSeverity>
+	<isBad>false</isBad>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
                 <bodyPartsToRemove>
