@@ -4,4 +4,4 @@ Things listed on this page are alterations to basic xml stuff that will be trigg
 
 # Changes for 1.6
 
-- Nothing at the moment. This page was made more in preparation for planned changes, the full scale of which are presently unknown
+- [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
