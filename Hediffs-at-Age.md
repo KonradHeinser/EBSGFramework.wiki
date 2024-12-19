@@ -21,8 +21,7 @@ Each hediff you want added will require an additional li. These are the tags ava
  - bodyParts : A list of body parts to apply the hediff to. If not added, then the hediff is applied to the whole body
  - onlyIfNew : Default (False) : If true, then it will replace an existing hediff when applicable, and if false it'll increase the severity if there is already a hediff there
  - severity : Default (0.5) : The severity to use/add
- - minAge : Default (0) : Minimum age to be able to add the hediff
- - maxAge : Default (9999) : Maximum age to be able to add the hediff
+ - validAges : Default (0~9999) : The age range the pawn needs to be in for the hediff to apply
 
 ---
 
