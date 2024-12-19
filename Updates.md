@@ -21,7 +21,7 @@ Note: I did get permission from Smartkar to absorb the parts of Athena I find in
 
 ---
 
- - Soonish, 2024
+ - December 19, 2024
    - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
    - [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote) : Hediff comp that attaches a mote to a pawn
    - [Hediff on Consumption](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Consumption) : Addition to the gene extension that allows you to have certain hediffs get added to a pawn when they consume certain things
