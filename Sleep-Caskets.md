@@ -1,7 +1,21 @@
+Sleep caskets are a variation of the cryptosleep casket code that allows for a bit more flexibility in how what it does. For the most part, the xml is set up the exact same as the cryptosleep casket (I personally just copy pasted that to simplify the process of making my own tests), with only the main differences mentioned below. If any part of it doesn't make sense and isn't mentioned here, take a look at the vanilla cryptosleep casket as a reference
+
+First up is the class, which is non-negotiable, and the extension, which is conditionally negotiable:
+
+```
+        <thingClass>EBSGFramework.Building_SleepCasket</thingClass>
+
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+            </li>
+        </modExtensions>
+```
 
 
 
 ---
+
+This example creates a variation of the cryptosleep casket that generates power when a pawn with psychic sensitivity is inside, and requires regular food deliveries to keep the pawn suspended:
 
 ```
     <ThingDef ParentName="BuildingBase">
