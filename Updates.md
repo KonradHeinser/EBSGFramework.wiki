@@ -17,7 +17,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Q4 2024 - Q1 2025 : Major Update 6 : Absorbing Athena Framework Bits
 
 
-Note: I got permission from Smartkar to absorb the parts of Athena I find interesting/get requested of me. Many mods that rely on Athena Framework in 1.5 will likely require EBSG Framework instead in 1.6 because, at least as of time of writing, Smartkar does not have an interest in continuing to make and update mods. Due to the nature of this change, new saves may be required in certain unpredictable circumstances.
+Note: I got permission from Smartkar to absorb the parts of Athena I find interesting/get requested of me. Many mods that rely on Athena Framework in 1.5 will likely require EBSG Framework instead in 1.6 because, at least as of time of writing, Smartkar does not have an interest in continuing to make and update mods. Due to the nature of this change, new saves may be required in certain unpredictable circumstances when shifting from the Athena version to the EBSG version.
 
 ---
 
