@@ -1,32 +1,33 @@
 Most of these hediff comps were made to be attached to genes I've made sometimes with the HediffAdder class, and sometimes with an add hediff ability, but they can be used for any hediff with comps.
 
- - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
- - [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) : Override or merge the pawn's xenotype with another
- - [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : Creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
- - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) : Adds and progresses new hediffs on the pawn when thresholds are passed
- - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) : Deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
- - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) : Destroys the body on death, with an optional thing replacer and added death sound. Intended more as a catch for having nothing else that exists that fits the desired purpose. If you have a usable alternative, stick with that
- - [Display Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity) : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left, % progress, etc)
- - [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) : Gives abilities based on hediff severity
- - [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies) : Version of give hediffs in an area around the pawn to only the pawns in a hostile faction
- - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) : Randomly picks a set of genes that are specified in the hediffComp
- - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
- - [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) : Creates other hediffs when the attached hediff is removed
- - [Hediff While Moving](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-While-Moving) : Throws hediffs on the pawn based on whether they are moving or not. Has separate lists for moving and not moving
- - [Hediffs While in Severity Ranges](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-in-Severity-Ranges) : Add other hediffs to the pawn while the hediff is at certain severity levels. Unlike [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs), these hediffs are deleted the moment the comp's hediff leave the severity range
- - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) : While severity is at specified levels, gain hemogen every time the pawn kills something within range
- - [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) : Offsets hemogen over time
- - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
- - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) : Removes or damages specific parts
- - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Change the hediff's severity every time the pawn attacks based on the criteria set
- - [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes) : Increases the hediff's severity based on how various genetic requirements
- - [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) : Alters severity when the pawn is hit assuming conditions are met
- - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Change the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
- - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
- - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) : Adds genes temporarily based on the severity. Multiple gene sets can be made to cause the hediff to give genes based on various situations
- - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
- - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) : Gives injury repair/part regrowth based on hediff severity
- - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All types use the same options, so they are all on the same page
+- [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff) : Changes the pawn's age over time for however long the hediff is attached
+- [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) : Override or merge the pawn's xenotype with another
+- [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote) : Attaches a mote to a pawn
+- [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : Creates new items at the interval when severity conditions are met, or on removal of the hediff and/or death of the pawn
+- [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) : Adds and progresses new hediffs on the pawn when thresholds are passed
+- [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) : Deals damage to the pawn for the duration of the hediff with various options for what to hit, and how to hit it
+- [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) : Destroys the body on death, with an optional thing replacer and added death sound. Intended more as a catch for having nothing else that exists that fits the desired purpose. If you have a usable alternative, stick with that
+- [Display Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity) : Display the severity directly under the description with some prepend and/or append text to make it easier to display certain bits of information (i.e. charges left, % progress, etc)
+- [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) : Gives abilities based on hediff severity
+- [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies) : Version of give hediffs in an area around the pawn to only the pawns in a hostile faction
+- [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) : Randomly picks a set of genes that are specified in the hediffComp
+- [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
+- [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) : Creates other hediffs when the attached hediff is removed
+- [Hediff While Moving](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-While-Moving) : Throws hediffs on the pawn based on whether they are moving or not. Has separate lists for moving and not moving
+- [Hediffs While in Severity Ranges](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-in-Severity-Ranges) : Add other hediffs to the pawn while the hediff is at certain severity levels. Unlike [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs), these hediffs are deleted the moment the comp's hediff leave the severity range
+- [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) : While severity is at specified levels, gain hemogen every time the pawn kills something within range
+- [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) : Offsets hemogen over time
+- [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
+- [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) : Removes or damages specific parts
+- [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Change the hediff's severity every time the pawn attacks based on the criteria set
+- [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes) : Increases the hediff's severity based on how various genetic requirements
+- [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) : Alters severity when the pawn is hit assuming conditions are met
+- [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Change the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
+- [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
+- [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) : Adds genes temporarily based on the severity. Multiple gene sets can be made to cause the hediff to give genes based on various situations
+- [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
+- [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) : Gives injury repair/part regrowth based on hediff severity
+- [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All types use the same options, so they are all on the same page
 
 
 ---
