@@ -6,5 +6,6 @@ While rare, this framework can help with some thing stuff, like a special ingest
 - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) : Equipment comp that grants an ability that has limited charges. These charges can't be recharged, and the equipment can be set to become destroyed after all charges are consumed
 - [Need Recharging Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers) : Alters needs similar to how mech energy can be recharged
 - [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) : Makes things and things made from it regenerate as long as they have a ticker
+- [Sleep Caskets](https://github.com/KonradHeinser/EBSGFramework/wiki/Sleep-Caskets) : A more flexible version of cryptosleep caskets that have an additional optional power generating comp
 - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) : Causes the item to spawn babies after some time
 
