@@ -1,23 +1,8 @@
-This ability comp allows you to create an explosion at a target location/pawn with as much customization as possible. Every single option for explosions that could logically be added to a blast ability has been included here as a tag. Before getting into the various customization options, the basic blast will have a comp with things like these:
+This ability comp allows you to create an explosion at a target location/pawn with as much customization as possible. Every single option for explosions that could logically be added to a blast ability has been included here as a tag. Before getting into the various customization options, the basic blast will have a comp that starts like this:
 
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBlast">
-                <radius>10</radius> <!--This is separate from the ability radius, so your abilities can apply an effect in one area, and an explosion in a differently sized area-->
-                <statRadius>InsertStatDefNameHere</statRadius> <!--Overrides radius with whatever stat value is found-->
-                <excludeRadius>1</excludeRadius> <!--Area around the caster that should be ignored-->
-
-		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here-->
-		<injureSelf>false</injureSelf> <!--Default (False), while false, the caster will be on a "don't target" list-->
-                <injureAllies>true</injureAllies> <!--Default (True), while false, the caster and all pawns in their faction will be on a "don't target" list-->
-                <injureNonHostiles>true</injureNonHostiles> <!--Default (True), while false, only hostile pawns will be actively targetted-->
-		<damageAmount>40</damageAmount>
-                <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
-                <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to whatever the DamageDef uses-->
-                <damageFalloff>True</damageFalloff> <!--Default (False). While true, targets further from the center are less impacted-->
-
-                <extraGasType>None</extraGasType> <!--Creates a gas around the caster after casting. The options are None, Smoke, Tox, and Rot-->
-                <chanceToStartFire>1</chanceToStartFire> <!--Chances of catching flammable things on fire-->
             </li>
         </comps>
 ```
