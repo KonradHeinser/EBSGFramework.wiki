@@ -33,10 +33,7 @@ These are the options you have for the main functions of the explosion:
 - chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
 - excludeRadius : Default (0) : Usually better to just leave injureSelf as False
 
-- injureSelf : Default (False) : When False, the pawn the explosion is centered on does not get damaged by the explosion
-- injureAllies : Default (True) : When False, any pawn in the same faction as the pawn does not get damaged by the explosion
-- injureNonHostiles : Default (True) : When False, any pawn that is not considered hostile to the pawn by Rimworld does not get damaged by the explosion
-
+- exclusions : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
 
 These are the more aesthetic options of the explosion, like sounds and thing creation:
 
