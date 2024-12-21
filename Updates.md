@@ -21,6 +21,9 @@ Note: I got permission from Smartkar to absorb the parts of Athena I find intere
 
 ---
 
+ - December 20, 2024
+   - Fixed a dumb bug where anything that was trying to add hediffs to parts with the framework sometimes decided to blow up. The copy paste monster strikes again
+
  - December 19, 2024
    - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
    - [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote) : Hediff comp that attaches a mote to a pawn
