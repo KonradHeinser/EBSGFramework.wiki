@@ -20,8 +20,8 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
 - damageFalloff : Default (False) : When true, the damage amount decreases the further they are from the center
 - extraGasType : Default (Smoke) : An extra gas type to create when the explosion occurs. The Options are Smoke, None, Tox, and Rot
 - chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
-- excludeRadius : Default (0) : Usually better to just leave injureSelf as False
 
+- excludeRadius : Default (0) : Usually better to just have exclusions set to Self
 - exclusions : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
 - validSeverities : Default (0~9999) : The range of seventies that the hediff needs to be in for the explosion to occur. If a single number is input instead of a range, then the severity must be above that number
 
