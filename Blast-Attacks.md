@@ -22,21 +22,39 @@ This ability comp allows you to create an explosion at a target location/pawn wi
         </comps>
 ```
 
-These last tags (which I'm just going to be listing instead of creating full tags for), allow you to customize the appearance, sound, and thing creation:
-  - explosionSound : The sound the explosion makes
-  - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
-  - screenShakeFactor : Default (0) : Shake that screen
+These are the options you have for the main functions of the explosion:
+- radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
+- statRadius : The StatDef to use to determine the explosion size
 
-  - postExplosionThing : The ThingDef that is generated after explosion
-  - postExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
-  - postExplosionSpawnThingCount : Default (1) : Number of things created
+- damageDef : The DamageDef to use. This is required
+- damageAmount : The amount of damage to deal. Will try to use the DamageDef's default damage if not filled in
 
-  - preExplosionThing : The ThingDef that is generated before the explosion
-  - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
-  - preExplosionSpawnThingCount : Default (1) : Number of things created
+- armorPenetration : How well it pierces through armor. Defaults to the DamageDef's if not filled in
+- damageFalloff : Default (False) : When true, the damage amount decreases the further they are from the center
+- extraGasType : Default (Smoke) : An extra gas type to create when the explosion occurs. The Options are Smoke, None, Tox, and Rot
+- chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
+- excludeRadius : Default (0) : Usually better to just leave injureSelf as False
 
-  - effecter : The EffecterDef created at the start of the explosion
-  - effecterTicks : If given a value above 0, the map will maintain the effecter for a number of ticks equal to this value. If it isn't added, then it's handled by the EffecterDef itself
+- injureSelf : Default (True) : When False, the caster does not get damaged by the explosion
+- injureAllies : Default (True) : When False, any pawn in the same faction as the caster does not get damaged by the explosion
+- injureNonHostiles : Default (True) : When False, any pawn that is not considered hostile to the caster by Rimworld does not get damaged by the explosion
+
+These are the more aesthetic options of the explosion, like sounds and thing creation:
+
+- explosionSound : The sound the explosion makes
+- postExplosionThingWater : Creates thing over water when the explosion overlaps with water
+- screenShakeFactor : Default (0) : Shake that screen
+
+- postExplosionThing : The ThingDef that is generated after explosion
+- postExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
+- postExplosionSpawnThingCount : Default (1) : Number of things created
+
+- preExplosionThing : The ThingDef that is generated before the explosion
+- preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
+- preExplosionSpawnThingCount : Default (1) : Number of things created
+
+- effecter : The EffecterDef created at the start of the explosion
+- effecterTicks : If given a value above 0, the map will maintain the effecter for a number of ticks equal to this value. If it isn't added, then it's handled by the EffecterDef itself
 
 ---
 
