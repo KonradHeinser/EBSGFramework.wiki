@@ -19,6 +19,8 @@ This ability comp allows you to create an explosion around the caster with as mu
     </AbilityDef>
 ```
 
+These are the options you have for the main functions of the explosion:
+
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
 
