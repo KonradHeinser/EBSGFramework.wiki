@@ -14,27 +14,29 @@ This ability comp allows you to create an explosion around the caster with as mu
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBurst">
-                <radius>10</radius> <!--This is separate from the ability radius, so your abilities can apply an effect in one area, and an explosion in a differently sized area-->
-                <statRadius>InsertStatDefNameHere</statRadius> <!--Overrides radius with whatever stat value is found-->
-                <excludeRadius>1</excludeRadius> <!--Area around the caster that should be ignored-->
-
-		<damageDef>Burn</damageDef> <!--Any DamageDef DefName should work here-->
-		<injureSelf>false</injureSelf> <!--Default (False), while false, the caster will be on a "don't target" list-->
-                <injureAllies>true</injureAllies> <!--Default (True), while false, the caster and all pawns in their faction will be on a "don't target" list-->
-                <injureNonHostiles>true</injureNonHostiles> <!--Default (True), while false, only hostile pawns will be actively targetted-->
-		<damageAmount>40</damageAmount>
-                <applyDamageToExplosionCellsNeighbors>False</applyDamageToExplosionCellsNeighbors> <!--Default (False), and it should probably stay that way since that can increase damage more than intended-->
-                <armorPenetration>0</armorPenetration><!--Default (-1) : Defaults to whatever the DamageDef uses-->
-                <damageFalloff>True</damageFalloff> <!--Default (False). While true, targets further from the center are less impacted-->
-
-                <extraGasType>None</extraGasType> <!--Creates a gas around the caster after casting. The options are None, Smoke, Tox, and Rot-->
-                <chanceToStartFire>1</chanceToStartFire> <!--Chances of catching flammable things on fire-->
             </li>
         </comps>
     </AbilityDef>
 ```
 
-Turns out explosions have a lot of options available, as those are just the utility options. These last tags (which I'm just going to be listing instead of creating full tags for), will allow you to customize the appearance, sound, and thing creation:
+- radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
+- statRadius : The StatDef to use to determine the explosion size
+
+- damageDef : The DamageDef to use. This is required
+- damageAmount : The amount of damage to deal. Will try to use the DamageDef's default damage if not filled in
+
+- armorPenetration : How well it pierces through armor. Defaults to the DamageDef's if not filled in
+- damageFalloff : Default (False) : When true, the damage amount decreases the further they are from the center
+- extraGasType : Default (Smoke) : An extra gas type to create when the explosion occurs. The Options are Smoke, None, Tox, and Rot
+- chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
+- excludeRadius : Default (0) : Usually better to just leave injureSelf as False
+
+- injureSelf : Default (False) : When False, the pawn the explosion is centered on does not get damaged by the explosion
+- injureAllies : Default (True) : When False, any pawn in the same faction as the pawn does not get damaged by the explosion
+- injureNonHostiles : Default (True) : When False, any pawn that is not considered hostile to the pawn by Rimworld does not get damaged by the explosion
+
+
+These are the more aesthetic options of the explosion, like sounds and thing creation:
 
   - explosionSound - The sound the explosion makes
   - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
