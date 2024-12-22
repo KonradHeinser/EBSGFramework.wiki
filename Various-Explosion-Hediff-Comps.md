@@ -56,7 +56,7 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
             <li Class="EBSGFramework.HediffCompProperties_ExplodeOnDeath">
                 <radius>10</radius>
                 <damageDef>Burn</damageDef>
-                <injureSelf>false</injureSelf>
+                <exclusions>Self</exclusions>
                 <extraGasType>None</extraGasType>
                 <explosionSound>Foam_Impact</explosionSound>
                 <preExplosionThing>Filth_Fuel</preExplosionThing>
@@ -67,7 +67,7 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
             <li Class="EBSGFramework.HediffCompProperties_ExplodeWhenDamaged">
                 <radius>3</radius>
                 <damageDef>Burn</damageDef>
-                <injureSelf>false</injureSelf>
+                <exclusions>Self</exclusions>
                 <extraGasType>None</extraGasType>
                 <explosionSound>Foam_Impact</explosionSound>
                 <preExplosionThing>Filth_Fuel</preExplosionThing>
@@ -78,7 +78,7 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
             <li Class="EBSGFramework.HediffCompProperties_ExplodingAttacks">
                 <radius>0.5</radius>
                 <damageDef>Burn</damageDef>
-                <injureSelf>false</injureSelf>
+                <exclusions>Self</exclusions>
                 <extraGasType>None</extraGasType>
                 <explosionSound>Foam_Impact</explosionSound>
                 <preExplosionThing>Filth_Fuel</preExplosionThing>
