@@ -21,6 +21,10 @@ Note: I got permission from Smartkar to absorb the parts of Athena I find intere
 
 ---
 
+- December 22, 2024
+  - Updated [Skill Change Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) to alter aptitudes instead of level similar to [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes)
+  - Fixed bug with alter xenotype (both [Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) and [Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff)) versions) where genes wouldn't recognize when their prerequitiste was removed. Thank you to Matsay for help with that one
+
  - December 20, 2024
    - Fixed a dumb bug where anything that was trying to add hediffs to parts with the framework sometimes decided to blow up. The copy paste monster strikes again
 
