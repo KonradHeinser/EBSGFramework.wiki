@@ -18,9 +18,9 @@ These are the tags available for use:
 
  - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%. This and the below tags aren't needed if you don't want success chance stuff. This only impacts the success of this comp, so if there are other comps attached to the ability they will still take effect, regardless of whether this passes or fails
  - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
- - casterStatDivides : Default (False) : Normally casterStatChance causes a higher success chance when over 1, but if this is set to true it causes it to do the reverse
+ - casterStatDivides : Default (False) : Normally the stat specified in casterStatChance increases the success chance when it's over 1, but if this is set to True, casterStatChance causes the success chance to decrease the higher the stat is
  - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
- - targetStatMultiplies : Default (False) : Normally targetStatMultiplies causes a lower success chance when over 1, but if this is set to true it causes it to do the reverse
+ - targetStatMultiplies : Default (False) : Normally the stat specified in targetStatChance causes the success chance to decrease when it's over 1, but if this is set to True, targetStatChance causes the success chance to increase the higher the stat is
  - successMessage : Optional. Message given if this comp succeeds
  - failureMessage : Optional. Message given if this comp fails
 
