@@ -1,6 +1,8 @@
-This ability comp allows you to create linked hediffs between pawns that don't require special gene classes. Linked hediffs, or HediffWithTarget for the proper hediffClass, are hediffs with a target pawn on the other end, and in the event that one of them dies, the hediff automatically goes away. The Word of Love Psycast is an example of this, as it creates a psychic love hediff with a target pawn to love. The basic comp looks like this:
+This ability comp allows you to create linked hediffs between pawns that don't require special gene classes. Linked hediffs, or HediffWithTarget for the proper hediffClass, are hediffs with a target pawn on the other end, and in the event that one of them dies, the hediff automatically goes away. The Word of Love Psycast is an example of this, as it creates a psychic love hediff with a target pawn to love. The basic comp and class looks like this:
 
 ```
+        <hediffClass>HediffWithTarget</hediffClass>
+
         <comps>
             <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
             </li>
