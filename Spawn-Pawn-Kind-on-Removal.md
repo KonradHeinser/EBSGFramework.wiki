@@ -17,6 +17,8 @@ These are the options you have available to you within the comp:
 - attachEffecterToPawn : Default (False) : When true, it attaches the spawnEffecter to each spawned pawn instead of the spawn location
 - inCreatorFaction : Default (False) : When true, the comp will attempt to give each spawned pawn the same faction as the pawn the hediff is attached to. If they are a mechanoid that can have an overseer, it will also attempt to make the pawn with the hediff the overseer
 - mentalStateOnSpawn : The MentalStateDef to apply to each spawned pawn
+- hediffOnPawns : A HediffDef to apply to each spawned pawn
+- severity : Default (1) : The severity to assign the hediff
 
 ---
 
