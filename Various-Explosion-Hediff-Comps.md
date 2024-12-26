@@ -23,7 +23,7 @@ Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Bu
 - chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
 
 - excludeRadius : Default (0) : Usually better to just have exclusions set to Self
-- exclusions : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
+- exclusions : Default (Self) : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
 - validSeverities : Default (0~9999) : The range of seventies that the hediff needs to be in for the explosion to occur. If a single number is input instead of a range, then the severity must be above that number
 
 These aesthetic tags will allow you to customize the appearance, sound, and thing creation:
