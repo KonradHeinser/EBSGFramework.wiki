@@ -26,6 +26,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 Other Updates
    - [Damage on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-on-Removal) : Hediff comp that deals damage to the pawn when it's removed
+   - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
    - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
    - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people)
