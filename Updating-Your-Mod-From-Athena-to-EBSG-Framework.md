@@ -109,3 +109,9 @@ Changes:
 Added:
 - severity can now accept a range of severities (i.e. 1~2). If you only want it to remove when severity is any value over the one you specify, just leave it as a singular value
 - severities : A list of float ranges that can each remove the hediff. If any of them only have a single number input, then any severity higher than that will delete the hediff
+
+---
+
+[Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff))
+
+The code for this has undergone massive changes from the Athena version, so you will need to go to [the wiki page](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) to create a new version
