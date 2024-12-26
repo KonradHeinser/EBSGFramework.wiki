@@ -41,3 +41,9 @@ This comp was not transferred because this framework has more advanced versions 
 - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) creates a cone effect similar to fire spew with a customizable angle
 
 ---
+
+[Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
+
+Changes:
+- Athena_Metabolism => EBSG_HungerRateFactor
+- Athena_SkillLoss => EBSG_SkillLossRate
