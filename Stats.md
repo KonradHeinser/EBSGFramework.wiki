@@ -7,6 +7,7 @@ These are just generic stats created within the framework that can be attached a
  - EBSG_DeathrestRiseRate : Default (1) : How quickly the deathrest need rises (1 is normal pace, 2 is double speed). No related EBSG genes for this one due to the balance complications that I didn't want to deal with. Should stack with EBSG_DeathrestEfficiency
  - EBSG_DeathrestFallRate : Default (1) : How quickly the deathrest need falls (1 is normal pace, 2 is double speed). No related EBSG genes for this one due to the balance complications that I didn't want to deal with
  - EBSG_GrowthPointRate : Default (1) : Min (0) : Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.
+- EBSG_SkillLossRate : Default (1) : Min (0.0001) : Multiplier on the rate skills decline
 
 ---
 
@@ -47,6 +48,7 @@ All of these change the rate that various needs change, assuming the pawn has sa
 - EBSG_IndoorsRiseRate : Changes the rate that a pawn recovers from being outdoors for a long time
 - EBSG_OutdoorsFallRate : Changes how quickly a pawn misses being outdoors
 - EBSG_OutdoorsRiseRate : Changes the rate that a pawn recovers from being indoors for a long time
+- EBSG_HungerRateFactor : Changes how quickly the food need falls. Food per day in the statistics menu will reflect this stat in its total, but due to Rimworld's coding limitations it will not reflect it in the breakdown of effects
 
 ---
 
