@@ -14,3 +14,8 @@ New Stuff
 - remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
 
 ---
+
+[Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
+
+Changes:
+- AthenaFramework.CompProperties_EquippableAbility => EBSGFramework.CompProperties_EquippableAbility
