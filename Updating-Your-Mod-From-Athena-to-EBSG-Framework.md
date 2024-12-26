@@ -100,3 +100,12 @@ Added:
 - preExplosionSpawnThingCount : Default (1) : Number of things created
 
 ---
+
+[Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) (Replaces [Remove on Severity Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Remove-On-Severity-Comp))
+
+Changes:
+- AthenaFramework.HediffCompProperties_RemoveOnSeverity => EBSGFramework.HediffCompProperties_RemoveAtSeverities
+- severity can now accept a range of severities (i.e. 1~2). If you only want it to remove when severity is any value over the one you specify, just leave it as a singular value
+
+Added:
+- severities : A list of float ranges that can each remove the hediff. If any of them only have a single number input, then any severity higher than that will delete the hediff
