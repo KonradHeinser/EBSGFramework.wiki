@@ -62,3 +62,17 @@ New Stuff:
 - severityIncrease : Default (1) : The severity to add to an existing hediff. If severityPerDamage is used, this will be ignored
 
 ---
+
+[Explode on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) (Replaces [Bomb Hediff Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Bomb-Hediff-Comp))
+
+Changes:
+- AthenaFramework.HediffCompProperties_Bomb => EBSGFramework.HediffCompProperties_ExplodeOnRemoval
+- explodeOnDeath => allowDead
+- gasType => extraGasType
+  - BlindSmoke => Smoke
+  - ToxGas => Tox
+  - RotStink => Rot
+
+Removed:
+- explodeOnRemoval (If you only wanted to have it activate on death, switch your comp properties to EBSGFramework.HediffCompProperties_ExplodeOnDeath)
+- gasExplosion : The GasType is handled differently, removing the need for this
