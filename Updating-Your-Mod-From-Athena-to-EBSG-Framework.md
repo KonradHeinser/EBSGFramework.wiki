@@ -6,6 +6,11 @@ If a comp/extension is not listed below, then it was not integrated due to eithe
 
 [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
 
+Changes:
 - AthenaFramework.CompProperties_AbilityReloadable => EBSGFramework.CompProperties_AbilityReloadable
+
+New Stuff
+- disableAutoSearch : Default (False) : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
+- remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
 
 ---
