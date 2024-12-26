@@ -22,6 +22,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 - [Explode on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : A new addition to the various explosion hediff comps that causes an explosion when removed
 - [Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage) : Thing Comp that causes a hediff to be applied when the thing is damaged
 - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
+- [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) : Hediff comp that removes the hediff when the severity is over a specified value or within the specified range(s)
 - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) has gained EBSG_HungerRateFactor and EBSG_SkillLossRate
 
 Other Updates
