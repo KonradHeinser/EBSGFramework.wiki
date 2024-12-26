@@ -32,6 +32,8 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 
 ---
 
+### Severity Setters
+
  - Severity Setters : All of these hediff comps set the hediff severity statically, which makes them not really work with each other, or any other hediff comp that sets or changes severity:
 
    - [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond) : Sets the severity to be equal to the number of people in the faction on the current map that have the hediff
