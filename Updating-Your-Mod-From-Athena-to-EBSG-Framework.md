@@ -76,3 +76,27 @@ Changes:
 Removed:
 - explodeOnRemoval (If you only wanted to have it activate on death, switch your comp properties to EBSGFramework.HediffCompProperties_ExplodeOnDeath)
 - gasExplosion : The GasType is handled differently, removing the need for this
+
+Added:
+- statRadius : The StatDef to use to determine the explosion size
+- multiplyRadiusBySeverity : Default (False) : Multiplies the radius whatever the current severity is. Works with both radius and statRadius
+- multiplyDamageBySeverity : Default (False) : Multiplies the damage amount by the severity. If True, then damageAmount must be filled in to avoid errors, even if the amount you put in is a copy paste of the DamageDef's default
+- damageFalloff : Default (False) : When true, the damage amount decreases the further they are from the center
+- chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
+
+- exclusions : Default (Self) : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
+- validSeverities : Default (0~9999) : The range of seventies that the hediff needs to be in for the explosion to occur. If a single number is input instead of a range, then the severity must be above that number
+
+- explosionSound - The sound the explosion makes
+- postExplosionThingWater : Creates thing over water when the explosion overlaps with water
+- screenShakeFactor : Default (0) : Shake that screen
+
+- postExplosionThing : The ThingDef that is generated after explosion
+- postExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
+- postExplosionSpawnThingCount : Default (1) : Number of things created
+
+- preExplosionThing : The ThingDef that is generated before the explosion
+- preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
+- preExplosionSpawnThingCount : Default (1) : Number of things created
+
+---
