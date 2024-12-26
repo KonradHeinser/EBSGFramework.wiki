@@ -1,0 +1,43 @@
+This hediff comp allows you to spawn pawns when it is removed. The basic comp stuff looks like this:
+
+```
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_SpawnPawnKindOnRemoval">
+            </li>
+        </comps>
+```
+
+These are the options you have available to you within the comp:
+- activation : Default (Always) : Determines what situations can trigger the comp. The options are Always, OnDeathOnly, and OnRemovalOnly
+- pawnKind : The PawnKindDef to spawn
+- count : Default (1~1) : The number of pawns to spawn. If you want a specific number, you don't need to put a range
+- stage : Default (Adult) : The developmental state to assign to each pawn when made. Options are Newborn, Baby, Child, and Adult
+- effecter : The EffecterDef to use on the pawn that had the hediff
+- spawnEffecter : The EffecterDef to use on each spawned pawn
+- attachEffecterToPawn : Default (False) : When true, it attaches the spawnEffecter to each spawned pawn instead of the spawn location
+- inCreatorFaction : Default (False) : When true, the comp will attempt to give each spawned pawn the same faction as the pawn the hediff is attached to. If they are a mechanoid that can have an overseer, it will also attempt to make the pawn with the hediff the overseer
+- mentalStateOnSpawn : The MentalStateDef to apply to each spawned pawn
+
+---
+
+This example creates 4 to 7 rats that are permanently in manhunter mode when spawned, which occurs after a little over an hour:
+
+```
+    <HediffDef>
+        <defName>SurpriseMurderRats</defName>
+        <label>surprise murder rats</label>
+        <description>Where will they come from?</description>
+        <everCurableByItem>false</everCurableByItem>
+        <hediffClass>HediffWithComps</hediffClass>
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_SpawnPawnKindOnRemoval">
+                <pawnKind>Rat</pawnKind>
+                <count>4~7</count>
+                <mentalStateOnSpawn>ManhunterPermanent</mentalStateOnSpawn>
+            </li>
+            <li Class="HediffCompProperties_SeverityPerDay">
+                <severityPerDay>-10</severityPerDay>
+            </li>
+        </comps>
+    </HediffDef>
+```
