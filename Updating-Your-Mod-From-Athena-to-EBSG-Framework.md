@@ -47,3 +47,12 @@ This comp was not transferred because this framework has more advanced versions 
 Changes:
 - Athena_Metabolism => EBSG_HungerRateFactor
 - Athena_SkillLoss => EBSG_SkillLossRate
+
+---
+
+[Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage)
+
+Changes:
+- AthenaFramework.CompProperties_HediffOnDamage => EBSGFramework.CompProperties_HediffOnDamage
+
+---
