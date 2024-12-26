@@ -18,6 +18,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 [Updating Your Mod From Athena to EBSG Framework](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework)
 
+- [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
 - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) : A variation of [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) that gives an ability to the equipper without limiting use
 - [Explode on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : A new addition to the various explosion hediff comps that causes an explosion when removed
 - [Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage) : Thing Comp that causes a hediff to be applied when the thing is damaged
