@@ -16,8 +16,6 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q4 2024 - Q1 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
-[Updating Your Mod From Athena to EBSG Framework](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework)
-
    - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
    - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) : A variation of [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) that gives an ability to the equipper without limiting use
    - [Explode on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : A new addition to the various explosion hediff comps that causes an explosion when removed
@@ -30,6 +28,8 @@ Other Updates
    - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people)
    - The [Various Explosive Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) gained multiplyRadiusBySeverity and multiplyDamageBySeverity
+
+[Updating Your Mod From Athena to EBSG Framework](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework)
 
 Note: I got permission from Smartkar to absorb the parts of Athena I find interesting/get requested of me. Many mods that rely on Athena Framework in 1.5 will likely require EBSG Framework instead in 1.6 because, at least as of time of writing, Smartkar does not have an interest in continuing to make and update mods. Due to the nature of this change, new saves may be required in certain unpredictable circumstances when shifting from the Athena version to the EBSG version.
 
