@@ -35,7 +35,7 @@ Changes:
 
 Shockwave Ability
 
-This comp was not transferred because this framework has more advanced versions already available for use, though transferring those will likely require editing some tags:
+This comp was not transferred because this framework has more advanced versions of the same concept already available for use, though switching to those probably requires editing some tags:
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) cause an explosion at the target
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) causes an explosion around the caster regardless of target
 - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) creates a cone effect similar to fire spew with a customizable angle
