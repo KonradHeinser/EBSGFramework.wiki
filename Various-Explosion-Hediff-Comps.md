@@ -1,6 +1,7 @@
 These comps allow you to create explosions in various situations. These are all turned into their own comp to allow you to combine multiple into the same hediff. All of these have the same options available to them:
 
  - EBSGFramework.HediffCompProperties_ExplodeOnDeath : Creates an explosion centered on the pawn when they die
+ - EBSGFramework.HediffCompProperties_ExplodeOnRemoval : Creates an explosion centered on the pawn when the hediff is removed
  - EBSGFramework.HediffCompProperties_ExplodeWhenDamaged : Creates an explosion centered on the pawn when they receive any amount of damage
  - EBSGFramework.HediffCompProperties_ExplosiveRetaliation : Creates an explosion centered on the attacker when the pawn receives any amount of damage
  - EBSGFramework.HediffCompProperties_ExplodingAttacks : Create's an explosion centered on the pawn's target when they hit them with any attack
@@ -37,6 +38,9 @@ These aesthetic tags will allow you to customize the appearance, sound, and thin
 - preExplosionThing : The ThingDef that is generated before the explosion
 - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
 - preExplosionSpawnThingCount : Default (1) : Number of things created
+
+HediffCompProperties_ExplodeOnRemoval has one additional option that the others do not have:
+- allowDead : Default (True) : If the hediff is removed on death and you don't want the comp to activate in that situation, set this to False
 
 ---
 
