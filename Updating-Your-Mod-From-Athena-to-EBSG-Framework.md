@@ -112,6 +112,6 @@ Added:
 
 ---
 
-[Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff))
+[Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff on this page))
 
 The code for this has undergone massive changes from the Athena version, so you will need to go to [the wiki page](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) to create a new version
