@@ -26,7 +26,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 Other Updates
 - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
 - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people)
-
+- The [Various Explosive Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) gained multiplyRadiusBySeverity and multiplyDamageBySeverity
 
 Note: I got permission from Smartkar to absorb the parts of Athena I find interesting/get requested of me. Many mods that rely on Athena Framework in 1.5 will likely require EBSG Framework instead in 1.6 because, at least as of time of writing, Smartkar does not have an interest in continuing to make and update mods. Due to the nature of this change, new saves may be required in certain unpredictable circumstances when shifting from the Athena version to the EBSG version.
 
