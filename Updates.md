@@ -20,7 +20,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) : A variation of [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) that gives an ability to the equipper without limiting use
 - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
-
+- [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) has gained EBSG_HungerRateFactor and EBSG_SkillLossRate
 
 Other Updates
 - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
