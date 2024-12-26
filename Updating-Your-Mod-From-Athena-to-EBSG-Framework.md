@@ -15,7 +15,7 @@ New Stuff
 
 ---
 
-[Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
+[Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability)
 
 Changes:
 - AthenaFramework.CompProperties_EquippableAbility => EBSGFramework.CompProperties_EquippableAbility
