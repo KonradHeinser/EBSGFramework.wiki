@@ -31,7 +31,7 @@ This example is a variation of the revolver bullet that creates a burn fleck and
             <speed>55</speed>
         </projectile>
         <comps>
-            <li Class="AthenaFramework.CompProperties_ProjectileImpactEffect">
+            <li Class="EBSGFramework.CompProperties_ProjectileImpactEffect">
                 <fleck>Fleck_BeamBurn</fleck>
                 <effecter>Vomit</effecter>
             </li>
