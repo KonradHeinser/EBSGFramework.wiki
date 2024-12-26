@@ -19,6 +19,7 @@ These are the options available within the comp:
 - filthOnFinalUse : Filth to create below/around the pawn when the final charge is used
 - filthCount : Default (1) : How many of the filth to try to make
 - chargeNoun : Default (charge) : The label for the charges
+- saveCooldown : Default (True) : While True, the comp will try to ensure that the cooldown of the ability is not reset when the equipment is put down and picked back up. You can set this to False if you do intend for the cooldown to reset each time
 
 Important Note: This will not change the costs of the ability, so if the ability has a cost like heat gain or hemogen, it will still require it. This also won't overwrite cooldowns, so that must still be set in the AbilityDef. It will overwrite charges though, so if you want to set the ability charges, you must do it with the maxCharges in this comp rather than the charges tag in the AbilityDef.
 
