@@ -89,6 +89,9 @@ Target checking tags:
    - minNeedLevel : Default (0)
    - maxNeedLevel : Default (1)
 
+
+- targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats
+
 IMPORTANT NOTE: I have yet to find a reliable way to figure out when a certain stat is disabled, so please make sure that any stat checks you do are on stats that have neverDisabled set to true. The Rimworld code is set up to just throw errors any time a disabled stat is retrieved
 
 ---
