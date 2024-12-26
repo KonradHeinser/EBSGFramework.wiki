@@ -14,7 +14,7 @@ Within the comp you have these options:
 - removeOnceEmpty : Default (False) : Removes the ability from the pawn when it runs out of charges. Probably only useful if you left ammoDef empty
 - reloadDuration : Default (60) : How many ticks the pawn spends with the ammo to reload the ability
 - reloadSound : SoundDef played once when the reload is complete
-- disableAutoSearch : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
+- disableAutoSearch : Default (False) : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
 - noChargesRemaining : Default(AbilityNoCharges) : The string used to tell the user there are no charges remaining
 - remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
 
