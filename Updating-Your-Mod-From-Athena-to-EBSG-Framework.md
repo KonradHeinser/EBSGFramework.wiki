@@ -55,4 +55,8 @@ Changes:
 Changes:
 - AthenaFramework.CompProperties_HediffOnDamage => EBSGFramework.CompProperties_HediffOnDamage
 
+New Stuff:
+- initialSeverity : Default (1) : The initial severity of the hediff that is added. If severityPerDamage is used, this will be ignored
+- severityIncrease : Default (1) : The severity to add to an existing hediff. If severityPerDamage is used, this will be ignored
+
 ---
