@@ -14,7 +14,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q4 2024 - Q1 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
+ - Q1 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
    - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
    - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) : A variation of [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) that gives an ability to the equipper without limiting use
