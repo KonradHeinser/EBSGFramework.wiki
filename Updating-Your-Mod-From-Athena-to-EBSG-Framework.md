@@ -4,14 +4,9 @@ If a comp/extension is not listed below, then it was not integrated due to eithe
 
 ---
 
-[Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
+[Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff on this page))
 
-Changes:
-- AthenaFramework.CompProperties_AbilityReloadable => EBSGFramework.CompProperties_AbilityReloadable
-
-New Stuff
-- disableAutoSearch : Default (False) : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
-- remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
+The code for this has undergone massive changes from the Athena version, so you will need to go to [the wiki page](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) to create a new version
 
 ---
 
@@ -23,43 +18,6 @@ Changes:
 New Stuff:
 - saveCooldown : Default (True) : While True, the comp will try to ensure that the cooldown of the ability is not reset when the equipment is put down and picked back up. You can set this to False if you do intend for the cooldown to reset each time
 - saveCharges : Default (True) : While True, the comp will try to ensure that the ability given to the pawn has the same number of charges as when it was dropped. This does NOT work with the charges in [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities), so if you're looking for refuelable charges in your equipment's ability, I recommend sticking with vanilla's CompProperties_EquippableAbilityReloadable
-
----
-
-[Projectile Impact Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects)
-
-Changes:
-- AthenaFramework.CompProperties_ProjectileImpactEffect => EBSGFramework.CompProperties_ProjectileImpactEffect
-
----
-
-Shockwave Ability ([CompProperties_AbilityShockwave](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Ability) for those using ctrl + f to find things on this page)
-
-This comp was not transferred because this framework has more advanced versions of the same concept already available for use, though switching to those probably requires editing some tags:
-- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) cause an explosion at the target
-- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) causes an explosion around the caster regardless of target
-- [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) creates a cone effect similar to fire spew with a customizable angle
-
----
-
-[Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
-
-Changes:
-- Athena_Metabolism => EBSG_HungerRateFactor
-- Athena_SkillLoss => EBSG_SkillLossRate
-
----
-
-[Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage)
-
-Changes:
-- AthenaFramework.CompProperties_HediffOnDamage => EBSGFramework.CompProperties_HediffOnDamage
-- whitelistedDamageDefs => validDamageDefs
-- blacklistedDamageDefs => ignoredDamageDefs
-
-New Stuff:
-- initialSeverity : Default (1) : The initial severity of the hediff that is added. If severityPerDamage is used, this will be ignored
-- severityIncrease : Default (1) : The severity to add to an existing hediff. If severityPerDamage is used, this will be ignored
 
 ---
 
@@ -101,6 +59,37 @@ Added:
 
 ---
 
+[Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage)
+
+Changes:
+- AthenaFramework.CompProperties_HediffOnDamage => EBSGFramework.CompProperties_HediffOnDamage
+- whitelistedDamageDefs => validDamageDefs
+- blacklistedDamageDefs => ignoredDamageDefs
+
+New Stuff:
+- initialSeverity : Default (1) : The initial severity of the hediff that is added. If severityPerDamage is used, this will be ignored
+- severityIncrease : Default (1) : The severity to add to an existing hediff. If severityPerDamage is used, this will be ignored
+
+---
+
+[Projectile Impact Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects)
+
+Changes:
+- AthenaFramework.CompProperties_ProjectileImpactEffect => EBSGFramework.CompProperties_ProjectileImpactEffect
+
+---
+
+[Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
+
+Changes:
+- AthenaFramework.CompProperties_AbilityReloadable => EBSGFramework.CompProperties_AbilityReloadable
+
+New Stuff
+- disableAutoSearch : Default (False) : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
+- remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
+
+---
+
 [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) (Replaces [Remove on Severity Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Remove-On-Severity-Comp))
 
 Changes:
@@ -112,6 +101,19 @@ Added:
 
 ---
 
-[Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff on this page))
+Shockwave Ability ([CompProperties_AbilityShockwave](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Ability) for those using ctrl + f to find things on this page)
 
-The code for this has undergone massive changes from the Athena version, so you will need to go to [the wiki page](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) to create a new version
+This comp was not transferred because this framework has more advanced versions of the same concept already available for use, though switching to those probably requires editing some tags:
+- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) cause an explosion at the target
+- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) causes an explosion around the caster regardless of target
+- [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) creates a cone effect similar to fire spew with a customizable angle
+
+---
+
+[Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats)
+
+Changes:
+- Athena_Metabolism => EBSG_HungerRateFactor
+- Athena_SkillLoss => EBSG_SkillLossRate
+
+---
