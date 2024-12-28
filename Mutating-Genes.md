@@ -2,18 +2,23 @@ This addition to the EBSG extension allows you to create genes that can change t
 
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
+
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+            </li>
+        </modExtensions>
 ```
 
 These are all the options within the extension:
 
- - removeGenesFromOtherLists : Default (true) : While true, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this by forcing their removal. If you want to create a true mutating gene, it's recommended to keep this true so this gene is removed if another set is chosen
- - inheritable : Default (true) : Dictates if the genes created are inherited. Individual sets can override this
+ - removeGenesFromOtherLists : Default (True) : While True, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this by forcing their removal. If you want to create a True mutating gene, it's recommended to keep this True so this gene is removed if another set is chosen
+ - inheritable : Default (True) : Dictates if the genes created are inherited. Individual sets can override this
  - delayTicks : Default (5) : If this is just something you want the pawn to use when spawned, the default is good. Otherwise, you can create a delay for activation. The minimum is 5
  - mutationGeneSets : This is the list that contains items that determine what the gene will do when the timer runs out
-   - geneSet : The list of genes. To make this gene act as a true mutation, this gene should be included in the set where nothing changes so that removeGenesFromOtherLists or alwaysRemoveGenes will remove it later if a different set is chosen
+   - geneSet : The list of genes. To make this gene act as a True mutation, this gene should be included in the set where nothing changes so that removeGenesFromOtherLists or alwaysRemoveGenes will remove it later if a different set is chosen
    - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-   - reverseInheritence : Default (false) : This set does the reverse of what the inheritable tag says
-   - alwaysRemoveGenes : Default (false) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
+   - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
+   - alwaysRemoveGenes : Default (False) : If True, the geneSet will be removed even if removeGenesFromOtherLists is False
 
 ---
 
