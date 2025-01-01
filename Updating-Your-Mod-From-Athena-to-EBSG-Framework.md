@@ -117,3 +117,8 @@ Changes:
 - Athena_SkillLoss => EBSG_SkillLossRate
 
 ---
+
+[Turret Roof Blocked](https://github.com/KonradHeinser/EBSGFramework/wiki/Turret-Roof-Blocked)
+
+Changes:
+- AthenaFramework.TurretRoofBlocked => EBSGFramework.TurretRoofBlocked
