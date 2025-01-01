@@ -29,6 +29,7 @@ These are the options for checking the conditions on the caster's map:
 ---
 
 Caster checking tags:
+ - casterRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
  - minCasterLightLevel : Default (0) : Minimum light level in the area the pawn is standing in
  - maxCasterLightLevel : Default (1) : Maximum light level in the area the pawn is standing in
 
@@ -56,6 +57,7 @@ Caster checking tags:
 ---
 
 Target checking tags:
+ - targetRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
  - minTargetLightLevel : Default (0) : Minimum light level in the area the target is standing in
  - maxTargetLightLevel : Default (1) : Maximum light level in the area the target is standing in
  - minBodySize : Default (0) : Minimum body size the target needs to have for the ability to be usable
