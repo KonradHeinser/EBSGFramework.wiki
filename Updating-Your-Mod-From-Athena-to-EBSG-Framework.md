@@ -10,6 +10,16 @@ The code for this has undergone massive changes from the Athena version, so you 
 
 ---
 
+[Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) (Partial replacement for Damage Modification (aka DamageModifierExtension, CompProperties_DamageModifier, and HediffCompProperties_DamageModifier))
+
+I opted to not absorb most of the stuff in the Damage Modification page mostly due to its tangled nature in the code. Certain parts of that code already have a more simplified EBSG variant available, and another part of it is implemented within the [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension).
+
+For those who have been using fleshTypes or factionDef as a way to single out humanlikes, insectoids, mechanoids, or entities, this framework already has a more simplified version of that in [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats). The Damage Stats section applies to the pawns themselves and can be used anywhere those types of stats can be used (i.e. traits, genes, hediffs, etc), and the Stats for non-pawn things contains stats you can add to weapons
+
+For those using the DamageModificator for only stat multiplying damage stuff, [the Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) will probably work  about the same as DamageModificator, though due to the differences between how Smartkar and I handled the concept your existing xml will need to be rewritten
+
+---
+
 [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability)
 
 Changes:
