@@ -7,9 +7,9 @@ This extension allows you to alter outgoing and incoming damage something receiv
         </modExtensions>
 ```
 
-### Important Notes
-
 ---
+
+### Important Notes
 
 Before I start listing out all the options, I wanted to clarify four things now to attempt to reduce the large amount of text below
 - The term StatModifier refers to something similar to what you use for statFactors and statOffsets, where the tags are the stat's defName, and the value inside is a number
