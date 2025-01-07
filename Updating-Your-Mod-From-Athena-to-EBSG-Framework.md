@@ -111,6 +111,46 @@ Added:
 
 ---
 
+[Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) (Replacement for [Advanced Equipment Shields](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Equipment-Shields))
+
+Changes:
+- AthenaFramework.CompProperties_ShieldEquipment => EBSGFramework.CompProperties_ShieldEquipment
+- consumeOverdamage => reduceDamagePostDestroy
+- energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use
+   - energyModifier => factor
+   - blocksRangedDamage => ranged
+   - blocksExplosions => explosions
+   - blocksMeleeDamage => melee
+- whitelistedDamageDefs => blockedDamageDefs
+- blacklistedDamageDefs => ignoredDamageDefs
+
+
+- explosionDef
+- explosionRadius
+   - The explosion code has been revamped to be more flexible. The new equivalent will look similar to below
+
+```
+                <shieldBreakExplosion>
+                    <damageDef>EMP</damageDef>
+                    <radius>3.9</radius>
+                </shieldBreakExplosion>
+```
+
+
+Added:
+- shatterSound : SoundDef played when the shield shatters
+- shieldBreakExplosion has a bunch of options for explosions that were not mentioned in the changes section, and due to how many there are I recommend taking a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) if you are interested. Alternatively, the explode on removal (or hediff bomb comp) replacement on this page also lists them all
+
+Removed:
+- explosionOnShieldBreak : Code automatically checks this for you now
+- maxEnergy : I don't know why he made this part of the comp as there is something already in vanilla's statBases that is intended for this exact purpose. If needed, have a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) for an example
+   - EnergyShieldEnergyMax : Add this to statBases with a value equal to maxEnergy / 100. The amount players see will be the amount you used to have for maxEnergy. This should act the exact same as maxEnergy does
+- energyRechargeRate : See maxEnergy
+   - EnergyShieldRechargeRate : Add this to statBases with a value equal to energyRechargeRate * 0.6. This should act the exact same as energyRechargeRate does
+
+---
+
 Shockwave Ability ([CompProperties_AbilityShockwave](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Ability) for those using ctrl + f to find things on this page)
 
 This comp was not transferred because this framework has more advanced versions of the same concept already available for use, though switching to those probably requires editing some tags:
