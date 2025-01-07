@@ -3,11 +3,13 @@ This ability comp allows you to set up abilities that can only be used in certai
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
-                <disableGizmo>True</disableGizmo> <!--Default (True). Disables the gizmo if the caster or map prevents using-->
-                <hideGizmo>True</hideGizmo> <!--Default (False). When the gizmo is disabled it is temporarily removed from the bar-->
             </li>
         </comps>
 ```
+
+There are two options that allow you to alter when the gizmo is usable/visible
+- disableGizmo : Default (True) : Checks the caster conditions, and if any of them fail then the gizmo is unusable. Generally recommended to leave this as true
+- hideGizmo : Default (False) : Hides the gizmo when it's disabled
 
 ---
 
@@ -54,6 +56,9 @@ Caster checking tags:
    - minNeedLevel : Default (0)
    - maxNeedLevel : Default (1)
 
+- validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+- forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+
 ---
 
 Target checking tags:
@@ -93,6 +98,11 @@ Target checking tags:
 
 
 - targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats
+
+- validTargetFactions : List of FactionDefs that the target must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+- forrbiddenTargetFactions : List of FactionDefs that the target cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+
+---
 
 IMPORTANT NOTE: I have yet to find a reliable way to figure out when a certain stat is disabled, so please make sure that any stat checks you do are on stats that have neverDisabled set to true. The Rimworld code is set up to just throw errors any time a disabled stat is retrieved
 
