@@ -96,6 +96,7 @@ These options alter the visuals and audios associated with the shield. The shiel
 - maxDrawSize : Default (1.55) : The maximum draw size of the shield
 - scaleWithOwner : Default (True) : Attempts to scale the draw size up with the pawn's size
 - spinning : Default (True) : Creates the spinning-like effect that the vanilla shield uses
+- noDisplay : Default (False) : Prevents the shield bubble from appearing. This will cause graphicData to be ignored and prevent the vanilla shield appearance
 - graphicData : Graphical override of the vanilla shield appearance. Has all the same stuff as normal graphicData things
 - attachedEffecterDef : EffecterDef attached to the equipment while it's worn
 
