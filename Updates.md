@@ -25,6 +25,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
    - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) : Hediff comp that removes the hediff when the severity is over a specified value or within the specified range(s)
    - [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) : Variant of the vanilla shield comp that has some extra options available in it
+   - [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) : Variant of the vanilla shield comp that is attached to a hediff instead of equipment
    - [Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Stats) has gained EBSG_HungerRateFactor and EBSG_SkillLossRate
    - [Turret Roof Blocked](https://github.com/KonradHeinser/EBSGFramework/wiki/Turret-Roof-Blocked) : Does a check to make sure there's no roof overhead
 
