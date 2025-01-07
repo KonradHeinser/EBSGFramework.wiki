@@ -149,6 +149,51 @@ Removed:
    - EnergyShieldEnergyMax : Add this to statBases with a value equal to maxEnergy / 100. The amount players see will be the amount you used to have for maxEnergy. This should act the exact same as maxEnergy does
 - energyRechargeRate : See maxEnergy
    - EnergyShieldRechargeRate : Add this to statBases with a value equal to energyRechargeRate * 0.6. This should act the exact same as energyRechargeRate does
+- All CompProperties_AdditionalApparelGraphics stuff not mentioned on [the Shield Equipment page](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) are gone 
+
+---
+
+[Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff)
+
+Changes:
+- AthenaFramework.HediffCompProperties_Shield => EBSGFramework.HediffCompProperties_Shield
+- consumeOverdamage => reduceDamagePostDestroy
+- energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
+- affectedByStats : Defaults to False instead of True
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use
+   - energyModifier => factor
+   - blocksRangedDamage => ranged
+   - blocksExplosions => explosions
+   - blocksMeleeDamage => melee
+- whitelistedDamageDefs => blockedDamageDefs
+- blacklistedDamageDefs => ignoredDamageDefs
+
+
+- explosionDef
+- explosionRadius
+   - The explosion code has been revamped to be more flexible. The new equivalent will look similar to below
+
+```
+                <shieldBreakExplosion>
+                    <damageDef>EMP</damageDef>
+                    <radius>3.9</radius>
+                </shieldBreakExplosion>
+```
+
+
+Added:
+- shatterSound : SoundDef played when the shield shatters
+- shieldBreakExplosion has a bunch of options for explosions that were not mentioned in the changes section, and due to how many there are I recommend taking a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) if you are interested. Alternatively, the explode on removal (or hediff bomb comp) replacement on this page also lists them all
+- noDisplay : Default (False) : Prevents the shield bubble from appearing. This will cause graphicData to be ignored and prevent the vanilla shield appearance
+- blocksRangedWeapons : Default (False) : While True, the pawn becomes unable to launch projectiles
+
+Removed:
+- explosionOnShieldBreak : Code automatically checks this for you now
+- maxEnergy : I don't know why he made this part of the comp as there is something already in vanilla's statBases that is intended for this exact purpose. If needed, have a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) for an example
+   - EnergyShieldEnergyMax : Add this to statBases with a value equal to maxEnergy / 100. The amount players see will be the amount you used to have for maxEnergy. This should act the exact same as maxEnergy does
+- energyRechargeRate : See maxEnergy
+   - EnergyShieldRechargeRate : Add this to statBases with a value equal to energyRechargeRate * 0.6. This should act the exact same as energyRechargeRate does
+- All Renderable Hediff stuff not mentioned on [the Shield Hediff page](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) are gone 
 
 ---
 
