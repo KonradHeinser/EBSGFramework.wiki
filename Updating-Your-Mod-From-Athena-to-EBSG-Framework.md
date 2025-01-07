@@ -141,6 +141,7 @@ Changes:
 Added:
 - shatterSound : SoundDef played when the shield shatters
 - shieldBreakExplosion has a bunch of options for explosions that were not mentioned in the changes section, and due to how many there are I recommend taking a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) if you are interested. Alternatively, the explode on removal (or hediff bomb comp) replacement on this page also lists them all
+- noDisplay : Default (False) : Prevents the shield bubble from appearing. This will cause graphicData to be ignored and prevent the vanilla shield appearance
 
 Removed:
 - explosionOnShieldBreak : Code automatically checks this for you now
