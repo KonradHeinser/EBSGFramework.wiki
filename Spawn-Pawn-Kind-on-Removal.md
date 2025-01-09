@@ -9,6 +9,7 @@ This hediff comp allows you to spawn pawns when it is removed. The basic comp st
 
 These are the options you have available to you within the comp:
 - activation : Default (Always) : Determines what situations can trigger the comp. The options are Always, OnDeathOnly, and OnRemovalOnly. OnDeathOnly only works if the hediff is removed on death
+- validSeverity : Can be either a single value or a range (i.e. 0~1.5). If a single value, then the severity must be at or above that value for the comp to activate. If using a range, then the hediff's severity must be in that range for the comp to activate
 - pawnKind : The PawnKindDef to spawn
 - count : Default (1~1) : The number of pawns to spawn. If you want a specific number, you don't need to put a range
 - stage : Default (Adult) : The developmental state to assign to each pawn when made. Options are Newborn, Baby, Child, and Adult
