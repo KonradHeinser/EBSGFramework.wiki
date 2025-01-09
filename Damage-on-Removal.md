@@ -10,6 +10,7 @@ This hediff comp allows you to deal damage to a pawn when the hediff is removed.
 These are the options you have available within the comp:
 - damage : The DamageDef to use
 - amount : Default (-1) : The amount of damage to deal. When left at -1 it looks for the default amount from damage
+- severity : The severity required for the comp to activate. Can be a single value or a range of severities (i.e. 0~1.5). When it's a single value, the severity must be above that value for the comp to activate. If it's a range of values, then the hediff's severity must be within the range to activate
 - minHealthRemaining : Default (0) : The minimum amount of health the part should be left with post-damage. Due to how Rimworld handles damage, values below 1 will destroy the part regardless
 - createFilth : Default (True) : Creates filth when the damage occurs, which is usually blood
 - neverWhenDead : Default (True) : If the hediff is removed automatically upon death, then this prevents it from dealing damage to a corpse. Generally recommended to keep this as True
