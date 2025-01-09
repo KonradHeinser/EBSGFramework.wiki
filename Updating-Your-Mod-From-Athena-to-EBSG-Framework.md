@@ -82,6 +82,12 @@ New Stuff:
 
 ---
 
+[Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
+
+I have not yet reached a point where I am satisfied with my version of this code, but this section will be updated with all usual information once I have something on github that I am satisfied with.
+
+---
+
 [Projectile Impact Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects)
 
 Changes:
