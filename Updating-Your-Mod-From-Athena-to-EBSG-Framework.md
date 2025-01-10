@@ -84,7 +84,27 @@ New Stuff:
 
 [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
 
-I have not yet reached a point where I am satisfied with my version of this code, but this section will be updated with all usual information once I have something on github that I am satisfied with.
+Changes:
+- AthenaFramework.HediffCompProperties_Modular => EBSGFramework.HediffCompProperties_Modular
+- AthenaFramework.CompUsable_HediffModule => EBSGFramework.CompUsable_HediffModule
+- AthenaFramework.CompProperties_UseEffectHediffModule => EBSGFramework.CompProperties_UseEffectHediffModule
+- AthenaFramework.Hediff_Modular => EBSGFramework.Hediff_Modular
+- AthenaFramework.Hediff_ModularAddedPart => EBSGFramework.Hediff_ModularAddedPart
+- AthenaFramework.Hediff_ModularImplant => EBSGFramework.Hediff_ModularImplant
+
+- Athena_InstallModule => EBSG_InstallItem
+   - The job should also properly update the name of what is being installed now
+- statFactors => statFactorOffsets
+   - statFactorOffsets will also now properly add factors to the stage if they don't already exist
+     - statOffsets also received this fix
+
+Added:
+- stageOverlays has gained two new things, both of which are more stat stuff that are set up the same as statFactors and statOffsets. Both of the occur before the offsets for the current StageOverlay
+   - statFactors : statFactors now multiplies existing factors instead of adding to them
+   - statOffsetFactors : Multiplies existing statOffsets
+
+Removed:
+- additionalGraphics : Render nodes are a more ideal way of rendering things
 
 ---
 
