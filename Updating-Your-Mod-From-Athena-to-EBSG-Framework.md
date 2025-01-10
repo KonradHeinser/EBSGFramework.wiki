@@ -93,7 +93,7 @@ Changes:
 - AthenaFramework.Hediff_ModularImplant => EBSGFramework.Hediff_ModularImplant
 
 - Athena_InstallModule => EBSG_InstallItem
-   - The job should also properly update the name of what is being installed now
+   - The job should also properly display the name of what is being installed now
 - statFactors => statFactorOffsets
    - statFactorOffsets will also now properly add factors to the stage if they don't already exist
      - statOffsets also received this fix
