@@ -18,6 +18,8 @@ Each hediffToGive represents a new hediff or list of hediffs to apply with diffe
 - bodyParts : A list of body parts to apply to. If empty, it applies to the whole body
 - replaceExisting : Default (False) : If true and the pawn already has the next hediff, that hediff is removed (can trigger this comp on that hediff), and a new version of it is added
 - severity : Default (1) : The severity to give, or add to the existing one if replaceExisting is false
+
+You can also add a tag outside of the hediffsToGive that changes when the comp is allowed to activate
 - validSeverity : Can be either a single value or a range (i.e. 0~1.5). If a single value, then the severity must be at or above that value for the comp to activate. If using a range, then the hediff's severity must be in that range for the comp to activate
 
 ---
