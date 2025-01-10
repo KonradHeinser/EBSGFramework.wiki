@@ -10,6 +10,7 @@ This ability comp allows you to set up abilities that can only be used in certai
 There are two options that allow you to alter when the gizmo is usable/visible
 - disableGizmo : Default (True) : Checks the caster conditions, and if any of them fail then the gizmo is unusable. Generally recommended to leave this as true
 - hideGizmo : Default (False) : Hides the gizmo when it's disabled
+- noMessage : Default (False) : Prevents the message from popping up when the player clicks on an invalid pawn or the AI fails mid-cast. Unfortunately, due to the way that Ludeon coded abilities, you'll need to set this to True if you do have an enemy AI that can cast this ability, and said ability is likely to be cast be multiple pawns at once
 
 ---
 
