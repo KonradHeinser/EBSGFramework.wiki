@@ -36,6 +36,7 @@ Other Updates
    - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
    - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people), and it can also check for roofing and specific FactionDefs
+   - Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained validSeverity, a float or range of floats that restricts when the comp can activate
    - The [Various Explosive Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) gained multiplyRadiusBySeverity and multiplyDamageBySeverity
 
 [Updating Your Mod From Athena to EBSG Framework](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework)
