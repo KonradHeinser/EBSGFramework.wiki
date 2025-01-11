@@ -116,6 +116,35 @@ Changes:
 
 ---
 
+[Random Shot](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Shot)
+
+Changes:
+- AthenaFramework.Verb_RandomShot => EBSGFramework.Verb_RandomShot
+- AthenaFramework.RandomShotExtension => EBSGFramework.RandomShotExtension
+
+- projectiles technically had two changes, but the way you want to manage them is up to you.
+   - Simple update : probability => weight
+   - Slightly more involved update :
+
+```
+                <projectiles>
+                    <li>
+                        <projectile>ProjectileDefName</projectile>
+                        <probability>1</probability>
+                    </li>
+                </projectiles>
+```
+
+=>
+
+```
+                <projectiles>
+                    <ProjectileDefName>1</ProjectileDefName>
+                </projectiles>
+```
+
+---
+
 [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
 
 Changes:
