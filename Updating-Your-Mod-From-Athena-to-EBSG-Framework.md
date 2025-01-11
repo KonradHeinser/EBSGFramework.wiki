@@ -116,6 +116,14 @@ Changes:
 
 ---
 
+[Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails) (aka CompProperties_ProjectileTrail)
+
+This will not be ported into EBSG Framework because vanilla Rimworld code already has stuff for it, namely:
+- CompProperties_ProjectileEffecter
+- CompProperties_MoteEmitter
+
+---
+
 [Random Shot](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Shot)
 
 Changes:
