@@ -4,6 +4,8 @@ This verb and extension allow you to add some randomness to your weapon's attack
         <verbClass>EBSGFramework.Verb_RandomShot</verbClass>
 ```
 
+projectiles is a list of projectiles that uses the defName for the tags, and the weight of the selection between
+
 ```
         <modExtensions>
             <li Class="EBSGFramework.RandomShotExtension">
@@ -14,5 +16,3 @@ This verb and extension allow you to add some randomness to your weapon's attack
         </modExtensions>
 
 ```
-
-projectiles is a list of projectiles that uses the defName for the tags, and the weight of the selection between
