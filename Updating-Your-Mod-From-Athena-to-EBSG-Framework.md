@@ -88,7 +88,7 @@ Changes:
 - AthenaFramework.HediffCompProperties_Modular => EBSGFramework.HediffCompProperties_Modular
 - AthenaFramework.CompUsable_HediffModule => EBSGFramework.CompUsable_HediffModule
 - AthenaFramework.CompProperties_UseEffectHediffModule => EBSGFramework.CompProperties_UseEffectHediffModule
-   - requiredCapacity should be able to accept negative values properly now
+   - requiredCapacity should be able to handle negative values properly now
 - AthenaFramework.Hediff_Modular => EBSGFramework.Hediff_Modular
 - AthenaFramework.Hediff_ModularAddedPart => EBSGFramework.Hediff_ModularAddedPart
 - AthenaFramework.Hediff_ModularImplant => EBSGFramework.Hediff_ModularImplant
