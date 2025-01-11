@@ -23,6 +23,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage) : Thing Comp that causes a hediff to be applied when the thing is damaged
    - [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) : Hediff stuff that allows you to make hediffs that can be installed and uninstalled with items
    - [Projectile Impact Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects) : Thing comp to cause a projectile to have some extra visual effects when it impacts
+   - [Random Shot](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Shot) : Verb that allows for some randomness in what gets shot out of a weapon
    - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
    - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) : Hediff comp that removes the hediff when the severity is over a specified value or within the specified range(s)
    - [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) : Variant of the vanilla shield comp that has some extra options available in it
