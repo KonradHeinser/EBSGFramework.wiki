@@ -64,6 +64,9 @@ This example adds a damaged kidney hediff, which causes one of the pawn's [kidne
                 <hediffsToApply>
                     <li>
                         <hediff>EBSG_DamagedKidney</hediff>
+                        <bodyParts>
+                            <li>Kidney</li>
+                        </bodyParts>
                     </li>
                 </hediffsToApply>
             </li>
