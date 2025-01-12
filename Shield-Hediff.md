@@ -31,6 +31,7 @@ These are the options that influence how energy works:
 ---
 
 These options alter when the shield will actually try to stop damage. If the damage isn't allowed by any of these, then energy generally isn't changed, but the damage also isn't absorbed or mitigated
+- onlyBlockWhileDraftedOrHostile : Default (False) : Causes the shield to only block things if the pawn has attacked in the last 1000 ticks, is drafted, or has a hostile mental state
 - blocksRangedDamage : Default (True) : Allows the shield to block ranged attacks
 - blocksExplosions : Default (True) : Allows the shield to block explosive attacks
 - blocksMeleeDamage : Default (False) : Allows the shield to block melee attacks
