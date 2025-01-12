@@ -28,7 +28,7 @@ The thresholds are 5, 30, and 60 days with the normal severities-->
 
 And that's all you really need to make a dependency hediff. The framework does have some defaults/templates you can use if you so desire. These can be found in [DependencyHediffs.xml](https://github.com/KonradHeinser/EBSGFramework/blob/main/1.4/Defs/DependencyHediffs.xml). In the gene, you can reference one of the defNames if you just want to use the hediff directly, or create your own using the base as a parent if you want the same stages.
 
-It's important to note that the label of the hediff won't matter in this case as the hediff will overwrite whatever it has with the gene's label.
+It's important to note that the label of the hediff won't matter in this case as the hediff will overwrite whatever it has with the gene's label. Also, in the event that you do not use one of the defaults, you'll need to make [your own to create a mood debuff curve](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Mood-by-Hediff-Severity) as the pawn goes too long without ingesting the item.
 
 ---
 
