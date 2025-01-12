@@ -241,6 +241,7 @@ Changes:
                 <shieldBreakExplosion>
                     <damageDef>EMP</damageDef>
                     <radius>3.9</radius>
+                    <extraGasType>None</extraGasType>
                 </shieldBreakExplosion>
 ```
 
