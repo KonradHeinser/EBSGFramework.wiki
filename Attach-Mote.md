@@ -14,6 +14,7 @@ These are the options available within the comp:
 - staticBrightness : Default (1) : A static option for the A portion of RGBA
 - displayWhileDowned : Default (False) : Stops the mote when the pawn is considered downed
 - rotateWithPawn : Default (True) : Allows direction reliant motes to rotate as the pawn rotates
+- scaleMoteWithSize : Default (False) : Makes the mote's scale equal to the pawn's body size. Due to how motes are handled, this will not work if the mote's growth rate is not left at 0
 
 ---
 
