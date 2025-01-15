@@ -37,9 +37,11 @@ Other Updates
    - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
    - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
    - [Thought Mood by Hediff Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Mood-by-Hediff-Severity) : Allows for the creation of thoughts that evaluate a curve based on a designated hediff's severity to find what mood effect it should have
-   - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
+
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people), and it can also check for roofing and specific FactionDefs. It also gained noMessage to give modders a way to stop the message altogether (mostly useful the ai may use the ability and the game generates the message when it shouldn't
+   - [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote) has a new option for scaling with the pawn's body size
    - [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained validSeverity, a float or range of floats that restricts when the comp can activate
+   - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
    - The [Various Explosive Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) gained multiplyRadiusBySeverity and multiplyDamageBySeverity
 
 [Updating Your Mod From Athena to EBSG Framework](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework)
