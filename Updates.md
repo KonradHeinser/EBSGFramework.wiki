@@ -33,7 +33,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 Other Updates
    - [Damage on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-on-Removal) : Hediff comp that deals damage to the pawn when it's removed
-   - [Force Starting Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs) : Forces the startingHediffs in the PawnKindDef to apply for newborns as well. This was made because it turns out that mechs that are gestated are technically newborns, and as such can't gain startingHediffs without direct intervention
+   - [Force Starting Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs) : Mod extension that forces the startingHediffs in the PawnKindDef to apply for newborns as well. This was made because it turns out that mechs that are gestated are technically newborns, and as such can't gain startingHediffs without direct intervention
    - [Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage) : Hediff comp that allows for making the hediff invisible during certain stages. Normal Rimworld stuff prevents hediffs from becoming invisible again unless a comp overrides it
    - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
    - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
