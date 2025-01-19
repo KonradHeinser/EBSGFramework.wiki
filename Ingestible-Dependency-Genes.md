@@ -89,6 +89,13 @@ To specify what to consume, you get two lists, validThings and validCategories. 
 	</modExtensions>
 ```
 
+In some cases, your hediff may not follow the format the code expects. If your hediff doesn't start causing negative effects until after the second stage or you only want the later ones to be viewed as notable, adding minSatisfySeverity will make it so the hediff only looks at stages with a minSeverity greater than that for generating descriptions and for when the job giver send the pawn off to find an ingestible:
+
+```
+                <minSatisfySeverity>0.9</minSatisfySeverity>
+```
+
+
 The final thing of note is the descriptionOverride, which overrides the hediff's automatic description addon. You should only use this if you really don't like the hediff description generated, or are using a severity comp other than HediffCompProperties_SeverityPerDay. Your override won't be able to access pawn names or pronouns, and will not be able to have colored text automatically, so this is only recommended if you are really sure you want to override the description:
 
 ```
