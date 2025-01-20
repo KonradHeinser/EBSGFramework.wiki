@@ -181,7 +181,7 @@ Changes:
 - AthenaFramework.CompProperties_ShieldEquipment => EBSGFramework.CompProperties_ShieldEquipment
 - consumeOverdamage => reduceDamagePostDestroy
 - energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
-- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to 0 or lower, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to a value below 0, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
    - energyModifier => factor
    - blocksRangedDamage => ranged
    - blocksExplosions => explosions
@@ -226,7 +226,7 @@ Changes:
 - consumeOverdamage => reduceDamagePostDestroy
 - energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
 - affectedByStats : Defaults to False instead of True
-- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to 0 or lower, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to a value below 0, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
    - energyModifier => factor
    - blocksRangedDamage => ranged
    - blocksExplosions => explosions
