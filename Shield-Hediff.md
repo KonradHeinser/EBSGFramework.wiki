@@ -35,6 +35,7 @@ These options alter when the shield will actually try to stop damage. If the dam
 - blocksRangedDamage : Default (True) : Allows the shield to block ranged attacks
 - blocksExplosions : Default (True) : Allows the shield to block explosive attacks
 - blocksMeleeDamage : Default (False) : Allows the shield to block melee attacks
+- immuneDamageDefs : A list of DamageDefs that can be blocked by the shield, and won't cause energy loss when blocked
 - blockedDamageDefs : A list of DamageDefs that can be blocked by the shield. If this is in use, then all DamageDefs not on the list won't be blocked
 - ignoredDamageDefs : A list of DamageDefs that won't be blocked by the shield. If blockedDamageDefs is being used, this is not needed
 - shatterOn : A list of DamageDefs that will cause the shield to shatter immediately. This means the energy will be reduced to 0, the resetDelay will begin, and any post-shatter effects will occur
