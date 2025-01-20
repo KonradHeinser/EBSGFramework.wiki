@@ -23,7 +23,7 @@ These are the options that influence how energy works:
 - reduceDamagePostDestroy : Default (False) : Causes the shield to still reduce damage when destroyed based on how much energy was left. If blockOverdamage is True, this is ignored, and if both blockOverdamage and this are False, then a hit that destroys the shield will act as though the shield never existed
 - damageInfoPacks : A special list of special items that multiply how much energy specific damage types use up when blocked. Each applicable factor multiplies the energyPerDamageModifier
    - damageDef : The DamageDef to look for
-   - factor : Default (1) : How much to multiply energyPerDamageModifier by
+   - factor : Default (1) : How much to multiply energyPerDamageModifier by. If set to a value below 0, then the damage pack instead causes the shield to ignore the damage
    - ranged : Default (True) : If False, ranged versions of the damage will be ignored
    - explosions : Default (True) : If False, explosive versions of the damage will be ignored
    - melee : Default (False) : If False, melee versions of the damage will be ignored
