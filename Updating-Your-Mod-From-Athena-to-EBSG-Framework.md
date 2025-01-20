@@ -181,7 +181,7 @@ Changes:
 - AthenaFramework.CompProperties_ShieldEquipment => EBSGFramework.CompProperties_ShieldEquipment
 - consumeOverdamage => reduceDamagePostDestroy
 - energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
-- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to 0 or lower, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
    - energyModifier => factor
    - blocksRangedDamage => ranged
    - blocksExplosions => explosions
@@ -203,6 +203,7 @@ Changes:
 
 
 Added:
+- immuneDamageDefs : A list of DamageDefs that can be blocked by the shield, and won't cause energy loss when blocked
 - onlyBlockWhileDraftedOrHostile : Default (False) : Causes the shield to only block things if the pawn has attacked in the last 1000 ticks, is drafted, or has a hostile mental state
 - shatterSound : SoundDef played when the shield shatters
 - shieldBreakExplosion has a bunch of options for explosions that were not mentioned in the changes section, and due to how many there are I recommend taking a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) if you are interested. Alternatively, the explode on removal (or hediff bomb comp) replacement on this page also lists them all
@@ -225,7 +226,7 @@ Changes:
 - consumeOverdamage => reduceDamagePostDestroy
 - energyPerDamageModifier : This technically hasn't changed, but the alterations to how energy max and recharge are set (see Removed) mean you should still test out your shield to be sure this is working as expected. You will likely need to make your values 1% of their current values
 - affectedByStats : Defaults to False instead of True
-- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use
+- damageInfoPacks had changes to the names of things inside it to hopefully make it easier to use. The melee/ranged/explosions stuff also acts differently. Instead of replacing the standard checks the comp makes, they determine when the factor applies to the energy cost. If the factor is set to 0 or lower, then the damage pack will cause the shield to ignore the damage completely, resulting in the pawn getting damaged without the shield losing energy. Also fixed the bug where the factor never impacted energy loss
    - energyModifier => factor
    - blocksRangedDamage => ranged
    - blocksExplosions => explosions
@@ -248,6 +249,7 @@ Changes:
 
 
 Added:
+- immuneDamageDefs : A list of DamageDefs that can be blocked by the shield, and won't cause energy loss when blocked
 - onlyBlockWhileDraftedOrHostile : Default (False) : Causes the shield to only block things if the pawn has attacked in the last 1000 ticks, is drafted, or has a hostile mental state
 - shatterSound : SoundDef played when the shield shatters
 - shieldBreakExplosion has a bunch of options for explosions that were not mentioned in the changes section, and due to how many there are I recommend taking a look at the [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment) if you are interested. Alternatively, the explode on removal (or hediff bomb comp) replacement on this page also lists them all
