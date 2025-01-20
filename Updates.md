@@ -34,7 +34,6 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 Other Updates
    - [Damage on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-on-Removal) : Hediff comp that deals damage to the pawn when it's removed
    - [Force Starting Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs) : Mod extension that forces the startingHediffs in the PawnKindDef to apply for newborns as well. This was made because it turns out that mechs that are gestated are technically newborns, and as such can't gain startingHediffs without direct intervention
-   - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) had a bug fixed where ingredients weren't being checked properly, and gained minSatisfySeverity to override what the hediff picks by default
    - [Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage) : Hediff comp that allows for making the hediff invisible during certain stages. Normal Rimworld stuff prevents hediffs from becoming invisible again unless a comp overrides it
    - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
    - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
@@ -43,6 +42,7 @@ Other Updates
    - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) can now restrict to only hostiles, only non-player, only player, and only non-faction (usually just animals and wild people), and it can also check for roofing and specific FactionDefs. It also gained noMessage to give modders a way to stop the message altogether (mostly useful the ai may use the ability and the game generates the message when it shouldn't
    - [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote) has a new option for scaling with the pawn's body size
    - [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained validSeverity, a float or range of floats that restricts when the comp can activate
+   - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) had a bug fixed where ingredients weren't being checked properly, and gained minSatisfySeverity to override what the hediff picks by default
    - [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) can now save the cooldown
    - The [Various Explosive Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) gained multiplyRadiusBySeverity and multiplyDamageBySeverity
 
