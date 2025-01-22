@@ -14,7 +14,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Q1 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
+ - January 21, 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
    - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
    - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) : Alters outgoing and incoming damage based on the stats of the attacker and/or the victim. Can be attached to genes, weapons, pawn races, and pawn kinds
