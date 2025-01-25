@@ -193,7 +193,7 @@ Second, this is a list of some of the vanilla conditionals that may be useful. T
 
 Keep in mind that the above list is not remotely close to being robust. It only contains conditionals that I have personally found useful for AI stuff, but you may find others that can help your particular case. Looking through various think trees that handle abilities may help you find some others, or if you're feeling particularly dangerous you can [decompile the vanilla code to try to find some other options](https://www.rimworldwiki.com/wiki/Modding_Tutorials/Decompiling_source_code)
 
-And finally, this framework adds a few more conditionals that you can use that were missing from vanilla, or not as robust as I like. While the think nodes included above are usable without this framework, these ones will require the framework be enabled. These ones are structured the same as the ones I mentioned above, but by this point I'm going to assume that you understand how to deal with things like thresholds and null defaults that obviously need to be filled:
+And finally, this framework adds a bunch of new conditionals that you can use that were either missing from vanilla or not as robust as I like. While the think nodes included above are usable without this framework, these ones will require the framework be enabled. These ones are structured the same as the ones I mentioned above, but by this point I'm going to assume that you understand how to deal with things like thresholds and null defaults that obviously need to be filled:
 
  - EBSGFramework.ThinkNode_ConditionalAboveMood : Checks if the pawn's mood is above the threshold
    - minMood : Default (0.5) : The minimum threshold mood needs to be at to allow this condition to pass
@@ -232,6 +232,8 @@ And finally, this framework adds a few more conditionals that you can use that w
    - onlyHostiles : Default (True) : Only allows pawns that are hostile to this pawn
    - onlyInFaction : Default (False) : Only allows pawns that are not hostile to this pawn. Does not work with onlyHostiles
    - autoSearch : Default (True) : If the pawn is not currently targeting something, this will cause the pawn to look at the closest viable pawn
+- EBSGFramework.ThinkNode_ConditionalNearbyCover : Checks the cover around the pawn to see if the total cover score is equal to or greater than the value you set. If you aren't sure what value to set, I recommend adding a [record passage](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#record-passage) inside of your condition to see when it does and does not succeed
+  - cover : Default (4) : The minimum score to pass
 
 ---
 
