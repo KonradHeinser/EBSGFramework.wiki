@@ -118,6 +118,7 @@
   - [Making Your Own Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Making-Your-Own-Stats)
 
 # [Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Things)
+- [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension)
 - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability)
 - [Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage)
