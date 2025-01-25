@@ -20,8 +20,10 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Offset Needs Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Offset-Needs-Ability) : Ability comp that offsets the need level of all need defs you specify. Includes option for multiplying specific offsets by a stat value
 - [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) : Bombardment type ability with a lot of the same customization as [burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) and [blast](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) attacks
 - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) : Ability that acts like a mix of jumping and teleportation to make it possible to throw pawns around. Will not work on non-pawns
+- [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs) : Remove more than one hediff at a time
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Removes an item directly from a pawn's inventory
-- [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
+- [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
 - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : Causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
+- [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
