@@ -7,12 +7,13 @@ These classes can be applied to ThoughtDefs to apply various moods and effects. 
         </modExtensions>
 ```
 
- - [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) : Makes it so everyone feels specific emotions about the carrier of a gene/genes, or create a xenophobic/philic gene
- - [People in the Colony](https://github.com/KonradHeinser/EBSGFramework/wiki/People-in-the-Colony) : Make thoughts similar to Reclusive
- - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Causes thoughts to receive multipliers to their values based on the gene
- - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : Sets stage based on the amount of nearby water
- - [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept) : Creates moods based on the trees the pawn sees without making them care about trees being chopped down
- - [Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts) : Create thoughts where an individual has opinions about other genes or xenotypes
+- [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes) : Makes it so everyone feels specific emotions about the carrier of a gene/genes, or create a xenophobic/philic gene
+- [People in the Colony](https://github.com/KonradHeinser/EBSGFramework/wiki/People-in-the-Colony) : Make thoughts similar to Reclusive
+- [Thought Mood by Hediff Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Mood-by-Hediff-Severity) : Allows for the creation of thoughts that evaluate a curve based on a designated hediff's severity to find what mood effect it should have
+- [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes) : Causes thoughts to receive multipliers to their values based on the gene
+- [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) : Sets stage based on the amount of nearby water
+- [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept) : Creates moods based on the trees the pawn sees without making them care about trees being chopped down
+- [Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts) : Create thoughts where an individual has opinions about other genes or xenotypes
 
 
 ---
