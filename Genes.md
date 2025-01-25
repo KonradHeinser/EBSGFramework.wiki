@@ -4,6 +4,7 @@ Despite genes being the main thing I work with, and being part of the framework'
 - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age) : Adds an additional multiplier to fertility based on more curves. Read [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) first
 - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
 - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes) : Genes that apply effects based on the environment
+- [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Alters what the pawn produces when butchered
 - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest
 - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) : Tag in the EBSG Extension which allows for making genes conflict with specific genes without making a dedicated exclusion tag
 - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) : Create bloodclotting variants with different intervals and tend quality than the normal one
