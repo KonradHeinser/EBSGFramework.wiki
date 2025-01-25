@@ -14,6 +14,10 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
+ - Soonish, 2025
+   - [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) : Various stats a mechanitor has that alter the stats of their mechanoids
+   - [Gender by Age Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes) : Addition to the EBSG Extension that allows for altering the carrier's gender by age, or just set a static one
+
  - January 21, 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
    - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
