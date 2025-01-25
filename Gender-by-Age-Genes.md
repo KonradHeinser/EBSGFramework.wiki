@@ -17,9 +17,9 @@ The genderByAge is a special list that uses the Gender as the tag name, with the
 Mini Demonstrations:
 
 ```
-                    <None>0~20</None> <!--No changes occur for the first 30 years. Generally no point in this because it's implied as long as no other -->
-                    <Female>30</Female> <!--Ensures the pawn's age is Female when their age passes 30-->
-                    <Male /> <!--Always Male as soon as this point in the list is reached due to none of the conditions before it were met. If the only one on the list, it's always this-->
+<None>0~20</None> <!--No changes occur for the first 30 years. Generally no point in this because it's implied as long as no other -->
+<Female>30</Female> <!--Ensures the pawn's age is Female when their age passes 30-->
+<Male /> <!--Always Male as soon as this point in the list is reached due to none of the conditions before it were met. If the only one on the list, it's always this-->
 ```
 
 Note: If the gene is removed, it will not reset the pawn's gender to whatever it was before adding
