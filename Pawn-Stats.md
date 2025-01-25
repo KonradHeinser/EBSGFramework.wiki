@@ -1,5 +1,10 @@
 These are stats that pawns have that can be edited with things like hediffs, traits, and genes.
 
+[The Mechanitor Stats page](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) is where I list out the many stats stats a mechanitor has that alter the stats of their mechanoids
+
+
+---
+
 ### Misc Stats
 
  - EBSG_PawnGestationSpeed : Default (1) : Min (0.001) : Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.
