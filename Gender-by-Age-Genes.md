@@ -2,6 +2,9 @@ This portion of the EBSG Extension allows for altering the gender of the pawn th
 
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <exclusionTags> <!--Not required, but recommended in all but a few very specific cases-->
+            <li>EBSGGenderChange</li>
+        </exclusionTags>
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <genderByAge>
@@ -23,6 +26,7 @@ Mini Demonstrations:
 ```
 
 Note: If the gene is removed, it will not reset the pawn's gender to whatever it was before adding
+Note 2: If only one item is put on the list, then that gender will be treated as a static gender. If no range is given, then this gender will be set only once (when the gene is added), allowing it to be overridden by anything else. If a range is given, even if said range is 0~9999, then the pawn's gender will be checked every in-game hour to ensure the pawn is still the expected gender, assuming the pawn's age is within the range
 
 ---
 
