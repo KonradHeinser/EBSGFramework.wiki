@@ -10,13 +10,13 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - Q1-Q2 2025 : Major Update 7 : Something I'm sure
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
-   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location near the caster/target
 
 ---
 
  - Soonish, 2025
    - [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) : Various stats a mechanitor has that alter the stats of their mechanoids
    - [Gender by Age Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes) : Addition to the EBSG Extension that allows for altering the carrier's gender by age, or just set a static one
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location between the caster/target
 
  - January 21, 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
