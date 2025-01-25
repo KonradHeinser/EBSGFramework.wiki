@@ -261,6 +261,8 @@ The jobGivers I mention here usually only have one tag in common, ability, and t
    - expiryInterval : Default (500) : How long until the job expires automatically. Unless you have a long warmup time, this probably shouldn't be touched
    - maxRegions : Default (50) : The max regions for the cast position request. Unless you are really confident this needs changed, this should probably remain at the default
  - EBSGFramework.JobGiver_AITeleportEscapeEnemies : Variation of JobGiver_AIJumpEscapeEnemies that uses with the vanilla teleport comp instead of the jump verb
+ - EBSGFramework.JobGiver_AICastHostileAbilityBetween : Casts an ability between the caster and the target. The ability needs to be able to target locations for this giver to work, and may frequently fail in environments with more obstacles
+   - percentage : Default (0.5) : A value between 0 and 1 exclusive that determines where in the line between the caster and the target to try to cast the skill. 0.5 attempts to cast the ability exactly half way between 
 
 Partial example from one of the superhero genes. Blood Infusement is a hediff that applies benefits to the caster, and this portion of the think tree made the pawn automatically refresh the hediff with their ability (assuming they had it) whenever it dropped below a severity of 3.5 (normally checks for above, but invert causes it to check for below 3.5 severity)
 
