@@ -20,7 +20,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
  - January 21, 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
 
-   - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Allows for altering what the pawn produces when butchered
+   - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Alters what the pawn produces when butchered
    - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) : Alters outgoing and incoming damage based on the stats of the attacker and/or the victim. Can be attached to genes, weapons, pawn races, and pawn kinds
    - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) : A variation of [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) that gives an ability to the equipper without limiting use
    - [Explode on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : A new addition to the various explosion hediff comps that causes an explosion when removed
