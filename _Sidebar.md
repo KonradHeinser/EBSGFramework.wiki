@@ -85,7 +85,7 @@
 - [Hediffs While in Severity Ranges](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-in-Severity-Ranges)
 - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill)
 - [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration)
-- [Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage)
+- [Make Hediff Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage)
 - [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
 - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives)
 - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities)
