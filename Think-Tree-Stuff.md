@@ -27,7 +27,7 @@ That would change the message to be "This is a new message - thinking pawn's nam
 The node also has additional options that are disabled by default:
  - reportJob : Default (False) : Checks if the pawn has a current job def, and if it does it reports the defName it finds
  - reportStance : Default (False) : Checks the pawn's current stance (i.e. stance_busy), and if they currently have one it reports it. Has more use for those working on their own C# stuff
- - reportTarget : Default (False) : Reports the current target the pawn has. Unlike most times when this framework's think tree stuff checks for the current target, this won't do any sort of auto searching for a nearby enemy. It will only check for a currently targeted thing
+ - reportTarget : Default (False) : Reports the current target the pawn has
    - autoSearchForTarget : Default (True) : When getting the current target, this allows it to search for a nearby hostile if one isn't actively selected
 
 ---
