@@ -12,6 +12,8 @@ These are the tags available to the comp:
  - thingSpawn : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
  - thingsToSpawn : List version of thingSpawn
 
+Based on modder feedback, this should probably be at the top of your comps list to avoid having the order mess with things. If you're still having issues with it at the top, try shuffling it around in your list to see if there's a spot that works, and if there isn't, let me know.
+
 ---
 
 It is important to note that of everything in this framework, I rate this second most error risky, with the outgoing damage stat winning first place. I do not say that lightly as I know there's an entire system in this framework for [making resource genes without needing to learn C#](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), which for all I know has massive mod incompatibilities that I haven't found yet. If you use this comp, test thoroughly both in vanilla and modded, and if you have a different, more specialized comp that acts similar to this, that may be the better option.
