@@ -18,6 +18,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Gender by Age Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes) : Addition to the EBSG Extension that allows for altering the carrier's gender by age, or just set a static one
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gains a new job giver to cast on a location between the caster/target and a conditional that checks nearby cover
 
+   - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) and [Spawn Pawn Kinds on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) gained staticFaction and should now also default to the pawn kinds faction instead of factionless
    - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) should no longer panic when it encounters beings that are incapable of having genes
 
  - January 21, 2025 : Major Update 6 : Absorbing Some Athena Framework Bits
