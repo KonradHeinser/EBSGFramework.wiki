@@ -57,7 +57,7 @@ Generic examples of a skill stealer (target loses xp while the caster gains xp) 
         </comps>
     </AbilityDef>
 
-    <AbilityDef ParentName="EBSG_TestSelfCastBase">
+    <AbilityDef>
         <defName>CombatLeveler</defName>
         <label>combat leveler</label>
         <description>.</description>
