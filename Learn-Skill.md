@@ -18,9 +18,19 @@ This comp gives three lists that you can use to increase skills. Each item in th
 Generic examples of a skill stealer (target loses xp while the caster gains xp) and a combat leveler (the caster gains xp in shooting and melee, but loses xp in a random other skill). The parents contain nothing relevant beyond basic things to make the abilities cast:
 
 ```
-    <AbilityDef ParentName="EBSG_TestAbilityBase">
+    <AbilityDef>
         <defName>CombatSkillStealer</defName>
         <label>combat skill stealer</label>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLearnSkill">
                 <casterskillsToGiveXP>
@@ -50,6 +60,20 @@ Generic examples of a skill stealer (target loses xp while the caster gains xp) 
     <AbilityDef ParentName="EBSG_TestSelfCastBase">
         <defName>CombatLeveler</defName>
         <label>combat leveler</label>
+        <description>.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+        <targetRequired>False</targetRequired>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>0.9</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLearnSkill">
                 <skillsToGiveXP>
