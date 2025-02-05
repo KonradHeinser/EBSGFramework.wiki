@@ -7,7 +7,7 @@ This ability comp allows you to change the amount of experience a pawn has in va
         </comps>
 ```
 
-This comp gives three lists that you can use to increase skills. Each item in these lists contain two items, a skill (leave blank for a random skill), and the experience change amount. For examples of how these look in the comp, check the abilities at the bottom of this page
+This comp gives three special lists that you can use to increase skills. They use the SkillDef for the tag, and the value inside for the experience. For random skills, use Random instead. For examples of how these look in the comp, check the abilities at the bottom of this page
   - skillsToGiveXP : This is the list applied to both, or just the caster if the target is the caster
   - casterskillsToGiveXP : This list is always applied to the caster
   - targetSkillsToGiveXP : This list is always applied to the target, even if the target is the caster
@@ -15,7 +15,7 @@ This comp gives three lists that you can use to increase skills. Each item in th
 
 ---
 
-Generic examples of a skill stealer (target loses xp while the caster gains xp) and a combat leveler (the caster gains xp in shooting and melee, but loses xp in a random other skill). The parents contain nothing relevant beyond basic things to make the abilities cast:
+Generic examples of a skill stealer (target loses xp while the caster gains xp) and a combat leveler (the caster gains xp in shooting and melee, but loses xp in two other random skills):
 
 ```
     <AbilityDef>
@@ -34,24 +34,12 @@ Generic examples of a skill stealer (target loses xp while the caster gains xp) 
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLearnSkill">
                 <casterskillsToGiveXP>
-                    <li>
-                        <skill>Shooting</skill>
-                        <experience>10000</experience>
-                    </li>
-                    <li>
-                        <skill>Melee</skill>
-                        <experience>10000</experience>
-                    </li>
+                    <Shooting>10000</Shooting>
+                    <Melee>10000</Melee>
                 </casterskillsToGiveXP>
                 <targetSkillsToGiveXP>
-                    <li>
-                        <skill>Shooting</skill>
-                        <experience>-10000</experience>
-                    </li>
-                    <li>
-                        <skill>Melee</skill>
-                        <experience>-10000</experience>
-                    </li>
+                    <Shooting>-10000</Shooting>
+                    <Melee>-10000</Melee>
                 </targetSkillsToGiveXP>
             </li>
         </comps>
@@ -77,17 +65,10 @@ Generic examples of a skill stealer (target loses xp while the caster gains xp) 
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLearnSkill">
                 <skillsToGiveXP>
-                    <li>
-                        <skill>Shooting</skill>
-                        <experience>10000</experience>
-                    </li>
-                    <li>
-                        <skill>Melee</skill>
-                        <experience>10000</experience>
-                    </li>
-                    <li>
-                        <experience>-10000</experience>
-                    </li>
+                    <Shooting>10000</Shooting>
+                    <Melee>10000</Melee>
+                    <Random>-10000</Random>
+                    <Random>-10000</Random>
                 </skillsToGiveXP>
             </li>
         </comps>
