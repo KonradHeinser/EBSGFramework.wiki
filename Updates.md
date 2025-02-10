@@ -14,7 +14,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
 
  - Soonish, 2025
-   - [EBSG Render Nodes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) gained hiddenByLayers, which hides the attachment when apparel is covering certain layers
+   - [EBSG Render Nodes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body#head-attachment-render-node) gained hiddenByLayers, which hides the attachment when apparel is covering certain layers
 
  - February 7, 2025
    - [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) : Various stats a mechanitor has that alter the stats of their mechanoids
