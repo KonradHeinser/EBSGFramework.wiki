@@ -116,6 +116,8 @@ To use the age based stuff for an attachment, you can use the EBSGFramework.Pawn
 The options available in the li. Same as before, these point to the multi-graphic that you want to use for that particular body type, and graphic acts as a default if no other option is available:
 - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
 - hiddenByLayers : A list of ApparelLayerDefs that result in the attachment being hidden. If this is the only thing filled out, then vanilla render node stuff will take over if the apparel layer is not filled
+- relatedBodyPartGroups : List of BodyPartGroupDefs that the apparel must be in to count. If left empty, then only the layer matters
+- apparelExceptions : List of ThingDefs that don't hide the attachment
 - desChild
 - desFemaleChild
 - desMaleChild
