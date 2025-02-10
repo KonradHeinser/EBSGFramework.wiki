@@ -98,6 +98,8 @@ This example replaces the head of the pawn based on the age of the pawn, and whe
     </GeneDef>
 ```
 
+---
+
 ### Head Attachment Render Node
 
 To use the age based stuff for an attachment, you can use the EBSGFramework.PawnRenderNode_EBSGAttachmentHead nodeClass. This requires the li Class to be EBSGFramework.PawnRenderNodeProperties_EBSG, and has all the normal stuff available to head attachments plus most of the same stuff you saw in the extension:
@@ -194,4 +196,17 @@ This example causes pawns to have ears on their head that change based on age
             <li>Ears</li>
         </exclusionTags>
     </GeneDef>
+```
+
+---
+
+### Body Attachment Render Node
+
+This should have all the same options as the head variant, the only difference is the worker and node class:
+
+```
+        <li Class="EBSGFramework.PawnRenderNodeProperties_EBSG">
+          <workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+          <nodeClass>EBSGFramework.PawnRenderNode_EBSGAttachmentBody</nodeClass>
+        </li>
 ```
