@@ -13,7 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
 
- - Soonish, 2025
+ - February 11, 2025
    - [EBSG Render Nodes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body#head-attachment-render-node) gained hiddenByLayers, relatedBodyPartGroups, and apparelExceptions, which hides the attachment when certain apparel is covering certain layers
    - [Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats) is temporarily disabled until I find a way to minimize its performance impact better
 
