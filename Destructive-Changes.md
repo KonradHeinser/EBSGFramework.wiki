@@ -20,3 +20,40 @@ Most explosions in the framework will switch from using a bool system to get exc
 ```
 <exclusions>NonHostiles</exclusions>
 ```
+
+---
+
+Ability comps that use success chance stuff will have a minor chance to them. Instead of all the success chance stuff sitting directly in the comp, they will be in a special item in the comp labelled successChance. For example, the example in [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) changed its comp like so:
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
+                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
+                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
+                <baseSuccessChance>0.75</baseSuccessChance>
+                <casterStatChance>SocialImpact</casterStatChance>
+                <targetStatChance>SocialImpact</targetStatChance>
+                <successMessage>BargainAccepted</successMessage>
+                <failureMessage>BargainRejected</failureMessage>
+            </li>
+        </comps>
+```
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
+                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
+                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
+                <successChance>
+                    <baseSuccessChance>0.75</baseSuccessChance>
+                    <casterStatChance>SocialImpact</casterStatChance>
+                    <targetStatChance>SocialImpact</targetStatChance>
+                    <successMessage>The bargain was accepted</successMessage>
+                    <failureMessage>The bargain was rejected</failureMessage>
+                </successChance>
+            </li>
+        </comps>
+```
+
+Affected comps:
+- [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
