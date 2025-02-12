@@ -23,7 +23,7 @@ Most explosions in the framework will switch from using a bool system to get exc
 
 ---
 
-Ability comps that use success chance stuff will have a minor chance to them. Instead of all the success chance stuff sitting directly in the comp, they will be in a special item in the comp labelled successChance. For example, the example in [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) changed its comp like so:
+The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) will have a minor change to them. Instead of all the success chance stuff sitting directly in the comp, they will be in a special item in the comp labelled successChance. For example, the example on that page changed its comp like so:
 
 ```
         <comps>
@@ -54,6 +54,3 @@ Ability comps that use success chance stuff will have a minor chance to them. In
             </li>
         </comps>
 ```
-
-Affected comps:
-- [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
