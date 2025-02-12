@@ -24,8 +24,8 @@ Optional:
   - casterStatDivides : Default (False) : Normally the stat specified in casterStatChance increases the success chance when it's over 1, but if this is set to True, casterStatChance causes the success chance to decrease the higher the stat is
   - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
   - targetStatMultiplies : Default (False) : Normally the stat specified in targetStatChance causes the success chance to decrease when it's over 1, but if this is set to True, targetStatChance causes the success chance to increase the higher the stat is
-  - successMessage : Optional. Message given if this comp succeeds
-  - failureMessage : Optional. Message given if this comp fails
+  - successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
+  - failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
 
 ---
 
