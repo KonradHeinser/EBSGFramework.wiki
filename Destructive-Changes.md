@@ -54,3 +54,5 @@ The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHe
             </li>
         </comps>
 ```
+
+The old multiply/divide setup has also changed to make it easier to use a wider variety of stats. casterStatDivides changed into casterStatEffect, and targetStatMultiplies changed into targetStatEffect. Instead of a True False situation, it now uses the following options: Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value, and the effects default to the same thing the original booleans would have done.
