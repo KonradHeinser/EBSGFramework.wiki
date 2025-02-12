@@ -128,8 +128,8 @@ This example is far more in-depth, and shows both how basic success chance stuff
                     <baseSuccessChance>0.75</baseSuccessChance>
                     <casterStatChance>SocialImpact</casterStatChance>
                     <targetStatChance>SocialImpact</targetStatChance>
-                    <successMessage>The bargain was accepted</successMessage>
-                    <failureMessage>The bargain was rejected</failureMessage>
+                    <successMessage>BargainAccepted</successMessage>
+                    <failureMessage>BargainRejected</failureMessage>
                 </successChance>
             </li>
         </comps>
