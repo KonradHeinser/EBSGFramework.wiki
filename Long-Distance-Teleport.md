@@ -21,7 +21,7 @@ For your customization tags, you have the below options. It is important to note
 The below customization tags will alter how the teleport itself functions:
   - maxDistance : The maximum distance away from the caster's position that they can teleport
   - requireAllyAtDestination : Default (False) : Tries to find an ally at the map. If you want this to be true then the ability will try to act similar to farskip
-  - bringCorpses : Default (False) : Honestly not sure if anyone would want this, but this will cause the ability to bring valid corpses with the caster. The corpses should follow all the other parameters without issue
+  - bringCorpses : Default (False) : Honestly not sure if anyone would want this, but in theory this will cause the ability to bring valid corpses with the caster. The corpses should follow all the other parameters without issue
   - onlyAllies : Default (True) : Only pawns within the caster's faction will be transferred
 
 ---
