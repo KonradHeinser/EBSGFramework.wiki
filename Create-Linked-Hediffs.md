@@ -19,9 +19,9 @@ These are the tags available for use:
 - successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
   - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
   - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
-  - casterStatDivides : Default (False) : Normally the stat specified in casterStatChance increases the success chance when it's over 1, but if this is set to True, casterStatChance causes the success chance to decrease the higher the stat is
+  - casterStatEffect : Default (Multiply) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
   - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
-  - targetStatMultiplies : Default (False) : Normally the stat specified in targetStatChance causes the success chance to decrease when it's over 1, but if this is set to True, targetStatChance causes the success chance to increase the higher the stat is
+  - targetStatEffect : Default (Divide) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
   - successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
   - failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
 
