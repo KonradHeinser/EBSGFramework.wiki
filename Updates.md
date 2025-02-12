@@ -12,6 +12,8 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
+ - Soonish, 2025
+   - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) gained successChance
 
  - February 11, 2025
    - [EBSG Render Nodes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body#head-attachment-render-node) gained hiddenByLayers, relatedBodyPartGroups, and apparelExceptions, which hides the attachment when certain apparel is covering certain layers
