@@ -16,14 +16,14 @@ These are the tags available for use:
  - hediffOnTarget : Hediff applied to the target. Technically not required if you want to make an ability that only applies a hediff to the caster while the target is alive
  - targetHediffOnBrain : Default (False) : Apply the hediff to the brain instead of the full body
 
-- successChance : A special item that dictates the chance of this comp actually taking effect
-  - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%. This and the below tags aren't needed if you don't want success chance stuff. This only impacts the success of this comp, so if there are other comps attached to the ability they will still take effect, regardless of whether this passes or fails
+- successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
+  - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
   - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
   - casterStatDivides : Default (False) : Normally the stat specified in casterStatChance increases the success chance when it's over 1, but if this is set to True, casterStatChance causes the success chance to decrease the higher the stat is
   - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
   - targetStatMultiplies : Default (False) : Normally the stat specified in targetStatChance causes the success chance to decrease when it's over 1, but if this is set to True, targetStatChance causes the success chance to increase the higher the stat is
-  - successMessage : Optional. Message given if this comp succeeds
-  - failureMessage : Optional. Message given if this comp fails
+  - successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
+  - failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
 
 It is important to note that while I keep saying "until x dies", these hediffs follow standard hediff rules, so things like HediffCompProperties_Disappears will function as normal. The hediffs themselves aren't linked, so it is possible to have the target's hediff go away before the casters, or the reverse. The death of one of the pawns is just another way of causing 
 
