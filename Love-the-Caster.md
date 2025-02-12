@@ -3,15 +3,11 @@ This is a variant of the vanilla word of love that just creates a hediff that ta
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_LoveTheCaster">
-                <psychic>True</psychic> <!--This is optional, and makes psychically deaf pawns immune-->
                 <hediffToApply>InsertHediffDefNameHere</hediffToApply>
-            </li>
-            <li Class="CompProperties_AbilitySocialInteraction"> <!--This creates the log-->
-                <interactionDef>SHG_Psionist_EmpathOpinionManipulation</interactionDef>
             </li>
         </comps>
 
-    <HediffDef ParentName="PsycastHediffBase">
+    <HediffDef>
         <defName>InsertHediffDefNameHere</defName>
         <hediffClass>EBSGFramework.Hediff_LoveTheCaster</hediffClass>
         <targetPrefix>for</targetPrefix>
@@ -32,13 +28,12 @@ This is a variant of the vanilla word of love that just creates a hediff that ta
     </ThoughtDef>
 ```
 
-
 ---
 
 Example from SHG - Just the Psionist. This ability raises the opinion the target has of the caster by 50 for 8 hours.
 
 ```
-    <AbilityDef ParentName="SHGPsionicBase">
+    <AbilityDef Name="PsycastBase">
         <defName>SHG_Psionist_DropTheirGuard</defName>
         <label>drop their guard</label>
         <description>Make another pawn feel more comfortable around this Placater.</description>
@@ -46,17 +41,15 @@ Example from SHG - Just the Psionist. This ability raises the opinion the target
         <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
         <statBases>
+            <Ability_PsyfocusCost>0.0</Ability_PsyfocusCost>
             <Ability_EntropyGain>50</Ability_EntropyGain>
             <Ability_Duration>8000</Ability_Duration>
         </statBases>
         <verbProperties>
             <range>15</range>
-            <verbClass>Verb_CastAbility</verbClass>
             <requireLineOfSight>False</requireLineOfSight>
             <warmupTime>2</warmupTime>
             <targetParams>
-                <canTargetAnimals>False</canTargetAnimals>
-                <canTargetSelf>True</canTargetSelf>
                 <canTargetMechs>False</canTargetMechs>
                 <onlyTargetColonistsOrPrisonersOrSlaves>true</onlyTargetColonistsOrPrisonersOrSlaves>
             </targetParams>
