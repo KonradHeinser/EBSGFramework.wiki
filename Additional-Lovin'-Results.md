@@ -10,6 +10,7 @@ This gene mod extension allows you to set up genes that causes things to happen 
 These are the options available within the extension:
 
 - partnerRequiresOneOf : A list of GeneDefs that the partner must have at least one of. If they do not, then nothing will occur
+- PartnerHasNoneOf : A list of GeneDefs that the partner must lack or nothing will occur
 - gender : The gender the carrier must have for the effects to trigger
 - partnerGender : The gender the partner must have for the effects to trigger
 - filth : The filth to make around the pawn
@@ -30,6 +31,16 @@ The hediff adding stuff works the same as [Hediff Adder's](https://github.com/Ko
 - severity : Default (0.5) : The severity to apply/add to the hediff
 - chance : Default (1) : The chances of the hediff actually being added
 - validAges : If included, the pawn's age must be in the range you specify (i.e. 20~30 requires the pawn be within 20 and 30 years old)
+
+To apply damage to a pawn, these are the options available:
+- damageToSelf : The DamageDef to use
+- damageToSelfAmount : Default (-1) : The amount of damage to deal. If left at -1, it uses the DamageDef's default
+- selfBodyParts : A list of BodyPartDefs to try to limit the damage to. A random one from this list will be picked to damage. If no part can be picked or this is left empty, a completely random part is picked
+- selfDamageChance : Default (1) : The chances of the damage actually occurring
+- damageToPartner : The DamageDef to use
+- damageAmount : Default (-1) : The amount of damage to deal to the partner. If left at -1, it uses the DamageDef's default
+- partnerBodyParts : A list of BodyPartDefs to try to limit the damage to. A random one from this list will be picked to damage. If no part can be picked or this is left empty, a completely random part is picked
+- partnerDamageChance : Default (1) : The chances of the damage actually occurring
 
 ---
 
