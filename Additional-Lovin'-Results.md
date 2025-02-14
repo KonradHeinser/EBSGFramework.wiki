@@ -7,12 +7,17 @@ This gene mod extension allows you to set up genes that causes things to happen 
         </modExtensions>
 ```
 
-These are the options available within the extension:
+These are the options that dictate when the rest of the stuff can occur:
 
 - partnerRequiresOneOf : A list of GeneDefs that the partner must have at least one of. If they do not, then nothing will occur
 - partnerHasNoneOf : A list of GeneDefs that the partner must lack or nothing will occur
 - gender : The gender the carrier must have for the effects to trigger
 - partnerGender : The gender the partner must have for the effects to trigger
+
+
+These are the more generic options available:
+- selfMemory : ThoughtDef that replaces the got some lovin' memory. The ThoughtDef here also needs to be a memory
+- targetMemory : ThoughtDef that replaces the got some lovin' memory. The ThoughtDef here also needs to be a memory
 - filth : The filth to make around the pawn
 - filthCount : The amount of the filth to make
 - spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef tags:
