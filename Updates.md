@@ -13,7 +13,8 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
  - Soonish, 2025
-   - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) gained partnerHasNoneOf to check for genes the partner shouldn't have 
+   - [Damage Over Time (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)) : Ability version of [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) that deals damage to the target while the ability is warming up
+   - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) gained partnerHasNoneOf to check for genes the partner shouldn't have, and some memory replacer fields
    - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) gained successChance
 
  - February 11, 2025
