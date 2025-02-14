@@ -13,6 +13,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 ---
  - Soonish, 2025
+   - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) gained partnerHasNoneOf to check for genes the partner shouldn't have 
    - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) gained successChance
 
  - February 11, 2025
