@@ -10,7 +10,7 @@ This gene mod extension allows you to set up genes that causes things to happen 
 These are the options available within the extension:
 
 - partnerRequiresOneOf : A list of GeneDefs that the partner must have at least one of. If they do not, then nothing will occur
-- PartnerHasNoneOf : A list of GeneDefs that the partner must lack or nothing will occur
+- partnerHasNoneOf : A list of GeneDefs that the partner must lack or nothing will occur
 - gender : The gender the carrier must have for the effects to trigger
 - partnerGender : The gender the partner must have for the effects to trigger
 - filth : The filth to make around the pawn
