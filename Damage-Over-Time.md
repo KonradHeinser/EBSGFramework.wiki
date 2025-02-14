@@ -10,8 +10,8 @@ This hediff comp will cause constant damage for its duration either to its attac
 
 There is no default DamageDef assigned, so the damage tag is always required. These are the other tags attached to the comp:
  - tickInterval : Default (200) : How many ticks there should be between part damagings. There are 60 ticks per second
- - damageAmount : Default (1) : How much damage to deal at the end of each interval
- - armorPenetration : Default (0) : How well it ignores armor
+ - damageAmount : Default (1) : How much damage to deal at the end of each interval. If set to -1, it should default to what the DamageDef lists
+ - armorPenetration : Default (0) : How well it ignores armor. If set to -1, it should default to what the DamageDef lists
  - createFilth : Default (True) : Creates filth (i.e. blood) when the pawn is damaged if true
  - damageAttachedPart : Default (False) : When true, it will damage the part it's attached to if possible
  - bodyParts : List of body parts that are randomly picked from for damaging purposes if damageAttachedPart is false, or there isn't an attached part
