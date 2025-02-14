@@ -21,7 +21,7 @@ These are the options available within the extension:
    - chance : Default (1) : The probability of this actually succeeding
    - color : The color to make the item, if possible to change
    - quality : Default (Normal) : The quality to give the item, if the item uses quality. The options are Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
-- hediffsToApplySelf : A special list of items that can add hediffs to parts, or just add hediffs in general. Both this and hediffsToApplySelf accept the same information
+- hediffsToApplySelf : A special list of items that can add hediffs to parts, or just add hediffs in general. Both this and hediffsToApplyPartner accept the same information
 - hediffsToApplyPartner : A special list of items that can add hediffs to parts, or just add hediffs in general. Both this and hediffsToApplySelf accept the same information
    - hediff : The HediffDef to add. This is required for each li you add for obvious reasons
    - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
