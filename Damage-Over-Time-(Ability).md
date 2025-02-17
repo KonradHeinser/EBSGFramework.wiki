@@ -11,6 +11,7 @@ If you want to apply a DoT after a successful cast, [you can find the hediff ver
 
 These are the options available
 - tickInterval : Default (60) : How many ticks there should be between part damagings. There are 60 ticks per second
+- initialTick : Default (0) : The initial tick to set the damage to. If set equal to tickInterval, then the first damage will occur as soon as the pawn starts casting
 - damageAmount : Default (1) : How much damage to deal at the end of each interval. If set to -1, it should default to what the DamageDef lists
 - armorPenetration : Default (0) : How well it ignores armor. If set to -1, it should default to what the DamageDef lists
 - createFilth : Default (True) : Creates filth (i.e. blood) when the pawn is damaged if true
