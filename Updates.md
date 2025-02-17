@@ -16,6 +16,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Aging Xenotype](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Xenotype) : Gene class that causes a pawn's xenotype to change when they reach a certain age
    - [Damage Over Time (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)) : Ability version of [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) that deals damage to the target while the ability is warming up
    - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) : Gene class that checks various conditions every hour to try to change itself
+   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) had some issues with certain targets, but now it should be happier
    - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) gained partnerHasNoneOf to check for genes the partner shouldn't have, and some memory replacer fields
    - [Push Target](https://github.com/KonradHeinser/EBSGFramework/wiki/Push-Target) gained successChance
 
