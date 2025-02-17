@@ -3,6 +3,7 @@ Despite genes being the main thing I work with, and being part of the framework'
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) : Genes that grant abilities based on certain genes that the pawn does or does not have
 - [Additional Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Fertility-By-Age) : Adds an additional multiplier to fertility based on more curves. Read [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) first
 - [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) : Gene extension that allows you to give pawns additional hediffs when they finish lovin', along with allowing you to spawn things around them
+- [Aging Xenotype](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Xenotype) : Gene class that causes a pawn's xenotype to change when they reach a certain age
 - [Biome Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Biome-Genes) : Genes that apply effects based on the environment
 - [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) : Alters what the pawn produces when butchered
 - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest
@@ -11,6 +12,7 @@ Despite genes being the main thing I work with, and being part of the framework'
 - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) : Alters outgoing and incoming damage based on the stats of the attacker and/or the victim. Can be attached to genes, weapons, pawn races, and pawn kinds
 - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) : Create basic resource genes similar to the Hemogenic one without having to learn C#
 - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension / render node worker that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
+- [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) : Gene class that checks various conditions every hour to try to change itself
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) : Makes it so the pawn uses these curves for their fertility instead of the normal one. HAR compatibility is unknown
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) : Multiplies the chances of a pawn romancing another by specified stats
 - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) : Class for adding hediffs that I made after encountering a major issue with VFE's
