@@ -13,5 +13,3 @@ If you don't plan on changing the ticks, you can shorten the comp to:
 ```
             <li Class="EBSGFramework.CompProperties_AbilityWithCooldown" />
 ```
-
-Code given by GoGaTio
