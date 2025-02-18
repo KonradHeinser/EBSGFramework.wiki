@@ -12,6 +12,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
 
 ---
+ - Soonish, 2025
+   - [Ability With Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-With-Cooldown) : Ability comp that sets the pawn's stance to cooldown after the ability is applied. Code given by GoGaTio 
+
  - February 17, 2025
    - [Aging Xenotype](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Xenotype) : Gene class that causes a pawn's xenotype to change when they reach a certain age
    - [Damage Over Time (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)) : Ability version of [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) that deals damage to the target while the ability is warming up
