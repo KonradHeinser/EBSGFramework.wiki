@@ -25,10 +25,14 @@ This will create a log message every time a pawn reaches that point in the tree 
 That would change the message to be "This is a new message - thinking pawn's name: " followed by the pawn's name.
 
 The node also has additional options that are disabled by default:
- - reportJob : Default (False) : Checks if the pawn has a current job def, and if it does it reports the defName it finds
- - reportStance : Default (False) : Checks the pawn's current stance (i.e. stance_busy), and if they currently have one it reports it. Has more use for those working on their own C# stuff
- - reportTarget : Default (False) : Reports the current target the pawn has
-   - autoSearchForTarget : Default (True) : When getting the current target, this allows it to search for a nearby hostile if one isn't actively selected
+- requiredPawnKindDef : The pawn must have this PawnKindDef to give any output
+- reportJob : Default (False) : Checks if the pawn has a current job def, and if it does it reports the defName it finds
+- reportStance : Default (False) : Checks the pawn's current stance (i.e. stance_busy), and if they currently have one it reports it. Has more use for those working on their own C# stuff
+- reportTarget : Default (False) : Reports the current target the pawn has
+- autoSearchForTarget : Default (True) : When getting the current target, this allows it to search for a nearby hostile if one isn't actively selected
+- reportLord : Default (False) : Checks the pawn's current lord, and reports it if they have one
+- reportMindState : Default (False) : Reports various parts of the pawn's mind state, namely what it has recorded for the enemyTarget, meleeThreat, and duty
+- reportVerb : Default (False) : Reports the pawn's current verb. If the pawn has a current target, or autoSearchForTarget is set to True, the code will try to use that as a reference for getting the verb
 
 ---
 
