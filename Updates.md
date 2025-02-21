@@ -14,7 +14,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 ---
  - Soonish, 2025
    - [Ability With Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-With-Cooldown) : Ability comp that sets the pawn's stance to cooldown after the ability is applied. Credit to GoGaTio for most of the code
-   - [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Propjectile-Burst) : Ability comp [absorbed and improved from Athena](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework) that allows you to make abilities that launch projectiles in a burst rather than just a single one
+   - [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) : Ability comp [absorbed and improved from Athena](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework) that allows you to make abilities that launch projectiles in a burst rather than just a single one
 
  - February 17, 2025
    - [Aging Xenotype](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Xenotype) : Gene class that causes a pawn's xenotype to change when they reach a certain age
