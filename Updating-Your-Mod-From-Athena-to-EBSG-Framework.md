@@ -82,6 +82,18 @@ New Stuff:
 
 ---
 
+[Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) (AKA [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities))
+
+Changes:
+- AthenaFramework.CompProperties_AbilityLaunchProjectileBurst => EBSGFramework.CompProperties_AbilityLaunchProjectileBurst
+- Fixed the comp being unable to target locations
+- Fixed the comp having issues saving target. Not sure if it was an issue a lot of people were encountering, but it was one I was having
+
+Added:
+- immediateLaunch : Default (True) : Sets whether the first shot occurs immediately after the warmup is finished, or after one ticksBetweenShots interval has passed
+
+---
+
 [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
 
 Changes:
