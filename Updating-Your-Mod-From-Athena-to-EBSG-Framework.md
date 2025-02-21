@@ -2,6 +2,8 @@ This mod page is dedicated to just giving the quick version of how you update yo
 
 If a comp/extension is not listed below, then it was not integrated due to either it not being something I'm interested in, or I did not find the code in question reliable enough to want to consider adding to the framework. If a part of a comp or extension isn't mentioned on this page, that means there was no change to that part that requires you to do something:
 
+Credit to the base of most of this code goes to SmartKar
+
 ---
 
 [Butchery Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Butchery-Changing-Genes) (Replaces [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops) (GeneButcherProductExtension if you're using crtl + f to find stuff on this page))
