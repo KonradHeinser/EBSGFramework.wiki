@@ -10,9 +10,6 @@ This ability comp will alter the target's genes by adding and/or removing genes 
 These are the options available in the comp:
 - removeGenesFromOtherLists : Default (true) : While true, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this
 - inheritable : Default (true) : Dictates if the genes created are inherited. Individual sets can override this
-- delayTicks : Default (10) : If this is just something you want the pawn to use when spawned, the default is good. Otherwise, you can create a delay for activation. The minimum is 10
-- minSeverity : Default (0) : Causes the comp to only activate if the hediff's severity is over this value
-- maxSeverity : Default (999) : See above, but below this value
 - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
 - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
 - geneSets : Special list of items that determines the random options available
