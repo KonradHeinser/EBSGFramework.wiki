@@ -51,8 +51,6 @@ This example adds a damaged kidney hediff, which causes one of the pawn's [kidne
         <label>damaged kidney</label>
         <geneClass>EBSGFramework.HediffAdder</geneClass>
         <description>There was a description here.</description>
-        <displayCategory>EBSG_BodyParts</displayCategory>
-        <iconPath>EBSG/Gene_DamagedKidney</iconPath>
         <displayOrderInCategory>0.1</displayOrderInCategory>
         <biostatMet>1</biostatMet>
         <exclusionTags><li>EBSG_Kidney</li></exclusionTags>
