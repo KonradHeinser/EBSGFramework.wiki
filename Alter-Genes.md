@@ -8,14 +8,15 @@ This ability comp will alter the target's genes by adding and/or removing genes 
 ```
 
 These are the options available in the comp:
-- removeGenesFromOtherLists : Default (true) : While true, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this
-- inheritable : Default (true) : Dictates if the genes created are inherited. Individual sets can override this
+- removeGenesFromOtherLists : Default (True) : While true, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this
+- inheritable : Default (True) : Dictates if the genes created are inherited. Individual sets can override this
 - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
 - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
+- showMessage : Default (False) : If the pawn is in the player's faction, this makes causes a message to be sent on successful alteration
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-  - reverseInheritence : Default (false) : This set does the reverse of what the inheritable tag says
-  - alwaysRemoveGenes : Default (false) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
+  - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
+  - alwaysRemoveGenes : Default (False) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
   - geneSet : The list of GeneDefs to apply
 
 ---
