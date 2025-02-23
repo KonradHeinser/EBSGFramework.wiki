@@ -1,13 +1,8 @@
-I'd like to start by explaining what brought this around, since I like to think it helps with understand what this comp's purpose is. This started due to an issue I had with Superhero Genes growing far more than initially planned. The Villains and Stereotypes add-on sought to add a powerful enemy faction that used super genes, which required a bunch of xenotypes. Then I started making super powers, and the number of xenotypes I would have had to make increased even more, which would flood the xenotype list. 7 Basic supers, 7 combative mancers, 6 support xenotypes, and so on. The solution was to make something that would add a whole list of genes randomly chosen from one of my lists. Thus was born the GainRandomGeneSet comp.
-
-In short, this can be used to add a bunch of genes to a pawn post spawn with just one hediff. It was set up to create a random "xenotype", but I've also used it to add singular genes with items, which looked kinda like this.
+This hediff comp allows you to create hediffs that alter a pawn's genes, usually randomly:
 
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_GainRandomGeneSet">
-                <alwaysAddedGenes>
-                    <li>SuperHeroBase</li>
-                </alwaysAddedGenes>
             </li>
         </comps>
 ```
@@ -31,81 +26,37 @@ These are all the tags that can be added to the comp:
 
 ---
 
-Adapted example from Superhero Genes - Villains and Stereotypes, specifically the gene randomizer for combative mancers.
+This example gives the pawn a gene that will help them avoid dying more easily. If the pawn has one of the genes already, then that gene set creates a chance for nothing to happen (i.e. a pawn with super fast wound healing will have a 70% chance of having nothing happen):
 
 ```
-    <HediffDef ParentName="SHG_XenotypeRandomizerHediff">
-        <defName>SHG_RandomMundaneMancer</defName>       
+    <HediffDef>
+        <defName>ResistDeathGene</defName>       
+        <label>resist death hediff</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_GainRandomGeneSet">
-                <alwaysRemovedGenes>
-                    <li>SHG_RandomMundaneMancer</li>
-                </alwaysRemovedGenes>
+                <removeGenesFromOtherLists>False</removeGenesFromOtherLists>
                 <geneSets>
-                    <li> <!--Electromancer-->
+                    <li>
+                        <weightOfGeneSet>0.1</weightOfGeneSet>
                         <geneSet>
-                            <li>SHG_Archetypes_Electromancer</li>
-                            <li>UnsuperIntelligence</li>
-                            <li>AntisuperIntelligence</li>
-                            <li>SuperSpeed</li>
-                            <li>UnsuperStrength</li>
-                            <li>AntisuperStrength</li>
+                            <li>Deathless</li>
                         </geneSet>
                     </li>
-                    <li> <!--Petrimancer-->
+                    <li>
+                        <weightOfGeneSet>0.2</weightOfGeneSet>
                         <geneSet>
-                            <li>SHG_Archetypes_Petrimancer</li>
-                            <li>SuperDurability</li>
-                            <li>UnsuperHealing</li>
-                            <li>AntisuperHealing</li>
+                            <li>Superclotting</li>
                         </geneSet>
                     </li>
-                    <li> <!--Pyromancer-->
+                    <li>
+                        <weightOfGeneSet>0.7</weightOfGeneSet>
                         <geneSet>
-                            <li>SHG_Archetypes_Pyromancer</li>
-                            <li>UnsuperIntelligence</li>
-                            <li>SuperPerception</li>
-                            <li>UnsuperPersuasion</li>
-                            <li>AntisuperPersuasion</li>
-                            <li>UnsuperStrength</li>
-                        </geneSet>
-                    </li>
-                    <li> <!--Cryomancer-->
-                        <geneSet>
-                            <li>SHG_Archetypes_Cryomancer</li>
-                            <li>SuperDurability</li>
-                            <li>UnsuperHealing</li>
-                            <li>AntisuperHealing</li>
-                            <li>SuperPerception</li>
-                            <li>UnsuperSpeed</li>
-                            <li>AntisuperSpeed</li>
-                        </geneSet>
-                    </li>
-                    <li> <!--Caustimancer-->
-                        <geneSet>
-                            <li>SHG_Archetypes_Caustimancer</li>
-                            <li>SuperIntelligence</li>
-                            <li>UnsuperPersuasion</li>
-                            <li>AntisuperPersuasion</li>
-                            <li>UnsuperSpeed</li>
-                        </geneSet>
-                    </li>
-                    <li> <!--Toximancer-->
-                        <geneSet>
-                            <li>SHG_Archetypes_Toximancer</li>
-                            <li>SuperHealing</li>
-                            <li>UnsuperPrecision</li>
-                            <li>AntisuperPrecision</li>
-                        </geneSet>
-                    </li>
-                    <li> <!--Hydromancer-->
-                        <geneSet>
-                            <li>SHG_Archetypes_Hydromancer</li>
-                            <li>UnsuperDurability</li>
-                            <li>UnsuperHealing</li>
-                            <li>AntisuperHealing</li>
-                            <li>SuperPrecision</li>
-                            <li>UnsuperStrength</li>
+                            <li>WoundHealing_SuperFast</li>
                         </geneSet>
                     </li>
                 </geneSets>
