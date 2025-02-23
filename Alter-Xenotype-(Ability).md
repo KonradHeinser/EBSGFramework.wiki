@@ -14,7 +14,7 @@ These are the options available in the comp:
 - xenotypes : A weighted list that uses xenotype defNames as the tag, and the weight as the value. If useCasterXeno is set to true, this is not needed
 - useCasterXeno : Default (False) : When true, the ability will use the pawn's xenotype (or at least their current genes), to override the target's
 - filth : A ThingDef to create around the pawn when the comp triggers
-- filthCount : Default (4-7) : How many of the filth to create, assuming one is listed
+- filthCount : Default (4-7) : How many of the filth to create, if filth is used
 - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
 - sendMessage : Default (True) : Send a message when the genes are overwritten
 
