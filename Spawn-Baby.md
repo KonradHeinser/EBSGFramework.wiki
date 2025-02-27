@@ -12,6 +12,10 @@ This thing comp causes the thing in question to spawn new baby humans periodical
 
 ---
 
+As an important note, this comp has limited methods for knowing who the parent(s) of the created children should be:
+- [Create Items Ability Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) : When the ability is cast, the caster will be treated as one of the parents, and if linkingHediff is being used and the caster has the hediff, the target of the hediff is the other parent
+- [Create Items Hediff Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) : Any time the hediff comp creates an item with this comp, the pawn with the hediff is treated as one of the parents, and if the linkingHediff is set and the pawn has the hediff, the target of the link is the other parent. Each individual item in that comp can point to separate HediffDefs, making it possible to have one spawn set contain different parents
+
 These are the basic spawn setup options available:
  - maxTotalSpawn : Default (1) : The total number of children that can be spawned. If set to -1, it will spawn indefinitely. If this is attached to a fuel using building, -1 is usually what you want unless you want the building to disappear after it makes a certain number of pawns
  - spawnPerCompletion : Default (1~1) : How many pawns to try to spawn. This number will be limited by how many total spawns are left
