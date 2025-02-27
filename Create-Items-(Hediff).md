@@ -39,7 +39,7 @@ The innermost li has the same options between the four lists of special lists th
 - chance : Default (1) : The chance that the spawn will actually occur when the option is picked
 - stuff : The ThingDef to make the spawn out of, if applicable
 - quality : Default (Normal) : The quality to make the item, if applicable. This is always statically set. The options are: Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
-- linkingHediff : References another pawn for some part of the creation process. Only of use if the created thing has the [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby)
+- linkingHediff : References another pawn for some part of the creation process. Needs to be a HediffWithTarget or a class that inherits from that one. Only of use if the created thing has the [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby)
 - minSeverity : Default (0) : The minimum severity for this option to be considered. If this condition is not met, the code will attempt to provide something else in the same list
 - maxSeverity : Default (999) : The maximum severity allowed for this option to be considered. If this condition is not met, the code will attempt to provide something else in the same list
 - weight : Default (1) : How likely this will be picked compared to other options in the same list
