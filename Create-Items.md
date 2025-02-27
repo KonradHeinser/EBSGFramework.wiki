@@ -35,7 +35,7 @@ The second part is the settings, which for readability is recommended to all be 
  - noBuildings : Default (True) : Blocks the li if anything Rimworld recognized as a building is already there. It's recommended to leave this as true
 
 If the [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) is in use, you have one additional tag for use:
-- linkingHediff : A HediffDef that points to the other parent
+- linkingHediff : A HediffDef that points to the other parent. Needs to be a HediffWithTarget or a class that inherits from that one
 
 ---
 
