@@ -15,7 +15,6 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
  - Soonish, 2025
    - [Alter Genes on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Ingest) : Ingestion outcome doer that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes)
    - [Alter Xenotype on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Ingest) : Ingestion outcome doer that can change the pawn's xenotype similar to the [Alter Xenotype Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability))
-   - [Ability With Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-With-Cooldown) : Ability comp that sets the pawn's stance to cooldown after the ability is applied. Credit to GoGaTio for most of the code
    - [Give Other Hediff Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Other-Hediff-Periodically) : Hediff Comp that regularly gives, or attempts to give, another hediff on a set interval
    - [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) : Ability comp [absorbed and improved from Athena](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework) that allows you to make abilities that launch projectiles in a burst rather than just a single one
 
