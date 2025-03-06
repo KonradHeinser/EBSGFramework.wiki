@@ -20,6 +20,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Give Other Hediff Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Other-Hediff-Periodically) : Hediff Comp that regularly gives, or attempts to give, another hediff on a set interval
    - [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) : Ability comp [absorbed and improved from Athena](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework) that allows you to make abilities that launch projectiles in a burst rather than just a single one
 
+   - [Create Items Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff)) gained requireLink to ensure that items will be skipped if the link does not exist. This defaults to True
    - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should properly remove clothes from pawns even when the cache hasn't been built yet
 
  - February 17, 2025
