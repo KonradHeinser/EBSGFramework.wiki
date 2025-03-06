@@ -11,15 +11,11 @@ This gene conditional stat affecter causes stat changes when a pawn's skills are
 
                 </statOffsets>
                 <skillLimiters>
-                    <li>
-                    </li>
+                    <defName>0~20</defName>
                 </skillLimiters>
             </li>
         </conditionalStatAffecters>
 ```
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
-- skillLimiters : Special list of items that check the pawn's skills
-  - skill : The SkillDef to check for
-  - minLevel : Default (0) : The lowest skill level required
-  - maxLevel : Default (20) : The maximum level the skill can be at
+- skillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
