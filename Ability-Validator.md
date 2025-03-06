@@ -44,10 +44,7 @@ Caster checking tags:
    - capacity : The PawnCapacityDef to check for
    - minCapValue : Default (0) : The minimum level required. 1 is 100%
    - maxCapValue : Default (9999) : The maximum level the cap can be at
- - casterSkillLimiters : Special list of items that check the pawn's skills
-   - skill : The SkillDef to check for
-   - minLevel : Default (0) : The lowest skill level required
-   - maxLevel : Default (20) : The maximum level the skill can be at
+ - casterSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
  - casterStatLimiters : Special list of items that check the pawn's stats
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
@@ -84,10 +81,7 @@ Target checking tags:
    - capacity : The PawnCapacityDef to check for
    - minCapValue : Default (0) : The minimum level required. 1 is 100%
    - maxCapValue : Default (9999) : The maximum level the cap can be at
- - targetSkillLimiters : Special list of items that check the target's skills
-   - skill : The SkillDef to check for
-   - minLevel : Default (0) : The lowest skill level required
-   - maxLevel : Default (20) : The maximum level the skill can be at
+ - targetSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
  - targetStatLimiters : Special list of items that check the target's stats
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
@@ -102,10 +96,6 @@ Target checking tags:
 
 - validTargetFactions : List of FactionDefs that the target must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenTargetFactions : List of FactionDefs that the target cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
-
----
-
-IMPORTANT NOTE: I have yet to find a reliable way to figure out when a certain stat is disabled, so please make sure that any stat checks you do are on stats that have neverDisabled set to true. The Rimworld code is set up to just throw errors any time a disabled stat is retrieved
 
 ---
 
