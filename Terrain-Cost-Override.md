@@ -112,7 +112,6 @@ These two examples show both a universal and a specific terrain cost override. T
         <hediffClass>HediffWithComps</hediffClass>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TerrainCostOverride">
-                <universalCostOverride>0</universalCostOverride>
                 <terrainSets>
                     <li>
                         <terrains>
