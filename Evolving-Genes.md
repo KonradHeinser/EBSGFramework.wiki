@@ -13,8 +13,8 @@ These are the options available in the extension tied specifically to this class
 - checkEvolutionsPostAdd : Default (False) : Determines if the gene should check its conditions immediately after being added. This can often act strange when initially creating pawns due to the order that things are added to pawns during initial generation. There are a few instances where this can be set to True, namely if you aren't worried about misfires, the gene is generally added to a pawn mid-game, or the only conditions used are validAges and chancePerCheck
    - Hediffs will almost always be treated as missing, skills will always be treated as though they were level 0, and gene checks can frequently fail to check things properly depending on the order the game decides to add them in
 - geneticEvolutions : The list of items that contains the conditions and results. Each li may contain the following:
-   - results : The GeneDef to replace this gene with. If left empty, then this gene is removed if all other conditions are met
-   - skipIfCarrierHasResult : Default (False) : If the carrier already has the result
+   - result : The GeneDef to replace this gene with. If left empty, then this gene is removed if all other conditions are met
+   - skipIfCarrierHasResult : Default (False) : If the carrier already has the result, this option will be skipped. Doesn't work so well if the result is empty
    - inheritable : Default (Same) : Determines if the result should be a Xeno or Endo gene. The options are Same, Xeno, and Endo, with Same copying the inheritability of the evolving gene
    - chancePerCheck : Default (1) : The chance of the evolution actually having a chance to occur each hour. If this chance fails, then this evolution is skipped, and the gene checks the next one on the list
    - ignoreChanceDuringPostAdd : Default (False) : If checkEvolutionsPostAdd is set to True, then this determines if that initial check will use the chancePerCheck
