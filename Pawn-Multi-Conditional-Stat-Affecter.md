@@ -28,10 +28,7 @@ This conditional can check various things related to the pawn themselves, like h
   - minNeedLevel : Default (0) : Minimum % for it to be valid
   - maxNeedLevel : Default (1) : Maximum % for it to be valid
 
-- skillLimiters : Special list of items that check the pawn's skills
-  - skill : The SkillDef to check for
-  - minLevel : Default (0) : The lowest skill level required
-  - maxLevel : Default (20) : The maximum level the skill can be at
+- skillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
 
 - anyOfHediffs : List of HediffDefs that the pawn requires at least one of for the condition to be met
 - allOfHediffs : List of HediffDefs that the pawn needs to have all of for the condition to be met
