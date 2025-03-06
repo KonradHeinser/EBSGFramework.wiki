@@ -25,10 +25,7 @@ Conditional tags within the class itself apply to the entire comp. The full list
    - capacity : The PawnCapacityDef to check for
    - minCapValue : Default (0) : The minimum level required. 1 is 100%
    - maxCapValue : Default (9999) : The maximum level the cap can be at
- - pawnSkillLimiters : Special list of items that check the pawn's skills
-   - skill : The SkillDef to check for
-   - minLevel : Default (0) : The lowest skill level required
-   - maxLevel : Default (20) : The maximum level the skill can be at
+ - pawnSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
  - pawnStatLimiters : Special list of items that check the pawn's stats
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the this comp to activate
