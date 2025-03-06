@@ -20,6 +20,8 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
    - [Give Other Hediff Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Other-Hediff-Periodically) : Hediff Comp that regularly gives, or attempts to give, another hediff on a set interval
    - [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) : Ability comp [absorbed and improved from Athena](https://github.com/KonradHeinser/EBSGFramework/wiki/Updating-Your-Mod-From-Athena-to-EBSG-Framework) that allows you to make abilities that launch projectiles in a burst rather than just a single one
 
+   - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should properly remove clothes from pawns even when the cache hasn't been built yet
+
  - February 17, 2025
    - [Aging Xenotype](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Xenotype) : Gene class that causes a pawn's xenotype to change when they reach a certain age
    - [Damage Over Time (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)) : Ability version of [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) that deals damage to the target while the ability is warming up
