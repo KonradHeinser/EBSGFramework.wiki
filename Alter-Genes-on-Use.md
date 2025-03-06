@@ -1,4 +1,4 @@
-This thing comp allows you to make usable things alter a pawn's genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) when used. If you are familiar with that comp, all the same options apply. You will still need the other normal usable comps:
+This thing comp allows you to make usable things alter a pawn's genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) when used. If you are familiar with that comp, all the same options apply. You will still need the other normal usable comps to make it possible for players to activate it:
 
 ```
         <comps>
