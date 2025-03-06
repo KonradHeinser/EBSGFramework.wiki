@@ -55,10 +55,7 @@ These are the tags for each individual terrainSet:
    - capacity : The PawnCapacityDef to check for
    - minCapValue : Default (0) : The minimum level required. 1 is 100%
    - maxCapValue : Default (9999) : The maximum level the cap can be at
- - pawnSkillLimiters : Special list of items that check the pawn's skills
-   - skill : The SkillDef to check for
-   - minLevel : Default (0) : The lowest skill level required
-   - maxLevel : Default (20) : The maximum level the skill can be at
+ - pawnSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
  - pawnStatLimiters : Special list of items that check the pawn's stats
    - stat : The StatDef to check for
    - minStatValue : Default (0) : The minimum stat value required for the this item to activate
@@ -75,7 +72,7 @@ Note 1 : If universal floating/flight is your only goal, [VFE has a comp dedicat
 
 Note 2 : Pawn pathing is weird. There will be times when the pawn decides that a path is faster when it isn't really. Pawns will still move at the speeds influenced by this comp, and this issue tends to be less notable when the pawn is moving long distances.
 
-Note 3 : Pawn's can't still can't pass impassable things like deep water. This is intentional, as at the moment I don't want to risk complications from overriding that. It is also worth noting that if there is a mod that makes them passable, this comp should be able to apply to them properly, barring the issue mentioned in Note 2.
+Note 3 : Pawns still can't pass impassable things. This is intentional, as at the moment I don't want to risk complications from overriding that. It is also worth noting that if there is a mod that makes them passable, this comp will probably apply to them properly, barring the issue mentioned in Note 2.
 
 Note 4 : Always remember that only the first instance of this comp that is found will apply. If you want pathings to be influenced by multiple comps, make a core hediff that has terrainSets that are only active when those other hediffs are active. Those other hediffs shouldn't have the comp on them, but will instead follow the instructions of the core hediff. You can make this core hediff invisible if so desired.
 
@@ -84,10 +81,14 @@ Note 4 : Always remember that only the first instance of this comp that is found
 These two examples show both a universal and a specific terrain cost override. The first one allows the pawn to ignore all terrain costs, but only if they can see perfectly (don't want to "risk running into things" or something). The second one allows the pawn to ignore any marshy soil and marsh:
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>Flight</defName>
         <label>flight</label>
         <description>Flight if you can see just fine.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TerrainCostOverride">
                 <universalCostOverride>0</universalCostOverride>
@@ -101,12 +102,17 @@ These two examples show both a universal and a specific terrain cost override. T
         </comps>
     </HediffDef>
 
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>MarshWalk</defName>
         <label>marsh walk</label>
         <description>Ignore marsh path costs.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TerrainCostOverride">
+                <universalCostOverride>0</universalCostOverride>
                 <terrainSets>
                     <li>
                         <terrains>
