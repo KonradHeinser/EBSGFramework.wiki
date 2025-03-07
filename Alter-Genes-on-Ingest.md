@@ -12,7 +12,7 @@ These are the options available in the outcome doer:
 - inheritable : Default (True) : Dictates if the genes created are inherited. Individual sets can override this
 - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
 - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
-- showMessage : Default (False) : If the pawn is in the player's faction, this makes causes a message to be sent on successful alteration
+- showMessage : Default (True) : If the pawn is in the player's faction, this makes causes a message to be sent on successful alteration
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
   - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
