@@ -14,6 +14,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
 - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) : Give Hediff on steroids
 - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
+- [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) : Ability comp based on the vanilla launch projectile comp that launches projectiles in a burst rather than just a single one
 - [Learn Skill Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill) : Increase or decrease the experience a pawn has in specified skill(s)
 - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) : Upgraded version of the vanilla farskip
 - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster) : Works similar to word of love, but only makes the target feel opinions about the caster
