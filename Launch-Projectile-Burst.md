@@ -1,4 +1,4 @@
-This ability comp allows you to make abilities that launch projectiles in a burst. This comp is mostly just an expansion of the vanilla launch projectile comp, with the burst beginning after the warmup is finished:
+This ability comp allows you to make abilities that launch projectiles in a burst. This comp is mostly just an expansion of the vanilla launch projectile comp, with the burst beginning after the warmup is finished. Unlike Verb_AbilityShoot, this still has launch projectile's consistent accuracy:
 
 ```
         <comps>
