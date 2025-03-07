@@ -44,7 +44,7 @@ These options alter when the shield will actually try to stop damage. If the dam
 
 These options are more miscellaneous effects that have a notable impact, but don't fit in the previous categories:
 
-- displayGizmo : Default (True) : Determines if a gizmo should be displayed when the character is selected. The gizmo lists the name of the equipment and the current energy levels
+- displayGizmo : Default (True) : Determines if a gizmo should be displayed when the character is selected. The gizmo lists the name of the hediff and the current energy levels
 - gizmoTitle : A string that overrides the name attached to the gizmo
 - gizmoTip : A string that overrides the tooltip attached to the gizmo
 - blocksRangedWeapons : Default (False) : While True, the pawn becomes unable to launch projectiles
