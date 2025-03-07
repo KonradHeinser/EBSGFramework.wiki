@@ -17,6 +17,7 @@
 - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile)
 - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)
 - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
+- [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst)
 - [Learn Skill](https://github.com/KonradHeinser/EBSGFramework/wiki/Learn-Skill)
 - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport)
 - [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
