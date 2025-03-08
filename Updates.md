@@ -6,10 +6,14 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what causes them to be destructive. Unless otherwise indicated, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around.
 
+
+// Might do eventually
+//   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
+
+
 ---
 
  - Q1-Q2 2025 : Major Update 7 : Something I'm sure
-   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) now has a way to allow players to disable ai for an ability on a per-pawn basis, and gained an upgraded version of has ability
 
 ---
