@@ -73,6 +73,8 @@ If you don't want settings, or just aren't sure yet, set up a patch operation li
     </Operation>
 ```
 
+[If you only want settings that allow players to disable specific abilities, check out this page.](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle)
+
 If you already know some of the settings you want (i.e. a complete disable setting for just your stuff), you can expand upon the patch to include all the stuff you're looking to add. Two important notes. First, while the description is optional, the label is required. Without the label, errors will pop up whenever the mod menu is opened. Second, the setting you make will always default to being active unless you set defaultSetting to be false for the individual setting. The below code gives all the stuff you need to make settings. If you're looking to have more than two settings, just copy and paste another li under individualSettings:
 
 ```
@@ -205,6 +207,7 @@ And finally, this framework adds a bunch of new conditionals that you can use th
  - EBSGFramework.ThinkNode_ConditionalColonistShouldFlee : Checks if the pawn should flee automatically. This is determined by checking things like invisibility (if invisible, the pawn assumes they are safe), forced jobs/drafting, and hostility response settings (if set to ignore or attack threats, then no fleeing abilities needed). This is intended for checking if a non-combatant should use an escape ability due to a nearby threat
  - EBSGFramework. ThinkNode_ConditionalConcerningBleeding : Checks if the current bleed rate total is over the threshold
    - bleedThreshold : Default (0.01) : The threshold
+ - EBSGFramework.ThinkNode_ConditionalHasAbilityUsable : More in-depth version of ThinkNode_ConditionalHasAbility that first checks make sure they have the ability (similar to the vanilla one), and afterwards it checks to make sure the ability is not on cooldown. If applicable, it also checks to make sure it has enough charges, has enough hemogen, [has enough of a DRG resource](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes), and is not disabled by the autocast toggle comp (discussed later)
  - EBSGFramework.ThinkNode_ConditionalHasAnyOfHediff : Checks if the pawn has any of the listed hediffs at any severity level
    - hediffs : The list of HediffDefs
  - EBSGFramework.ThinkNode_ConditionalHasTargetNoFriendlyFire : Checks if the target the pawn has doesn't have any non-hostiles around. This will not check if the target themselves are a valid target
