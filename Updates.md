@@ -7,9 +7,9 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what causes them to be destructive. Unless otherwise indicated, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around.
 
 
-// Might do eventually
-//   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
-
+<!-- Might do eventually
+   - [Unbugger](https://github.com/KonradHeinser/EBSGFramework/wiki/Unbugger) : Settings in the EBSG Mod setting menu that allows other modders to get some idea of what the thing is doing, hopefully making it easier to figure out why it's not doing the expected
+-->
 
 ---
 
