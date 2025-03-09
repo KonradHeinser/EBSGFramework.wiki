@@ -74,14 +74,14 @@ The second comp (EBSGFramework.CompProperties_UseEffectHediffModule) is what tel
    - statFactorOffsets : A list stat stuff set up similar to statOffsets and statFactors that add/subtract to the statFactors in the parent hediff, or add entirely new ones if certain ones don't exist. This occurs after statFactors.
 - comps : HediffComps that are added to the modular hediff when this item is installed
 - hediffs : A list of HediffDefs to give to the pawn when the thing is installed. This is generally only needed if you have very specific circumstances, which is usually just render node stuff or very specialized hediff related things like render nodes
-- prerequisites : A special item that limits who can install the module even more than the slotID stuff
-   - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of for the module to be usable
-   - hasAllOfHediffs : List of HediffDefs that the pawn must have all of for the module to be usable
-   - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of for the module to be usable
+- prerequisites : A special item that limits who can install the module
+   - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
+   - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
+   - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
    - samePartPrerequisites : Default (False) : Causes the hediff checks to only try to look at the same part that the modular hediff is on
-   - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of for the module to be usable
-   - hasAllOfGenes : List of GeneDefs that the pawn must have all of for the module to be usable
-   - hasNoneOfGenes : List of GeneDefs that the pawn must have none of for the module to be usable
+   - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
+   - hasAllOfGenes : List of GeneDefs that the pawn must have all of
+   - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
 
 ---
 
