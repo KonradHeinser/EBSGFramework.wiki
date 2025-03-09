@@ -14,7 +14,7 @@ Might do eventually
 
 ---
 
- - Q1-Q2 2025 : Major Update 7 : Lots of setting things
+ - Q1-Q2 2025 : Major Update 7 : Setting Set Settings
    - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Hediff Comp that allows the player to set what stage the hediff is at
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gained [autocast toggle](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle), which allow players to disable ai for an ability on a per-pawn basis. It also has a new conditional that acts as an upgraded version of has ability
 
