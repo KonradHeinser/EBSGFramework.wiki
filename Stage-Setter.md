@@ -1,5 +1,29 @@
+This hediff comp allows you to make hediffs that players can change the stage of with a gizmo drop down menu. The basic comp looks like this:
 
+```
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_StageSetter">
+            </li>
+        </comps>
+```
 
+These are the options available within the comp:
+- label : The gizmo's label. If left blank, it will use the hediff's label
+- description : The gizmo's description (seen when hovering over it). If left blank, it will use the hediff's description
+- iconPath : The path for the gizmo's icon
+- usableDuringCooldowns : Default (False) : When false, the gizmo will be disabled if the pawn is in a cooldown stance for any reason
+- sets : A special list of items that specializes how each stage is handled. If left empty, then the stages may be switched between freely. The position on this list corresponds with the stages in the hediff itself. These are the options each li may contain:
+   - label : The label for this option in the dropdown. If left blank, it will try to use the stage's overrideLabel, label, or hediff label, in that order
+   - iconPath : If the related stage is the current one, then this icon is used instead of the normal one
+   - ticks : Default (0) : Makes the pawn enter a cooldown stance (just stands still) for this many ticks after switching
+   - prerequisites : A special item that limits whether the pawn can switch to the stage
+      - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
+      - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
+      - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
+      - samePartPrerequisites : Default (False) : Causes the hediff checks to only try to look at the same part that the modular hediff is on
+      - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
+      - hasAllOfGenes : List of GeneDefs that the pawn must have all of
+      - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
 
 ---
 
