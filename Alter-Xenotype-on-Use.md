@@ -13,6 +13,14 @@ These are the options available in the comp:
 - filthCount : Default (4-7) : How many of the filth to create, if filth is used
 - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
 - sendMessage : Default (True) : Send a message when the genes are overwritten
+- prerequisites : A special item that limits who can use the item
+   - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
+   - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
+   - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
+   - samePartPrerequisites : Default (False) : Causes the hediff checks to only try to look at the same part that the modular hediff is on
+   - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
+   - hasAllOfGenes : List of GeneDefs that the pawn must have all of
+   - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
 
 ---
 
