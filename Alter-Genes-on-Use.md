@@ -18,7 +18,14 @@ These are the options available in the comp:
   - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
   - alwaysRemoveGenes : Default (False) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
   - geneSet : The list of GeneDefs to apply
-
+- prerequisites : A special item that limits who can use the item
+   - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
+   - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
+   - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
+   - samePartPrerequisites : Default (False) : Causes the hediff checks to only try to look at the same part that the modular hediff is on
+   - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
+   - hasAllOfGenes : List of GeneDefs that the pawn must have all of
+   - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
 
 ---
 
