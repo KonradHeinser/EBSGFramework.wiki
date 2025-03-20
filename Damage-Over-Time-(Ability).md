@@ -19,6 +19,8 @@ These are the options available
 
 ---
 
+### Interrupt on Damage
+
 While I may have missed something in the job code, there doesn't appear to be a way to interrupt a player casting an ability by damaging the pawn. If the ability should be interrupted when the pawn takes damage and you find there are times when they aren't, try adding this comp to your ability: 
 
 ```
