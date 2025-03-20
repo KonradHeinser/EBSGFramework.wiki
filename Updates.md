@@ -20,6 +20,9 @@ Might do eventually
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gained [autocast toggle](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle), which allow players to disable ai for an ability on a per-pawn basis. It also has a new conditional that acts as an upgraded version of has ability
 
 ---
+ - March 20, 2025
+   - [Interrupt on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)#interrupt-on-damage) ability comp should be done getting confused by ai casting stuff
+
  - March 6, 2025
    - [Alter Genes on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Ingest) : Ingestion outcome doer that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes)
    - [Alter Genes on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Use) : Thing comp that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) when used
