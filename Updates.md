@@ -15,6 +15,8 @@ Might do eventually
 ---
 
  - Q2 2025 : Major Update 7 : Something I'm sure
+   - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) can now also create stuff when the target dies
+   - Fixed [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) bug that caused the description not be able to see lethalSeverity
 
 ---
  - March 20, 2025
