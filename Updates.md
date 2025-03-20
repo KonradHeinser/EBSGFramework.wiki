@@ -14,14 +14,14 @@ Might do eventually
 
 ---
 
- - Q1-Q2 2025 : Major Update 7 : Setting Set Settings
-   - [Flexible Settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Settings) : Addition to the EBSG Recorder that allows modders to create settings. The setting types available are Toggles, Sliders, Drop Downs, and Numeric Inputs
-   - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Hediff Comp that allows the player to set what stage the hediff is at
-   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gained [autocast toggle](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle), which allow players to disable ai for an ability on a per-pawn basis. It also has a new conditional that acts as an upgraded version of has ability
+ - Q2 2025 : Major Update 7 : Something I'm sure
 
 ---
  - March 20, 2025
    - [Interrupt on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time-(Ability)#interrupt-on-damage) ability comp should be done getting confused by ai casting stuff
+   - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Hediff Comp that allows the player to set what stage the hediff is at
+   - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gained [autocast toggle](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle), which allow players to disable ai for an ability on a per-pawn basis. It also has a new conditional that acts as an upgraded version of has ability
+
 
  - March 6, 2025
    - [Alter Genes on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Ingest) : Ingestion outcome doer that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes)
