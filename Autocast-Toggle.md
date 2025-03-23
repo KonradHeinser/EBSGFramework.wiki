@@ -2,6 +2,8 @@ If you are making a think tree that autocasts abilities, players may want specif
 
 WARNING: Due to how psycasts are coded, this will not work for them. The psycast ability class completely overrides this gizmo class, and I didn't want to try to create psycast versions of these due to the risk of accidentally blowing things up
 
+---
+
 In the AbilityDef you will need to set the gizmoClass, and you will need to add the autocast toggle comp:
 
 ```
