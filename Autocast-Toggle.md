@@ -1,4 +1,8 @@
-If you are making a think tree that autocasts abilities, players may want specific abilities or pawns to not cast stuff. The [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) covers wide scale disabling through [think tree settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff), while this page explains how to allow players to disable the abilities for specific pawns. In the AbilityDef you will need to set the gizmoClass, and you will need to add the autocast toggle comp:
+If you are making a think tree that autocasts abilities, players may want specific abilities or pawns to not cast stuff. The [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) covers wide scale disabling through [think tree settings](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff), while this page explains how to allow players to disable the abilities for specific pawns.
+
+WARNING: Due to how psycasts are coded, this will not work for them. The psycast ability class completely overrides this gizmo class, and I didn't want to try to create psycast versions of these due to the risk of accidentally blowing things up
+
+In the AbilityDef you will need to set the gizmoClass, and you will need to add the autocast toggle comp:
 
 ```
         <gizmoClass>EBSGFramework.Command_AbilityAutocastToggle</gizmoClass>
