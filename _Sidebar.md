@@ -101,7 +101,6 @@
 - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff)
 - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
 - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal)
-- [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter)
 - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes)
 - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override)
 - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration)
@@ -115,6 +114,7 @@
   - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) 
   - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities)
   - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day)
+  - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter)
 
 # [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs)
 - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs)
