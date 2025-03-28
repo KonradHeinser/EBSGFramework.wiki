@@ -15,10 +15,12 @@ Might do eventually
 ---
 
  - Q2 2025 : Major Update 7 : Something I'm sure
+
+---
+ - March 28, 2025
    - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) can now also create stuff when the target dies
    - Fixed [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) bug that caused the description not be able to see lethalSeverity
 
----
  - March 20, 2025
    - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Hediff Comp that allows the player to set what stage the hediff is at
    - [Think Tree Stuff](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff) gained [autocast toggle](https://github.com/KonradHeinser/EBSGFramework/wiki/Autocast-Toggle), which allow players to disable ai for an ability on a per-pawn basis. It also has a new conditional that acts as an upgraded version of has ability
