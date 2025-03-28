@@ -31,7 +31,6 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Change the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
 - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
 - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
-- [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Hediff Comp that allows the player to set what stage the hediff is at
 - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) : Adds genes temporarily based on the severity. Multiple gene sets can be made to cause the hediff to give genes based on various situations
 - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
 - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) : Gives injury repair/part regrowth based on hediff severity
@@ -53,3 +52,4 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
    - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) : Sets the severity based on the number of viable nearby pawns
    - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities) : Sets the severity based on the severity of other hediffs it's told to check
    - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day) : Use a curve to assign severity based on progress through day
+   - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Allows the player to set what stage the hediff is at
