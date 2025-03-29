@@ -19,7 +19,7 @@ Might do eventually
 ---
 
  - Match 29, 2025
-   - Made the [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) stop interfering with other mods so much
+   - Made the [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) stop interfering with other mods so much. It should be much less intrusive now
 
  - March 28, 2025
    - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) can now also create stuff when the target dies
