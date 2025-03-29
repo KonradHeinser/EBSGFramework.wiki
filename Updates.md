@@ -17,6 +17,10 @@ Might do eventually
  - Q2 2025 : Major Update 7 : Something I'm sure
 
 ---
+
+ - Match 29, 2025
+   - Made the [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) stop interfering with other mods so much
+
  - March 28, 2025
    - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) can now also create stuff when the target dies
    - Fixed [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) bug that caused the description not be able to see lethalSeverity
