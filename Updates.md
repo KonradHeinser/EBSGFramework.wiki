@@ -18,10 +18,13 @@ Might do eventually
 
 ---
 
- - Match 31, 2025
+ - April 2, 2025
+   - Stopping the biotech stuff from creating errors when Biotech isn't there
+
+ - March 31, 2025
    - Made the [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) check if there was a value over 1 for the hemogen level pre-max setting
 
- - Match 29, 2025
+ - March 29, 2025
    - Made the [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) stop interfering with other mods so much. It should be much less intrusive now
 
  - March 28, 2025
