@@ -15,9 +15,9 @@ All of these have a base value of 0 (at which they are hidden), and most of them
 - EBSG_ArmorRating_SharpOffsetMech : ArmorRating_Sharp : CE compatibility is unknown
 - EBSG_EMPResistanceOffsetMech : EMPResistance : Values above 1 generally don't have a use, and because Ludeon never set a max for EMPResistance, it is possible to be over 100% resistant to EMP effects
 - EBSG_BandwidthCostOffsetMech : BandwidthCost : Has a minimum of -1. It is usually advised that you only use positive integers. While this should technically work regardless, the way vanilla has BandwidthCost set up can make things look somewhat strange if this is a decimal
-// - EBSG_HealthinessOffsetMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats)
 - EBSG_OutgoingDamageFactorOffsetMech : [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats)
 - EBSG_IncomingDamageFactorOffsetMech : IncomingDamageFactor
+<!-- - EBSG_HealthinessOffsetMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats) -->
 
 ---
 
@@ -33,6 +33,6 @@ All of these have a base value of 1 (at which they are hidden), most have a mini
 - EBSG_EMPResistanceFactorMech : EMPResistance : Only has an impact if some of the mechanitor's mechanoids already have EMP resistance. Ludeon never set a max for EMPResistance, so the statistics page may say a pawn has over 100% resistant to EMP effects if the factor is over 1
 - EBSG_WorkSpeedGlobalFactorMech : WorkSpeedGlobal : This is just a factor version of the vanilla WorkSpeedGlobalOffsetMech
 - EBSG_BandwidthCostFactorMech : BandwidthCost : Has a minimum of 0. It is usually advised that you only use positive integers. While this should technically work regardless, the way vanilla has BandwidthCost set up can make things look somewhat strange if this is a decimal. Making the value too high can cause other issues.
-// - EBSG_HealthinessFactorMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats)
 - EBSG_OutgoingDamageFactorFactorMech : [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats)
 - EBSG_IncomingDamageFactorFactorMech : IncomingDamageFactor
+<!-- - EBSG_HealthinessFactorMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats) -->
