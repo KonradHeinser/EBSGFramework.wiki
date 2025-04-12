@@ -125,11 +125,9 @@ Up until this point, all of the drain and regen genes we've been making are cons
  - requireOneOfHediffs : List of hediffs that the pawn needs to have any one of to make the gene offset the resource
  - forbiddenHediffs : List of hediffs that the pawn needs to have none of to make the gene offset the resource
 
- - minLightLevel : Default (0) : Minimum light level to be able to offset the resource. For example, I use 0.6 to signify sunlight or artificial sunlight
- - maxLightLevel : Default (1) : Maximum light level to be able to offset the resource. For example, I use 0.3 to signify only dim light
- - startTime : Default (0) : % of progress through the day that needs to have passed to be able to offset. For example, making this a 0.5 while endTime remains at 1 signifies noon to midnight, causing it to not offset the resource while late at night or morning
- - endTime : Default (1) : % of progress through the day it needs to be before to be able to offset. For example, making this a 0.5 while startTime remains at 0 signifies midnight to noon, causing it to not offset the resource while afternoon or early in the night
-
+- lightLevel : Default (0\~1) : The light level of the area the pawn is standing must be in this range
+- progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the ability is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
+   - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
  - needLevels : Special list of items that cause the resource to only be offset if all needs are in their specified ranges (min 0 to max 1)
 
 ```
