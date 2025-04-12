@@ -15,14 +15,12 @@ There are two options that allow you to alter when the gizmo is usable/visible
 ---
 
 These are the options for checking the conditions on the caster's map:
- - minPartOfDay : Default (0) : Minimum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and maxPartOfDay remains at 1, then the ability is only usable in afternoon and early night
- - maxPartOfDay : Default (1) : Maximum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and minPartOfDay remains at 0, then the ability is only usable in late night and morning
+- progressThroughDay : Default (0~1) : % of progress through the day when this will be active. For example, if this is set to be 0~0.5, then the ability is usable from midnight until noon, 0.5~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
+   - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
 
- - minimumRainRate : Default (0) : Requires the map's active WeatherDef a rain rate above this
- - maximumRainRate : Default (9999) : Requires the map's active WeatherDef has a rain rate below this
- - minimumSnowRate : Default (0) : Requires the map's active WeatherDef has a snow rate above this
- - maximumSnowRate : Default (9999) : Requires the map's active WeatherDef has a snow rate below this
- - checkRoofForRainSnowRate : Default (False) : When set to true, the ability can't be cast if the pawn is under a roof and needs some rain, and will be able to ignore max snow/rain when under a roof
+- checkRoofForRainSnowRate : Default (False) : When set to true, the ability can't be cast if the pawn is under a roof and needs some rain, and will be able to ignore max snow/rain when under a roof
+- rainRate : Default (0~9999) : The rain rate of the map's active WeatherDef must be in this range
+- snowRate : Default (0~9999) : The snow rate of the map's active WeatherDef must be in this range
 
  - requireOneOfWeather : List of WeatherDefs that allow the ability to be used
  - forbiddenWeather : List of WeatherDefs that prevent the ability from being used
@@ -33,8 +31,7 @@ These are the options for checking the conditions on the caster's map:
 
 Caster checking tags:
  - casterRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
- - minCasterLightLevel : Default (0) : Minimum light level in the area the pawn is standing in
- - maxCasterLightLevel : Default (1) : Maximum light level in the area the pawn is standing in
+- casterLightLevel : Default (0~1) : The light level of the area the pawn is standing must be in this range
 
  - casterHasAnyOfHediffs : List of HediffDefs that the pawn requires at least one of for the ability to be usable
  - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
@@ -61,10 +58,8 @@ Caster checking tags:
 
 Target checking tags:
  - targetRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
- - minTargetLightLevel : Default (0) : Minimum light level in the area the target is standing in
- - maxTargetLightLevel : Default (1) : Maximum light level in the area the target is standing in
- - minBodySize : Default (0) : Minimum body size the target needs to have for the ability to be usable
- - maxBodySize : Default (999) : Maximum body size the target can be for the ability to be usable
+- targetLightLevel : Default (0~1) : The light level of the area the target is standing must be in this range
+- bodySize : Default (0~999) : The body size of the target must be in this range
 
  - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
  - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
