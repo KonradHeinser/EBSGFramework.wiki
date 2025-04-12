@@ -6,8 +6,6 @@ When going through other pages in this wiki, some of the code may be different t
 
 # Changes for 1.6
 
----
-
 [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) has merged many of its effects into ranges. This means that instead of using a min tag and a max tag, they are merged into singular ranges with an xml change that would look something like this:
 
 ```
