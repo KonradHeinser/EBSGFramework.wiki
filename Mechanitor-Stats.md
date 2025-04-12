@@ -17,6 +17,11 @@ All of these have a base value of 0 (at which they are hidden), and most of them
 - EBSG_BandwidthCostOffsetMech : BandwidthCost : Has a minimum of -1. It is usually advised that you only use positive integers. While this should technically work regardless, the way vanilla has BandwidthCost set up can make things look somewhat strange if this is a decimal
 - EBSG_OutgoingDamageFactorOffsetMech : [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats)
 - EBSG_IncomingDamageFactorOffsetMech : IncomingDamageFactor
+- EBSG_MeleeDamageFactorOffsetMech : MeleeDamageFactor
+- EBSG_MeleeHitChanceOffsetMech : MeleeHitChance
+- EBSG_MeleeDodgeChanceOffsetMech : MeleeDodgeChance
+- EBSG_ShootingAccuracyPawnOffsetMech : ShootingAccuracyPawn
+- EBSG_AimingDelayFactorOffsetMech : AimingDelayFactor
 <!-- - EBSG_HealthinessOffsetMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats) -->
 
 ---
@@ -35,4 +40,9 @@ All of these have a base value of 1 (at which they are hidden), most have a mini
 - EBSG_BandwidthCostFactorMech : BandwidthCost : Has a minimum of 0. It is usually advised that you only use positive integers. While this should technically work regardless, the way vanilla has BandwidthCost set up can make things look somewhat strange if this is a decimal. Making the value too high can cause other issues.
 - EBSG_OutgoingDamageFactorFactorMech : [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats)
 - EBSG_IncomingDamageFactorFactorMech : IncomingDamageFactor
+- EBSG_MeleeDamageFactorFactorMech : MeleeDamageFactor
+- EBSG_MeleeHitChanceFactorMech : MeleeHitChance
+- EBSG_MeleeDodgeChanceFactorMech : MeleeDodgeChance
+- EBSG_ShootingAccuracyPawnFactorMech : ShootingAccuracyPawn
+- EBSG_AimingDelayFactorFactorMech : AimingDelayFactor
 <!-- - EBSG_HealthinessFactorMech : [EBSG_Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats) -->
