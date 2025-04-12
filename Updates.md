@@ -18,6 +18,9 @@ Might do eventually
 
 ---
 
+- April 11, 2025
+   - Added 10 new [Mechanitor Stats]() related to combat stats, 5 factors and 5 offsets
+
  - April 2, 2025
    - Stopping the biotech stuff from creating errors when Biotech isn't there
 
