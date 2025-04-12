@@ -27,6 +27,23 @@ The new ranges and the tags they replace:
 
 ---
 
+[Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) that use the conditions on resource drain/regeneration have their light level merged into a singular range and the time period changed into a single range, similar to the ability validator's change mentioned above:
+
+```
+<min>A</min>
+<max>B</max>
+```
+
+```
+<range>A~B</range>
+```
+
+The new ranges and the tags they replace:
+- lightLevel : minLightLevel and maxLightLevel
+- progressThroughDay : startTime and endTime
+
+---
+
 [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
 
 ```
