@@ -1,4 +1,6 @@
-Things listed on this page are alterations to basic xml stuff that will be triggered by a new version of Rimworld, but are too numerous to list in the updates page. When going through other pages in this wiki, some of the code may be different than your existing code, but those changes aren't listed here. In those cases, I was able to make my changes in a way that shouldn't have any impact going forward, and updating those portions of your code is recommended, but optional
+Things listed on this page are alterations to basic xml stuff that will be triggered by a new version of Rimworld, but are too numerous to list in the updates page. When these changes are direct replacements for something, they will always have the same default function as before unless explicitly stated otherwise.
+
+When going through other pages in this wiki, some of the code may be different than your existing code, but those changes aren't listed here. In those cases, I was able to make my changes in a way that shouldn't have any impact going forward, and updating those portions of your code is recommended, but optional.
 
 ---
 
@@ -17,9 +19,13 @@ Things listed on this page are alterations to basic xml stuff that will be trigg
 <range>A~B</range>
 ```
 
-The ranges
+The new ranges and the tags they replace:
 - bodySize : minBodySize and maxBodySize
 - targetLightLevel : minTargetLightLevel and maxTargetLightLevel
+- casterLightLevel : minCasterLightLevel and maxCasterLightLevel
+- progressThroughDay : minPartOfDay and maxPartOfDay
+- rainRate : minimumRainRate and maximumRainRate
+- snowRate : minimumSnowRate and maximumSnowRate
 
 ---
 
@@ -31,7 +37,7 @@ The ranges
 
 ---
 
-Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles. If you are using the defaults for the comp, then you do not need to do anything. These are the things that will be affected by the change:
+Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles:
    - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
    - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
    - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
