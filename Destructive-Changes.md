@@ -1,8 +1,27 @@
-Things listed on this page are alterations to basic xml stuff that will be triggered by a new version of Rimworld, but are too numerous to list in the updates page. Unless otherwise indicated, these changes may be made in the current version of Rimworld to make updating your mod take less work later on.
+Things listed on this page are alterations to basic xml stuff that will be triggered by a new version of Rimworld, but are too numerous to list in the updates page. When going through other pages in this wiki, some of the code may be different than your existing code, but those changes aren't listed here. In those cases, I was able to make my changes in a way that shouldn't have any impact going forward, and updating those portions of your code is recommended, but optional
 
 ---
 
 # Changes for 1.6
+
+---
+
+[Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) has merged many of its effects into ranges. This means that instead of using a min tag and a max tag, they are merged into singular ranges with an xml change that would look something like this:
+
+```
+<min>A</min>
+<max>B</max>
+```
+
+```
+<range>A~B</range>
+```
+
+The ranges
+- bodySize : minBodySize and maxBodySize
+- targetLightLevel : minTargetLightLevel and maxTargetLightLevel
+
+---
 
 [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
 
