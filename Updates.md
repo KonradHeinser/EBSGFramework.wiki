@@ -1,11 +1,10 @@
 This page will record the latest updates to the framework, and what said updates contain. If I'm presently working on a major update, that update will appear on the top of the list, and will expand based on what the update is almost guaranteed to contain. To make it a bit easier to read, each major update will also start a new section on this list. 
 
-Please note that if an item listed in the ongoing update doesn't have a page, then it is still a work in progress or I plan on creating it in the future. I can't guarantee that I will be able to complete it before I think the update is too big to add more stuff to, in which cases I will move it to a future update. If there is an item that you are interested in listed here without a page, I recommend checking back in when I make update announcements to see if I managed to complete it before the update grew too big.
-
 ---
 
 - Q2 2025 : Major Update 7 : Destructive Preparations
    - [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what makes them destructive. As of this update, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around
+     - If you opt to not update your current code, I will be posting about the destructive changes on this page for the official 1.6 update as well
    - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without causing issues in the future. The related wiki pages have been updated to show these changes
 
 ---
