@@ -6,7 +6,7 @@ Please note that if an item listed in the ongoing update doesn't have a page, th
 
 - Q2 2025 : Major Update 7 : Destructive Preparations
    - [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what makes them to be destructive. As of this update, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around
-   - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without issues in the future. The related wiki pages have been updated to show these changes
+   - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without causing issues in the future. The related wiki pages have been updated to show these changes
 
 ---
 
