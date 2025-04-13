@@ -82,7 +82,7 @@ And the final, but probably most important, thing to deal with is telling the ge
 
                 <!--Resource Packs-->
                 <resourcePacksAllowed>True</resourcePacksAllowed> <!--True is the default value for this, and you should only set it to false if you don't have resource packs-->
-                <resourcePacks> <!--Optional. This should only include items that have the EBSGFramework.IngestionOutcomeDoer_OffsetResource outcome doer mentioned on the Resource Packs page-->
+                <resourcePacks> <!--Optional-->
                     <li>ResourcePackDefName</li>
                 </resourcePacks>
                 <gainStat>gainStatDefName</gainStat> <!--Optional. Increases resources gained from packs-->
