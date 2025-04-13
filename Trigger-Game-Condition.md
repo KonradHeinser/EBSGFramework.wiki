@@ -24,7 +24,7 @@ There is also the option to make a list of conditions to try to apply:
 
 ---
 
-Example from SHG - Just the Radiomancer that put the current map into a cold snap for an entire quadrum when used. The parent just told the ability to center itself on the caster:
+Example from SHG - Just the Radiomancer that put the current map into a cold snap for an entire quadrum when used:
 
 ```
     <AbilityDef>
