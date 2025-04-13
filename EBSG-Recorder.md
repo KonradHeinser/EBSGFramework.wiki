@@ -65,9 +65,7 @@ Sometimes the recorder requires multiple things that are linked together. When a
 
 ### The List of Items : Maybe I'll get to add an s the list to make it harder to say and more confusing
 
-- geneEvents : Connects genes to specific events that usually need a hard-coding to connect
-   - gene : The gene to link
-   - propagateEvent : The event that occurs on propagation. Only works with the vanilla ReimplantXenogerm ability comp and the vanilla Xenogerm thing class, along with any other comp/class that calls their PawnIdeo stuff
+- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef for the tag, and the HistoryEventDef for the propagation event
 
 ---
 
@@ -79,10 +77,7 @@ If the bloodfeeder propagation event used this framework instead of hard coding,
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/geneEvents</xpath>
         <value>
-            <li>
-                <gene>Bloodfeeder</gene>
-                <propagateEvent>PropagateBloodfeederGene</propagateEvent>
-            </li>
+            <Bloodfeeder>PropagateBloodfeederGene</Bloodfeeder>
         </value>
     </Operation>
 ```
