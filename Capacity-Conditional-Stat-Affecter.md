@@ -11,7 +11,7 @@ This gene conditional stat affecter causes stat changes when the pawn's health c
 
                 </statOffsets>
                 <capLimiters>
-                    <defName>0~1</defName>
+                    <defName>0~9999</defName>
                 </capLimiters>
             </li>
         </conditionalStatAffecters>
