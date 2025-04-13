@@ -37,19 +37,10 @@ Caster checking tags:
  - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
  - casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
 
- - casterCapLimiters : Special list of items that check the pawn's capacities
-   - capacity : The PawnCapacityDef to check for
-   - minCapValue : Default (0) : The minimum level required. 1 is 100%
-   - maxCapValue : Default (9999) : The maximum level the cap can be at
- - casterSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
- - casterStatLimiters : Special list of items that check the pawn's stats
-   - stat : The StatDef to check for
-   - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
-   - maxStatValue : Default (99999) : The maximum stat value the stat can be at
- - casterNeedLevels : Special list of items that cause the ability to only work if all needs are in their specified ranges (min 0 to max 1)
-   - need : The need to check for
-   - minNeedLevel : Default (0)
-   - maxNeedLevel : Default (1)
+ - casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
+ - casterSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
+ - casterStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
+ - casterNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
 
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
@@ -72,19 +63,10 @@ Target checking tags:
  - targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
  - targetHasNoneOfGenes : List of GeneDefs that prevent casting if the target has any of them
 
- - targetCapLimiters : Special list of items that check the target's capacities
-   - capacity : The PawnCapacityDef to check for
-   - minCapValue : Default (0) : The minimum level required. 1 is 100%
-   - maxCapValue : Default (9999) : The maximum level the cap can be at
- - targetSkillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
- - targetStatLimiters : Special list of items that check the target's stats
-   - stat : The StatDef to check for
-   - minStatValue : Default (0) : The minimum stat value required for the ability to be usable
-   - maxStatValue : Default (99999) : The maximum stat value the stat can be at
- - targetNeedLevels : Special list of items that cause the ability to only work if all needs are in their specified ranges (min 0 to max 1)
-   - need : The need to check for
-   - minNeedLevel : Default (0)
-   - maxNeedLevel : Default (1)
+ - targetCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
+ - targetSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
+ - targetStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
+ - targetNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
 
 
 - targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats
