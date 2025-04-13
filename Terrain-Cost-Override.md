@@ -21,10 +21,10 @@ Conditional tags within the class itself apply to the entire comp. The full list
  - pawnHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the this comp to activate
  - pawnHasNoneOfHediffs : List of HediffDefs that prevent all overrides if the pawn has any of them
 
- - pawnCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
+ - pawnCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
 
 ---
 
@@ -42,10 +42,10 @@ These are the tags for each individual terrainSet:
  - pawnHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the this item to activate
  - pawnHasNoneOfHediffs : List of HediffDefs that stops this item if the pawn has any of them
 
- - pawnCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
- - pawnNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
+ - pawnCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+ - pawnNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
 
 
 ---
