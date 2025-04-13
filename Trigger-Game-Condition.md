@@ -31,7 +31,7 @@ Example from SHG - Just the Radiomancer that put the current map into a cold sna
         <defName>SHG_Radiomancer_NuclearWinter</defName>
         <label>nuclear winter</label>
         <description>There was a description here.</description>
-        <iconPath>Radiomancer/Emission/Gene_Radiomancer_NuclearWinter</iconPath>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
         <aiCanUse>False</aiCanUse>
@@ -48,12 +48,9 @@ Example from SHG - Just the Radiomancer that put the current map into a cold sna
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_TriggerGameCondition">
-                <gameCondition>ColdSnap</gameCondition>
-                <ticks>900000</ticks> <!--One quadrum-->
-            </li>
-            <li Class="EBSGFramework.CompProperties_AbilityResourceCost">
-                <resourceCost>0.90</resourceCost>
-                <mainResourceGene>SHG_Archetypes_Radiomancer</mainResourceGene>
+                <gameConditions>
+                    <ColdSnap>900000</ColdSnap>
+                </gameConditions>
             </li>
         </comps>
     </AbilityDef>
