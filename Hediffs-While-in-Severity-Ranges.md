@@ -5,7 +5,7 @@ This hediff comp adds other hediffs to the pawn while the hediff is at certain s
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
                 <hediffsAtSeverities>
-                    <Hediff>0~1.999</Hediff>
+                    <Hediff>0~2</Hediff>
                 </hediffsAtSeverities>
             </li>
         </comps>
