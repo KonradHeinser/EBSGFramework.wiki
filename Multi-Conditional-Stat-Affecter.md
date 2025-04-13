@@ -21,17 +21,9 @@ This conditional can check a wide variety of conditions all at the same time. Th
 
 ### Pawn based conditions
 
-- capLimiters : Special list of items that check the pawn's capacities
-  - capacity : The PawnCapacityDef to check for
-  - minCapValue : Default (0) : The minimum level required. 1 is 100%
-  - maxCapValue : Default (9999) : The maximum level the cap can be at
-
-- needLevels : Special list of items that check the pawn's needs
-  - need : The need to check for
-  - minNeedLevel : Default (0) : Minimum % for it to be valid
-  - maxNeedLevel : Default (1) : Maximum % for it to be valid
-
-- skillLimiters : Special list of skills that uses the skill's DefName for the tag, and the valid range for the value
+- capLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- needLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- skillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
 
 - anyOfHediffs : List of HediffDefs that the pawn requires at least one of for the condition to be met
 - allOfHediffs : List of HediffDefs that the pawn needs to have all of for the condition to be met
