@@ -5,38 +5,33 @@ This hediff comp adds other hediffs to the pawn while the hediff is at certain s
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
                 <hediffsAtSeverities>
-                    <li>
-                        <hediff>InsertHediffDefNameHere</hediff>
-                    </li>
+                    <Hediff>0~1.999</Hediff>
                 </hediffsAtSeverities>
             </li>
         </comps>
 ```
 
-hediffsAtSeverities is a list of items that will require a new item for each hediff you want to add. Any number of new li's can be added to accomplish your goal. Each of the li's has the following options:
- - hediff : The HediffDef to check for
- - minSeverity : Default (0) : The minimum severity this hediff can have to be able add new hediff
- - maxSeverity : Default (9999) : The maximum severity this hediff can have to be able add new hediff
+hediffsAtSeverities is a list of items that uses the HediffDef for the tag, and the range of severities you want that hediff to apply during for the value. If only a single number is entered, then any severity level above that point qualifies
 
 ---
 
 Very simplistic example which just gives the low hediff after HighAndLow is added, then replaces it with the high hediff not long after due to severity per day being so high
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>HighAndLow</defName>
         <label>high and low</label>
+        <description>This is a test hediff</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
                 <hediffsAtSeverities>
-                    <li>
-                        <hediff>Low</hediff>
-                        <maxSeverity>1.999</maxSeverity>
-                    </li>
-                    <li>
-                        <hediff>High</hediff>
-                        <minSeverity>2</minSeverity>
-                    </li>
+                    <Low>0~1.999</Low>
+                    <High>2</High>
                 </hediffsAtSeverities>
             </li>
             <li Class="HediffCompProperties_SeverityPerDay">
