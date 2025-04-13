@@ -14,14 +14,11 @@ To make the comp only attempt one condition, there are only two tags involved:
 There is also the option to make a list of conditions to try to apply:
  - onlyFirst : Default (True) : Only uses the first usable match on the list
  - skipExisting : Default (True) : If not using onlyFirst, then this makes it so any non-usable conditions are simply skipped. This allows for partial successes, and if both this and onlyFirst are false, then the ability won't activate if any unusable conditions are found
- - gameConditions : A special list of game conditions that each have their own duration to use
+ - gameConditions : A special list that uses the GameConditionDef as the tag, and the value as the ticks
 
 ```
                 <gameConditions>
-                    <li>
-                        <condition>InsertDefNameHere</condition>
-                        <ticks>60000</ticks>
-                    </li>
+                    <InsertDefNameHere>60000</InsertDefNameHere>
                 </gameConditions>
 ```
 
