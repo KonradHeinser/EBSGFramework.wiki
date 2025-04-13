@@ -11,15 +11,11 @@ This gene conditional stat affecter causes stat changes when the pawn's health c
 
                 </statOffsets>
                 <capLimiters>
-                    <li>
-                    </li>
+                    <defName>0~1</defName>
                 </capLimiters>
             </li>
         </conditionalStatAffecters>
 ```
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
-- capLimiters : Special list of items that check the pawn's capacities
-  - capacity : The PawnCapacityDef to check for
-  - minCapValue : Default (0) : The minimum level required. 1 is 100%
-  - maxCapValue : Default (9999) : The maximum level the cap can be at
+- capLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualify
