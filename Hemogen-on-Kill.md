@@ -8,16 +8,15 @@ This comp allows you to make a hediff that gives the carrier hemogen whenever th
 ```
 
 Tags available in this comp for specifying when it can activate:
- - minSeverity : Default (0) : Minimum severity the parent needs to activate this effect
- - maxSeverity : Default (99999) : Minimum severity the parent can have to activate this effect
- - maxDistance : Default (4.9) : Maximum distance to be able to use this effect. Set it to -1 to be able to gain hemogen from any distance
- - forbiddenTargetGenes : List of genes that will stop the effect from activating when the target has any one of them. 
+- validSeverity : Default (0~99999) : Severity range the parent needs to be in to activate this effect. If a single value is entered, then any severity above that number will tick down the hediff
+- maxDistance : Default (4.9) : Maximum distance to be able to use this effect. Set it to -1 to be able to gain hemogen from any distance. It is recommended that the minimum value be 1.9 instead of 1 to handle diagonal melee attacks
+- forbiddenTargetGenes : List of genes that will stop the effect from activating when the target has any one of them. 
 
- - allowHumanoids : Default (True) : Killing humanoids triggers this hediff
- - allowDryads : Default (True) : Killing dryads triggers this hediff. This is separate from animals
- - allowInsects : Default (True) : Killing insects triggers this hediff. This is separate from animals
- - allowAnimals : Default (True) : Killing animals triggers this hediff
- - allowEntities : Default (True) : Killing entities triggers this hediff
+- allowHumanoids : Default (True) : Killing humanoids triggers this hediff
+- allowDryads : Default (True) : Killing dryads triggers this hediff. This is separate from animals
+- allowInsects : Default (True) : Killing insects triggers this hediff. This is separate from animals
+- allowAnimals : Default (True) : Killing animals triggers this hediff
+- allowEntities : Default (True) : Killing entities triggers this hediff
 
 ---
 
