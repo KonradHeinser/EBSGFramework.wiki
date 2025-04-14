@@ -1,29 +1,23 @@
-This comp heals the pawn's injuries and regrows lost parts based on the regenSets you set. Parts regrow instantly when the timer runs out, but if they are interrupted, then the progress is lost. By default, the healing will choose between regrowing and healing, and prioritize regrowing (if permitted by set). These are handled by the tags healWhileRegrowing and prioritizeHeal. This is what the hediffComp looks like with all the default values:
+This comp heals the pawn's injuries and regrows lost parts based on the regenSets you set. Parts regrow instantly when the timer runs out, but if they are interrupted, then the progress is lost:
 
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TieredRegeneration">
-                <healWhileRegrowing>false</healWhileRegrowing> <!--If true, all of the sets will try to keep both regrowth and healing active-->
-                <prioritizeHeal>false</prioritizeHeal> <!--If true, all of the sets will try to heal and injury before regrowing a part-->
-                <regenSets>
-                    <li>
-                        <ticksToRegrowPart>0</ticksToRegrowPart> <!--Disabled by default, any value over 0 enables it-->
-                        <ticksToHealInterval>100</ticksToHealInterval>
-
- <!--If either ticks per tick are used, their relevant intervals probably shouldn't change much. 
-These can be used to change how much impact going to a new set has on heals started before the shift-->
-                        <regrowTicksPerTick>1</regrowTicksPerTick>
-                        <healTicksPerTick>1</healTicksPerTick>
-
-                        <repeatHealCount>1</repeatHealCount> <!--Number of times to randomly choose a wound-->
-                        <healAmount>0.1</healAmount> <!--Severity change on wounds-->
-                        <maxSeverity>0</maxSeverity> <!--Hediff exists-->
-                        <maxSeverity>999.9</maxSeverity> <!--Probably an unreachable value unless you have a really weird hediff-->
-                    </li>
-                </regenSets>
             </li>
         </comps>
 ```
+
+These are the options available in the comp:
+- healWhileRegrowing : Default (False) : When True, regen sets that contain both a regrowth and a healing effect will do both simultaneously
+- prioritizeHeal : Default (False) : When True, any regen set which both heals injuries and regrows parts will prioritize healing over regrowth. Not applicable if using healWhileRegrowing
+- regenSets : A special list of items that dictates how the hediff comp will actually heal the pawn
+   - validSeverity : Default (0~99999) : Causes the set to be active when in this range. If a single value is entered, then any severity above that number will be considered valid. Only the first valid set will be considered active at any one time
+   - ticksToRegrowParts : Number of ticks it takes to restore lost parts. The restoration happens in one lump, so there won't be any indication it's regrowing a part until the end. The time it takes to regrow a part is generally dictated by whatever regen set initially started the process rather than the current one
+   - regrowTicksPerTick : Default (1) : How quickly the ticksToRegrowParts progresses. If you want to make the remaining regrowth duration to change when the regen set changes, keep ticksToRegrowParts the same between all sets and increase this instead
+   - ticksToHealInterval : Default (100) : The number of ticks between healing. If set to 0, then basic regeneration is disabled for the set
+   - healAmount : Default (0.1) : The amount of severity to remove from an injury hediff
+   - repeatHealCount : Default (1) : How many times to do the heal each time the interval ends
+   - healTicksPerTick : Default (1) : Similar to regrowth, if a heal is in progress when the regen set changes, the remaining time on the current heal will not update to reflect the new interval. If you want it to change more fluidly between sets, keep ticksToHealInterval the same between all sets, and change this value instead
 
 Important Notes: Only the first matching set is used, so set overlap won't cause double-healing or something similar. When entering a new set, regrowth and healing are only interrupted if the new regeneration set does not allow for regrowth/healing. Also, the process will still have the same time remaining unless the TicksPerTicks values are different.
 
