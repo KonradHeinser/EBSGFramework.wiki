@@ -16,7 +16,7 @@ Generic example
 These are the options available in each li within abilitiesAtSeverities:
 - abilityDef : A singular AbilityDef to be given
 - abilityDefs : A list of AbilityDefs to be given
-- validSeverity : Default (0~99999) : Causes the ability to only be granted if the parent hediff has a severity in this range. If a single value is entered, then any severity above that number will be considered valid
+- validSeverity : Default (0~99999) : Causes the ability to only be granted if the parent hediff has a severity in this range. If a single value is entered, then any severity above that number will be considered valid. If you plan on leaving  this at the default, it is strongly recommended you use the vanilla HediffCompProperties_GiveAbility instead
 
 Note that the abilities this hediff applies shouldn't be obtainable from other sources as they will likely end up disappearing due to this hediff. This was to avoid some weird situations from popping up.
 
