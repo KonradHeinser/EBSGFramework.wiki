@@ -44,7 +44,7 @@ The new ranges and the tags they replace:
 
 ---
 
-[Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) is replacing its current clunky bool system with an enum system. In both cases, the options are Higher, and Lower
+[Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) is replacing its current clunky bool system with an enum system. In both cases, the options are Higher, and Lower. The other notable difference is that the higher/lower check will now compare the current value with the default instead of 1, so stats like PawnBeauty should be less confused by these settings than before
 
 - carrierReq replaces onlyWhileLoweredCarrier and onlyWhileRaisedCarrier
 - otherReq replaces onlyWhileLoweredOther and onlyWhileRaisedOther
