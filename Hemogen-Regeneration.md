@@ -11,11 +11,8 @@ These are the tags available
 
  - hemogenPerHour : Default (0) : The amount of hemogen to provide per hour. A value of 0.1 translates to 10 in the game
 
- - minSeverity : Default (0) : Minimum severity the parent needs to activate this effect
- - maxSeverity : Default (99999) : Minimum severity the parent can have to activate this effect
-
- - minHemogen : Default (0) : Minimum amount of hemogen needed to activate this effect
- - maxHemogen : Default (1) : Maximum amount of hemogen allowed to activate this effect
- - removeWhenLimitsPassed : Default (False) : If true, remove this hediff if minHemogen or maxHemogen is passed
+- validSeverity : Default (0~99999) : Severity range the parent needs to be in to activate this effect. If a single value is entered, then any severity above that number will be valid
+- validHemogen : Default (0~999) : Range of values the current hemogen level must be between to activate this effect. Keep in mind that code-wise, hemogen has a normal value between 0 and 1, not the 0 and 100 that players see
+- removeWhenLimitsPassed : Default (False) : If true, remove this hediff if minHemogen or maxHemogen is passed
 
 ---
