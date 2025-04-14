@@ -13,12 +13,10 @@ Options available:
 
  - carrierStat : Stat on the carrier that multiplies the chance of successful romancing
  - carrierStats : A list of stats on the carrier that multiply the chance of successful romancing
- - onlyWhileLoweredCarrier : Cause the stat to only have impact when it is below 1. For obvious reasons, not compatible with raised
- - onlyWhileRaisedCarrier : Cause the stat to only have an impact when it it above 1. For obvious reasons, not compatible with the lowered
+ - carrierReq : If set to Higher or Lower, then the stat carrier stat(s) must be higher/lower than their default value to apply. If not included, then the stat(s) Always apply
  - otherStat : Stat on the target pawn that multiplies the chance of successful romancing
  - otherStats : A list of stats on the target pawn that multiply the chance of successful romancing
- - onlyWhileLoweredOther : Cause the stat to only have impact when it is below 1. For obvious reasons, not compatible with raised
- - onlyWhileRaisedOther : Cause the stat to only have an impact when it it above 1. For obvious reasons, not compatible with the lowered
+ - otherReq : If set to Higher or Lower, then the stat carrier stat(s) must be higher/lower than their default value to apply. If not included, then the stat(s) Always apply
 
 ---
 
@@ -29,7 +27,7 @@ Adapted example from Superhero Genes, Psionic Seducer. This gene made it so the 
             <li Class="EBSGFramework.GRCExtension">
                 <carrierStat>PsychicSensitivity</carrierStat>
                 <otherStat>PsychicSensitivity</otherStat>
-                <onlyWhileLoweredOther>True</onlyWhileLoweredOther>
+                <otherReq>Lower</otherReq>
             </li>
         </modExtensions>
 ```
