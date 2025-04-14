@@ -154,7 +154,7 @@ to this:
 
 ---
 
-[Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration
+[Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration)
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 - minHemogen and maxHemogen merge into a singular range called validHemogen
 
