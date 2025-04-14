@@ -79,6 +79,10 @@ to this:
 
 ---
 
+[Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) replaces minSeverity and maxSeverity with a singular range called validSeverity
+
+---
+
 [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
 
 ```
