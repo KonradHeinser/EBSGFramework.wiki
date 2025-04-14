@@ -44,6 +44,37 @@ The new ranges and the tags they replace:
 
 ---
 
+[Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) is replacing its current clunky bool system with an enum system. In both cases, the options are Higher, and Lower
+
+- carrierReq replaces onlyWhileLoweredCarrier and onlyWhileRaisedCarrier
+- otherReq replaces onlyWhileLoweredOther and onlyWhileRaisedOther
+
+For example, the example on that page went from this:
+
+```
+        <modExtensions>
+            <li Class="EBSGFramework.GRCExtension">
+                <carrierStat>PsychicSensitivity</carrierStat>
+                <otherStat>PsychicSensitivity</otherStat>
+                <onlyWhileLoweredOther>True</onlyWhileLoweredOther>
+            </li>
+        </modExtensions>
+```
+
+to this:
+
+```
+        <modExtensions>
+            <li Class="EBSGFramework.GRCExtension">
+                <carrierStat>PsychicSensitivity</carrierStat>
+                <otherStat>PsychicSensitivity</otherStat>
+                <otherReq>Lower</otherReq>
+            </li>
+        </modExtensions>
+```
+
+---
+
 [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
 
 ```
