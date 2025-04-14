@@ -97,3 +97,15 @@ The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHe
 ```
 
 The old multiply/divide setup has also changed to make it easier to use a wider variety of stats. casterStatDivides changed into casterStatEffect, and targetStatMultiplies changed into targetStatEffect. Instead of a True False situation, it now uses the following options: Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value, and the effects default to the same thing the original booleans would have done.
+
+---
+
+[Various Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) related to the map have been updated to use ranges instead of the previous min/max separated tags. More specifically:
+
+- [Light](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : minLightLevel and maxLightLevel become lightLevel
+- [Rain and Snow](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : minimumRainRate and maximumRainRate become rainRate, while minimumSnowRate and maximumSnowRate become snowRate
+- [Temperature](https://github.com/KonradHeinser/EBSGFramework/wiki/Temperature-Conditional-Stat-Affecter) : minTemp and maxTemp become temp
+- [Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Time-Conditional-Stat-Affecter) : minPartOfDay and maxPartOfDay become progressThroughDay
+
+- [Map Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) and [Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Multi-Conditional-Stat-Affecter) have all of the above changes
+
