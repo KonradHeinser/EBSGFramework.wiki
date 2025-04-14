@@ -8,7 +8,7 @@ This comp allows you to make a hediff that gives the carrier hemogen whenever th
 ```
 
 Tags available in this comp for specifying when it can activate:
-- validSeverity : Default (0~99999) : Severity range the parent needs to be in to activate this effect. If a single value is entered, then any severity above that number will tick down the hediff
+- validSeverity : Default (0~99999) : Severity range the parent needs to be in to activate this effect. If a single value is entered, then any severity above that number will be valid
 - maxDistance : Default (4.9) : Maximum distance to be able to use this effect. Set it to -1 to be able to gain hemogen from any distance. It is recommended that the minimum value be 1.9 instead of 1 to handle diagonal melee attacks
 - forbiddenTargetGenes : List of genes that will stop the effect from activating when the target has any one of them. 
 
