@@ -6,6 +6,12 @@ When going through other pages in this wiki, some of the code may be different t
 
 # Changes for 1.6
 
+---
+
+### Ability Stuff
+
+---
+
 [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) has merged many of its effects into ranges. This means that instead of using a min tag and a max tag, they are merged into singular ranges with an xml change that would look something like this:
 
 ```
@@ -24,6 +30,46 @@ The new ranges and the tags they replace:
 - progressThroughDay : minPartOfDay and maxPartOfDay
 - rainRate : minimumRainRate and maximumRainRate
 - snowRate : minimumSnowRate and maximumSnowRate
+
+---
+
+The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) will have a minor change to them. Instead of all the success chance stuff sitting directly in the comp, they will be in a special item in the comp labelled successChance. For example, the example on that page changed its comp like so:
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
+                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
+                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
+                <baseSuccessChance>0.75</baseSuccessChance>
+                <casterStatChance>SocialImpact</casterStatChance>
+                <targetStatChance>SocialImpact</targetStatChance>
+                <successMessage>BargainAccepted</successMessage>
+                <failureMessage>BargainRejected</failureMessage>
+            </li>
+        </comps>
+```
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
+                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
+                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
+                <successChance>
+                    <baseSuccessChance>0.75</baseSuccessChance>
+                    <casterStatChance>SocialImpact</casterStatChance>
+                    <targetStatChance>SocialImpact</targetStatChance>
+                    <successMessage>The bargain was accepted</successMessage>
+                    <failureMessage>The bargain was rejected</failureMessage>
+                </successChance>
+            </li>
+        </comps>
+```
+
+The old multiply/divide setup has also changed to make it easier to use a wider variety of stats. casterStatDivides changed into casterStatEffect, and targetStatMultiplies changed into targetStatEffect. Instead of a True False situation, it now uses the following options: Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value, and the effects default to the same thing the original booleans would have done.
+
+---
+
+### Gene Stuff
 
 ---
 
@@ -75,67 +121,11 @@ to this:
 
 ---
 
-[Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) replaces minSeverity and maxSeverity with a singular range called validSeverity
-
----
-
-[Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) replaces minSeverity and maxSeverity with a singular range called validSeverity
-
----
-
 [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) replaces the minAge and maxAge with a singular validAges. For example, a 0 min 40 max becomes 0~40 in validAges
 
 ```
 <validAges>0~40</validAges>
 ```
-
----
-
-Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles:
-- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
-- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
-- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
-- [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
-
-```
-<exclusions>NonHostiles</exclusions>
-```
-
----
-
-The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) will have a minor change to them. Instead of all the success chance stuff sitting directly in the comp, they will be in a special item in the comp labelled successChance. For example, the example on that page changed its comp like so:
-
-```
-        <comps>
-            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
-                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
-                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
-                <baseSuccessChance>0.75</baseSuccessChance>
-                <casterStatChance>SocialImpact</casterStatChance>
-                <targetStatChance>SocialImpact</targetStatChance>
-                <successMessage>BargainAccepted</successMessage>
-                <failureMessage>BargainRejected</failureMessage>
-            </li>
-        </comps>
-```
-
-```
-        <comps>
-            <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
-                <hediffOnCaster>DevilsBargain_Might</hediffOnCaster>
-                <hediffOnTarget>DevilsBargain_MightBuff</hediffOnTarget>
-                <successChance>
-                    <baseSuccessChance>0.75</baseSuccessChance>
-                    <casterStatChance>SocialImpact</casterStatChance>
-                    <targetStatChance>SocialImpact</targetStatChance>
-                    <successMessage>The bargain was accepted</successMessage>
-                    <failureMessage>The bargain was rejected</failureMessage>
-                </successChance>
-            </li>
-        </comps>
-```
-
-The old multiply/divide setup has also changed to make it easier to use a wider variety of stats. casterStatDivides changed into casterStatEffect, and targetStatMultiplies changed into targetStatEffect. Instead of a True False situation, it now uses the following options: Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value, and the effects default to the same thing the original booleans would have done.
 
 ---
 
@@ -148,3 +138,28 @@ The old multiply/divide setup has also changed to make it easier to use a wider 
 
 - [Map Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) and [Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Multi-Conditional-Stat-Affecter) have all of the above changes
 
+---
+
+### Hediff Stuff
+
+---
+
+[Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) replaces minSeverity and maxSeverity with a singular range called validSeverity
+
+---
+
+[Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) replaces minSeverity and maxSeverity with a singular range called validSeverity
+
+### Other / Multiple Areas
+
+---
+
+Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles:
+- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
+- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
+- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
+- [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
+
+```
+<exclusions>NonHostiles</exclusions>
+```
