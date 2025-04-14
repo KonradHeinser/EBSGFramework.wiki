@@ -17,8 +17,7 @@ These are the basic spawn setup options available:
  - maxTotalSpawn : Default (1) : The total number of children that can be spawned. If set to -1, it will spawn indefinitely
  - spawnPerCompletion : Default (1~1) : How many pawns to try to spawn. This number will be limited by how many total spawns are left
  - completionTicks : Default (600~600) : How many ticks there are between spawns. This should probably be set to a number higher than 10 seconds. Only needed if onInterval is left as True
- - minSeverity : Default (0) : The minimum amount of severity required for any spawn process to progress/start
- - maxSeverity : Default (999) : The maximum amount of severity allowed for any spawn process to progress/start
+ - validSeverity : Default (0~99999) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
  - onInterval : Default (True) : Causes the spawns to happen when the interval set in completionTicks runs out
  - onDeath : Default (False) : Causes spawning to occur when the pawn dies. This is subject to the same maxTotalSpawn limit as onInterval
  - onRemoval : Default (False) : Causes spawning to occur when the hediff is removed. This is subject to the same maxTotalSpawn limit as onInterval, and will check to make sure the pawn isn't dead
