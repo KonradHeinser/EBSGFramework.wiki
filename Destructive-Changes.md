@@ -144,6 +144,11 @@ to this:
 
 ---
 
+[Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
 [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
@@ -176,6 +181,11 @@ to this:
 ---
 
 [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
+[Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
 ---
