@@ -144,6 +144,11 @@ to this:
 
 ---
 
+[Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
 [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
@@ -166,6 +171,11 @@ to this:
 ---
 
 [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
+[Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
 ---
