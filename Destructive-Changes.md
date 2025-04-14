@@ -160,6 +160,16 @@ to this:
 
 ---
 
+[Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
+[Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
 ### Other / Multiple Areas
 
 ---
