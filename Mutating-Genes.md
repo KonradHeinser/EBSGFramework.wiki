@@ -1,4 +1,4 @@
-This addition to the EBSG extension allows you to create genes that can change the carrier's genes after a bit of a delay. This requires the gene be using any gene class within this framework. It's recommended to use the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) one if the gene won't be using any others because that's the most advanced one that can be used without any side effects or errors:
+This addition to the EBSG extension allows you to create genes that can change the carrier's genes. This requires the gene be using any gene class within this framework. It's recommended to use the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) one if the gene won't be using any others because that's the most advanced one that can be used without any side effects or errors:
 
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
