@@ -1,20 +1,20 @@
-This hediff comp gives the pawn specific genes based on the severity of the hediff it's attached to. While this was originally designed to be used with a [severity setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs), but any method for adding hediffs and changing their severity should make this work without issue. The comp demonstrated below shows all of the options, though if you'd like to add more gene sets, just make more copies of the list within genesAtSeverities: 
+This hediff comp gives the pawn specific genes based on the severity of the hediff it's attached to. While this was originally designed to be used with a [severity setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs), but any method for adding hediffs and changing their severity should make this work without issue: 
 
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_TemporaryGenes">
                 <genesAtSeverities>
                     <li>
-                        <genes>
-                            <li>InsertGeneDefNameHere</li>
-                        </genes>
-                        <minSeverity>0</minSeverity> <!--This is the default-->
-                        <maxSeverity>999</maxSeverity> <!--This is the default-->
                     </li>
                 </genesAtSeverities>
             </li>
         </comps>
 ```
+
+Each li in genesAtSeverities has the following options
+- genes : The list of GeneDefs to add
+- validSeverity : Default (0~99999) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
+- xenogenes : Default (True) : Determines if the temporary genes should be xenogenes or not
 
 It is important to note that only the first match will be used, so if you have a set that goes from severity 0 to 2, and another that goes from 1 to 3, only the first one is used until the hediff's severity passes it's maximum, which is 2 in this case. This means that if you have genes that are supposed to be applied in multiple severity ranges, they need to be listed in each one individually. 
 
@@ -23,9 +23,15 @@ It is important to note that only the first match will be used, so if you have a
 Example of a hediff that uses [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) to give the pawn certain genes depending on if they are in a violent mental state, drafted, or undrafted:
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>Rampager</defName>
         <label>rampager</label>
+        <description>RAAAMMMPPPPPAAAAAAGGGGGEEEEEE!</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_SeverityByMentalState">
                 <mentalStateEffects>
