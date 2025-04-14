@@ -17,8 +17,7 @@ The options you can add to each set are:
  - bodyPart : A chosen part to target. If null, it will apply to whole body
  - initialSeverity : Default (1) : If the hediff doesn't exist already, it's applied at this severity
  - severityPerDay : Default (0) : If the hediff does exist already, change it's value based on this
- - minSeverity : Default (0) : Only active if this comp's hediff has a severity above this threshold
- - maxSeverity : Default (9999) : Only active if this comp's hediff has a severity below this threshold
+ - validSeverity : Default (0~99999) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
 
 ---
 
