@@ -144,11 +144,19 @@ to this:
 
 ---
 
-[Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) replaces minSeverity and maxSeverity with a singular range called validSeverity
+[Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
 
 ---
 
-[Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) replaces minSeverity and maxSeverity with a singular range called validSeverity
+[Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) 
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+
+---
+
+[Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration
+- minSeverity and maxSeverity merge into a singular range called validSeverity
+- minHemogen and maxHemogen merge into a singular range called validHemogen
 
 ---
 
