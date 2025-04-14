@@ -37,15 +37,13 @@ This conditional can check a wide variety of conditions all at the same time. Th
 
 ### Map based conditions
 
-- minPartOfDay : Default (0) : Minimum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and maxPartOfDay remains at 1, then this would be active in the afternoon and early night
-- maxPartOfDay : Default (1) : Maximum % of the day that needs to have progressed to use the ability. For example, if this is 0.5 and minPartOfDay remains at 0, then this would be active in the late night and morning hours
+- progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the ability is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
+   - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
 - notInPollution : Default (False) : If True, the cell that the pawn is standing on must be unpolluted for the condition to pass
 
-- minLightLevel : Default (0) : The minimum light % the pawn needs to stand in
-- maxLightLevel : Default (1) : The maximum light % the pawn needs to stand in
-- minTemp : Default (-9999) : The minimum temperature the pawn needs to be exposed to for this condition to pass
-- maxTemp : Default (9999) : The maximum temperature the pawn can to be exposed to for this condition to pass
+- lightLevel : Default (0~1) : The light level of the area the pawn is standing must be in this range for the condition to pass
+- temp : Default (-9999~9999) : The temperature that the pawn is currently exposed to must be in this range for this condition to pass
 
 - anyWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
 - anyNonWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated non-water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
@@ -57,10 +55,8 @@ This conditional can check a wide variety of conditions all at the same time. Th
 - forbiddenConditions : Default (False) : When False, the stat affecter is only active while at least one of the conditions is active. If set to True, it will be active as long as none of the listed conditions are active
 
 - checkRoof : Default (True) : While True, if the pawn is under a roof then they always pass maximum rain/snow rate checks, and automatically fail minimum checks
-- minimumRainRate : Default (0) : Requires the map's active WeatherDef a rain rate above this
-- maximumRainRate : Default (9999) : Requires the map's active WeatherDef has a rain rate below this
-- minimumSnowRate : Default (0) : Requires the map's active WeatherDef has a snow rate above this
-- maximumSnowRate : Default (9999) : Requires the map's active WeatherDef has a snow rate below this
+- rainRate : Default (0\~9999) : The rain rate of the map's active WeatherDef must be in this range
+- snowRate : Default (0\~9999) : The snow rate of the map's active WeatherDef must be in this range
 
 - weathers : A list of WeatherDefs to check for
 - forbiddenWeathers : Default (False) : When False, the stat affecter is only active while at least one of the weathers is active. If set to True, it will be active as long as none of the listed weathers are active
