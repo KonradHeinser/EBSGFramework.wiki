@@ -11,10 +11,8 @@ This gene conditional stat affecter causes stat changes when the rain and/or sno
 
                 </statOffsets>
                 <checkRoof>True</checkRoof>
-                <minimumRainRate>0</minimumRainRate>
-                <maximumRainRate>9999</maximumRainRate>
-                <minimumSnowRate>0</minimumSnowRate>
-                <maximumSnowRate>9999</maximumSnowRate>
+                <rainRate>0~9999</rainRate>
+                <snowRate>0~9999</snowRate>
                 <defaultActive>False</defaultActive>
             </li>
         </conditionalStatAffecters>
@@ -22,8 +20,6 @@ This gene conditional stat affecter causes stat changes when the rain and/or sno
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
 - checkRoof : Default (True) : While True, if the pawn is under a roof then they always pass maximum rain/snow rate checks, and automatically fail minimum checks
-- minimumRainRate : Default (0) : Requires the map's active WeatherDef a rain rate above this
-- maximumRainRate : Default (9999) : Requires the map's active WeatherDef has a rain rate below this
-- minimumSnowRate : Default (0) : Requires the map's active WeatherDef has a snow rate above this
-- maximumSnowRate : Default (9999) : Requires the map's active WeatherDef has a snow rate below this
+- rainRate : Default (0\~9999) : The rain rate of the map's active WeatherDef must be in this range
+- snowRate : Default (0\~9999) : The snow rate of the map's active WeatherDef must be in this range
 - defaultActive : Default (False) : If the pawn isn't spawned or in a map (or the map doesn't have a weather manager for some reason), this determines whether to apply the stat changes or not
