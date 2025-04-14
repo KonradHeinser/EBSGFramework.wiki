@@ -150,6 +150,8 @@ to this:
 
 [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) replaces minSeverity and maxSeverity with a singular range called validSeverity
 
+---
+
 ### Other / Multiple Areas
 
 ---
