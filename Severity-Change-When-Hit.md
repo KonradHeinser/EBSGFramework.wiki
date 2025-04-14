@@ -13,8 +13,7 @@ There are two ways this can increase severity, though they aren't mutually exclu
 
 There are additional tags that can be used to add conditionals for when the severity change can occur:
  - cooldownTicks : Default (0) : Requires a certain number of ticks occur between hits to avoid rapid increases/decreases caused by extremely fast weapons being used against the pawn, or to add a limiter for any other purpose
- - minSeverity : Default (0) : The minimum severity the hediff needs to have for this comp to trigger
- - maxSeverity : Default (99999) : The maximum severity the hediff can have for this comp to trigger
+ - validSeverity : Default (0~99999) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
  - validDamageDefs : A list of DamageDef defNames that trigger this comp
  - forbiddenDamageDefs : List of DamageDef defNames that prevent this comp from triggering. If using validDamageDefs, this won't do anything
 
