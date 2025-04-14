@@ -40,7 +40,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>0.5</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.1</MeleeDamageFactor>
                     <CarryingCapacity>1.1</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.1</CarryBulk>
@@ -56,7 +56,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>1.5</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.3</MeleeDamageFactor>
                     <CarryingCapacity>1.3</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.3</CarryBulk>
@@ -64,7 +64,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>2</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.4</MeleeDamageFactor>
                     <CarryingCapacity>1.4</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.4</CarryBulk>
@@ -72,7 +72,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>2.5</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.5</MeleeDamageFactor>
                     <CarryingCapacity>1.5</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.5</CarryBulk>
@@ -80,7 +80,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>3</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.6</MeleeDamageFactor>
                     <CarryingCapacity>1.6</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.6</CarryBulk>
@@ -88,7 +88,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>3.5</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.7</MeleeDamageFactor>
                     <CarryingCapacity>1.7</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.7</CarryBulk>
@@ -96,7 +96,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>4</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.8</MeleeDamageFactor>
                     <CarryingCapacity>1.8</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.8</CarryBulk>
@@ -104,7 +104,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             </li>
             <li>
                 <minSeverity>4.5</minSeverity>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>1.9</MeleeDamageFactor>
                     <CarryingCapacity>1.9</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">1.9</CarryBulk>
@@ -113,7 +113,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
             <li>
                 <minSeverity>5</minSeverity>
                 <label>max</label>
-				<statFactors>
+		<statFactors>
                     <MeleeDamageFactor>2</MeleeDamageFactor>
                     <CarryingCapacity>2</CarryingCapacity>
                     <CarryBulk MayRequire="ceteam.combatextended">2</CarryBulk>
@@ -125,7 +125,7 @@ Example from SHG - Just the Radiomancer. This hediff would increase in severity 
                 <hediffSets>
                     <li>
                         <hediffDef>SHG_Radiomancer_InfusedMusclesOvercharge</hediffDef>
-                        <minSeverity>5.5</minSeverity>
+                        <validSeverity>5.5</validSeverity>
                         <severityPerDay>1</severityPerDay>
                         <initialSeverity>0.1</initialSeverity>
                     </li>
