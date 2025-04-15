@@ -1,12 +1,12 @@
 This thought worker seeks to make it easy for you to create genes that cause people around them to experience very particular opinions about carriers of specific genes. This allows you to create genes that everyone loves or hates, and also allows you to create genes that only like seeing one of themselves in the colony.
 
-For the basic portions of the ThoughtDef, you'll need a special worker class, along with the EBSGExtension. If you want to check for more than one gene, add however many list items you need:
+For the basic portions of the ThoughtDef, you'll need a special worker class, along with the EBSGThoughtExtension. If you want to check for more than one gene, add however many list items you need:
 
 ```
         <thoughtClass>Thought_SituationalSocial</thoughtClass>
         <workerClass>EBSGFramework.ThoughtWorker_Gene_GeneSocial</workerClass>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <checkedGenes>
                     <li></li>
                 </checkedGenes>
@@ -40,7 +40,7 @@ Example from SHG - Just the Psionist. The purpose of the universally liked gene 
             </li>
         </stages>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <checkedGenes>
                     <li>SHG_Psionist_UniversallyLiked</li>
                 </checkedGenes>
