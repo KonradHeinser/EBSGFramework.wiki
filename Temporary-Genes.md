@@ -65,7 +65,7 @@ Example of a hediff that uses [Severity by Mental State](https://github.com/Konr
                             <li>AptitudeTerrible_Shooting</li>
                             <li>MeleeDamage_Weak</li>
                         </genes>
-                        <maxSeverity>1</maxSeverity>
+                        <validSeverity>0~1</validSeverity>
                     </li>
                     <li>
                         <genes>
@@ -76,8 +76,7 @@ Example of a hediff that uses [Severity by Mental State](https://github.com/Konr
                             <li>Skin_Green</li>
                             <li>Beauty_VeryUgly</li>
                         </genes>
-                        <minSeverity>1</minSeverity>
-                        <maxSeverity>2</maxSeverity>
+                        <validSeverity>1~2</validSeverity>
                     </li>
                     <li>
                         <genes>
@@ -88,8 +87,7 @@ Example of a hediff that uses [Severity by Mental State](https://github.com/Konr
                             <li>Skin_Green</li>
                             <li>Beauty_VeryUgly</li>
                         </genes>
-                        <minSeverity>2</minSeverity>
-                        <maxSeverity>3</maxSeverity>
+                        <validSeverity>2</validSeverity>
                     </li>
                 </genesAtSeverities>
             </li>
