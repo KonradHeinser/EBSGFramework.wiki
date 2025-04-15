@@ -127,7 +127,9 @@ This example is from one of [Sovereign's](https://steamcommunity.com/id/Sovereig
         </stages>
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
-                <relatedGene>Grace</relatedGene>
+                <relatedGenes>
+                    <li>Grace</li>
+                </relatedGenes>
             </li>
         </modExtensions>
     </ThoughtDef>
@@ -145,7 +147,9 @@ This example is from one of [Sovereign's](https://steamcommunity.com/id/Sovereig
         </stages>
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
-                <relatedGene>Grace</relatedGene>
+                <relatedGenes>
+                    <li>Grace</li>
+                </relatedGenes>
             </li>
         </modExtensions>
     </ThoughtDef>
@@ -189,7 +193,9 @@ This example is from one of [Sovereign's](https://steamcommunity.com/id/Sovereig
         </stages>
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
-                <relatedGene>Grace</relatedGene>
+                <relatedGenes>
+                    <li>Grace</li>
+                </relatedGenes>
             </li>
         </modExtensions>
     </ThoughtDef>
