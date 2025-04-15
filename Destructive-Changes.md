@@ -188,9 +188,34 @@ to this:
 [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
+
 ---
 
-### Other / Multiple Areas
+### Thoughts
+
+---
+
+[Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+- relatedGene becomes relatedGenes, which is a list of genes instead of the old singular gene system
+
+---
+
+[Gene in Colony Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+- relatedGene becomes relatedGenes, which is a list of genes instead of the old singular gene system
+
+---
+
+[Gene in Colony Mood Toggle Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-in-Colony-Mood-Precept)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+- relatedGene becomes relatedGenes, which is a list of genes instead of the old singular gene system
+
+Related to the precept updates, the [Revered Meme Example](https://github.com/KonradHeinser/EBSGFramework/wiki/Revered-Meme-Example) has also been updated for those who rely on a more robust example
+
+---
+
+### Multiple Areas
 
 ---
 
