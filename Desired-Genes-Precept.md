@@ -1,6 +1,16 @@
 This allows you to make precepts to judge any gene, which had to be made because the bloodfeeder precept only allows for one, very specific gene. This has two parts, the opinion of other pawns who have/lack the gene, and a mood for the pawn themselves having/lacking the gene:
 
-- relatedGenes : The list of GeneDefs to check for
+This extension is checked for the list of genes to check for. Pawns only ever need to have one of the genes on the list:
+
+```
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGThoughtExtension">
+                <relatedGenes>
+                    <li>DefNameHere</li>
+                </relatedGenes>
+            </li>
+        </modExtensions>
+```
 
 The thought and worker class for opinions:
 
