@@ -195,6 +195,32 @@ to this:
 
 ---
 
+[Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+
+---
+
+[People in the Colony](https://github.com/KonradHeinser/EBSGFramework/wiki/People-in-the-Colony)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+
+---
+
+[Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+
+---
+
+[Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+
+---
+
+[Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts)
+- EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+- checkedGenes become relatedGenes which acts the same
+
+---
+
 [Desired Genes Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Desired-Genes-Precept)
 - EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
 - relatedGene becomes relatedGenes, which is a list of genes instead of the old singular gene system
