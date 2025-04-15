@@ -1,5 +1,14 @@
 This is one of the few thoughts that don't require the extension, but it must always contain 14 stages. This is treated separately from the precept version of the same thing, so the effects will stack if an ideology has the tree preference precept. The only difference is that carriers of this gene will not have any sort of mood changes when trees are chopped down.
 
+The only requirements this has is the 15 stages to represent tree density, along a situational worker and the EBSG worker class:
+
+```
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_TreesDesiredNoPrecept</workerClass>
+```
+
+---
+
 [Environmental Preference Genes](https://github.com/KonradHeinser/EBSGBiomes) contains the only two variations I actually expect this to be used for, specifically one that loves having trees around, and one that hates it. I've copied the two ThoughtDefs below. You can copy these into your own xml with your own information as desired. You can increase how extreme the gene carriers love their respective environment by increasing the moods of all the stages.
 
 ```
