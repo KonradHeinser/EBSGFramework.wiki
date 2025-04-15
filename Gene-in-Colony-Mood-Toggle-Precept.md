@@ -1,6 +1,6 @@
 This thought precept acts mostly the same as the full colony mood thought, but only has one stage. If anyone in the colony meets the criteria, the stage is active.
 
-This extension is checked for the list of genes to check for. Pawns only ever need to have one of the genes on the list. When checkNotPresent (Default False) is set to True, the it checks to make sure none of the genes are present:
+This extension is checked for the list of genes to check for. Pawns only ever need to have one of the genes on the list. When checkNotPresent (Default False) is set to True, then it checks to make sure none of the genes are present:
 
 ```
         <modExtensions>
