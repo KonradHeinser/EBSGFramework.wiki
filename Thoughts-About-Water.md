@@ -31,7 +31,7 @@ In the above state, the thought will toggle between the two thoughts depending o
         </requiredGenes>
 
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <relatedGenes>
                     <li>InsertDefNameHere</li>
                 </relatedGenes>
@@ -44,7 +44,7 @@ Any customization beyond this point will require the EBSGExtension, so if you wa
 
 ```
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>5</maxWaterDistance><!--Tells the code to count water within 5 tiles-->
             </li>
         </modExtensions>
@@ -54,7 +54,7 @@ You can make the thought use multiple levels by adding a list of thresholds in t
 
 ```
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>5</maxWaterDistance><!--Tells the code to count water within 5 tiles-->
                 <thresholds>
                     <li>1</li>
@@ -74,7 +74,7 @@ You can also make hydrophobia mental breaks similar to how vanilla's fireterror 
 
 <!--Needs to be in both the break and the state defs. I recommend making the state use a higher number to avoid having pawns repeatedly charge the water so much-->
         <modExtensions> 
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>19.9</maxWaterDistance>
             </li>
         </modExtensions>
@@ -121,7 +121,7 @@ Example of a thought that provides increased mood the more water is nearby, up t
             </li>
         </stages>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>5</maxWaterDistance>
                 <thresholds>
                     <li>1</li>
@@ -170,7 +170,7 @@ Alternative example of a basic hydrophobia gene from Superhero Genes. The gene c
             </li>
         </stages>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>14.9</maxWaterDistance>
             </li>
         </modExtensions>
@@ -184,7 +184,7 @@ Alternative example of a basic hydrophobia gene from Superhero Genes. The gene c
         <mentalState>SHG_Hydrophobia</mentalState>
         <requiredGene>SHG_Hydrophobia</requiredGene>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>14.9</maxWaterDistance>
             </li>
         </modExtensions>
@@ -201,7 +201,7 @@ Alternative example of a basic hydrophobia gene from Superhero Genes. The gene c
         <blockNormalThoughts>true</blockNormalThoughts>
         <minTicksBeforeRecovery>60</minTicksBeforeRecovery>
         <modExtensions>
-            <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGThoughtExtension">
                 <maxWaterDistance>19.9</maxWaterDistance>
             </li>
         </modExtensions>
