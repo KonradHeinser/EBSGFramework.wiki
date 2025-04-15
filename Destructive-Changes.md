@@ -197,6 +197,7 @@ to this:
 
 [Opinions About Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Opinions-About-Genes)
 - EBSGFramework.EBSGExtension becomes EBSGFramework.EBSGThoughtExtension
+- checkedGenes become relatedGenes which acts the same
 
 ---
 
