@@ -12,7 +12,7 @@ For an example, the below extension could be added to the SoakingWet thought to 
 
 ```
     <modExtensions>
-      <li Class="EBSGFramework.EBSGExtension">
+      <li Class="EBSGFramework.EBSGThoughtExtension">
         <geneticMultipliers>
           <li>
             <gene>Furskin</gene>
