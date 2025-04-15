@@ -4,12 +4,15 @@ This workerClass applies one of 3 stages.
 - The second stage is used when at least one match was found, but the leader does not have any of the genes
 - The third one is active when the leader does meet the criteria
 
+This extension is checked for the list of genes to check for. Pawns only ever need to have one of the genes on the list. When checkNotPresent (Default False) is set to True, the it checks to make sure none of the genes are present:
+
 ```
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
                 <relatedGenes>
-                    <li>SuperHeroBase</li>
+                    <li>DefNameHere</li>
                 </relatedGenes>
+                <checkNotPresent>False</checkNotPresent>
             </li>
         </modExtensions>
 ```
