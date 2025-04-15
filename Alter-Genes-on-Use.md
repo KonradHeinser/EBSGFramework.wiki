@@ -22,7 +22,6 @@ These are the options available in the comp:
    - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
    - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
    - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
-   - samePartPrerequisites : Default (False) : Causes the hediff checks to only try to look at the same part that the modular hediff is on
    - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
    - hasAllOfGenes : List of GeneDefs that the pawn must have all of
    - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
