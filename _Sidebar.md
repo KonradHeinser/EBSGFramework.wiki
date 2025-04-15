@@ -155,7 +155,6 @@
 - [Thought Mood by Hediff Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Mood-by-Hediff-Severity)
 - [Thought Multiplying Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Thought-Multiplying-Genes)
 - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water)
-- [Tree Thoughts Without Precept](https://github.com/KonradHeinser/EBSGFramework/wiki/Tree-Thoughts-Without-Precept)
 - [Xenophilobic Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Xenophilobic-Thoughts)
 
 # [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes)
