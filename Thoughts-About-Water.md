@@ -40,7 +40,7 @@ In the above state, the thought will toggle between the two thoughts depending o
 
 ```
 
-Any customization beyond this point will require the EBSGExtension, so if you want to increase the check distance or want to create multiple stages of water liking, make sure your ThoughtDef has the extension attached to it with whatever distance you desire set inside it:
+Any customization beyond this point will require the EBSGThoughtExtension, so if you want to increase the check distance or want to create multiple stages of water liking, make sure your ThoughtDef has the extension attached to it with whatever distance you desire set inside it:
 
 ```
         <modExtensions>
