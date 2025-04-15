@@ -62,7 +62,7 @@ Adapted examples from Superhero Genes. The first one is the thought and precept 
         <defName>SHG_SupersRevered</defName>
         <issue>SHG_Supers</issue>
         <label>revered</label>
-        <description>The only way we can move forward successfully is by having a super leading us.\n\nIf you have Supers Everywhere active, this will trivialize the game as this creates a large mood and opinion buff.</description>
+        <description>.</description>
         <impact>Medium</impact>
         <comps>
             <li Class="PreceptComp_SituationalThought">
@@ -129,7 +129,7 @@ Adapted examples from Superhero Genes. The first one is the thought and precept 
             <defName>SHG_SupersSupremacy</defName>
             <issue>SHG_Supers</issue>
             <label>supremacy</label>
-            <description>We must rid this world of non-supers. They are insects that waste the world's resources.\n\nThis is kind of useless if you have Supers Everywhere active.</description>
+            <description>.</description>
             <impact>High</impact>
             <comps>
                 <li Class="PreceptComp_SituationalThought">
