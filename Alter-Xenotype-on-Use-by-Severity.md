@@ -1,5 +1,33 @@
-I'll be back
+This thing comp allows you to make usable things alter a pawn's xenotype similar to the [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use), but instead of working in isolation, it relies on a hediff to know if/how to change the pawn:
 
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_UseEffectAlterXenotypeByHediffSeverity">
+            </li>
+        </comps>
+```
+
+These are the options available in the comp:
+- hediff : The HediffDef this comp is linked to. It is generally recommended that the hediff be little more than a storage that is dedicated solely to remembering how many are consumed unless you intend to have this alter xenotype based on situation instead of cumulative uses
+- severityChange : Default (1) : The amount of severity to give/add to the hediff. It is generally recommended that this be the only way the hediff's severity is altered unless you are very sure about what you're doing
+- xenotypes : A special list of items that determines what happens after the hediff's severity is changed
+  - severity : The hediff severity required for this to be the chosen set. This can be a singular value (usually if the linked hediff is just a cumulative use counter) or a range of values
+  - xenotype : The XenotypeDef to turn the pawn into. Technically optional if you only want to add/remove specific genes
+  - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When False, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
+    - Keep in mind that because old genes are not removed, the second or third xenotype on a list can become a merged version of the merged version of the previous xeno if this setting is set to False. This can be countered by using exclusionTags on the genes, or by designing the xenotypes to build off of each other
+  - removeGenes : A list of GeneDefs to remove after the xenotype is applied, assuming it isn't left blank
+  - addGenes : A list of GeneDefs to add after the xenotype is applied and genes are removed, assuming either of those need to occur
+  - filth : A ThingDef to create around the pawn when the comp triggers
+  - filthCount : Default (4-7) : How many of the filth to create, if filth is used
+
+- prerequisites : A special item that limits who can use the item
+   - hasAnyOfHediffs : List of HediffDefs that the pawn must have any one of
+   - hasAllOfHediffs : List of HediffDefs that the pawn must have all of
+   - hasNoneOfHediffs : List of HediffDefs that the pawn must have none of
+   - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
+   - hasAllOfGenes : List of GeneDefs that the pawn must have all of
+   - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
+- sendMessage : Default (False) : Sends a generic message about the xenotype being applied
 
 ---
 
