@@ -6,11 +6,12 @@ This page will record the latest updates to the framework, and what said updates
    - [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes#changes-for-16) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what makes them destructive. As of this update, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around
      - If you opt to not update your current code, I will be posting about the destructive changes on this page for the official 1.6 update as well to ensure the link is still easy to find
    - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without causing issues in the future. The related wiki pages have been updated to show these changes
+   - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) : A variation of [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use) with the main aim of making it easier to create an item that alters the user's genes based on how many of the item have been used
 
 ---
 
 - April 11, 2025
-   - Added 10 new [Mechanitor Stats]() related to combat stats, 5 factors and 5 offsets
+   - Added 10 new [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) related to combat stats, 5 factors and 5 offsets
 
  - April 2, 2025
    - Stopping the biotech stuff from creating errors when Biotech isn't there
