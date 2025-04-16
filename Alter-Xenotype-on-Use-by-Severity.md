@@ -15,8 +15,8 @@ These are the options available in the comp:
   - xenotype : The XenotypeDef to turn the pawn into. Technically optional if you only want to add/remove specific genes
   - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When False, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
     - Keep in mind that because old genes are not removed, the second or third xenotype on a list can become a merged version of the merged version of the previous xeno if this setting is set to False. This can be countered by using exclusionTags on the genes, or by designing the xenotypes to build off of each other
-  - removeGenes : A list of GeneDefs to remove after the xenotype is applied, assuming it isn't left blank
-  - addGenes : A list of GeneDefs to add after the xenotype is applied and genes are removed, assuming either of those need to occur
+  - removeGenes : A list of GeneDefs to remove after the xenotype is applied, assuming it isn't left blank. This is optional
+  - addGenes : A list of GeneDefs to add after the xenotype is applied and genes are removed, assuming either of those need to occur. This is optional
   - filth : A ThingDef to create around the pawn when the comp triggers
   - filthCount : Default (4-7) : How many of the filth to create, if filth is used
 
