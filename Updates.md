@@ -7,6 +7,7 @@ This page will record the latest updates to the framework, and what said updates
      - If you opt to not update your current code, I will be posting about the destructive changes on this page for the official 1.6 update as well to ensure the link is still easy to find
    - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without causing issues in the future. The related wiki pages have been updated to show these changes
    - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) : A variation of [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use) with the main aim of making it easier to create an item that alters the user's genes based on how many of the item have been used
+   - Comps that use the prerequisites tag can now check for xenotype in addition to checking for genes and hediffs
 
 ---
 
