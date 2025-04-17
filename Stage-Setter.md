@@ -25,6 +25,9 @@ These are the options available within the comp:
       - hasAllOfGenes : List of GeneDefs that the pawn must have all of
       - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
 
+      - isAnyOfXenotype : List of XenotypeDefs that the pawn must be one of
+      - isNoneOfXenotype : List of XenotypeDefs that the pawn must not be one of
+
 ---
 
 This simplistic example has 6 stages that the player can switch through. Stages 1, 2, 5, and 6 don't have anything special about them, and can be switched to freely. Stage 3 is labeled as potato in the drop down, changes the icon to a potato, and stuns the pawn for 10 seconds. Stage 4 can only be switched to if the pawn is not suffering from any blood loss:
