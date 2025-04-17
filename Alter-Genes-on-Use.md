@@ -25,6 +25,8 @@ These are the options available in the comp:
    - hasAnyOfGenes : List of GeneDefs that the pawn must have any one of
    - hasAllOfGenes : List of GeneDefs that the pawn must have all of
    - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
+   - isAnyOfXenotype : List of XenotypeDefs that the pawn must be one of
+   - isNoneOfXenotype : List of XenotypeDefs that the pawn must not be one of
 
 ---
 
