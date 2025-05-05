@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 5, 2025
+   - Pawns with an [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) should now be fed the ingestible by someone else if they can't walk to a storage themselves
+
 - April 21, 2025 : Major Update 7 : Destructive Preparations
    - [DESTRUCTIVE CHANGES FOR 1.6](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes#changes-for-16) : When 1.6 rolls around, any changes listed here will occur. These are changes to the basics of how the xml is set up, which is what makes them destructive. As of this update, you can make these changes in your 1.5 version as well to avoid receiving extra bug reports when the next version rolls around
      - If you opt to not update your current code, I will be posting about the destructive changes on this page for the official 1.6 update as well to ensure the link is still easy to find
