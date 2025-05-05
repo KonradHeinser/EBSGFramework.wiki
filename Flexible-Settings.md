@@ -42,10 +42,11 @@ Outside of the optional description, the basic def stuff works like normal. Thes
 - category : This is the SettingCategoryDef the setting is linked to. If this is not filled in, then the game will yell at you on launch
 - type : The setting type you want to use. While None is technically an option, you will get yelled at by the game for obvious reasons. The actual options are:
   - Toggle : A basic active/inactive switch
-  - Slider : 
+  - Slider : A slider that the user drags to the desired value. For instances where precision is desired, a numeric input would probably be better, especially if the range is exceptionally wide. The current value of the setting is put in parenthesis ( (###) ) after your label
   - SliderInt : 
   - Dropdown : A dropdown menu with options you specify
   - Numeric : 
+  - NumericInt
 - defaultToggle : Default (False) : When using the Toggle type, this determines what it's initially set to for first time users
 - defaultValue : Default (0) : The default for every other type. Dropdowns are zero based, meaning 0 represents the first item on the list, 1 the second, etc
 - validRange : For sliders and numbers, this range dictates the minimum and maximum values
@@ -117,6 +118,28 @@ This toggle starts as true, but if it's set to false then its moved to the botto
                 <positionInCategory>1</positionInCategory>
             </value>
         </inactive>
+    </Operation>
+```
+
+---
+
+This slider moves the location of the archite genes section from its default of 1000 to wherever the user wants to put it:
+
+```
+    <EBSGFramework.SettingDef>
+        <defName>EBSGSlider</defName>
+        <label>slider</label>
+        <category>EBSGExampleSettings</category>
+        <type>Slider</type>
+        <defaultValue>1000</defaultValue>
+        <validRange>0.01~10000</validRange>
+    </EBSGFramework.SettingDef>
+```
+
+```
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGSlider</setting>
+        <xpath>Defs/GeneCategoryDef[defName="Archite"]/displayPriorityInXenotype</xpath>
     </Operation>
 ```
 
