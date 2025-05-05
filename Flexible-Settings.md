@@ -45,8 +45,8 @@ Outside of the optional description, the basic def stuff works like normal. Thes
   - Slider : A slider that the user drags to the desired value. For instances where precision is desired, a numeric input would probably be better, especially if the range is exceptionally wide. The current value of the setting is put in parenthesis ( (###) ) after your label
   - SliderInt : 
   - Dropdown : A dropdown menu with options you specify
-  - Numeric : 
-  - NumericInt
+  - Numeric : A text box that the player can put numbers inside of
+  - NumericInt : 
 - defaultToggle : Default (False) : When using the Toggle type, this determines what it's initially set to for first time users
 - defaultValue : Default (0) : The default for every other type. Dropdowns are zero based, meaning 0 represents the first item on the list, 1 the second, etc
 - validRange : For sliders and numbers, this range dictates the minimum and maximum values
@@ -179,3 +179,23 @@ This drop down has two options that normally do nothing (the first and third opt
 ```
 
 ---
+
+This numeric setting does the same thing as the slider example, just with a number input to type stuff into instead of the slider
+
+```
+    <EBSGFramework.SettingDef>
+        <defName>EBSGNumeric</defName>
+        <label>numbers!!!</label>
+        <category>EBSGExampleSettings</category>
+        <type>Numeric</type>
+        <defaultValue>1000</defaultValue>
+        <validRange>0.01~10000</validRange>
+    </EBSGFramework.SettingDef>
+```
+
+```
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGNumeric</setting>
+        <xpath>Defs/GeneCategoryDef[defName="Archite"]/displayPriorityInXenotype</xpath>
+    </Operation>
+```
