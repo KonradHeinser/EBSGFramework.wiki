@@ -43,10 +43,10 @@ Outside of the optional description, the basic def stuff works like normal. Thes
 - type : The setting type you want to use. While None is technically an option, you will get yelled at by the game for obvious reasons. The actual options are:
   - Toggle : A basic active/inactive switch
   - Slider : A slider that the user drags to the desired value. For instances where precision is desired, a numeric input would probably be better, especially if the range is exceptionally wide. The current value of the setting is put in parenthesis ( (###) ) after your label
-  - SliderInt : 
+  - SliderInt : A variation of the Slider that only uses whole numbers
   - Dropdown : A dropdown menu with options you specify
   - Numeric : A text box that the player can put numbers inside of
-  - NumericInt : A text box that the player can put numbers inside of. Only accepts integers
+  - NumericInt : A variation of numeric that only accepts whole numbers
 - defaultToggle : Default (False) : When using the Toggle type, this determines what it's initially set to for first time users
 - defaultValue : Default (0) : The default for every other type. Dropdowns are zero based, meaning 0 represents the first item on the list, 1 the second, etc
 - validRange : For sliders and numbers, this range dictates the minimum and maximum values
@@ -142,6 +142,50 @@ This slider moves the location of the archite genes section from its default of 
     <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
         <setting>EBSGSlider</setting>
         <xpath>Defs/GeneCategoryDef[defName="Archite"]/displayPriorityInXenotype</xpath>
+    </Operation>
+```
+
+---
+
+This slider example messes with the information of the naked speed gene in three potential ways
+ 1. The first patch replaces the metabolic efficiency with the value of the setting
+ 2. The second patch makes the effects linearly scale with the metabolic efficiency (the factor of 0.5 is due to the vanilla stats being based on a metabolic efficiency of 2 instead of 1)
+ 3. The third patch checks to see if the metabolic efficiency was set to be below 0, at which point the label is changed to represent the fact that speed is penalized when naked and boosted when clothed (boosted far more than balance would allow. Normally the minimum would be set to 0 to counter that)
+
+```
+    <EBSGFramework.SettingDef>
+        <defName>EBSGSliderInt</defName>
+        <label>slidering</label>
+        <category>EBSGExampleSettings</category>
+        <type>SliderInt</type>
+        <defaultValue>2</defaultValue>
+        <validRange>-9~9</validRange>
+    </EBSGFramework.SettingDef>
+```
+
+```
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGSliderInt</setting>
+        <xpath>Defs/GeneDef[defName="NakedSpeed"]/biostatMet</xpath>
+    </Operation>
+
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGSliderInt</setting>
+        <action>Multiply</action>
+        <xpath>Defs/GeneDef[defName="NakedSpeed"]/conditionalStatAffecters/li/statOffsets/MoveSpeed</xpath>
+        <factor>0.5</factor>
+    </Operation>
+
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGSliderInt</setting>
+        <range>0</range>
+        <invertRange>True</invertRange>
+        <active Class="PatchOperationReplace">
+            <xpath>Defs/GeneDef[defName="NakedSpeed"]/label</xpath>
+            <value>
+                <label>clothed speed</label>
+            </value>
+        </active>
     </Operation>
 ```
 
