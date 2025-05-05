@@ -87,6 +87,8 @@ Just a number:
 
 ---
 
+### Examples
+
 Due to the nature of this page, the examples are different from normal. The only common point is the category I used, which was this:
 
 ```
@@ -236,7 +238,7 @@ This drop down has two options that normally do nothing (the first and third opt
 
 ### Numeric Example
 
-This numeric setting does the same thing as the slider example, just with a number input to type stuff into instead of the slider
+This numeric setting does the same thing as the [slider example](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Settings#slider-example), just with a number input to type stuff into instead of the slider
 
 ```
     <EBSGFramework.SettingDef>
@@ -260,7 +262,7 @@ This numeric setting does the same thing as the slider example, just with a numb
 
 ### NumericInt Example
 
-Similar to numeric, this is just a typing version of the slider int example:
+Similar to numeric, this is just a typing version of the [slider int example](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Settings#sliderint-example):
 
 ```
     <EBSGFramework.SettingDef>
