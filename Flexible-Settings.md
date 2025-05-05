@@ -98,6 +98,8 @@ Due to the nature of this page, the examples are different from normal. The only
 
 ---
 
+### Toggle Example
+
 This toggle starts as true, but if it's set to false then its moved to the bottom of the category the next time the game is started up:
 
 ```
@@ -125,6 +127,8 @@ This toggle starts as true, but if it's set to false then its moved to the botto
 
 ---
 
+### Slider Example
+
 This slider moves the location of the archite genes section from its default of 1000 to wherever the user wants to put it:
 
 ```
@@ -146,6 +150,8 @@ This slider moves the location of the archite genes section from its default of 
 ```
 
 ---
+
+### SliderInt Example
 
 This slider example messes with the information of the naked speed gene in three potential ways
  1. The first patch replaces the metabolic efficiency with the value of the setting
@@ -191,6 +197,8 @@ This slider example messes with the information of the naked speed gene in three
 
 ---
 
+### Dropdown Example
+
 This drop down has two options that normally do nothing (the first and third options), and a middle one that changes the label. Because the default is set to 1, the label also defaults to what the patch says to make it:
 
 ```
@@ -226,6 +234,8 @@ This drop down has two options that normally do nothing (the first and third opt
 
 ---
 
+### Numeric Example
+
 This numeric setting does the same thing as the slider example, just with a number input to type stuff into instead of the slider
 
 ```
@@ -247,6 +257,8 @@ This numeric setting does the same thing as the slider example, just with a numb
 ```
 
 ---
+
+### NumericInt Example
 
 Similar to numeric, this is just a typing version of the slider int example:
 
