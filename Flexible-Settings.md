@@ -46,7 +46,7 @@ Outside of the optional description, the basic def stuff works like normal. Thes
   - SliderInt : 
   - Dropdown : A dropdown menu with options you specify
   - Numeric : A text box that the player can put numbers inside of
-  - NumericInt : 
+  - NumericInt : A text box that the player can put numbers inside of. Only accepts integers
 - defaultToggle : Default (False) : When using the Toggle type, this determines what it's initially set to for first time users
 - defaultValue : Default (0) : The default for every other type. Dropdowns are zero based, meaning 0 represents the first item on the list, 1 the second, etc
 - validRange : For sliders and numbers, this range dictates the minimum and maximum values
@@ -82,6 +82,8 @@ Togglish:
 Just a number:
 - xpath : The xpath to look at for the action. If this doesn't lead to a number, you will have problems
 - action : Default (Replace) : What to actually do with the setting and the target's number. The options are Replace, Multiple, Divide, and Offset
+- offset : Default (0) : An offset added to the setting value before the patch does the action
+- factor : Default (1) : A factor to multiply the setting value by before the patch does the action and after the offset is applied
 
 ---
 
@@ -197,5 +199,46 @@ This numeric setting does the same thing as the slider example, just with a numb
     <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
         <setting>EBSGNumeric</setting>
         <xpath>Defs/GeneCategoryDef[defName="Archite"]/displayPriorityInXenotype</xpath>
+    </Operation>
+```
+
+---
+
+Similar to numeric, this is just a typing version of the slider int example:
+
+```
+    <EBSGFramework.SettingDef>
+        <defName>EBSGNumericInt</defName>
+        <label>whole numbers</label>
+        <category>EBSGExampleSettings</category>
+        <type>NumericInt</type>
+        <defaultValue>2</defaultValue>
+        <validRange>-9~9</validRange>
+    </EBSGFramework.SettingDef>
+```
+
+```
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGNumericInt</setting>
+        <xpath>Defs/GeneDef[defName="NakedSpeed"]/biostatMet</xpath>
+    </Operation>
+
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGNumericInt</setting>
+        <action>Multiply</action>
+        <xpath>Defs/GeneDef[defName="NakedSpeed"]/conditionalStatAffecters/li/statOffsets/MoveSpeed</xpath>
+        <factor>0.5</factor>
+    </Operation>
+
+    <Operation Class="EBSGFramework.PatchOperationFlexibleSetting">
+        <setting>EBSGNumericInt</setting>
+        <range>0</range>
+        <invertRange>True</invertRange>
+        <active Class="PatchOperationReplace">
+            <xpath>Defs/GeneDef[defName="NakedSpeed"]/label</xpath>
+            <value>
+                <label>naked slowness</label>
+            </value>
+        </active>
     </Operation>
 ```
