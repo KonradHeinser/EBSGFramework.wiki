@@ -14,12 +14,10 @@ The first step for adding settings to the list is making a category similar to t
 
 
 ```
-
     <EBSGFramework.SettingCategoryDef>
         <defName>InsertDefNameHere</defName>
         <label>labeling labeled labels</label>
     </EBSGFramework.SettingCategoryDef>
-
 ```
 
 These categories are only used for showing players the settings. The list of categories is put into a drop down that always puts the categories in alphabetical order.
