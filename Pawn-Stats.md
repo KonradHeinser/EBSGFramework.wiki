@@ -32,10 +32,11 @@ These are stats that pawns have that can be edited with things like hediffs, tra
 
 ### Resource Stats
 
- - EBSG_PsyfocusFallRateOffset : Default (0) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
- - EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
- - EBSG_HemogenMaxOffset : Default (0) : An offset on the maximum amount of hemogen a pawn can store. This takes effect before EBSG_HemogenMaxFactor
- - EBSG_HemogenMaxFactor : Default (1) : Min (0) : A multiplier on the maximum amount of hemogen a pawn can store. This takes effect after EBSG_HemogenMaxOffset
+- EBSG_PsyfocusFallRateOffset : Default (0) : An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.
+- EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
+- EBSG_HemogenMaxOffset : Default (0) : An offset on the maximum amount of hemogen a pawn can store. This takes effect before EBSG_HemogenMaxFactor
+- EBSG_HemogenMaxFactor : Default (1) : Min (0) : A multiplier on the maximum amount of hemogen a pawn can store. This takes effect after EBSG_HemogenMaxOffset
+  - In an attempt to minimize the performance impact, these stats do not get constantly checked by the hemogen to set the maximum, but instead use a one day interval, or any time anything needs to reset the maximum hemogen
 
 ---
 
