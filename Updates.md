@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 14, 2025
+  - Fixed bugs in [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) where they would not add hediffs when replaceExisting is True, and another bug where when you had multiple parts listed and one of them already had the hediff, the other parts would be ignored
+
 - May 5, 2025
    - Pawns with an [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) should now be fed the ingestible by someone else if they can't walk to a storage themselves
 
