@@ -11,8 +11,7 @@ This acts like Vanilla's GiveHediff, but allows for a lot more options. Each ind
         </comps>
 ```
 
----
-
+Each li can have the following tags:
  - hediffDef : Each desired hediff will require its own list item
  - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain
  - bodyParts : A list of body parts to apply the hediff to. Overrides onlyBrain
