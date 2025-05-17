@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2025
   - [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Hediff comp that changes the color of a pawn's name, similar to how mental breaks change name color
+  - [Temporary Relation](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Relation) : Hediff comp that adds a relation to the pawn and/or the hediff's target until the hediff is removed
 
 - May 14, 2025
   - Fixed bugs in [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) where they would not add hediffs when replaceExisting is True, and another bug where when you had multiple parts listed and one of them already had the hediff, the other parts would be ignored
