@@ -54,7 +54,7 @@ This example makes carriers of this gene become female when they reach the age o
     </GeneDef>
 ```
 
-This example sets the carrier's gender to always be male:
+##### This example sets the carrier's gender to always be male:
 
 ```
     <GeneDef>
