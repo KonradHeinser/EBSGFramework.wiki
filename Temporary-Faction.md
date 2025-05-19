@@ -12,7 +12,7 @@ These are the options available for those who want to do something other than se
 - staticFaction : The FactionDef to use
 - temporary : Default (True) : Not generally intended to be set to False unless you are adding the hediff via something other than an ability, and need the faction to stick around after the hediff is gone
 
-Note : Due to how the game handles pawn ai, pawns may choose to wander off the map if their faction is changed to a non-player faction, though if the hediff target has a Lord, the pawn should usually be able to change their actions to whatever that Lord tells them to do
+Note : Due to how the game handles pawn ai, pawns may choose to wander off the map if their faction is changed to a non-player faction, though if the hediff has a target with a Lord, the pawn should usually be able to change their actions to whatever that Lord tells them to do
 
 ---
 
