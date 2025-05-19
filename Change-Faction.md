@@ -1,4 +1,4 @@
-This comp allows you to change the faction of a pawn into either the caster's current faction, or a static one you set:
+This ability comp allows you to change the faction of a pawn into either the caster's current faction, or a static one you set:
 
 ```
         <comps>
