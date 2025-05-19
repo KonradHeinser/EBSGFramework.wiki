@@ -50,3 +50,23 @@ This example makes carriers of this gene become female when they reach the age o
         </modExtensions>
     </GeneDef>
 ```
+
+This example sets the carrier's gender to always be male:
+
+```
+    <GeneDef>
+        <defName>AlwaysMale</defName>
+        <label>always male</label>
+        <description>.</description>
+        <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath>
+        <displayCategory>Miscellaneous</displayCategory>
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <genderByAge>
+                    <Male />
+                </genderByAge>
+            </li>
+        </modExtensions>
+    </GeneDef>
+```
