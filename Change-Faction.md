@@ -7,7 +7,7 @@ This comp allows you to change the faction of a pawn into either the caster's cu
         </comps>
 ```
 
-If you want something more in depth than just basic changing faction, these are the options available:
+If you want something more in depth than just basic changing faction to the caster's, these are the options available:
 - useStatic : Default (False) : Makes the comp use the static faction you set, or makes them lose their faction if staticFaction is not used
 - staticFaction : The FactionDef to use
 - successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
@@ -19,7 +19,7 @@ If you want something more in depth than just basic changing faction, these are 
   - successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
   - failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
 
-
+Note : Due to how the game handles pawn ai, pawns may choose to wander off the map if their faction is changed to a non-player faction, though if the caster has a Lord and useStatic is False, the pawn should usually be able to change their actions to whatever that Lord tells them to do
 
 ---
 
@@ -44,7 +44,6 @@ This example puts the pawn into the caster's faction, and if possible, gives the
         </comps>
     </AbilityDef>
 ```
-
 
 This example puts the target into the Empire faction:
 
