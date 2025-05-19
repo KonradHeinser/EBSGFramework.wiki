@@ -2,7 +2,7 @@ This portion of the EBSG Extension allows for altering the gender of the pawn th
 
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
-        <exclusionTags> <!--Not required, but recommended in all but a few very specific cases-->
+        <exclusionTags> <!--Not required, but recommended most cases-->
             <li>EBSGGenderChange</li>
         </exclusionTags>
         <modExtensions>
