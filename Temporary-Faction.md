@@ -1,4 +1,4 @@
-This hediff comp changes the faction of the pawn to something else, usually until the hediff is removed. The faction in question can either be a static FactionDef, or can use another pawn's faction if the hediff is a HediffWithTarget:
+This hediff comp changes the faction of the pawn to something else, usually until the hediff is removed. The faction in question can either be a static FactionDef, or can use another pawn's faction if the hediff is a HediffWithTarget and useStatic is left False:
 
 ```
         <comps>
