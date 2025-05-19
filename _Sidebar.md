@@ -53,6 +53,7 @@
 - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body)
 - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes)
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age)
+- [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes)
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance)
 - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder)
 - [Hediff on Consumption](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Consumption)
