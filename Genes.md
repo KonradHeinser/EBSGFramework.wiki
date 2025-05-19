@@ -14,6 +14,7 @@ Despite genes being the main thing I work with, and being part of the framework'
 - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) : Mod extension / render node worker that can be added to genes to replace the desiccated body/head, or to set up body/head graphics based on age
 - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) : Gene class that checks various conditions every hour to try to change itself
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age) : Makes it so the pawn uses these curves for their fertility instead of the normal one. HAR compatibility is unknown
+- [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes) : Makes the carrier change their gender when certain age thresholds are met, or just sets them to always have a specific one if no threshold is set
 - [Genetic Romance Chance](https://github.com/KonradHeinser/EBSGFramework/wiki/Genetic-Romance-Chance) : Multiplies the chances of a pawn romancing another by specified stats
 - [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) : Class for adding hediffs that I made after encountering a major issue with VFE's
 - [Hediff on Consumption](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Consumption) : Adds certain hediffs to a pawn when they consume certain things
