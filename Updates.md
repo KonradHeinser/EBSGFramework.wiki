@@ -7,6 +7,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Ability comp that changes the target pawn's ideology
   - [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Hediff comp that changes the color of a pawn's name, similar to how mental breaks change name color
   - [Temporary Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Faction) : Hediff comp that usually changes the pawn's faction until the hediff is removed
+  - [Temporary Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Ideology) : Hediff comp that usually changes the pawn's ideology until the hediff is removed
   - [Temporary Relation](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Relation) : Hediff comp that adds a relation to the pawn and/or the hediff's target until the hediff is removed
 
 - May 14, 2025
