@@ -8,7 +8,8 @@ This ability comp allows you to convert the ideology of the target into the cast
 ```
 
 These are the options available in the comp:
-- certainty : Default (1~1) : The range to set the new ideology certainty. If set to 0, then certainty is not changed from what the pawn had before conversion. Due to how certainty is handled in the code, the pawn's certainty may not reach the exact value picked but will instead go for a middle point between the initial and the target
+- certainty : Default (1~1) : The range to set the new ideology certainty. If set to 0, then certainty is not changed from what the pawn had before conversion
+  - Due to how certainty is handled in the code, the pawn's certainty may not reach the exact value picked but will instead go for a middle point between the initial and the target
 - factionOfIdeo : A FactionDef to pull the ideology from. This may have unexpected results if the faction in question does not have a primary ideology
 - successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
   - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
