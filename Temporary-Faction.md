@@ -14,6 +14,10 @@ These are the options available for those who want to do something other than se
 
 Note : Due to how the game handles pawn ai, pawns may choose to wander off the map if their faction is changed to a non-player faction, though if the hediff has a target with a Lord, the pawn should usually be able to change their actions to whatever that Lord tells them to do
 
+Note 2: In the event that multiple hediffs with this comp are applied to the same pawn, the last one added will usually be the one that makes the final decision about what the pawn's faction should be until the hediff is removed
+
+Note 3: If you want to make an ability that does the same as this that only makes changes to the pawn when cast, [the Change Faction ability comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) serves that purpose
+
 ---
 
 This first example uses [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) to make the target pawn's faction the same as their own:
