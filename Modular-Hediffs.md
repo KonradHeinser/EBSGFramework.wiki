@@ -38,6 +38,8 @@ Once you have the core hediff set up, you'll need some stuff to install and ejec
                 <useDuration>50</useDuration>
             </li>
         </comps>
+```
+```
         <comps>
             <li Class="EBSGFramework.CompProperties_UseEffectHediffModule">
                 <slotIDs>
