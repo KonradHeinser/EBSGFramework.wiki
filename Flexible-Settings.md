@@ -2,7 +2,7 @@ At the moment, this is relegated to being an "unofficial" addition to the framew
 1. There are other mods that allow you to do this, like VEF (as far as I know) and XML extensions (assuming it's still being maintained)
 2. I have no clue how well any of this stuff plays with other mods, and given the first reason I didn't see much reason to risk encountering those issues
 
-The stuff still exists on the Steam version, so as long as you are willing to do a whole lot of testing for the weird and niche issues, and don't want to use VEF; XML Extensions; or your own C# for your settings, feel free to use this. If you don't want to use this stuff, you don't need to worry about this creating a useless constant overhead as the first thing this checks is whether or not someone has even added settings to the list.
+The stuff still exists on the Steam version, so as long as you are willing to do a whole lot of testing for the weird and niche issues, and don't want to use VEF, XML Extensions, or your own C# for your settings, feel free to use this. If you don't want to use this stuff, you don't need to worry about this creating a useless constant overhead as the first thing this checks is whether or not someone has even added settings to the list.
 
 ---
 
