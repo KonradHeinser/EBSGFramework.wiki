@@ -42,7 +42,7 @@ Outside of the optional description, the basic def stuff works like normal. Thes
 - category : This is the SettingCategoryDef the setting is linked to. If this is not filled in, then the game will yell at you on launch
 - type : The setting type you want to use. While None is technically an option, you will get yelled at by the game for obvious reasons. The actual options are:
   - Toggle : A basic active/inactive switch
-  - Slider : A slider that the user drags to the desired value. For instances where precision is desired, a numeric input would probably be better, especially if the range is exceptionally wide. The current value of the setting is put in parenthesis ( (###) ) after your label
+  - Slider : A slider that the user drags to the desired value. For instances where precision is desired, a numeric input would probably be better, especially if the range is exceptionally wide. The current value of the setting is put in parenthesis (###) after your label
   - SliderInt : A variation of the Slider that only uses whole numbers
   - Dropdown : A dropdown menu with options you specify
   - Numeric : A text box that the player can put numbers inside of
