@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2025
+- June 5, 2025
   - [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) : Ability comp that changes the target pawn's faction
   - [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Ability comp that changes the target pawn's ideology
   - [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Hediff comp that changes the color of a pawn's name, similar to how mental breaks change name color
