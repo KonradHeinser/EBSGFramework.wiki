@@ -15,7 +15,7 @@ Required:
 
 Optional:
 - maxBodySize : Default (999) : The maximum size the target can have before it become impossible to move
-- soundLanding : The SoundDef played upon landin
+- soundLanding : The SoundDef played upon landing
 - flightEffecterDef : The EffecterDef used for flight
 - flyWithCarriedThing : Default (True) : Determines if the pawn will be forced to drop stuff when pushed
 - successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
