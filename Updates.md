@@ -2,6 +2,12 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Some Point In Time, 2025 : 1.6 Update
+  - Took care of a lot of errors
+  - [DESTRUCTIVE CHANGES FOR 1.6 ARE IMPLEMENTED](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes#changes-for-16) : It's in all caps to ensure maximum panik
+
+---
+
 - June 5, 2025
   - [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) : Ability comp that changes the target pawn's faction
   - [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Ability comp that changes the target pawn's ideology
