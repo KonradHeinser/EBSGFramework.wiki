@@ -70,7 +70,7 @@ The old multiply/divide setup has also changed to make it easier to use a wider 
 
 ---
 
-Explosion abilities now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand all of them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosions differently, as discussed below the abilities section.
+Basic explosion abilities now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand all of them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosions differently, as discussed below the abilities section.
 
 Before:
 
@@ -104,7 +104,6 @@ After:
 
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
-- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
 
 ---
 
