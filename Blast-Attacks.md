@@ -22,7 +22,7 @@ All options related to the explosion are placed within the explosion tag, with t
 - chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
 - excludeRadius : Default (0) : Usually better to just have exclusions set to Self
 
-- exclusions : Default (None) : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
+- exclusions : Default (Self) : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
 
 These are the more aesthetic options of the explosion, like sounds and thing creation:
 
