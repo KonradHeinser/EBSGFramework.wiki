@@ -21,7 +21,7 @@ This ability comp allows you to create an explosion around the caster with as mu
     </AbilityDef>
 ```
 
-These are the options you have for the main functions of the explosion:
+All options related to the explosion are placed within the explosion tag, with these as the ones that alter the main function:
 
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
@@ -92,13 +92,14 @@ Slightly altered example from SHG - Only the Hemomancer. This ability create a b
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBurst">
-                <radius>10</radius>
-                <damageDef>Burn</damageDef>
-                <injureSelf>false</injureSelf>
-                <explosionSound>Foam_Impact</explosionSound>
-                <postExplosionThing>SHG_BloodMist</postExplosionThing>
-                <postExplosionThingChance>100</postExplosionThingChance>
-                <damageAmount>40</damageAmount>
+                <explosion>
+                    <radius>10</radius>
+                    <damageDef>Burn</damageDef>
+                    <explosionSound>Foam_Impact</explosionSound>
+                    <postExplosionThing>SHG_BloodMist</postExplosionThing>
+                    <postExplosionThingChance>100</postExplosionThingChance>
+                    <damageAmount>40</damageAmount>
+                </explosion>
             </li>
             <li Class="EBSGFramework.CompProperties_AbilityBloodDrain">
                 <hemogenGain>0.1</hemogenGain>
@@ -112,9 +113,10 @@ Slightly altered example from SHG - Only the Hemomancer. This ability create a b
         </comps>
     </AbilityDef>
 
-    <ThingDef Name="SHG_BaseGas" Abstract="True">
+    <ThingDef>
+        <defName>SHG_BloodMist</defName>
+        <label>blood mist</label>
 	<thingClass>Gas</thingClass>
-	<label>gas</label>
 	<category>Gas</category>
 	<altitudeLayer>Gas</altitudeLayer>
 	<useHitPoints>false</useHitPoints>
@@ -124,19 +126,10 @@ Slightly altered example from SHG - Only the Hemomancer. This ability create a b
 	    <shaderType>Transparent</shaderType>
             <texPath>Things/Gas/Puff</texPath>
             <drawSize>2.2</drawSize>
+            <color>(0.8,0.2,0.2)</color>
 	</graphicData>
         <gas>
             <rotationSpeed>10</rotationSpeed>
-        </gas>
-    </ThingDef>
-
-    <ThingDef ParentName="SHG_BaseGas">
-        <defName>SHG_BloodMist</defName>
-        <label>blood mist</label>
-        <graphicData>
-            <color>(0.8,0.2,0.2)</color>
-        </graphicData>
-        <gas>
             <expireSeconds>
                 <min>1</min>
                 <max>1</max>
