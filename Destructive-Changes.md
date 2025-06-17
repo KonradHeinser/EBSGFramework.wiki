@@ -73,6 +73,12 @@ The old multiply/divide setup has also changed to make it easier to use a wider 
 
 ---
 
+[Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting) switches its min/max approach to a singular range. Not available in the 1.5 version because I forgot to include it:
+
+- tendQuality takes the place of minTendQuality and maxTendQuality
+
+---
+
 [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) that use the conditions on resource drain/regeneration have their light level merged into a singular range and the time period changed into a single range, similar to the ability validator's change mentioned above:
 
 ```
