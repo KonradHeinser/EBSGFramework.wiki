@@ -107,7 +107,7 @@ After:
 
 ---
 
-### Multiple Areas
+### Explosion Changes
 
 ---
 
