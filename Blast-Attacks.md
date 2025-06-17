@@ -49,7 +49,7 @@ Mutated example from SHG - Only the Hemomancer. The original ability would [crea
     <AbilityDef>
         <defName>SHG_Hemomancer_BloodBoil</defName>
         <label>blood boil</label>
-        <description>Release invisible balls of hemogen all around you that cause everyone around you to suddenly suffer sever burns as some of their blood evaporates.\n\nThis will return some hemogen based on how many people are hit, and create a cloud around the Reaper that makes it harder for people to shoot.\n\nThis will not raise hemogen to be above 80%.</description>
+        <description>.</description>
         <iconPath>UI/Icons/Genes/Gene_Bloodfeeder</iconPath>
         <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
         <canUseAoeToGetTargets>True</canUseAoeToGetTargets>
