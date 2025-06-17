@@ -78,7 +78,6 @@ Mutated example from SHG - Only the Hemomancer. The original ability would [crea
                 <explosion>
                     <radius>10</radius>
                     <damageDef>Burn</damageDef>
-                    <injureSelf>false</injureSelf>
                     <explosionSound>Foam_Impact</explosionSound>
                     <postExplosionThing>SHG_BloodMist</postExplosionThing>
                     <postExplosionThingChance>100</postExplosionThingChance>
