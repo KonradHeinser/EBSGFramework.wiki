@@ -67,6 +67,61 @@ The success chance stuff for [Create Linked Hediffs](https://github.com/KonradHe
 
 The old multiply/divide setup has also changed to make it easier to use a wider variety of stats. casterStatDivides changed into casterStatEffect, and targetStatMultiplies changed into targetStatEffect. Instead of a True False situation, it now uses the following options: Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value, and the effects default to the same thing the original booleans would have done.
 
+
+---
+
+Explosion abilities now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand all of them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosions differently, as discussed below the abilities section.
+
+Before:
+
+```
+            <li Class="EBSGFramework.CompProperties_EBSGBlast">
+                <radius>10</radius>
+                <damageDef>Burn</damageDef>
+                <injureSelf>false</injureSelf>
+                <explosionSound>Foam_Impact</explosionSound>
+                <postExplosionThing>SHG_BloodMist</postExplosionThing>
+                <postExplosionThingChance>100</postExplosionThingChance>
+                <damageAmount>40</damageAmount>
+            </li>
+```
+
+After:
+
+```
+            <li Class="EBSGFramework.CompProperties_EBSGBlast">
+                <explosion>
+                    <radius>10</radius>
+                    <damageDef>Burn</damageDef>
+                    <exclusions>Self</exclusions>
+                    <explosionSound>Foam_Impact</explosionSound>
+                    <postExplosionThing>SHG_BloodMist</postExplosionThing>
+                    <postExplosionThingChance>100</postExplosionThingChance>
+                    <damageAmount>40</damageAmount>
+                </explosion>
+            </li>
+```
+
+- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
+- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
+- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
+
+---
+
+### Multiple Areas
+
+---
+
+Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles:
+- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
+- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
+- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
+- [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
+
+```
+<exclusions>NonHostiles</exclusions>
+```
+
 ---
 
 ### Gene Stuff
@@ -245,19 +300,3 @@ to this:
 - relatedGene becomes relatedGenes, which is a list of genes instead of the old singular gene system
 
 Related to the precept updates, the [Revered Meme Example](https://github.com/KonradHeinser/EBSGFramework/wiki/Revered-Meme-Example) has also been updated for those who rely on a more robust example
-
----
-
-### Multiple Areas
-
----
-
-Most explosions in the framework will switch from using a bool system to get exclusions to using an enumerable system. To update yours, delete injureSelf, injureAllies, and injureNonHostiles, and replace them with exclusions. The options for exclusions is None, Self, Allies, and NonHostiles:
-- [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
-- [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
-- [DRG Burst and Blast](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Burst-and-Blast-Attacks)
-- [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
-
-```
-<exclusions>NonHostiles</exclusions>
-```
