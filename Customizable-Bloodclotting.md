@@ -5,8 +5,7 @@ This gene class allows you to create super-clotting gene variants that can use a
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <clotCheckInterval>360</clotCheckInterval>
-                <minTendQuality>0.2</minTendQuality>
-                <maxTendQuality>0.7</maxTendQuality>
+                <tendQuality>0.2~0.7</tendQuality>
             </li>
         </modExtensions>
 ```
@@ -66,8 +65,7 @@ Mutated example from Superhero Genes. This is the strongest level of super heali
         <modExtensions>
             <li Class="EBSGFramework.EBSGExtension">
                 <ClotCheckInterval>60</ClotCheckInterval>
-                <minTendQuality>0.8</minTendQuality>
-                <maxTendQuality>0.99</maxTendQuality>
+                <tendQuality>0.8~0.99</tendQuality>
             </li>
             <li Class="EBSGFramework.FertilityByGenderAgeExtension">
                 <fertilityAgeFactor>
