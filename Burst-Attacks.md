@@ -14,6 +14,8 @@ This ability comp allows you to create an explosion around the caster with as mu
         </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_EBSGBurst">
+                <explosion>
+                </explosion>
             </li>
         </comps>
     </AbilityDef>
