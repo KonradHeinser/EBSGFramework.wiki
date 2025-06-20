@@ -8,7 +8,9 @@ These comps allow you to create explosions in various situations. These are all 
  - EBSGFramework.HediffCompProperties_ExplodingMeleeAttacks : Create's an explosion centered on the pawn's target when they hit them with a melee attack
  - EBSGFramework.HediffCompProperties_ExplodingRangedAttacks : Create's an explosion centered on the pawn's target when they hit them with a ranged attack
 
-Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), these comps allow you to customize every aspect of the explosion that was available. For the main effects of the explosions, you have these options in all of the comps:
+Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), these comps allow you to customize every aspect of the explosion that was available. Much like with burst attacks, these options reside within an explosion tag.
+
+For the main effects of the explosions, you have these options in all of the comps:
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
 - multiplyRadiusBySeverity : Default (False) : Multiplies the radius whatever the current severity is. Works with both radius and statRadius
@@ -39,7 +41,7 @@ These aesthetic tags will allow you to customize the appearance, sound, and thin
 - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
 - preExplosionSpawnThingCount : Default (1) : Number of things created
 
-HediffCompProperties_ExplodeOnRemoval has one additional option that the others do not have:
+HediffCompProperties_ExplodeOnRemoval has one additional option that the others do not have, though this one is placed outside of the explosion tag:
 - allowDead : Default (True) : If the hediff is removed on death and you don't want the comp to activate in that situation, set this to False
 
 ---
@@ -58,37 +60,43 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
         <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_ExplodeOnDeath">
-                <radius>10</radius>
-                <damageDef>Burn</damageDef>
-                <exclusions>Self</exclusions>
-                <extraGasType>None</extraGasType>
-                <explosionSound>Foam_Impact</explosionSound>
-                <preExplosionThing>Filth_Fuel</preExplosionThing>
-                <preExplosionThingChance>1</preExplosionThingChance>
-                <chanceToStartFire>0.50</chanceToStartFire>
-                <damageAmount>40</damageAmount>
+                <explosion>
+                    <radius>10</radius>
+                    <damageDef>Burn</damageDef>
+                    <exclusions>Self</exclusions>
+                    <extraGasType>None</extraGasType>
+                    <explosionSound>Foam_Impact</explosionSound>
+                    <preExplosionThing>Filth_Fuel</preExplosionThing>
+                    <preExplosionThingChance>1</preExplosionThingChance>
+                    <chanceToStartFire>0.50</chanceToStartFire>
+                    <damageAmount>40</damageAmount>
+                </explosion>
             </li>
             <li Class="EBSGFramework.HediffCompProperties_ExplodeWhenDamaged">
-                <radius>3</radius>
-                <damageDef>Burn</damageDef>
-                <exclusions>Self</exclusions>
-                <extraGasType>None</extraGasType>
-                <explosionSound>Foam_Impact</explosionSound>
-                <preExplosionThing>Filth_Fuel</preExplosionThing>
-                <preExplosionThingChance>1</preExplosionThingChance>
-                <chanceToStartFire>0.75</chanceToStartFire>
-                <damageAmount>10</damageAmount>
+                <explosion>
+                    <radius>3</radius>
+                    <damageDef>Burn</damageDef>
+                    <exclusions>Self</exclusions>
+                    <extraGasType>None</extraGasType>
+                    <explosionSound>Foam_Impact</explosionSound>
+                    <preExplosionThing>Filth_Fuel</preExplosionThing>
+                    <preExplosionThingChance>1</preExplosionThingChance>
+                    <chanceToStartFire>0.75</chanceToStartFire>
+                    <damageAmount>10</damageAmount>
+                </explosion>
             </li>
             <li Class="EBSGFramework.HediffCompProperties_ExplodingAttacks">
-                <radius>0.5</radius>
-                <damageDef>Burn</damageDef>
-                <exclusions>Self</exclusions>
-                <extraGasType>None</extraGasType>
-                <explosionSound>Foam_Impact</explosionSound>
-                <preExplosionThing>Filth_Fuel</preExplosionThing>
-                <preExplosionThingChance>1</preExplosionThingChance>
-                <chanceToStartFire>1</chanceToStartFire>
-                <damageAmount>10</damageAmount>
+                <explosion>
+                    <radius>0.5</radius>
+                    <damageDef>Burn</damageDef>
+                    <exclusions>Self</exclusions>
+                    <extraGasType>None</extraGasType>
+                    <explosionSound>Foam_Impact</explosionSound>
+                    <preExplosionThing>Filth_Fuel</preExplosionThing>
+                    <preExplosionThingChance>1</preExplosionThingChance>
+                    <chanceToStartFire>1</chanceToStartFire>
+                    <damageAmount>10</damageAmount>
+                </explosion>
             </li>
         </comps>
     </HediffDef>
