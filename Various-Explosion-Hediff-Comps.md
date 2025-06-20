@@ -68,7 +68,6 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
                     <radius>10</radius>
                     <damageDef>Burn</damageDef>
                     <exclusions>Self</exclusions>
-                    <extraGasType>None</extraGasType>
                     <explosionSound>Foam_Impact</explosionSound>
                     <preExplosionThing>Filth_Fuel</preExplosionThing>
                     <preExplosionThingChance>1</preExplosionThingChance>
@@ -81,7 +80,6 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
                     <radius>3</radius>
                     <damageDef>Burn</damageDef>
                     <exclusions>Self</exclusions>
-                    <extraGasType>None</extraGasType>
                     <explosionSound>Foam_Impact</explosionSound>
                     <preExplosionThing>Filth_Fuel</preExplosionThing>
                     <preExplosionThingChance>1</preExplosionThingChance>
@@ -94,7 +92,6 @@ Example of a hediff with 3 separate explosion types, a large explosion on death,
                     <radius>0.5</radius>
                     <damageDef>Burn</damageDef>
                     <exclusions>Self</exclusions>
-                    <extraGasType>None</extraGasType>
                     <explosionSound>Foam_Impact</explosionSound>
                     <preExplosionThing>Filth_Fuel</preExplosionThing>
                     <preExplosionThingChance>1</preExplosionThingChance>
