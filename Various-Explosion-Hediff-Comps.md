@@ -21,7 +21,11 @@ For the main effects of the explosions, you have these options in all of the com
 
 - armorPenetration : How well it pierces through armor. Defaults to the DamageDef's if not filled in
 - damageFalloff : Default (False) : When true, the damage amount decreases the further they are from the center
-- extraGasType : Default (Smoke) : An extra gas type to create when the explosion occurs. The Options are Smoke, None, Tox, and Rot
+
+- extraGasType : An extra gas type to create when the explosion occurs. The Options are BlindSmoke, ToxGas, RotStink, and DeadlifeDust
+- gasRadiusOverride : The maximum radius that the gas can be generated in, if one is set. This is still constrained by whatever the game views as the limit for the explosion in general
+- postExplosionGasAmount : Default (255) : The amount of gas generated in each cell, with 255 completely filling it
+
 - chanceToStartFire : Default (0) : Chance to try to catch flammable things on fire
 
 - excludeRadius : Default (0) : Usually better to just have exclusions set to Self
