@@ -32,7 +32,9 @@ The two listed within the ability comp above are the only ones without default v
    - applyDamageToExplosionCellsNeighbors : Default (False) : Should probably stay this way, just here to make all options available
 
  - What to Make
-   - extraGasType : Default (None) : Creates a gas around the caster after casting. The options are None, Smoke, Tox, and Rot
+   - extraGasType : An extra gas type to create when the explosion occurs. The Options are BlindSmoke, ToxGas, RotStink, and DeadlifeDust
+   - gasRadiusOverride : The maximum radius that the gas can be generated in, if one is set. This is still constrained by whatever the game views as the limit for the explosion in general
+   - postExplosionGasAmount : Default (255) : The amount of gas generated in each cell, with 255 completely filling it
    - explosionSound - The sound the explosion makes
    - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
    - screenShakeFactor : Default (0) : Shake that screen
