@@ -19,13 +19,16 @@ These are the tags you can use to customize how the bombardment functions in gen
  - projectileColor : Default (255,255,255) : The color used on the projectile graphic. If set to (1, 1, 1, 0) the graphic shouldn't appear
 
 These tags alter the more direct impacts of the explosions:
- - damageDef : Default (Bomb) : The DamageDef to use
- - explosionRadius : Default (6~8) : The radius of the explosion
- - damageAmount : Default (-1) : Defaults to whatever the DamageDef says to use
- - armorPenetration : Default (-1) : Defaults to whatever the DamageDef says to use
- - damageFalloff : Default (False) : When true, explosions deal less damage to those further from the center
- - fireChance : Default (1) : Chance to set any flammable things that survived the explosion on fire
- - extraGasType : Default (None) : The type of gas to create post-explosion. The options are None, Smoke, Tox, and Rot
+- damageDef : Default (Bomb) : The DamageDef to use
+- explosionRadius : Default (6~8) : The radius of the explosion
+- damageAmount : Default (-1) : Defaults to whatever the DamageDef says to use
+- armorPenetration : Default (-1) : Defaults to whatever the DamageDef says to use
+- damageFalloff : Default (False) : When true, explosions deal less damage to those further from the center
+- fireChance : Default (1) : Chance to set any flammable things that survived the explosion on fire
+- extraGasType : An extra gas type to create when the explosion occurs. The Options are BlindSmoke, ToxGas, RotStink, and DeadlifeDust
+- gasRadiusOverride : The maximum radius that the gas can be generated in, if one is set. This is still constrained by whatever the game views as the limit for the explosion in general
+- postExplosionGasAmount : Default (255) : The amount of gas generated in each cell, with 255 completely filling it
+
 
 These final tags alter the less direct impacts of the explosions, like sounds and things created:
   - explosionSound : The sound the explosion makes. If left blank or not included, the damageDef determines the explosionSound
