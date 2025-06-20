@@ -126,7 +126,7 @@ All explosions in this framework gained a couple options for changing how gases 
 
 ---
 
-Explosion gases have been tweaked to use values that directly translate to Rimworld's gases: 
+Explosion gases have been tweaked to use values that directly translate to Rimworld's gases to make it more receptive to changes: 
 - None : Remove the tag from the comp. This is now the default for all comps in this framework
 - Smoke : BlindSmoke
 - Tox : ToxGas
