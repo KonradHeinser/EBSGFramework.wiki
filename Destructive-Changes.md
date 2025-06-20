@@ -222,6 +222,12 @@ to this:
 
 ---
 
+[DRG Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Regeneration)
+- minResource and maxResource merge into validResourceLevels
+- minSeverity and maxSeverity merge into validSeverity
+
+---
+
 [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) 
 - minSeverity and maxSeverity merge into a singular range called validSeverity
 
