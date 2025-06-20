@@ -120,6 +120,21 @@ Most explosions in the framework will switch from using a bool system to get exc
 
 ---
 
+All explosions in this framework gained a couple options for changing how gases from explosions are generated:
+- gasRadiusOverride : The maximum radius that the gas can be generated in, if one is set. This is still constrained by whatever the game views as the limit for the explosion in general
+- postExplosionGasAmount : Default (255) : The amount of gas generated in each cell, with 255 completely filling it
+
+---
+
+Explosion gases have been tweaked to use values that directly translate to Rimworld's gases: 
+- None : Remove the tag from the comp. This is now the default for all comps in this framework
+- Smoke : BlindSmoke
+- Tox : ToxGas
+- Rot : RotStink
+- Deadlife : DeadlifeDust
+
+---
+
 ### Gene Stuff
 
 ---
