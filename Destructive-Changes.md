@@ -70,9 +70,9 @@ The old multiply/divide setup has also changed to make it easier to use a wider 
 
 ---
 
-[Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) and [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosion exclusions differently, as discussed below the abilities section.
+[Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks), [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), and [the Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosion exclusions differently, as discussed below the abilities section.
 
-Before:
+Blast Before:
 
 ```
             <li Class="EBSGFramework.CompProperties_EBSGBlast">
@@ -86,7 +86,7 @@ Before:
             </li>
 ```
 
-After:
+Blast After:
 
 ```
             <li Class="EBSGFramework.CompProperties_EBSGBlast">
