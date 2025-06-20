@@ -100,7 +100,7 @@ These three examples create different types of bombardment type abilities. The f
             <li Class="EBSGFramework.CompProperties_OrbitalStrike">
                 <centerMarker>EBSG_OrbitalCenter_White</centerMarker>
                 <projectileTexPath>Things/Projectile/LauncherShot</projectileTexPath>
-                <extraGasType>Smoke</extraGasType> <!--This creates the smoke-->
+                <extraGasType>BlindSmoke</extraGasType> <!--This creates the smoke-->
                 <damageDef>Smoke</damageDef> <!--This changes explosion color and prevents damage-->
                 <fireChance>0</fireChance>
             </li>
