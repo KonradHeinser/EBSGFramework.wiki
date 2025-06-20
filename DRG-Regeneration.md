@@ -16,13 +16,9 @@ Each li has these tags within it:
 - amount : The amount to offset
 - usesGainStat : Default (False) : If true and the resource gene has a gainStat set, the amount is multiplied its value
 - usePassiveStat : Default (False) : If true and the resource gene has a passiveFactorStat set, the amount is multiplied its value
-
- - minSeverity : Default (0) : Minimum severity the parent needs to activate this effect
- - maxSeverity : Default (99999) : Minimum severity the parent can have to activate this effect
-
- - minResource : Default (0) : Minimum amount of resource needed to activate this effect
- - maxResource : Default (1) : Maximum amount of resource allowed to activate this effect
- - removeWhenLimitsPassed : Default (False) : If true, remove this hediff if minResource or maxResource is passed. This will still allow any resources that come before it on the list to take effect
+- validSeverity : Default (0~99999) : Range of severities that the parent must be between to activate the effect
+- validResourceLevels : Default (0~1) : Valid resource levels that the gene must be at or between to activate this effect
+- removeWhenLimitsPassed : Default (False) : If true, remove this hediff if minResource or maxResource is passed. This will still allow any resources that come before it on the list to take effect, but will stop any after it
 
 ---
 
