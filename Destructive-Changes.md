@@ -222,7 +222,7 @@ to this:
 
 ---
 
-[DRG Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Regeneration)
+[DRG Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/DRG-Regeneration) : Only applies for 1.6
 - minResource and maxResource merge into validResourceLevels
 - minSeverity and maxSeverity merge into validSeverity
 
