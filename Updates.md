@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Some Point In Time, 2025 : 1.6 Update
   - Took care of a lot of errors
+  - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) now handles alwaysRemovedGenes first instead of last so some PostAdd stuff are handled better later
   - [DESTRUCTIVE CHANGES FOR 1.6 ARE IMPLEMENTED](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes#changes-for-16) : It's in all caps to ensure maximum panik
 
 ---
