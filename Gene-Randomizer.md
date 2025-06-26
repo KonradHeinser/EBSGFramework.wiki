@@ -15,7 +15,7 @@ These are all the tags that can be added to the comp:
  - delayTicks : Default (10) : If this is just something you want the pawn to use when spawned, the default is good. Otherwise, you can create a delay for activation. The minimum is 10 to avoid some weird issues
  - validSeverity : Default (0~99999) : Causes the delay to only tick down when in this range. If a single value is entered, then any severity above that number will tick down the hediff
  - alwaysAddedGenes : Regardless of chosen set, genes on this list are always added. This is the first step of the gene changing process
- - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the last step
+ - alwaysRemovedGenes : List of genes to always remove. Removing these genes is the first step to ensure later post adds still function
  - removeHediffAfterwards : Default (True) : If you can't apply multiple hediffs for some reason and need this hediff to do more, set this to false
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
