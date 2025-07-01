@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Eventually, 2025
+  - Improved the code for most of the [Severity Setters](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters)
+
 - June 29, 2025 : 1.6 Update
   - Took care of a lot of errors
   - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) now handles alwaysRemovedGenes first instead of last so some PostAdd stuff are handled better later
