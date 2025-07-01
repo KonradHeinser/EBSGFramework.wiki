@@ -28,9 +28,15 @@ These are all the tags that can be attached to the comp. The first ones are put 
 This hediff has its severity set to 0.5 if the pawn is not hemogenic, and if they are the hediff is set to equal the pawn's InjuryHealingFactor + 0.5 because the effect of the hemogenic gene was never changed from its default value of 1:
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>HemogenicPawn</defName>
         <label>hemogenic pawn</label>
+        <description>This is a test hediff</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_SeverityByGenes">
                 <baseSeverity>0.5</baseSeverity>
