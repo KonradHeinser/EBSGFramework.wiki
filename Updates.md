@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 6, 2025
+  - Told [Shield Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) to do its dead check before it thinks about drawing
+
 - July 3, 2025
   - Updating DRG gizmo because of base game update
   - Improved the code for most of the [Severity Setters](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters)
