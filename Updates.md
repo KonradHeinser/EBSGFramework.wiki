@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 7, 2025
+  - Stopped errors caused by [Severity by Light Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Light-Level) and [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) when the pawn is despawned
+
 - July 6, 2025
   - Told [Shield Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) to do its dead check before it thinks about drawing
 
