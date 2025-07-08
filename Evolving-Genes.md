@@ -9,12 +9,15 @@ This gene class allows you to make genes that get replaced/removed when certain 
 
 ```
 
-These are the options available in the extension tied specifically to this class: 
+These are the options available in the extension tied specifically to this class:
+- maxEvolutions : Default (1) : The number of times that this can trigger. If set to -1, then this gene can trigger any number of times
+- recoverEvolutions : Default (True) : If the result is another evolving gene, then anything that removes that child will result in this gene regaining a charge. If something removes this gene, then the result will not recreate the gene, meaning no extra evolutions will occur
+- keepEvolvingGene : Default (False) : When maxEvolutions runs out, if this remains False then this gene is removed. If this is set to True, then the gene is kept until something else comes along to remove it
 - checkEvolutionsPostAdd : Default (False) : Determines if the gene should check its conditions immediately after being added. This can often act strange when initially creating pawns due to the order that things are added to pawns during initial generation. There are a few instances where this can be set to True, namely if you aren't worried about misfires, the gene is generally added to a pawn mid-game, or the only conditions used are validAges and chancePerCheck
    - Hediffs will almost always be treated as missing, skills will always be treated as though they were level 0, and gene checks can frequently fail to check things properly depending on the order the game decides to add them in
 - geneticEvolutions : The list of items that contains the conditions and results. Each li may contain the following:
-   - result : The GeneDef to replace this gene with. If left empty, then this gene is removed if all other conditions are met
-   - skipIfCarrierHasResult : Default (False) : If the carrier already has the result, this option will be skipped. Doesn't work so well if the result is empty
+   - result : The GeneDef to replace this gene with. If not added or left empty, then this gene is removed if the conditions are met, regardless of how many maxEvolutions are left
+   - skipIfCarrierHasResult : Default (False) : If the carrier already has the result, this option will be skipped. Doesn't do anything if the result is empty
    - inheritable : Default (Same) : Determines if the result should be a Xeno or Endo gene. The options are Same, Xeno, and Endo, with Same copying the inheritability of the evolving gene
    - chancePerCheck : Default (1) : The chance of the evolution actually having a chance to occur each hour. If this chance fails, then this evolution is skipped, and the gene checks the next one on the list
    - ignoreChanceDuringPostAdd : Default (False) : If checkEvolutionsPostAdd is set to True, then this determines if that initial check will use the chancePerCheck
@@ -28,6 +31,7 @@ These are the options available in the extension tied specifically to this class
    - hasNoneOfGene : List of GeneDefs that the pawn must have none of
    - validAges : Range of ages that the evolution apply for. If your goal is solely to remove the gene at a certain age, it is recommended to use [Remove at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) instead
    - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - overrideKeep : Default (False) : Causes the main gene to do the reverse the results of keepEvolvingGene when maxEvolutions runs out if this is the last result picked. Mostly intended for use when maxEvolutions is set to 1 as other values can act strangely. If result is left empty, then this doesn't do anything
 
 ---
 
@@ -73,6 +77,84 @@ The first 3 are set up to check languages files for the message, though if you j
                         <hasAnyOfHediff>
                             <Malnutrition />
                         </hasAnyOfHediff>
+                    </li>
+                </geneticEvolutions>
+            </li>
+        </modExtensions>
+    </GeneDef>
+```
+
+---
+
+This is a simplistic example of how the charges can be used to make a limited version of ever changing genes based on pawn skills. The only gene that will be removed automatically and cause combat evolution to regain a charge for combat evolution is blocked evolution, because the other three genes listed aren't evolving genes: 
+
+```
+    <GeneDef>
+        <defName>CombatEvolution</defName>
+        <label>combat evolution</label>
+        <description>Carriers of this gene can become specialized in melee or shooting with enough practice. In certain cases, this may evolve in unexpected ways.</description>
+        <geneClass>EBSGFramework.Gene_EvolvingGene</geneClass>
+        <biostatMet>-3</biostatMet>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <keepEvolvingGene>True</keepEvolvingGene>
+                <maxEvolutions>2</maxEvolutions>
+                <geneticEvolutions>
+                    <li>
+                        <result>BlockedEvolution</result>
+                        <skillRequirements>
+                            <Shooting>0~4</Shooting>
+                            <Melee>0~4</Melee>
+                        </skillRequirements>
+                    </li>
+                    <li>
+                        <result>AptitudeRemarkable_Shooting</result>
+                        <message>EvolutionCombat</message>
+                        <skillRequirements>
+                            <Shooting>10~20</Shooting>
+                        </skillRequirements>
+                    </li>
+                    <li>
+                        <result>AptitudeRemarkable_Melee</result>
+                        <message>EvolutionCombat</message>
+                        <skillRequirements>
+                            <Melee>10~20</Melee>
+                        </skillRequirements>
+                    </li>
+                    <li>
+                        <result>WoundHealing_SuperFast</result>
+                        <message>EvolutionHealing</message>
+                        <hasAnyOfHediff>
+                            <BloodLoss>0.8~1</BloodLoss>
+                        </hasAnyOfHediff>
+                    </li>
+                    <li>
+                        <chancePerCheck>0.05</chancePerCheck>
+                        <message>Gene lost to counter malnutrition</message>
+                        <messageType>NegativeHealthEvent</messageType>
+                        <hasAnyOfHediff>
+                            <Malnutrition />
+                        </hasAnyOfHediff>
+                    </li>
+                </geneticEvolutions>
+            </li>
+        </modExtensions>
+    </GeneDef>
+
+    <GeneDef>
+        <defName>BlockedEvolution</defName>
+        <label>blocked evolution</label>
+        <description>This pawn can only evolve once because their melee and shooting are too low. If both skills are raised above 5, then the pawn will be able to evolve a second time.</description>
+        <geneClass>EBSGFramework.Gene_EvolvingGene</geneClass>
+        <biostatMet>1</biostatMet>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGExtension">
+                <geneticEvolutions>
+                    <li>
+                        <skillRequirements>
+                            <Shooting>5</Shooting>
+                            <Melee>5</Melee>
+                        </skillRequirements>
                     </li>
                 </geneticEvolutions>
             </li>
