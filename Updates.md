@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 9, 2025
+  - See July 7, but this time I remembered the post add check
+
 - July 8, 2025
   - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) gained some options that allow for keeping the gene and causing multiple evolutions
     - More specifically, the following options were added: maxEvolutions, keepEvolvingGene, recoverEvolutions, and overrideKeep
