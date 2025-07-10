@@ -52,4 +52,3 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
    - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) : Sets the severity based on the number of viable nearby pawns
    - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities) : Sets the severity based on the severity of other hediffs it's told to check
    - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day) : Use a curve to assign severity based on progress through day
-   - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter) : Allows the player to set what stage the hediff is at
