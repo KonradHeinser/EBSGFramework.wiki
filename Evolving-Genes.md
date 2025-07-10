@@ -86,7 +86,7 @@ The first 3 are set up to check languages files for the message, though if you j
 
 ---
 
-This is a simplistic example of how the charges can be used to make a limited version of ever changing genes based on pawn skills. The only gene that will be removed automatically and cause combat evolution to regain a charge for combat evolution is blocked evolution, because the other three genes listed aren't evolving genes: 
+This is a simplistic example of how the charges can be used to make a limited version of ever changing genes based on pawn skills. The only gene that will be removed automatically and cause combat evolution to regain a charge is blocked evolution, because the other three genes listed aren't evolving genes. Blocked evolution is added when either shooting or melee are level 5 or lower: 
 
 ```
     <GeneDef>
@@ -102,10 +102,14 @@ This is a simplistic example of how the charges can be used to make a limited ve
                 <geneticEvolutions>
                     <li>
                         <result>BlockedEvolution</result>
-                        <skillRequirements>
-                            <Shooting>0~4</Shooting>
-                            <Melee>0~4</Melee>
-                        </skillRequirements>
+                        <complexSkillRequirements>
+                            <li>
+                                <Shooting>0~4</Shooting>
+                            </li>
+                            <li>
+                                <Melee>0~4</Melee>
+                            </li>
+                        </complexSkillRequirements>
                     </li>
                     <li>
                         <result>AptitudeRemarkable_Shooting</result>
