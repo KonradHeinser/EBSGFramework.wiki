@@ -129,6 +129,7 @@
 - [Alter Genes on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Use)
 - [Alter Xenotype on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Ingest)
 - [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use)
+- [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity)
 - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension)
 - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability)
