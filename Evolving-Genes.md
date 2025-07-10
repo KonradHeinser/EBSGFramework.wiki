@@ -31,6 +31,7 @@ These are the options available in the extension tied specifically to this class
    - hasNoneOfGene : List of GeneDefs that the pawn must have none of
    - validAges : Range of ages that the evolution apply for. If your goal is solely to remove the gene at a certain age, it is recommended to use [Remove at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) instead
    - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - complexSkillRequirements : A list of special lists that use the SkillDef's defName for the tag, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then the pawn will be considered to have met this condition
    - overrideKeep : Default (False) : Causes the main gene to do the reverse the results of keepEvolvingGene when maxEvolutions runs out if this is the last result picked. Mostly intended for use when maxEvolutions is set to 1 as other values can act strangely. If result is left empty, then this doesn't do anything
 
 ---
@@ -103,7 +104,7 @@ This is a simplistic example of how the charges can be used to make a limited ve
                     <li>
                         <result>BlockedEvolution</result>
                         <complexSkillRequirements>
-                            <li>
+                            <li> <!--Condition met if shooting or melee are below 5-->
                                 <Shooting>0~4</Shooting>
                             </li>
                             <li>
@@ -155,7 +156,7 @@ This is a simplistic example of how the charges can be used to make a limited ve
             <li Class="EBSGFramework.EBSGExtension">
                 <geneticEvolutions>
                     <li>
-                        <skillRequirements>
+                        <skillRequirements> <!--Both shooting and melee must be above 5-->
                             <Shooting>5</Shooting>
                             <Melee>5</Melee>
                         </skillRequirements>
