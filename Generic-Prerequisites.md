@@ -14,4 +14,7 @@ Many comps in this framework allow for a prerequisites tag that contains a bunch
 
 
 These are the comps that use prerequisites:
-- 
+- [Alter Genes on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Use)
+- [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use)
+- [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity)
+- [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity)
