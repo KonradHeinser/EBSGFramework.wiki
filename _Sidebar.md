@@ -115,7 +115,6 @@
   - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) 
   - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities)
   - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day)
-  - [Stage Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Stage-Setter)
 
 # [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs)
 - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs)
