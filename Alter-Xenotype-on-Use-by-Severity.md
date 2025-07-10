@@ -9,6 +9,8 @@ This thing comp allows you to make usable things alter a pawn's xenotype similar
 
 These are the options available in the comp:
 - hediff : The HediffDef this comp is linked to. It is generally recommended that the hediff be little more than a storage that is dedicated solely to remembering how many are consumed unless you intend to have this alter xenotype based on situation instead of cumulative uses
+- initialSeverity : A special list that uses the XenotypeDef as the tag name, and a range of floats (or just a singular one) as the value. If a pawn has a xenotype on this list, then the first time they use one of the items they will start at a random value in the range (or the singular value) instead of starting at severityChange
+   - For example, if you have a series of xenotypes obtained through use of this item at 1, 5, and 9 uses, you can use this to make it so if the pawn is already xenoA, they will start at a severity of 2 instead of 1 (1 to reach the first stage + 1 for first use), and if they are already xenoB they can start at 6 instead of 1 (5 to reach the xeno + 1 for the first use). If you gave xenoB a range of 6~9, then there would be a 25% chance of the first use being the last as it would be treated as though the pawn already had 8 uses + 1 for the first one that the player actually did
 - severityChange : Default (1) : The amount of severity to give/add to the hediff. It is generally recommended that this be the only way the hediff's severity is altered unless you are very sure about what you're doing
 - xenotypes : A special list of items that determines what happens after the hediff's severity is changed
   - severity : The hediff severity required for this to be the chosen set. This can be a singular value (usually if the linked hediff is just a cumulative use counter) or a range of values
@@ -34,7 +36,7 @@ These are the options available in the comp:
 
 ---
 
-This example turns the user into a sanguophage. On the first use, the pawn becomes a bloodfeeder without ageless and deathless, but the next two uses give those genes to the pawn:
+This example turns the user into a sanguophage. On the first use, the pawn becomes a bloodfeeder without ageless and deathless, but the next two uses give those genes to the pawn. Because initialSeverity is set for Hussar, they will skip the first stage when they are turned into a weaker bloodfeeder, and will just gain the Ageless gene instead. If that Hussar uses another one of the items, they will then turn into a full Sanguophage as normal:
 
 ```
     <ThingDef ParentName="ResourceBase">
@@ -71,6 +73,9 @@ This example turns the user into a sanguophage. On the first use, the pawn becom
                         <li>Deathless</li>
                     </hasNoneOfGenes>
                 </prerequisites>
+                <initialSeverity>
+                    <Hussar>2</Hussar>
+                </initialSeverity>
                 <xenotypes>
                     <li>
                         <severity>1</severity>
