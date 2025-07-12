@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2025
+  - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained skipExisting, which allows you to tell the comp to just skip the hediff if it already exists instead of 
+
 - July 10, 2025
   - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) gained initialSeverity, a special list of XenotypeDefs and float ranges that pawns that should be at later stages in the process start that way if they gained the xenotype through other means and have not yet used the item
   - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) gained complexSkillRequirements
