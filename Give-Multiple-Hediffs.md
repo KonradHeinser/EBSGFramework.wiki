@@ -18,8 +18,9 @@ Each li can have the following tags:
  - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target
  - applyToTarget : Default (true) : Applies this hediff to the target. Usually no reason to set this to false due to the below tag
  - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single tag
- - replaceExisting : Default (false) : If true, removes the old hediff and adds a new one with the designated severity. If false, adds severity to the old one if it exists, or adds a new one
- - severity : Default (1) : Starting severity or, if replaceExisting is false, added severity
+- skipExisting : Default (False) : If true and the pawn already has the hediff on all of the parts, then this hediff is skipped. If the hediff is only on some parts, the comp will still add the hediff to those parts
+- replaceExisting : Default (False) : If true and the pawn already has the hediff, that hediff is removed (can trigger this comp on that hediff), and a new version of it is added
+- severity : Default (1) : The severity to give, or add to the existing one if replaceExisting and skipExisting are false. If the severity is set to 0 and replaceExisting is set to True, then this will instead remove the hediff(s)
 
 ---
 
