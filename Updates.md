@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - July 18, 2025
   - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained skipExisting, which allows you to tell the comp to just skip the hediff if it already exists instead of changing the severity
+  - Attempted to make [Equip Restrict's](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) outputs less confusing to read
   - [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes) should properly change a pawn's gender now, and pawns that turn into females will lose the beard whenever relevant
 
 - July 10, 2025
