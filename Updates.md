@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 19, 2025
+  - Tweaked [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) code in an attempt to increase performance a little bit
+
 - July 18, 2025
   - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) gained skipExisting, which allows you to tell the comp to just skip the hediff if it already exists instead of changing the severity
   - Attempted to make [Equip Restrict's](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) outputs less confusing to read
