@@ -23,10 +23,15 @@ To make the hediff pick a completely random part, just leave damageAttachedPart 
 This example hediff will constantly deal 1 burn damage every 200 ticks (3.33 seconds) to the body part it's attached to, or a completely random one if it's attached to the whole body
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>InternalFire</defName>
         <label>internal fire</label>
         <description>Not what people mean when they say lighting the fire inside someone.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageOverTime">
                 <damage>Burn</damage>
