@@ -3,7 +3,9 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - July 20, 2025
+  - [Flexible Entity Releaser](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Entity-Releaser) : A version of the Building_TrapReleaseEntity that allows for specifying most of the information in xml
   - Due to a vanilla bug, [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) is reverting back to standard CompTick instead of using intervals
+  - Forgot to remove Healthiness related xml in the 1.6 update. It wasn't actually doing anything, so this probably won't have an impact on most people
 
 - July 19, 2025
   - Tweaked [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) code in an attempt to increase performance a little bit
