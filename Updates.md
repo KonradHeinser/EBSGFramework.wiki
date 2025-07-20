@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 20, 2025
+  - Due to a vanilla bug, [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) uses standard CompTick instead of intervals
+
 - July 19, 2025
   - Tweaked [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) code in an attempt to increase performance a little bit
 
