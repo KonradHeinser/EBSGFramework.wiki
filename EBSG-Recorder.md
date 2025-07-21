@@ -63,7 +63,7 @@ Sometimes the recorder requires multiple things that are linked together. When a
 
 ---
 
-### The List of Items : Maybe I'll get to add an s the list to make it harder to say and more confusing
+### The List of Items
 
 - geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef for the tag, and the HistoryEventDef for the propagation event
 
