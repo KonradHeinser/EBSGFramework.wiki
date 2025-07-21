@@ -47,25 +47,22 @@ Examples of adding items while also checking to make sure nobody before you has 
 
 ## Linked Information
 
-Sometimes the recorder requires multiple things that are linked together. When adding to these lists, rather than adding a single defName directly to the item, you will need to add a series of tags with related defNames within them so the Framework knows that they are related to each other. For The List of Items you replace InsertListHere with the first indented item, with each available tag being the items indented one extra time. There is an example of how to use this stuff at the bottom:
+Sometimes the recorder requires two things that are linked together, and in these cases it uses a special list of items with the defName of one thing as the tag, and the defName of its partner as its value:
 
 ```
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/InsertListHere</xpath>
         <value>
-            <li>
-                <tagA>InsertDefNameHere</tagA>
-                <tagB>InsertOtherDefNameHere</tagB>
-            </li>
+            <defNameA>defNameB</defNameA>
         </value>
     </Operation>
 ```
 
 ---
 
-### The List of Items
+### The Special List
 
-- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef for the tag, and the HistoryEventDef for the propagation event
+- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef for the tag, and the HistoryEventDef for the value
 
 ---
 
