@@ -33,11 +33,6 @@
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition)
 
 # [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder)
- - [bloodfeederGenes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder#the-lists)
- - [geneEvents](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder#linked-information)
- - [hiddenGenes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder#the-lists)
- - [hiddenTemplates](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder#the-lists)
- - [pawnKindsWithoutIntialRelationships](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder#the-lists)
 
 # [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Genes)
 - [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes)
