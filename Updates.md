@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 22, 2025
+  - Fixed 1.6 issue that caused mechs resurrected in the gestator to lose their starting hediffs as long as the pawn kind has the [Force Starting Hediffs Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs)
+
 - July 20, 2025
   - [Flexible Entity Releaser](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Entity-Releaser) : A version of the Building_TrapReleaseEntity that allows for specifying most of the information in xml
   - Due to a vanilla bug, [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time) is reverting back to standard CompTick instead of using intervals
