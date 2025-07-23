@@ -1,3 +1,7 @@
+[Back to the main Weapon Trait Extension page](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension)
+
+---
+
 projectileOverride replaces projectiles launched by the weapon with the ThingDef provided. Weapons which don't use Verb_LaunchProjectile may encounter issues, and CompChangeableProjectile will not function properly with this, so it should be made mutually exclusive with those weapons. This field should be able to accept anything that is considered a Projectile
 
 ---
@@ -38,7 +42,3 @@ This example replaces the launched projectile with an incendiary bolt:
         </modExtensions>
     </WeaponTraitDef>
 ``` 
-
----
-
-[Back to the main Weapon Trait Extension page](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension)
