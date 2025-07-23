@@ -34,7 +34,7 @@ These are the options for checking the conditions on the caster's map:
 Caster checking tags:
  - casterRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - casterLightLevel : Default (0\~1) : The light level of the area the pawn is standing must be in this range
-- invertTargetLight : Default (False) : Makes it so casterLightLevel looks to make sure the value is outside the range instead of inside
+- invertCasterLight : Default (False) : Makes it so casterLightLevel looks to make sure the value is outside the range instead of inside
 
 - casterHasAnyOfHediffs : List of HediffDefs that the pawn requires at least one of for the ability to be usable
 - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
