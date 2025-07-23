@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 23, 2025
+  - [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) : An extension for WeaponTraitDefs that allow for changing the projectile fired or melee damage dealt
+  - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gains inverts for some of the ranges
+
 - July 22, 2025
   - Fixed 1.6 issue that caused mechs resurrected in the gestator to lose their starting hediffs as long as the pawn kind has the [Force Starting Hediffs Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs)
 
