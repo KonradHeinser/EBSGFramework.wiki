@@ -17,30 +17,33 @@ There are two options that allow you to alter when the gizmo is usable/visible
 These are the options for checking the conditions on the caster's map:
 - progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the ability is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
    - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
+- invertProgressThroughDay : Default (False) : Makes it so progressThroughDay looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through midnight as it will result in you specifying the range of times when the ability does not work
+   - For example, the 0.208~0.625 in the example (5:00-15:00, morning to afternoon) would instead check for 15:00-5:00 (afternoon to morning)
 
 - checkRoofForRainSnowRate : Default (False) : When set to true, the ability can't be cast if the pawn is under a roof and needs some rain, and will be able to ignore max snow/rain when under a roof
 - rainRate : Default (0\~9999) : The rain rate of the map's active WeatherDef must be in this range
 - snowRate : Default (0\~9999) : The snow rate of the map's active WeatherDef must be in this range
 
- - requireOneOfWeather : List of WeatherDefs that allow the ability to be used
- - forbiddenWeather : List of WeatherDefs that prevent the ability from being used
- - requireOneOfCondition : List of GameConditionDefs that allow the ability to be used
- - forbiddenMapConditions : List of GameConditionDefs that prevent the ability from being used
+- requireOneOfWeather : List of WeatherDefs that allow the ability to be used
+- forbiddenWeather : List of WeatherDefs that prevent the ability from being used
+- requireOneOfCondition : List of GameConditionDefs that allow the ability to be used
+- forbiddenMapConditions : List of GameConditionDefs that prevent the ability from being used
 
 ---
 
 Caster checking tags:
  - casterRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - casterLightLevel : Default (0\~1) : The light level of the area the pawn is standing must be in this range
+- invertTargetLight : Default (False) : Makes it so casterLightLevel looks to make sure the value is outside the range instead of inside
 
- - casterHasAnyOfHediffs : List of HediffDefs that the pawn requires at least one of for the ability to be usable
- - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
- - casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
+- casterHasAnyOfHediffs : List of HediffDefs that the pawn requires at least one of for the ability to be usable
+- casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
+- casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
 
- - casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
- - casterSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
- - casterStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
- - casterNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
+- casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
+- casterSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
+- casterStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
+- casterNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
 
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
@@ -50,23 +53,24 @@ Caster checking tags:
 Target checking tags:
  - targetRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - targetLightLevel : Default (0\~1) : The light level of the area the target is standing must be in this range
+- invertTargetLight : Default (False) : Makes it so targetLightLevel looks to make sure the value is outside the range instead of inside
 - bodySize : Default (0\~999) : The body size of the target must be in this range
-
- - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
- - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
- - targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
+- invertBodySize : Default (False) : Makes it so bodySize looks to make sure the value is outside the range instead of inside
+- targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
+- targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
+- targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
 
  - targetIsOneOfXenotype : List of XenotypeDefs that can be targeted. Doesn't work so well with the gene options due to how xenotypes are handled
  - targetIsNoneOfXenotype : List of XenotypeDefs that cannot be targeted. Ideally a specific gene would be used in place of this due to how inheritance and xenotypes are handled, but this can be used if you only want certain groups of pawns with the gene to be immune
 
- - targetHasAnyOfGenes : List of GeneDefs that the target requires at least one of for the ability to be usable
- - targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
- - targetHasNoneOfGenes : List of GeneDefs that prevent casting if the target has any of them
+- targetHasAnyOfGenes : List of GeneDefs that the target requires at least one of for the ability to be usable
+- targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
+- targetHasNoneOfGenes : List of GeneDefs that prevent casting if the target has any of them
 
- - targetCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
- - targetSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
- - targetStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
- - targetNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
+- targetCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
+- targetSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
+- targetStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
+- targetNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
 
 
 - targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats
