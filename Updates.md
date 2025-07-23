@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Eventually, 2025
   - [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) : An extension for WeaponTraitDefs that allow for changing the projectile fired or melee damage dealt
   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gains inverts for some of the ranges
+  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes#conditional-draining--regeneration) which use conditional drain/regen can now use invertTime and invertLight
   - [Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) involving time, light, and temperature all gained inverts
 
 - July 22, 2025
