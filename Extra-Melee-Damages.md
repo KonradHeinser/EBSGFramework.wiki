@@ -1,3 +1,7 @@
+[Back to the main Weapon Trait Extension page](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension)
+
+---
+
 extraMeleeDamages adds additional damage types to melee attacks. The way it is set up is the same as extraDamages and its namesake, a list of items with the following options in each li:
 
 - def : The DamageDef to deal
@@ -43,7 +47,3 @@ This example creates a blade type trait that can stun mechanoids briefly using a
         </modExtensions>
     </WeaponTraitDef>
 ``` 
-
----
-
-[Back to the main Weapon Trait Extension page](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension)
