@@ -54,6 +54,7 @@ Target checking tags:
  - targetRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - targetLightLevel : Default (0\~1) : The light level of the area the target is standing must be in this range
 - invertTargetLight : Default (False) : Makes it so targetLightLevel looks to make sure the value is outside the range instead of inside
+  - For example, if you set the light level to 0.3\~0.7, then invert it, instead of looking for light levels between 30% and 70%, it looks for light levels below 30% or above 70%
 - bodySize : Default (0\~999) : The body size of the target must be in this range
 - invertBodySize : Default (False) : Makes it so bodySize looks to make sure the value is outside the range instead of inside
 - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
