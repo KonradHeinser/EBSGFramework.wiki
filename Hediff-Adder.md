@@ -1,6 +1,4 @@
-To head off any comments, I know Vanilla Expanded Framework has a hediff adding extension, which is objectively better than a class. Except, as I found out the hard way, it isn't objectively better if your hediffs are supposed to go away in certain conditions. I made this because the VFE hediff adder makes the hediffs pop up again if any new genes are added through any other method, like a [gene randomizing hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) as a wild example. 
-
-These are the basic stuff for the class
+This gene class adds hediffs to the pawn when the gene is added to the pawn, and usually removes the hediffs from the pawn when the gene is removed. These are the basic stuff for the class:
 
 ```
         <!--Basic gene class for genes that don't need to use another class-->
@@ -28,10 +26,10 @@ hediffsToApply is a special list of items that has the following options availab
 - onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
 - severity : Default (0.5) : The severity to apply/add to the hediff
 - chance : Default (1) : The chances of the hediff actually being added
-- removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless your really really sure
+- removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless you are really sure
 
 In addition to hediffsToApply, there is also an option to make the gene delete itself shortly after it finishes adding the hediff(s). This should go directly after the closing </hediffsToApply> or directly before the opening <hediffsToApply>
-- vanishingGene : Default (False) : When the hediff(s) are done being added, delete the gene
+- vanishingGene : Default (False) : When the hediff(s) are done being added, delete the gene. The hediffs will never be removed by the gene when this triggers
 
 ---
 
