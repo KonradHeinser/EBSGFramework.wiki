@@ -21,11 +21,16 @@ This conditional can check various things related to the area around the pawn, l
 
 - progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the ability is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
    - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
+- invertTime : Default (False) : Makes it so progressThroughDay looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through midnight as it will result in you specifying the range of times that do not work
+   - For example, the 0.208~0.625 in the example (5:00-15:00, morning to afternoon) would instead check for 15:00-5:00 (afternoon to morning)
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
 - notInPollution : Default (False) : If True, the cell that the pawn is standing on must be unpolluted for the condition to pass
 
 - lightLevel : Default (0~1) : The light level of the area the pawn is standing must be in this range for the condition to pass
+- invertLight : Default (False) : Makes it so lightLevel looks to make sure the value is outside the range instead of inside
+  - For example, if you set the light level to 0.3\~0.7, then invert it, instead of looking for light levels between 30% and 70%, it looks for light levels below 30% or above 70%
 - temp : Default (-9999~9999) : The temperature that the pawn is currently exposed to must be in this range for this condition to pass
+- invertTemp : Default (False) : Causes the temp check to make sure the current temperature is outside of the range instead of inside it. For example, a range of 10\~30 would check to make sure the temperature is below 10 or over 30 instead
 
 - anyWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
 - anyNonWater : Default (False) : Causes this to be active whenever the pawn is standing in any non-hated non-water terrain. If both this and anyNonWater remain False then only the terrains list determines if this is active
