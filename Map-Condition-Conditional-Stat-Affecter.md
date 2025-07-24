@@ -1,4 +1,4 @@
-This gene conditional stat affecter causes stat changes when the pawn is in a map under certain conditions, like a heat wave or and eclipse:
+This gene conditional stat affecter causes stat changes when the pawn is in a map under certain conditions, like a heat wave or an eclipse:
 
 ```
         <conditionalStatAffecters>	
