@@ -15,7 +15,7 @@ This conditional can check a wide variety of conditions all at the same time. Th
 ```
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
-- defaultActive : Default (True) : If the pawn isn't spawned or in a map, this determines whether to apply the stat changes or not, assuming all the pawn based conditions are met
+- defaultActive : Default (True) : If one of the conditions cannot be properly checked (i.e. non-spawned pawns won't have light levels around them), then this is the value used in their place
 
 ---
 
