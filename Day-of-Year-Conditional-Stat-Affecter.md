@@ -1,8 +1,12 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This gene conditional stat affecter causes stat changes based on the day of the year:
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_Time">
+            <li Class="EBSGFramework.ConditionalStatAffecter_DayOfYear">
                 <label>label</label>
                 <statFactors>
 
