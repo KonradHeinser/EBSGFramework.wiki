@@ -1,4 +1,25 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
 
+---
+
+This gene conditional stat affecter causes stat changes based on the results of various time related conditions. This should only be used if you need to reference multiple time related conditionals at the same time:
+
+```
+        <conditionalStatAffecters>	
+            <li Class="EBSGFramework.ConditionalStatAffecter_TimeMulti">
+                <label>label</label>
+                <statFactors>
+
+                </statFactors>
+                <statOffsets>
+
+                </statOffsets>
+                <seasons>
+
+                </seasons>
+            </li>
+        </conditionalStatAffecters>
+```
 
 - label : A label to override the default
 - progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the drain/regen is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
