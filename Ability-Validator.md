@@ -10,7 +10,7 @@ This ability comp allows you to set up abilities that can only be used in certai
 There are two options that allow you to alter when the gizmo is usable/visible
 - disableGizmo : Default (True) : Checks the caster conditions, and if any of them fail then the gizmo is unusable. Generally recommended to leave this as true
 - hideGizmo : Default (False) : Hides the gizmo when it's disabled
-- noMessage : Default (False) : Prevents the message from popping up when the player clicks on an invalid pawn or the AI fails mid-cast. Unfortunately, due to the way that Ludeon coded abilities, you'll need to set this to True if you do have an enemy AI that can cast this ability, and said ability is likely to be cast be multiple pawns at once
+- noMessage : Default (False) : Prevents the message from popping up when the player clicks on an invalid pawn or the AI fails mid-cast. Unfortunately, due to the way that Ludeon coded abilities and AI checks, you'll need to set this to True if you do have an enemy AI that can cast this ability, and said ability is likely to be cast by multiple pawns at once
 
 ---
 
@@ -19,6 +19,7 @@ These are the options for checking the conditions on the caster's map:
    - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
 - invertTime : Default (False) : Makes it so progressThroughDay looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through midnight as it will result in you specifying the range of times when the ability does not work
    - For example, the 0.208~0.625 in the example (5:00-15:00, morning to afternoon) would instead check for 15:00-5:00 (afternoon to morning)
+- seasons : A list of valid seasons for this to work. The options are Spring, Summer, Fall, Winter, PermanentSummer, and PermanentWinter. Summer includes both normal Summer and PermanentSummer, and Winter checks for both Winter and PermanentWinter
 
 - checkRoofForRainSnowRate : Default (False) : When set to true, the ability can't be cast if the pawn is under a roof and needs some rain, and will be able to ignore max snow/rain when under a roof
 - rainRate : Default (0\~9999) : The rain rate of the map's active WeatherDef must be in this range
