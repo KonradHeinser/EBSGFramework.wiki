@@ -6,7 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) : An extension for WeaponTraitDefs that allow for changing the projectile fired or melee damage dealt
   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gains inverts for light, body size, and time, and a way to check the current season
   - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes#conditional-draining--regeneration) which use conditional drain/regen can now use invertTime and invertLight, and can now check the season, day of the year, and day of the quadrum
-  - [Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) involving time, light, and temperature all gained inverts, and new conditionals have been created related to the season, day of the year, day of the quadrum, and a multi version for all of the time conditionals
+  - [Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) involving time, light, and temperature all gained inverts, and new conditionals have been created related to the season, day of the year, day of the quadrum, and a multi version for all of the time conditionals. Time related conditionals are still also included in the map multi conditional
 
 - July 22, 2025
   - Fixed 1.6 issue that caused mechs resurrected in the gestator to lose their starting hediffs as long as the pawn kind has the [Force Starting Hediffs Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs)
