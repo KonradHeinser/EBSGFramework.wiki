@@ -1,3 +1,7 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This gene conditional stat affecter causes stat changes when the pawn has certain hediffs:
 
 ```
