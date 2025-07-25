@@ -1,3 +1,7 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This gene conditional stat affecter causes the gene to have certain impacts when the pawn is standing in certain terrains. This can be added multiple times to the same gene to create more variance:
 
 ```
