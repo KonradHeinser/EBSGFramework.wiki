@@ -1,3 +1,7 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This conditional can check various things related to the area around the pawn, like the temperature, weather, and map condition. This should only be used if you need to use multiple conditionals at the same time:
 
 ```
@@ -23,6 +27,12 @@ This conditional can check various things related to the area around the pawn, l
    - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
 - invertTime : Default (False) : Makes it so progressThroughDay looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through midnight as it will result in you specifying the range of times that do not work
    - For example, the 0.208~0.625 in the example (5:00-15:00, morning to afternoon) would instead check for 15:00-5:00 (afternoon to morning)
+- daysOfYear : Default (0\~60) : Range of dates in the year where this is active 
+- invertDOY : Default (False) : Makes it so daysOfYear looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through one year to the next as it will result in you specifying the range of times that do not work (i.e. 16~45 normally only allows for Jugust through Septober, but with invert active it instead only allows for Decembary through Aprimay)
+- daysOfQuadrum : Default (0\~15) : Range of dates in the quadrum where this is active 
+- invertDOQ : Default (False) : Makes it so daysOfQuadrum looks to make sure the value is outside the range instead of inside. This can be used to set up times in the middle of the quadrum that become invalid (i.e. using 5~10 will instead check to make sure it is before day 5 or after day 10 in the quadrum)
+- seasons : A list of valid seasons for this to be active. The options are Spring, Summer, Fall, Winter, PermanentSummer, and PermanentWinter. Summer includes both normal Summer and PermanentSummer, and Winter checks for both Winter and PermanentWinter. However, PermanentSummer and PermanentWinter do not check for their temporary variants
+
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
 - notInPollution : Default (False) : If True, the cell that the pawn is standing on must be unpolluted for the condition to pass
 
