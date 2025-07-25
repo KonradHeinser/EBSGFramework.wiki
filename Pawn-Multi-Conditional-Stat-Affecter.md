@@ -1,3 +1,7 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This conditional can check various things related to the pawn themselves, like hediffs, genes, and skills. This should only be used if you need to use multiple conditionals at the same time:
 
 ```
