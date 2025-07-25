@@ -1,8 +1,12 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This gene conditional stat affecter causes stat changes based on the day of the quadrum:
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffecter_Time">
+            <li Class="EBSGFramework.ConditionalStatAffecter_DayOfQuadrum">
                 <label>label</label>
                 <statFactors>
 
