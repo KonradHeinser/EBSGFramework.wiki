@@ -1,3 +1,7 @@
+[Return to Main Conditional Stat Affecters Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
+
+---
+
 This conditional can check a wide variety of conditions all at the same time. This should only be used if you need to use multiple conditionals at the same time, and neither the [Pawn Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Multi-Conditional-Stat-Affecter) nor the [Map Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) contain all the conditions you want to use:
 
 ```
