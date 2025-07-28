@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 28, 2025
+  - Tweaked [Projectile Impact Effects'](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects) harmony patch to make it hopefully more consistent in the activation
+
 - July 24, 2025
   - [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) : An extension for WeaponTraitDefs that allow for changing the projectile fired or melee damage dealt
   - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) gains inverts for light, body size, and time, and a way to check the current season
