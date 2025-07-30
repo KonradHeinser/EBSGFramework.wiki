@@ -1,3 +1,5 @@
+# This comp is being retired due to the vanilla CompProperties_EquippableAbilityReloadable now allowing for abilities that do not use ammunition
+
 This comp allows you to make equipment that gives an ability when equipped. The comp looks like this:
 
 ```
