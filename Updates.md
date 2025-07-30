@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2025
+  - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) is going to be retired because the vanilla CompProperties_EquippableAbilityReloadable should now allow for abilities that do not require ammunition
+
 - July 28, 2025
   - Tweaked [Projectile Impact Effects'](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects) harmony patch to make it hopefully more consistent in the activation
 
