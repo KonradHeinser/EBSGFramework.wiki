@@ -79,7 +79,8 @@ These three examples create different types of bombardment type abilities. The f
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
     </AbilityDef>
-
+```
+```
     <AbilityDef>
         <defName>Bombardment_Smoke</defName>
         <label>bombardment (smoke)</label>
@@ -109,7 +110,8 @@ These three examples create different types of bombardment type abilities. The f
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
     </AbilityDef>
-
+```
+```
     <AbilityDef>
         <defName>Bombardment_FireStarter</defName>
         <label>bombardment (firestarter)</label>
