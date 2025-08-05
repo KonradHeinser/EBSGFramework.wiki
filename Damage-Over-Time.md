@@ -3,7 +3,6 @@ This hediff comp will cause constant damage for its duration either to its attac
 ```
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageOverTime">
-
             </li>
         </comps>
 ```
