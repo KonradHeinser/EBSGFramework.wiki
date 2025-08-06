@@ -8,7 +8,7 @@ This ability comp allows you to add an item directly to the caster's and/or the 
 ```
 
 These are the tags available:
-- targetThing : The ThingDef to add to the target's inventory
+- targetThing : The ThingDef to add to the target's inventory. If the target is the caster, then both this and casterThing are added
 - targetCount : Default (1) : The amount of said thing to add
 - targetStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
