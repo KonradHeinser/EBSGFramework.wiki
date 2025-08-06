@@ -1,4 +1,4 @@
-This ability comp allows you to add an item directly to the caster's and/or the target's inventory. Because this allows you to set the stuffing as well, you can make equipment with this, though it is important to note that the pawn will need to drop and equip them afterwards to avoid weird issues. The basic comp looks like this:
+This ability comp allows you to add an item directly to the caster's and/or the target's inventory. Because this allows you to set the stuffing as well, you can make equipment with this, though it is important to note that the pawn will need to drop and equip them. It was set up this way to avoid potential issues. The basic comp looks like this:
 
 ```
         <comps>
