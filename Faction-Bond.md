@@ -1,4 +1,6 @@
-This hediff comp sets the related hediff's severity to be equal to the number of people in the faction with the hediff (i.e. 1 person with the hediff sets the severity to 1, while 3 pawns sets the severity to 3). If you have 3 pawns, but only two of them have the hediff, then the severity is set to 2. There aren't any extra options for this one, so all you need to do is add the comp into your hediff comps:
+This hediff comp sets the related hediff's severity to be equal to the number of people in the faction with the hediff (i.e. 1 person with the hediff sets the severity to 1, while 3 pawns sets the severity to 3). If you have 3 pawns, but only two of them have the hediff, then the severity is set to 2. 
+
+There aren't any extra options for this one, so all you need to do is add the comp into your hediff comps:
 
 ```
         <comps>
