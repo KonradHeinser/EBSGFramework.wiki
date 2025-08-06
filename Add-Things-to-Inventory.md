@@ -23,10 +23,21 @@ These are the tags available:
 These examples just add items to the caster's inventory, namely 100 steel with the first one, and a steel long sword with the second one
 
 ```
-    <AbilityDef ParentName="EBSG_TestSelfCastBase">
+    <AbilityDef>
         <defName>GetSteel</defName>
         <label>get steel</label>
         <description>Do as the name says</description>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>0.9</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_AddItemToInventory">
                 <casterThing>Steel</casterThing>
@@ -35,10 +46,21 @@ These examples just add items to the caster's inventory, namely 100 steel with t
         </comps>
     </AbilityDef>
 
-    <AbilityDef ParentName="EBSG_TestSelfCastBase">
+    <AbilityDef>
         <defName>GetSteelSword</defName>
         <label>get steel sword</label>
         <description>Do as the name says</description>
+        <targetRequired>False</targetRequired>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>0.9</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_AddItemToInventory">
                 <casterThing>MeleeWeapon_LongSword</casterThing>
