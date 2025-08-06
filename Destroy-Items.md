@@ -3,7 +3,6 @@ This ability comp destroys a certain number of items at the target or around the
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityDestroyItem">
-
             </li>
         </comps>
 ```
