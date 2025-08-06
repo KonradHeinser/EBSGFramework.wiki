@@ -8,7 +8,7 @@ This ability comp destroys filth on the target location, or around the target lo
 ```
 
 These are the options available in the comp:
-- amount : Default (1~5) : The amount of thickness that can be removed. The default amount generally destroys all filth on the cell. If the range is set to something else (i.e. 2~4), then the ability only works on filth with a thickness within that range, but all of that filth will always be destroyed completely. If only a single value is used (i.e. 3), then any filth with a thickness at or greater than that value can potentially be targeted, but filth with a thickness greater than the value will only have that thickness reduced instead of having the filth completely get destroyed
+- amount : Default (1\~5) : The amount of thickness that can be removed. The default amount generally destroys all filth on the cell. If the range is set to something else (i.e. 2\~4), then the ability only works on filth with a thickness within that range, but all of that filth will always be destroyed completely. If only a single value is used (i.e. 3), then any filth with a thickness at or greater than that value can potentially be targeted, but filth with a thickness greater than the value will only have that thickness reduced instead of having the filth completely get destroyed
 - validFilth : A list of ThingDefs that can be targeted. If this is used, all other ThingDefs will be considered invalid
 - invalidFilth : A list of ThingDefs that cannot be targeted
 
