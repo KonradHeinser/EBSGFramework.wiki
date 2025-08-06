@@ -21,7 +21,7 @@ These are the options available in the extension tied specifically to this class
    - inheritable : Default (Same) : Determines if the result should be a Xeno or Endo gene. The options are Same, Xeno, and Endo, with Same copying the inheritability of the evolving gene
    - chancePerCheck : Default (1) : The chance of the evolution actually having a chance to occur each hour. If this chance fails, then this evolution is skipped, and the gene checks the next one on the list
    - ignoreChanceDuringPostAdd : Default (False) : If checkEvolutionsPostAdd is set to True, then this determines if that initial check will use the chancePerCheck
-   - message : The message to send on evolution if the pawn is a colonist, colony slave, or colony prisoner as long as said pawn is on a map or in a caravan. {0} is the pawn's name, {1} is a capitalized version of the result's label, and {2} is the result's label
+   - message : The message to send on evolution if the pawn is a colonist, colony slave, or colony prisoner as long as said pawn is on a map or in a caravan. {0} is the short version of the pawn's name, {1} is a capitalized version of the result's label, and {2} is the result's label
    - messageType : Default (NeutralEvent) : The MessageTypeDef to use for message
    - hasAnyOfHediff : Special list of hediffs that uses the HediffDef's defName for the tag, and a range of severities for the value. The pawn must have at least one of the listed hediffs with severities in the range
    - hasAllOfHediff : Special list of hediffs that uses the HediffDef's defName for the tag, and a range of severities for the value. The pawn must have all of the listed hediffs with severities in the range
