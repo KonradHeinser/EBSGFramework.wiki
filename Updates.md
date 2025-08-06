@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2025
   - [Destroy Filth](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Filth) : Ability comp that destroys filth or decreases the thickness
+  - [Destroy Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Items) : Ability comp that destroys items on or around the target based on the list given
   - [Severity per Interval by Terrain](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Interval-By-Terrain) : An expanded version of vanilla's HediffCompProperties_Pollution that can check the type of terrain the pawn is standing on in addition to being able to check if it's polluted
   - [EBSG Body's](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) code was cleaned up and hopefully improved. It should have an easier time finding the genes, and the generic graphics should be less prone to overriding the body specific ones
   - [Equippable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Equippable-Ability) is going to be retired because the vanilla CompProperties_EquippableAbilityReloadable should now allow for abilities that do not require ammunition
