@@ -63,6 +63,7 @@ This example destroys most filth in the area around the pawn that has a thicknes
         <cooldownTicksRange>60</cooldownTicksRange>
         <hostile>false</hostile>
         <targetRequired>False</targetRequired>
+        <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
         <statBases>
             <Ability_EffectRadius>4.9</Ability_EffectRadius>
         </statBases>
