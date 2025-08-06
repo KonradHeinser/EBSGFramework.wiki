@@ -11,10 +11,12 @@ The basic comp looks like this:
 
 Within the comp you have these options:
 - bodyPartsToRemove : A list of BodyPartDefs to completely remove
+- removeCount : This can be used to limit how many of the bodyPartsToRemove are picked (i.e. if set to 1, only 1 part is removed, if set to 3, up to 3 different items will be picked for removal. If this is not used, then the comp will attempt to remove all the parts listed
 - bodyPartsToDamage : A special list of items intended to damage body parts
    - bodyPart : The BodyPartDef that should be damaged
    - damageAmount : A static amount of damage to take from the part. Cannot be used with damagePercentage
    - damagePercentage : A percentage of the part's maximum health to take. Cannot be used with damageAmount
+- damageCount : This can be used to limit how many of the bodyPartsToDamage are picked (i.e. if set to 1, only 1 part is damaged, if set to 3, up to 3 different items will be picked for damage. If this is not used, then the comp will attempt to damage all the parts listed
 
 ---
 
