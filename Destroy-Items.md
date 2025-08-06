@@ -3,13 +3,15 @@ This ability comp destroys a certain number of items at the target or around the
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityDestroyItem">
-                <options>
-                </options>
+
             </li>
         </comps>
 ```
 
-options is a list of lists that represent what needs to be destroyed. The outer lists of li's each need to be fulfilled, while the ThingDefs and counts inside each li representing the individual options that can satisfy that li. See the examples for an actual representation of what it would look like
+These are the options available:
+- options : A list of lists that represent what needs to be destroyed. The outer lists of li's each need to be fulfilled, while the ThingDefs and counts inside each li representing the individual options that can satisfy that li. See the examples for an actual representation of what it would look like
+- addCostToStatSummary : Default (True) : Adds the cost to the description of the ability when players hover over the icon
+
 
 ---
 
