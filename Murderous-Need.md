@@ -46,7 +46,7 @@ This example creates a variation of the kill thirst gene that accepts any kill t
         <displayOrderInCategory>61</displayOrderInCategory>
         <iconPath>UI/Icons/Genes/Gene_Killthirst</iconPath>
         <geneClass>EBSGFramework.HediffAdder</geneClass>
-        <causesNeed>Murderous</causesNeed> <!--Any need adding method works, gene was just easiest here-->
+        <enablesNeeds><li>Murderous</li></enablesNeeds> <!--Any need adding method works, gene was just easiest here-->
         <biostatMet>3</biostatMet>
         <minAgeActive>13</minAgeActive>
         <exclusionTags>
