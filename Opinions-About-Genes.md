@@ -16,7 +16,7 @@ For the basic portions of the ThoughtDef, you'll need a special worker class, al
 
 Here are all of the tags related to this worker. compoundingHatred is the only non-list tag:
 - relatedGenes : This is the only required tags. The list of genes is checked, and if any of the genes are found, then the opinion becomes active
-- nullifyingGenes : If a pawn has one of these genes, then they will not have an opinion of the checked genes, and the thought will always be inactive for them. It is important to note that if a checked gene is not on this list, then you'll create a gene that loves/hates others with their gene, or any other checked gene
+- nullifyingGenes : If a pawn has one of these genes, then they will not have an opinion of the checked genes, and the thought will always be inactive for them. It is important to note that if a relatedGene is not on this list, then you'll create a gene that loves/hates others with their gene, or any other checked gene
 - requiredGenes : This acts as a reverse to nullifyingGenes. The pawn must have one of these genes to consider looking through the genes of the pawn they are developing an opinion of
 - compoundingHatred : Default (False) : Named as such because this was initially for negative opinions, this causes the thought stage to increase based on how many of the relatedGenes are present. If you only have one relatedGene, then this should remain false
    - For example, if you have a ThoughtDef with 3 stages and 5 genes to check. A target that only has 2 of those genes will activate stage 2, while a target with all 5 will activate stage 3 (the maximum stage). 
