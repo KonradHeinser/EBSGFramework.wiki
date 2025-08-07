@@ -32,7 +32,7 @@ This example creates a "maintenance" need gene that will cause the pawn to go in
         <defName>MaintenanceNeed</defName>
         <label>maintenance</label>
         <description>Every 10 days, this pawn needs the maintain ability used on them, by another pawn with the maintenance need. Failure to do so will result in the pawn falling into a coma due to a malfunction.</description>
-        <causesNeed>MaintenanceNeed</causesNeed>
+        <enablesNeeds><li>MaintenanceNeed</li></enablesNeeds>
         <biostatMet>4</biostatMet>
         <minAgeActive>13</minAgeActive>
         <abilities>
