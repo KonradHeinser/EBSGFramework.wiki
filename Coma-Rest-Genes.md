@@ -6,11 +6,11 @@ Coma Rest Genes are a type of genes that act similar to Deathrest, but have a li
 
 The gene contains almost all the information about how the basics of the coma rest function. While the EBSGFramework.Gene_Coma geneClass is a requirement, it can do all of the same things as the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder). The coma information and the hediff information will need to me in separate modExtensions (EBSGFramework.ComaExtension for coma information, and EBSGFramework.EBSGExtension for the hediff adding).
 
-A couple other important notes, causesNeed is required to link the gene to the need, and it is strongly recommended that you use the exclusion tag EBSG_Coma to make it not compatible with Deathrest and any other Coma Gene. While it probably wouldn't break the game when a player has both on the same pawn, and I've done some work to minimize known issues, it's better to be safe and just stop players from having multiple of them on the same pawn:
+A couple other important notes, enablesNeeds is required to link the gene to the need, and it is strongly recommended that you use the exclusion tag EBSG_Coma to make it not compatible with Deathrest and any other Coma Gene. While it probably wouldn't break the game when a player has both on the same pawn, and I've done some work to minimize known issues, it's better to be safe and just stop players from having multiple of them on the same pawn:
 
 ```
         <geneClass>EBSGFramework.Gene_Coma</geneClass>
-        <causesNeed>InsertNeedDefNameHere</causesNeed>
+        <enablesNeeds><li>InsertNeedDefNameHere</li></enablesNeeds>
         <exclusionTags>
             <li>EBSG_Coma</li>
         </exclusionTags>
@@ -120,7 +120,7 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
         <iconPath>UI/Icons/Genes/Gene_HairColor</iconPath>
         <displayCategory>Miscellaneous</displayCategory>
         <geneClass>EBSGFramework.Gene_Coma</geneClass>
-        <causesNeed>Hibernation</causesNeed>
+        <enablesNeeds><li>Hibernation</li></enablesNeeds>
         <exclusionTags>
             <li>EBSG_Coma</li>
         </exclusionTags>
