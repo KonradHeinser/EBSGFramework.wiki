@@ -126,7 +126,6 @@ This example creates a hibernation type gene that forces a pawn to go to sleep f
         </exclusionTags>
         <modExtensions>
             <li Class="EBSGFramework.ComaExtension">
-                <relatedNeed>Hibernation</relatedNeed>
                 <comaRestingHediff>Hibernation</comaRestingHediff>
                 <comaInterruptedHediff>InterruptedHibernation</comaInterruptedHediff>
                 <exhaustionHediff>HibernationExhaustion</exhaustionHediff>
