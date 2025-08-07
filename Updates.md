@@ -2,6 +2,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- It's right behind you, 2025
+  - [Add or Append Hediff on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-or-Append-Hediff-on-Ingest) : Ingestion Outcome Doer that adds and/or alters the severity of the specified hediff. Unlike vanilla's IngestionOutcomeDoer_GiveHediff, this allows for negative severity change, and allows you to differentiate between initial and added severity
+  - [Layer Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Layer-Conditional-Stat-Affecter) : Conditional stat affecter that is active based on the world map layer the pawn is on
+
+
 - August 6, 2025
   - [Destroy Filth](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Filth) : Ability comp that destroys filth or decreases the thickness
   - [Destroy Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Items) : Ability comp that destroys items on or around the target based on the list given
