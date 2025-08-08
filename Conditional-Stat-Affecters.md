@@ -5,6 +5,7 @@ Conditional Stat Affecters are things that can be added to genes that cause stat
 - [Day of Year](https://github.com/KonradHeinser/EBSGFramework/wiki/Day-of-Year-Conditional-Stat-Affecter) : Active based on current day of the year
 - [Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Active based on the hediffs the pawn currently has
 - [Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Active based on other genes the pawn has
+- [Layer](https://github.com/KonradHeinser/EBSGFramework/wiki/Layer-Conditional-Stat-Affecter) : Active based on the world map layer the pawn is on
 - [Light](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Active based on the light level of the area around the pawn
 - [Map Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Condition-Conditional-Stat-Affecter) : Active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
 - [Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Active based on need levels of the pawn
