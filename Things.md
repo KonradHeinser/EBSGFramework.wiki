@@ -1,5 +1,6 @@
 While rare, this framework can help with some thing stuff, like a special ingestion outcome doer and equipment restricting.
 
+- [Add or Append Hediff on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-or-Append-Hediff-on-Ingest) : Ingestion Outcome Doer that adds and/or alters the severity of the specified hediff. Unlike vanilla's IngestionOutcomeDoer_GiveHediff, this allows for negative severity change, and allows you to differentiate between initial and added severity
 - [Alter Genes on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Ingest) : Ingestion outcome doer that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes)
 - [Alter Genes on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes-on-Use) : Thing comp that can alter genes similar to the [Alter Genes Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) when used
 - [Alter Xenotype on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Ingest) : Ingestion outcome doer that can change the pawn's xenotype similar to the [Alter Xenotype Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability))
@@ -7,6 +8,7 @@ While rare, this framework can help with some thing stuff, like a special ingest
 - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) : Thing comp that acts similar to the alter xenotype on use, but instead of picking a random option it picks from a list based on a hediff linked to the comp
 - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension) : Alters outgoing and incoming damage based on the stats of the attacker and/or the victim. Can be attached to genes, weapons, pawn races, and pawn kinds
 - [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) - Make it so equipment checks for specific things, or genes/xenotypes check for specific equipment, before allowing the pawn to equip the item.
+- [Flexible Entity Releaser](https://github.com/KonradHeinser/EBSGFramework/wiki/Flexible-Entity-Releaser) : A version of the Building_TrapReleaseEntity that allows for specifying most of the information in xml
 - [Gatherer Spot](https://github.com/KonradHeinser/EBSGFramework/wiki/Gatherer-Spot) - Not to be confused with the gather spot comp, this allows you to make buildings that pawns wander around to "find" resources
 - [Give Hediff Based on Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-Based-on-Severity) : Special outcome doer that uses a curve to determine how much of an effect ingesting something will have.
 - [Hediff on Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Damage) : Thing Comp that causes a hediff to be applied when the thing is damaged
@@ -19,3 +21,4 @@ While rare, this framework can help with some thing stuff, like a special ingest
 - [Sleep Caskets](https://github.com/KonradHeinser/EBSGFramework/wiki/Sleep-Caskets) : A more flexible version of cryptosleep caskets that have an additional optional power generating comp
 - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) : Causes the item to spawn babies after some time
 - [Turret Roof Blocked](https://github.com/KonradHeinser/EBSGFramework/wiki/Turret-Roof-Blocked) : Makes the gun do a check to make sure there's no roof overhead
+- [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) : An extension for WeaponTraitDefs that allow for changing the projectile fired or melee damage dealt
