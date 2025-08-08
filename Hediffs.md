@@ -25,8 +25,9 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) : Hediff comp that removes the hediff when the severity is over a specified value or within the specified range(s)
 - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) : Removes or damages specific parts
 - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Change the hediff's severity every time the pawn attacks based on the criteria set
-- [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes) : Increases the hediff's severity based on how various genetic requirements
 - [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) : Alters severity when the pawn is hit assuming conditions are met
+- [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes) : Increases the hediff's severity based on how various genetic requirements
+- [Severity per Interval by Terrain](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Interval-By-Terrain) : Expanded version of vanilla's HediffCompProperties_Pollution that can check the terrain the pawn is standing on
 - [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) : Variant of the vanilla shield comp that is attached to a hediff instead of equipment
 - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Change the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
 - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
