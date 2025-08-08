@@ -23,6 +23,8 @@ This conditional can check various things related to the area around the pawn, l
 
 ---
 
+### World Tile based conditions
+
 - progressThroughDay : Default (0\~1) : % of progress through the day when this will be active. For example, if this is set to be 0\~0.5, then the ability is usable from midnight until noon, 0.5\~1 would be noon until midnight, and 0.25~0.75 6:00 to 18:00 
    - If you aren't sure what to put for the percentage, take the hour you want it to start/end at, and divide it by 24. For example, if you want the available times to be 5:00-15:00 (5-3 for those who stick to 12 hour clocks), you would do 5/24 and 15/24 to get 0.208~0.625
 - invertTime : Default (False) : Makes it so progressThroughDay looks to make sure the value is outside the range instead of inside. This can be used to set up times that pass through midnight as it will result in you specifying the range of times that do not work
@@ -35,6 +37,11 @@ This conditional can check various things related to the area around the pawn, l
 
 - layers : A list of PlanetLayerDefs to look for. If the pawn doesn't have a world tile for whatever reason, this will never be checked and the condition will always fail
 - invertLayers : Default (False) : Makes it so layers is looking to make sure the pawn is not on one of the layers. If your goal is something like "not on the surface" or "not in orbit", it's recommended to set this to true instead of listing all the allowed layers so unexpected layers aren't excluded (i.e. a mod adding an underwater layer)
+
+
+---
+
+### Map based conditions
 
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
 - notInPollution : Default (False) : If True, the cell that the pawn is standing on must be unpolluted for the condition to pass
