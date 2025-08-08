@@ -3,52 +3,18 @@ This ability comp allows you to manipulate the need levels of pawns. This can us
 ```
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityOffsetNeed">
-                <needOffsets>
-                    <li>
-                        <need>Joy</need>
-                        <offset>-0.1</offset>
-                    </li>
-                </needOffsets>
-                <preventRepeats>True</preventRepeats> <!--Default (True). Only applicable if getting a random need-->
             </li>
         </comps>
 ```
 
-This list can have as many needs as desired, but if you are including random needs and have left preventRepeats as True, you should make sure the random ones only appear after the specific ones to minimize the chances of a need getting targeted twice, similar to below:
-
-```
-        <comps>
-            <li Class="EBSGFramework.CompProperties_AbilityOffsetNeed">
-                <needOffsets>
-                    <li>
-                        <need>Joy</need>
-                        <offset>-0.1</offset>
-                    </li>
-                    <li>
-                        <offset>0.1</offset>
-                    </li>
-                </needOffsets>
-            </li>
-        </comps>
-```
-
-The offsets can be multiplied by a stat individually, so, for example, you want recreation change to be multiplied by psychic sensitivity, you would end up with a comp similar to below:
-
-```
-        <comps>
-            <li Class="EBSGFramework.CompProperties_AbilityOffsetNeed">
-                <needOffsets>
-                    <li>
-                        <need>Joy</need>
-                        <offset>-0.1</offset>
-                        <offsetFactorStat>PsychicSensitivty</offsetFactorStat>
-                    </li>
-                </needOffsets>
-            </li>
-        </comps>
-```
-
-While needoffsets change the need levels of the target, it is also possible change the caster's needs with the casterNeedOffsets tag. All of the options within it are the same, but it alter's the caster's needs whether they are the target or not. Note that if both are in use and the caster is the target, then they will be affected by both the needOffsets list and the casterNeedOffsets list (in that order for those interested).
+These are the options available:
+- needOffsets : A special list of items that specify how the target's needs changes. Each li has these options available
+  - need : The NeedDef to offset. If this is not added, a random need is chosen
+  - offset : Default (0) : The amount to offset the need by
+  - offsetFactorStat : A StatDef to multiply the offset by
+- casterNeedOffsets : A special list of items that specify how the caster's needs change. Has the same options as needOffsets
+- preventRepeats : Default (True) : When True, all randomly picked needs will avoid picking a need that the pawn has previously offset this cast
+  - Note : The order of the offsets matter for the prevention. For example, if you have it set to offset, Food, Random, and Rest in that order, Rest has a chance to be offset twice if random picks Rest, but Random is unable to pick Food because it is guaranteed to be offset by the li before it
 
 ---
 
