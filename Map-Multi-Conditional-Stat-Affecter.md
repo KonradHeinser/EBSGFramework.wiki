@@ -33,6 +33,9 @@ This conditional can check various things related to the area around the pawn, l
 - invertDOQ : Default (False) : Makes it so daysOfQuadrum looks to make sure the value is outside the range instead of inside. This can be used to set up times in the middle of the quadrum that become invalid (i.e. using 5~10 will instead check to make sure it is before day 5 or after day 10 in the quadrum)
 - seasons : A list of valid seasons for this to be active. The options are Spring, Summer, Fall, Winter, PermanentSummer, and PermanentWinter. Summer includes both normal Summer and PermanentSummer, and Winter checks for both Winter and PermanentWinter. However, PermanentSummer and PermanentWinter do not check for their temporary variants
 
+- layers : A list of PlanetLayerDefs to look for. If the pawn doesn't have a world tile for whatever reason, this will never be checked and the condition will always fail
+- invertLayers : Default (False) : Makes it so layers is looking to make sure the pawn is not on one of the layers. If your goal is something like "not on the surface" or "not in orbit", it's recommended to set this to true instead of listing all the allowed layers so unexpected layers aren't excluded (i.e. a mod adding an underwater layer)
+
 - inPollution : Default (False) : If True, the cell that the pawn is standing on must be polluted for the condition to pass
 - notInPollution : Default (False) : If True, the cell that the pawn is standing on must be unpolluted for the condition to pass
 
