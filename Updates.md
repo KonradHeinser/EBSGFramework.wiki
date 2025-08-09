@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- August 9, 2025
+  - [Remove Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Hediffs-on-Removal) : Hediff Comp that causes other hediffs to be removed when the parent is removed. Can be limited to specific body parts if needed
+  - [Add or Append Hediff on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-or-Append-Hediff-on-Ingest) gained finalRange, a range of severities which the final hediff severity must be between. If the ingestion would not alter the severity, then the range gets ignored
+
 - August 8, 2025
   - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) should stop throwing errors when the amount consumed is the exact amount needed to reload
 
