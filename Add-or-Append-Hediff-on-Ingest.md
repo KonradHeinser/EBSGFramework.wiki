@@ -14,3 +14,72 @@ These are the options available in the doer:
 - toleranceChemical : ChemicalDef that determines tolerance to the hediff. If the item isn't a drug, this can usually be ignored. This affects both initialSeverity and severityChange
 - multiplyByGeneToleranceFactors : Default (False) : If there is a toleranceChemical, this allows genes to also alter the severity. This affects both initialSeverity and severityChange
 - divideByBodySize : Default (False) : When set to true, both initialSeverity and severityChange are divided by the pawn's body size
+
+---
+
+This example from [Det's Buzzers xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3545293786) reduces the severity of toxic buildup if the pawn has that hediff, and does nothing if the pawn has no toxic buildup:
+
+```
+    <ThingDef ParentName="MakeableDrugPillBase">
+        <defName>DV_LungPurifier</defName>
+        <label>lung purifier</label>
+        <description>.</description>
+        <possessionCount>3</possessionCount>
+        <techLevel>Industrial</techLevel>
+        <stackLimit>8</stackLimit>
+        <descriptionHyperlinks>
+            <HediffDef>ToxicBuildup</HediffDef>
+        </descriptionHyperlinks>
+        <graphicData>
+            <texPath>Things/Item/Drug/LungPurifier</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>0.75</drawSize>
+        </graphicData>
+        <socialPropernessMatters>false</socialPropernessMatters>
+        <rotatable>false</rotatable>
+        <statBases>
+            <WorkToMake>800</WorkToMake>
+            <MarketValue>11</MarketValue>
+            <Mass>0.22</Mass>
+            <Flammability>0.5</Flammability>
+        </statBases>
+        <ingestible>
+            <drugCategory>Medical</drugCategory>
+            <foodType>Processed</foodType>
+            <ingestSound>Ingest_Snort</ingestSound>
+            <ingestCommandString>Inhale {0}</ingestCommandString>
+            <ingestReportString>Inhaling {0}.</ingestReportString>
+            <outcomeDoers>
+                <li Class="EBSGFramework.IngestionOutcomeDoer_AddOrAppendHediff">
+                    <hediffDef>ToxicBuildup</hediffDef>
+                    <severityChange>-0.14</severityChange>
+                </li>
+            </outcomeDoers>
+        </ingestible>
+        <costList>
+            <Neutroamine>1</Neutroamine>
+            <MedicineHerbal>1</MedicineHerbal>
+            <Steel>4</Steel>
+        </costList>
+        <recipeMaker>
+            <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+            <workSkill>Intellectual</workSkill>
+            <recipeUsers>
+                <li>DrugLab</li>
+            </recipeUsers>
+            <researchPrerequisite>MedicineProduction</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+                <Intellectual>4</Intellectual>
+            </skillRequirements>
+            <bulkRecipeCount>4</bulkRecipeCount>
+            <displayPriority>2100</displayPriority>
+        </recipeMaker>
+        <comps>
+            <li Class="CompProperties_Drug">
+                <listOrder>1000</listOrder>
+                <overdoseSeverityOffset>0.08~0.14</overdoseSeverityOffset>
+            </li>
+        </comps>
+    </ThingDef>
+```
