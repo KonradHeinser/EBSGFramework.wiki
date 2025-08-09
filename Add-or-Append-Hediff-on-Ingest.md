@@ -14,6 +14,7 @@ These are the options available in the doer:
 - toleranceChemical : ChemicalDef that determines tolerance to the hediff. If the item isn't a drug, this can usually be ignored. This affects both initialSeverity and severityChange
 - multiplyByGeneToleranceFactors : Default (False) : If there is a toleranceChemical, this allows genes to also alter the severity. This affects both initialSeverity and severityChange
 - divideByBodySize : Default (False) : When set to true, both initialSeverity and severityChange are divided by the pawn's body size
+- finalRange : A range of severities which the final hediff severity must be between. If the ingestion would not alter the severity, then the range gets ignored
 
 ---
 
