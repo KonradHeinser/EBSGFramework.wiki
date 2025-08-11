@@ -1,6 +1,4 @@
-I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part after 60 ticks. Important note, due to some weird part in Rimworld's code that I haven't been able to place, certain parts (i.e. eyes) will cause the pawn to start bleeding when removed. This bleeding can safely be stopped forever with any amount of tending regardless of doctor skill and lack of medicine
-
-The basic comp looks like this:
+I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part after 60 ticks. The basic comp looks like this:
 
 ```
         <comps>
