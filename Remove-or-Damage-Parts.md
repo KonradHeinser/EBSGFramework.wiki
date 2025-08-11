@@ -1,4 +1,4 @@
-I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part after 60 ticks. The basic comp looks like this:
+I made this comp after learning the hard way that Rimworld really, really hates it when body parts are removed before the pawn is spawned. My solution for this was making a hediff comp that removes the part shortly after spawn. The basic comp looks like this:
 
 ```
         <comps>
