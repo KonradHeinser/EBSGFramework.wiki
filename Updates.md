@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- August 15, 2025
+  - [Thoughts on Down from Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-on-Down-from-Gene) : This addition to the EBSG Extension makes it so a gene can cause pawns to experience additional memories when they are downed. Unlike a lot of the gene stuff in this framework, this does not require any special gene class
+
 - August 9, 2025
   - [Remove Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Hediffs-on-Removal) : Hediff Comp that causes other hediffs to be removed when the parent is removed. Can be limited to specific body parts if needed
   - [Add or Append Hediff on Ingest](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-or-Append-Hediff-on-Ingest) gained finalRange, a range of severities which the final hediff severity must be between. If the ingestion would not alter the severity, then the range gets ignored
