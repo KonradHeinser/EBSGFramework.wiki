@@ -31,21 +31,7 @@ Despite genes being the main thing I work with, and being part of the framework'
 - [Thoughts on Down from Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-on-Down-from-Gene) : A portion EBSG Extension that makes it so a gene can cause pawns to experience additional memories when they are downed
 - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene) : Simple gene comp that makes the gene remove itself after 30 ticks. Not much use, but I was amused by the idea when I made it
 
-[Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
-- [Capacity](https://github.com/KonradHeinser/EBSGFramework/wiki/Capacity-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's capacities, like sight
-- [Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the hediffs the pawn currently has
-- [Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on other genes the pawn has
-- [Light](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the light level of the area around the pawn
-- [Map Condition Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Condition-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current map condition (i.e. psychic drone, eclipse, heat wave, cold snap, etc)
-- [Map Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Map-Multi-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals. This only covers conditions that only relate to the area around the pawn (i.e. light levels, temperature, time, etc), but won't check stuff related to the pawn themselves (i.e. hediffs, skills, genes, etc) 
-- [Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Multi-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals
-- [Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on need levels of the pawn
-- [Pawn Multi](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Multi-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when a variety of conditions are met. This should only be used when no other conditional can be used, as this is slightly more performance consuming than normal conditionals. This only covers conditions that only relate to the pawn themselves (i.e. hediffs, skills, genes, etc), without being able to check the area around them (i.e. light levels, temperature, time, etc)
-- [Rain/Snow Rate](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active when the map has the right rain and/or snow rate rate
-- [Skill](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the pawn's skllls
-- [Temperature](https://github.com/KonradHeinser/EBSGFramework/wiki/Temperature-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the temperature of the area around the pawn
-- [Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Time-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the time of day
-- [Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Weather-Conditional-Stat-Affecter) : Causes the stat factors/offsets to only be active based on the current weather of the map
+- [Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) : The list of the many conditional stat affecters this framework adds
 
 ---
 
