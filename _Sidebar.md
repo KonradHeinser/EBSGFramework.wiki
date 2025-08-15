@@ -63,6 +63,7 @@
 - [Removed at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age)
 - [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes)
 - [Spawn Age Limiter](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Age-Limiter)
+- [Thoughts on Down from Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-on-Down-from-Gene)
 - [Vanishing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Vanishing-Gene)
 - [Various Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters)
 
