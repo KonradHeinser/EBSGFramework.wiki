@@ -26,10 +26,10 @@ Example of both removing one part and damaging another:
         <label>removing kidney and damaging kidney</label>
         <description>There was a description here.</description>
         <defaultLabelColor>(0.7, 0.7, 0.7)</defaultLabelColor>
-	<hediffClass>HediffWithComps</hediffClass>
-	<scenarioCanAdd>true</scenarioCanAdd>
-	<maxSeverity>1.0</maxSeverity>
-	<isBad>false</isBad>
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>true</scenarioCanAdd>
+        <maxSeverity>1.0</maxSeverity>
+        <isBad>false</isBad>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_DamageBodyParts">
                 <bodyPartsToRemove>
