@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- August 18, 2025
+  - Fix bug where reduceDamagePostDestroy wouldn't properly reduce damage for [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) and [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment)
+
 - August 16, 2025
   - Simplified my permanent injury damage worker so any mod that alters how AddInjury functions (like Elite Bionics Framework) will also change how my worker functions to match. This worker is mostly used for [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts)
 
