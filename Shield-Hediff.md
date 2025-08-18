@@ -16,7 +16,7 @@ These are the options that influence how energy works:
 - multiplyRechargeBySeverity : Default (False) : Multiplies the energy recharge rate by the hediff's severity
 - usePawnMaxAndRecharge : Default (False) : Overrides maxEnergy and energyRechargeRate with the pawn's EnergyShieldEnergyMax and EnergyShieldRechargeRate stats. Generally not recommended unless you are very sure
 - energyPerDamageModifier : Default (0.033) : The amount of energy to remove based on damage (i.e. If this is at 0.01 and max is left at 1, then it would take 100 damage to shatter the shield, assuming recharge doesn't impact things)
-- resetDelay : Default (1) : How many ticks it takes to reset the shield after it's destroyed. It's recommended to make this a number much greater than 1, but technically not enforced
+- resetDelay : Default (1) : How many ticks it takes to reset the shield after it's destroyed. It's recommended to make this a number much greater than 1, but technically not enforced. If you set it to 0, then the shield never has a reset period. This means energyOnReset will do onthing and the shield will go directly to using energyRechargeRate
 - removeOnBreak : Default (False) : Causes the hediff to be removed when the shield is shattered
 - energyOnReset : Default (0.2) : The percentage of the max to set energy to when the resetDelay is over and when the hediff is initially added
 - blockOverdamage : Default (True) : Causes the shield to block all damage regardless of how much energy there is. This won't stop the shield from shattering, it'll just prevent the pawn from taking damage from the hit that shatters it
