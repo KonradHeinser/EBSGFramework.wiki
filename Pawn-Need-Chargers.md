@@ -17,15 +17,15 @@ At least one of these lists of items must be used for this building to function:
    - gene : The main resource gene in question
    - offset : The amount to offset it by. If negative, then it will be treated like a cost, so pawns with insufficient resource or without the gene will not be able to use the building
 
-If you have negative offsets but don't want them to stop the pawn from using the building when their need is low or disabled, you can use the following tags within the extension itself:
+If you have negative offsets but don't want them to stop the pawn from using the building when their need is low or disabled, you can use the following nodes within the extension itself:
  - negativeNeedOffsetsAreNotCosts : Default (False)
  - negativeResourceOffsetsAreNotCosts : Default (False)
 
-These two tags only take effect if you include the comp class CompProperties_WasteProducer in the building comps:
+These two nodes only take effect if you include the comp class CompProperties_WasteProducer in the building comps:
  - wastePerHourOfUse : Default (0.0) : How many waste packs to make for each total hour of use. Progress to a waste pack is saved between uses
  - wasteProducedEffecter : EffecterDef that is used when the waste is fully produced
 
-For the final few tags, these are the options available for creating special effects or sounds. Because their names more or less explain their purpose, I won't attempting to add more fluff in the form of descriptions, though if one is confusing I recommend trying to add them to one of your buildings to see/hear the effects:
+For the final few nodes, these are the options available for creating special effects or sounds. Because their names more or less explain their purpose, I won't attempting to add more fluff in the form of descriptions, though if one is confusing I recommend trying to add them to one of your buildings to see/hear the effects:
  - startSound
  - sustainerSound
  - chargeMote

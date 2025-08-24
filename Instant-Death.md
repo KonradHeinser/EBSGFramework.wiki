@@ -7,7 +7,7 @@ This ability comp causes the target to die instantly, and contains a couple cust
         </comps>
 ```
 
-The comp technically works with just that, but you have some tags that you can use for customizing the death. The available tags for this are as follows:
+The comp technically works with just that, but you have some nodes that you can use for customizing the death. The available nodes for this are as follows:
  - deleteCorpse : Default (True) : Removes the corpse after it's done with everything
  - damageDefToReport : Default (Vaporize/Burn) : Usually only matters when the corpse is still around, this is the damageDef that gets used as the damage source
  - explosionSound : Sound played when the pawn dies. Named as such because I assume it's going to be an explosion of some sort

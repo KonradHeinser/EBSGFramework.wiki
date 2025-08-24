@@ -11,7 +11,7 @@ This hediff comp increases the severity of the hediff based on the genes of the 
         </comps>
 ```
 
-These are all the tags that can be attached to the comp. The first ones are put in the comp itself, while ones after geneEffects in the list are put in each individual li:
+These are all the nodes that can be attached to the comp. The first ones are put in the comp itself, while ones after geneEffects in the list are put in each individual li:
  - baseSeverity : Default (1) : Severity used before anything else is done. If set to 0, then the hediff will not change its severity for any pawn that does not have any of the genes
  - baseSeverityStatFactor : Stat that multiplies the base severity
  - geneEffectStatFactor : Stat that multiplies all of the gene effects. Acts as a second multiplier if geneEffect has a statFactor 

@@ -12,7 +12,7 @@ This extension allows you to alter outgoing and incoming damage something receiv
 ### Important Notes
 
 Before I start listing out all the options, I wanted to clarify four things now to attempt to reduce the large amount of text below
-- The term StatModifier refers to something similar to what you use for statFactors and statOffsets, where the tags are the stat's defName, and the value inside is a number
+- The term StatModifier refers to something similar to what you use for statFactors and statOffsets, where the nodes are the stat's defName, and the value inside is a number
 - Related to the StatModifier note, StatModifiers are used as offsets. These offsets take effect after all the multipliers and divisors, and add an amount equal to the stat value times the value put within the modifier (it subtracts from the damage if a negative value is used)
   - For example, if you put <PsychicSensitivity>3</PsychicSensitivity>, then after all the multiplying and dividing, three times that pawn's psychic sensitivity will be added to the total (at default psychic sensitivity this means 3 damage is added to all attacks, and while at 200% 6 damage is added)
 - The term StatReq refers to a special series of options only used in this framework. They always default to Always, but have a lot of options that will hopefully allow you to narrow the scope of the effects easily. The Higher and Lower refer to whether the stat in question is higher or lower than its default value, and any time it is not, it will not change the results (multiply/divide by 1 regardless of default value if you prefer)

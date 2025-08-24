@@ -1,4 +1,4 @@
-The purpose of this comp is quite simple. It's just CompProperties_AbilityRemoveHediff on steroids. The most basic function of it is to receive a list of hediffs, as demonstrated below, and it will go through the list to delete all instances of those hediffs that it finds. These are all of the tags that can be used in this comp.
+The purpose of this comp is quite simple. It's just CompProperties_AbilityRemoveHediff on steroids. The most basic function of it is to receive a list of hediffs, as demonstrated below, and it will go through the list to delete all instances of those hediffs that it finds. These are all of the nodes that can be used in this comp.
 
 ---
 

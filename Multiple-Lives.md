@@ -8,7 +8,7 @@ If at first you don't succeed, die die again. This hediff comp allows you to cre
         </comps>
 ```
 
-After you've set up the maximum number of lives, you're going to need to decide what system is handling said lives, either the hediff severity or the hediff comp itself. If you use severity, then the max severity is going to determine how much hediff severity is taken each time a life is lost. These two tags are mutually exclusive
+After you've set up the maximum number of lives, you're going to need to decide what system is handling said lives, either the hediff severity or the hediff comp itself. If you use severity, then the max severity is going to determine how much hediff severity is taken each time a life is lost. These two nodes are mutually exclusive
   - daysToRecoverLife : Default (0) : Handled by the comp itself. If you have things that will influence hediff severity, but you don't want those things to influence life count, use this. If this is set to 0 and you aren't using severity, the pawn will never regain lives
   - useSeverityNotDays : Default (False) : When set to true, this comp will use the hediff severity to determine life count, and reduce the severity whenever a life is lost (other than the final one). Each life takes an equal amount of severity, so if you have a special label for each life, make sure to set the minSeverities to those points
 
@@ -33,7 +33,7 @@ There are also options for spawning things (i.e. ethereal objects) and sounds wh
  - thingsToSpawnOnReviveEnd : List version of thingSpawnOnReviveEnd
 
 The hediff comp also contains a built in [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death) portion that would activate in the event that the pawn is unable to revive due to lack of lives or random chance. Note that there are risks with using this as there is a chance that this interacts poorly with other on death effects:
- - deleteOnFailedRevive : Default (False) : Destroys the corpse on final death and checks for things to spawn and special sounds from the below tags
+ - deleteOnFailedRevive : Default (False) : Destroys the corpse on final death and checks for things to spawn and special sounds from the below nodes
  - failSound : Creates a sound centered on the dead pawn's location
  - thingSpawnOnFail : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
  - thingsToSpawn : List version of thingsToSpawnOnFail

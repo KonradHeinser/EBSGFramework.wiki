@@ -8,7 +8,7 @@ This ability comp gives charges batteries based on the amount resource used, wit
         </comps>
 ```
 
-These are the tags available to the comp:
+These are the nodes available to the comp:
  - maxConverted : Default (1) : Static limit on the amount that can be converted. 1 is equal to 100 of the resource in-game
  - maxPercent : Default (1) : Maximum percentage of the current resource amount that can be used
  - maxPercentOfMax : Default (1) : Maximum percentage of the resource limit. Can result in all stored resource being consumed even when this is below 1

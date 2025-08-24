@@ -11,7 +11,7 @@ This hediff comp allows you to change a pawn's skills for however long they have
         </comps>
 ```
 
-Each additional skill you want to change will require an extra li on the list. Each li has these tags available in it:
+Each additional skill you want to change will require an extra li on the list. Each li has these nodes available in it:
  - skill : The skill you want to change. If it's left blank, then the code will pick a random skill that has not been altered by the comp before that point
  - skillChange : Default (0~0) : How many levels to add to the skill. If negative, the number of levels to subtract from the skill
 

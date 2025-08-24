@@ -7,7 +7,7 @@ Similar to how the death acidifier destroys all equipment on death, this hediff 
         </comps>
 ```
 
-These are the tags available to the comp:
+These are the nodes available to the comp:
  - extraDeathSound : Creates a sound centered on the dead pawn's location
  - thingSpawn : A single thing to spawn in the pawn's place. Can be an ethereal object that quickly goes away to create special effects
  - thingsToSpawn : List version of thingSpawn

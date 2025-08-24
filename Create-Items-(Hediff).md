@@ -7,7 +7,7 @@ This hediff comp allows for items to be spawned periodically, on the death of th
         </comps>
 ```
 
-These are the tags available for the comp:
+These are the nodes available for the comp:
 - intervalTicks : Default (2500~2500) : A range of ticks to delay by. Not needed if intervalThings is not used
 - intervalThings : A list of special lists that are spawned at the end of each interval
 - onDeathThings : A list of special lists that are spawned when the pawn dies

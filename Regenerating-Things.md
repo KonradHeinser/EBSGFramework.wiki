@@ -7,7 +7,7 @@ This comp causes things and items that use those things as stuffing to regenerat
         </comps>
 ```
 
-There are only two tags available for this comp, the amount and the frequency:
+There are only two nodes available for this comp, the amount and the frequency:
  - regenerationAmount : Default (1) : The change in hit points. Can technically be negative, but must always be an integer
  - regenerationInterval : Default (60) : The number of ticks between regenerationAmounts. There are 60 ticks per second
 

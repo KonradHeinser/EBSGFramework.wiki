@@ -9,9 +9,9 @@ This hediff comp sets the hediff's severity based on a sum of the results of var
 
 To expand on what I meant when I said "sum of the results of various hediff sets", the way this comp works is by comparing all of the hediffs the pawn has with a list that you specify. If the pawn has the hediff, then it multiplies the first match's severity by the factor, and adds it to the total. Once it's done checking going through all hediffSets, it sets the hediff severity to the total
 
-These are the tags that are used:
+These are the nodes that are used:
  - baseSeverity : Default (0.1) : The base amount that is added to the total at the beginning. If this is set to 0 and all of the hediff sets result in 0 or lower, then the hediff will go away
- - hediffSets : Special item list with each item having these tags available
+ - hediffSets : Special item list with each item having these nodes available
    - hediff : The HediffDef to check for
    - factor : Default (1) : The multiplier on the hediff's severity that gets the result to add. For example, if this is 2 and the hediff's severity is 0.16, then this hediff set adds 0.32 to the final severity. If this is -2, then it adds -0.32 to the final severity, or subtracts 0.32 if you prefer
    - minResult : Default (0) : The lowest amount that the factor can result in (or highest if negative factor). For example, using the above example with the factor of 2 resulting in 0.32, if this is set to 0.4, then the final amount added to the total would be 0.4

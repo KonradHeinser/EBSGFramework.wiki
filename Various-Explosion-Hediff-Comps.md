@@ -32,7 +32,7 @@ For the main effects of the explosions, you have these options in all of the com
 - exclusions : Default (Self) : Determines what gets excluded from the explosion damage. The options are None, Self, Allies, and NonHostiles
 - validSeverities : Default (0~9999) : The range of seventies that the hediff needs to be in for the explosion to occur. If a single number is input instead of a range, then the severity must be above that number
 
-These aesthetic tags will allow you to customize the appearance, sound, and thing creation:
+These aesthetic nodes will allow you to customize the appearance, sound, and thing creation:
 - explosionSound - The sound the explosion makes
 - postExplosionThingWater : Creates thing over water when the explosion overlaps with water
 - screenShakeFactor : Default (0) : Shake that screen

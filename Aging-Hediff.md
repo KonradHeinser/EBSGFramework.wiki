@@ -7,7 +7,7 @@ This hediff comp causes the pawn's age to constantly change. The basic comp look
         </comps>
 ```
 
-These are the tags available:
+These are the nodes available:
  - ageChangePerHour : Years per hour. Technically can work alongside ageChangePerYear. A value of around 0.0006944 would double aging rate
  - ageChangePerDay : Years per day. Technically can work alongside ageChangePerHour. A value of around 0.0166667 would double aging rate
  - lowestAgeWhenNegative : Default (18) : Set to this to avoid any weird child system bugs popping up, but can technically be altered as desired

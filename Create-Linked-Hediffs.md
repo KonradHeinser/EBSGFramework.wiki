@@ -9,7 +9,7 @@ This ability comp allows you to create linked hediffs between pawns that don't r
         </comps>
 ```
 
-These are the tags available for use:
+These are the nodes available for use:
 
  - hediffOnCaster : Hediff applied to the caster. Technically not required if you want to make an ability that only applies a hediff to the target while the caster is alive
  - casterHediffOnBrain : Default (False) : Apply the hediff to the brain instead of the full body

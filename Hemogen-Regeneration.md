@@ -7,7 +7,7 @@ This comp causes the pawn to gain/lose hemogen over time while conditions are me
         </comps>
 ```
 
-These are the tags available
+These are the nodes available
 
  - hemogenPerHour : Default (0) : The amount of hemogen to provide per hour. A value of 0.1 translates to 10 in the game
 

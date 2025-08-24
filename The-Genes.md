@@ -34,7 +34,7 @@ All of that stuff will tell the game that the resource gene is, well a resource.
 ```
 ### Max resource and related hediffs
 
-Next up will be demonstrating the tags that alter the maximum values the stat can have, and what happens when the maximum or minimum are reached. It's important to note that maximum and maxStat are mutually exclusive.
+Next up will be demonstrating the nodes that alter the maximum values the stat can have, and what happens when the maximum or minimum are reached. It's important to note that maximum and maxStat are mutually exclusive.
 ```
 	<modExtensions>
             <li Class="EBSGFramework.DRGExtension">
@@ -119,7 +119,7 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 ## Conditional Draining / Regeneration
 
-Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some tags that allow you to only take effect when specific conditions are met.
+Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some nodes that allow you to only take effect when specific conditions are met.
 
  - requiredHediffs : List of hediffs that the pawn needs to have all of to make the gene offset the resource
  - requireOneOfHediffs : List of hediffs that the pawn needs to have any one of to make the gene offset the resource

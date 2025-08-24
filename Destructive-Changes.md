@@ -23,7 +23,7 @@ When going through other pages in this wiki, some of the code may be different t
 <range>A~B</range>
 ```
 
-The new ranges and the tags they replace:
+The new ranges and the nodes they replace:
 - bodySize : minBodySize and maxBodySize
 - targetLightLevel : minTargetLightLevel and maxTargetLightLevel
 - casterLightLevel : minCasterLightLevel and maxCasterLightLevel
@@ -157,7 +157,7 @@ Explosion gases have been tweaked to use values that directly translate to Rimwo
 <range>A~B</range>
 ```
 
-The new ranges and the tags they replace:
+The new ranges and the nodes they replace:
 - lightLevel : minLightLevel and maxLightLevel
 - progressThroughDay : startTime and endTime
 
@@ -202,7 +202,7 @@ to this:
 
 ---
 
-[Various Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) related to the map have been updated to use ranges instead of the previous min/max separated tags. More specifically:
+[Various Conditional Stat Affecters](https://github.com/KonradHeinser/EBSGFramework/wiki/Conditional-Stat-Affecters) related to the map have been updated to use ranges instead of the previous min/max separated nodes. More specifically:
 
 - [Light](https://github.com/KonradHeinser/EBSGFramework/wiki/Light-Conditional-Stat-Affecter) : minLightLevel and maxLightLevel become lightLevel
 - [Rain and Snow](https://github.com/KonradHeinser/EBSGFramework/wiki/Rain-and-Snow-Conditional-Stat-Affecter) : minimumRainRate and maximumRainRate become rainRate, while minimumSnowRate and maximumSnowRate become snowRate

@@ -20,7 +20,7 @@ These are the more generic options available:
 - partnerMemory : ThoughtDef that replaces the got some lovin' memory. The ThoughtDef here also needs to be a memory
 - filth : The filth to make around the pawn
 - filthCount : The amount of the filth to make
-- spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef tags:
+- spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef nodes:
    - stuff : If the ThingDef is made of stuff, this is what to make it out of
    - count : Default (1) : How many to make
    - chance : Default (1) : The probability of this actually succeeding

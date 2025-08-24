@@ -25,7 +25,7 @@ Multi Conditionals combine various conditionals into one, but should only be use
 
 ---
 
-Some examples of how the code is set up. While the specific tags may change, the overall structure and concepts will remain the same:
+Some examples of how the code is set up. While the specific nodes may change, the overall structure and concepts will remain the same:
 
 ```
     <GeneDef>

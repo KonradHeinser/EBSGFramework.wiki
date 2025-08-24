@@ -344,7 +344,7 @@ Note: I got permission from Smartkar to absorb the parts of Athena I find intere
 
  - May 7, 2024
    - [Conflicting Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Conflicting-Genes) added to the EBSG Extension, which allows for making genes conflict with specific genes without making a dedicated exclusion tag
-   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) gains the hiddenGenes and hiddenTemplates tags
+   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) gains the hiddenGenes and hiddenTemplates nodes
    - [Equipment Restricting](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) should now properly check the pawn as it's being spawned 
    - [Explosive Retaliation and Explode When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) hediff comps now have a cooldown ticks field to help with potential performance issues
    - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) can factor in relative body size
@@ -496,7 +496,7 @@ Note: I got permission from Smartkar to absorb the parts of Athena I find intere
 
  - January 11, 2024: Major update of various parts
     - New things
-      - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : I know a lot of mods have created abilities that create explosions around the caster, but for this ability comp I went a bit further and went through every single option explosions can have, and added tags to customize the explosion
+      - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : I know a lot of mods have created abilities that create explosions around the caster, but for this ability comp I went a bit further and went through every single option explosions can have, and added nodes to customize the explosion
       - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) : Create dependency on any ingestible things. This accepts both thing defs and thing categories, and will check ingredient lists (if enabled) to see if a meal the pawn consume happens to fit the criteria
       - [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond) : Sets the severity to be equal to the number of people in the faction on the current map that have the hediff. Doesn't work with anything else that changes hediff severity for obvious reasons
       - [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) : An upgraded version of the vanilla farskip that replaces the Royalty hard-code with more customization options, from the effecters and sounds to creating a maximum distance and navigator free teleportation

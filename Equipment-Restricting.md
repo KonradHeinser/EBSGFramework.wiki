@@ -9,7 +9,7 @@ This works by creating lists of defs that are checked whenever Rimworld needs to
 	</modExtensions>
 ```
 
-In that extension goes tags with lists inside of them. For example, the Grimworld code has Ratling apparel only equippable by the Ratling xenotype, the adapted version of it looking like this:
+In that extension goes nodes with lists inside of them. For example, the Grimworld code has Ratling apparel only equippable by the Ratling xenotype, the adapted version of it looking like this:
 ```
         <modExtensions>
             <li Class="EBSGFramework.EquipRestrictExtension">

@@ -9,7 +9,7 @@ DRG Bursts and Blasts are a variant of [Burst Attacks](https://github.com/Konrad
         </comps>
 ```
 
-The two listed within the ability comp above are the only ones without default values that need to be provided. This is the full list of tags available to the comp, which will just be listed here in a hopefully somewhat organized fashion. If a default has two values separated by a /, then the first one is the burst default, and the second is the blast default: 
+The two listed within the ability comp above are the only ones without default values that need to be provided. This is the full list of nodes available to the comp, which will just be listed here in a hopefully somewhat organized fashion. If a default has two values separated by a /, then the first one is the burst default, and the second is the blast default: 
 
  - Resource Costs
    - resourceCost : Default (0) : A flat amount taken prior to everything else. Any amount taken this way won't influence the radius or damage

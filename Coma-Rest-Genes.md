@@ -327,7 +327,7 @@ Buildings other than the bed use the same CompBindable and placeWorker as the be
 
 The hediff that the buildings apply to the pawn don't require anything special because the gene will handle applying them when the rest ends, and removes them when the next rest begins if the pawn still has any of them.
 
-At the moment there's only one method for players to increase the building capacity of a gene beyond the base, and that is through a comp in a usable item. This comp has two tags, offset and gene, and will require that the user has the gene to be able to use the item. For a more complete example check out the defs at the bottom of the page:
+At the moment there's only one method for players to increase the building capacity of a gene beyond the base, and that is through a comp in a usable item. This comp has two nodes, offset and gene, and will require that the user has the gene to be able to use the item. For a more complete example check out the defs at the bottom of the page:
 
 ```
         <comps>

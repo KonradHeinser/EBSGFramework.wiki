@@ -11,7 +11,7 @@ This hediff comp creates other hediffs when the attached hediff is removed. The 
         </comps>
 ```
 
-Each hediffToGive represents a new hediff or list of hediffs to apply with different conditions than others. This is the full list of tags available for each li:
+Each hediffToGive represents a new hediff or list of hediffs to apply with different conditions than others. This is the full list of nodes available for each li:
 
 - hediffDef : The hediff to apply
 - hediffDefs : A list of hediffs to apply

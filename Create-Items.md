@@ -15,7 +15,7 @@ This comp allows you to add things into the world using a system similar to how 
 
 There are two major parts to deal with for this comp, the pattern and the settings. The way the pattern works is that it has a special list (the example above already has one item), and each item on that list belongs in a spot relative to the center (the item above just targets the center itself). Because there isn't really a better way for me to explain it, I recommend making a test ability if you're still confused, with a bunch of small items on the list to see where they end up (i.e. gold, silver, steel, plasteel, logs, etc.)
 
-These are the tags that can exist in each list item:
+These are the nodes that can exist in each list item:
  - relativeLocation : Default ( (0, 0) ) : How much to offset from the targeted location
  - thing : The thing to make
  - count : Default (1) : How many of the thing to add to the location

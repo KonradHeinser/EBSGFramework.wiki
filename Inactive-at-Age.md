@@ -1,4 +1,4 @@
-This gene class will cause the gene to become inactive if the pawn's age becomes too high. All gene classes in this framework can use this by default, though it's recommended to use the hediff adder if you aren't using any other as that is the most advanced gene class that can be used without any errors related to missing tags.
+This gene class will cause the gene to become inactive if the pawn's age becomes too high. All gene classes in this framework can use this by default, though it's recommended to use the hediff adder if you aren't using any other as that is the most advanced gene class that can be used without any errors related to missing nodes.
 
 Enabling this only requires one tag added to the extension, as shown in this example gene that becomes inactive at the age of 30:
 

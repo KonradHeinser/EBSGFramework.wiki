@@ -1,4 +1,4 @@
-This ability comp inherits from the bloodfeeder mark, but makes it more broadly usable as the bloodfeeder comp will always add bloodfeeder marks, even when not desired. There are 3 required tags (will get errors if missing), and several optional ones(Have defaults or can be ignored). 
+This ability comp inherits from the bloodfeeder mark, but makes it more broadly usable as the bloodfeeder comp will always add bloodfeeder marks, even when not desired. There are 3 required nodes (will get errors if missing), and several optional ones(Have defaults or can be ignored). 
 
 ```
         <comps>

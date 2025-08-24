@@ -13,7 +13,7 @@ This extension allows you to alter what is produced when the pawn is butchered. 
 - leatherReplacement : The ThingDef to replace the human leather with. The code will only pick the first leather replacement it can find, so you may need to add exclusionTags like EBSG_LeatherReplacer to avoid issues. The amount this produces is equal to the amount of leather that would normally be produced. Due to how Rimworld records statistics in the pawn statistics menu, this can't be shown in there
 - leatherAmountFactor : Default (1) : The amount to multiply the leatherReplacement by. If set to 0.5, then only half the amount will be generated. This cannot be used to change how much leather they normally produce, and will only impact the leatherReplacement's final result
 
-- things : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef tags:
+- things : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef nodes:
    - stuff : If the ThingDef is made of stuff, this is what to make it out of
    - count : Default (1) : How many to make
    - chance : Default (1) : The probability of this actually succeeding

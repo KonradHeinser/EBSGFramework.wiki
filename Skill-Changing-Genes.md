@@ -40,7 +40,7 @@ Finally we have skills and passions. Skill levels just use a change tag like thi
 	</modExtensions>
 ```
 
-Passions on the other hand, have two options. You can set the passion statically, or use a passion change tag. To set the passion statically, you need the following tags:
+Passions on the other hand, have two options. You can set the passion statically, or use a passion change tag. To set the passion statically, you need the following nodes:
 
 ```
         <modExtensions>

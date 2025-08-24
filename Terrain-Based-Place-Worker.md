@@ -11,7 +11,7 @@ An independent version of the place worker found in the [Gatherer Spot comp](htt
         </comps>
 ```
 
-All of these tags can be used in the comp to set up the conditions:
+All of these nodes can be used in the comp to set up the conditions:
 
    - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
    - maxWaterDistance : Default (1.9) : How far to look for water

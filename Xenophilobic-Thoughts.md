@@ -12,7 +12,7 @@ This thought worker allows you to make xenophilic and xenophobic thoughts. Below
         </modExtensions>
 ```
 
-These are the tags available for the worker:
+These are the nodes available for the worker:
 
 - requiredGenes : If this is not empty, the pawn must have any one of these genes to gain the opinion about anyone. This is not to be confused with the vanilla requiredGenes, which requires the pawn have all genes on the list to apply. In fact, both should be usable at the same time
 - nullifyingGenes : If the target has any of these genes, the pawn won't have an opinion of them. If this is attached to a gene, that gene needs to be included on this list to make it work properly

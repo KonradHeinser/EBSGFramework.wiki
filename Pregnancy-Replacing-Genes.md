@@ -17,7 +17,7 @@ The extension by itself prevents all pregnancies similar to setting fertility to
 - increaseSeverity : Default (0) : The severity to add to any hediff which the pawn already has
 - filth : The filth to make around the pawn
 - filthCount : The amount of the filth to make
-- spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef tags:
+- spawnThings : A list of thing def count classes that handles spawns. Unlike standard lists, the li is replaced with the ThingDef that you would like to make. The bottom of the example shows various ways that this may look like. This is what you can place between the ThingDef nodes:
    - stuff : If the ThingDef is made of stuff, this is what to make it out of
    - count : Default (1) : How many to make
    - chance : Default (1) : The probability of this actually succeeding
@@ -30,7 +30,7 @@ The extension by itself prevents all pregnancies similar to setting fertility to
 
 It is recommended that you add some sort of temporarily sterilizing hediff to the mother because the way that Rimworld handles adding the pregnancy hediff frequently causes it to add twice in cases like this, where it is remove immediately after adding. 
 
-The hediff tags will set the partner as the "other" pawn in the following situations:
+The hediff nodes will set the partner as the "other" pawn in the following situations:
 - HediffWithTarget : Any hediff class that inherits from (or is) this one will use the father as the target
 - HediffComp_Link : Will use the father for other
 - [HediffComp_SpawnHumanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Will transfer both the father and mother from the pregnancy hediff to the new hediff

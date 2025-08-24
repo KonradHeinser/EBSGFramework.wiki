@@ -15,7 +15,7 @@ This outcome doer allows you to create ingestibles that become stronger or weake
       </outcomeDoers>
 ```
 
-The other three tags that stuck around from the vanilla IngestionOutcomeDoer_GiveHediff are these:
+The other three nodes that stuck around from the vanilla IngestionOutcomeDoer_GiveHediff are these:
  - divideByBodySize : Severity is divided by body size. This occurs after checking the severity curve and before handling chemical stuff (if applicable)
  - toleranceChemical : The ChemicalDef related to this ingestion. This is only used for drugs
  - multiplyByGeneToleranceFactors : Causes specific genes to have effects on the severity if there is a toleranceChemical

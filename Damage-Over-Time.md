@@ -7,7 +7,7 @@ This hediff comp will cause constant damage for its duration either to its attac
         </comps>
 ```
 
-These are the tags attached to the comp:
+These are the nodes attached to the comp:
 - damage : The DamageDef to apply. There is no default damage def, so this must be included for the comp to work
  - tickInterval : Default (200) : How many ticks there should be between part damagings. There are 60 ticks per second
  - damageAmount : Default (1) : How much damage to deal at the end of each interval. If set to -1, it should default to what the DamageDef lists

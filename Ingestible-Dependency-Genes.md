@@ -60,7 +60,7 @@ From here there's going to be a bit of a difference between chemical and ingesti
     </GeneDef>
 ```
 
-While you will still need to add all the normal gene stuff to that def, the code behind doesn't need any other input to handle the dependency. For other dependencies, you need to add more tags to the extension to allow it to know what to call the dependency and what to consume.
+While you will still need to add all the normal gene stuff to that def, the code behind doesn't need any other input to handle the dependency. For other dependencies, you need to add more nodes to the extension to allow it to know what to call the dependency and what to consume.
 
 The label is required if you don't have a chemical because there's no reliable way to figure out what to call the dependency otherwise:
 

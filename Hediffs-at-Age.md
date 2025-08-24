@@ -1,6 +1,6 @@
 This gene class applies hediffs to the pawn based on their age. While it can give implants and can apply hediffs to parts, it is recommended to only use hediffs that don't come from any other source as the gene will remove the hediff even if said hediff actually came from a different source.
 
-All gene classes in this framework can use this by default, though it's recommended to use the hediff adder if you aren't using any other as that is the most advanced gene class that can be used without any errors related to missing tags:
+All gene classes in this framework can use this by default, though it's recommended to use the hediff adder if you aren't using any other as that is the most advanced gene class that can be used without any errors related to missing nodes:
 
 ```
         <geneClass>EBSGFramework.HediffAdder</geneClass>
@@ -16,7 +16,7 @@ All gene classes in this framework can use this by default, though it's recommen
 	</modExtensions>
 ```
 
-Each hediff you want added will require an additional li. These are the tags available within it:
+Each hediff you want added will require an additional li. These are the nodes available within it:
  - hediff : The hediff to apply
  - bodyParts : A list of body parts to apply the hediff to. If not added, then the hediff is applied to the whole body
  - onlyIfNew : Default (False) : If true, then it will replace an existing hediff when applicable, and if false it'll increase the severity if there is already a hediff there

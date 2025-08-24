@@ -9,7 +9,7 @@ This hediff comp allows you to create hediffs that alter a pawn's genes, usually
 
 ---
 
-These are all the tags that can be added to the comp:
+These are all the nodes that can be added to the comp:
  - removeGenesFromOtherLists : Default (true) : While true, when a random set is selected it will remove the genes from all the other sets that are on the pawn. Individual sets can choose to ignore this
  - inheritable : Default (true) : Dictates if the genes created are inherited. Individual sets can override this
  - delayTicks : Default (10) : If this is just something you want the pawn to use when spawned, the default is good. Otherwise, you can create a delay for activation. The minimum is 10 to avoid some weird issues

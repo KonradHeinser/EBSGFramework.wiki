@@ -1,4 +1,4 @@
-These classes can be applied to ThoughtDefs to apply various moods and effects. They usually require a mod extension for the various customization options, so if you get errors when the thought is applied, double-check that the extension and the relevant tags within it are there.
+These classes can be applied to ThoughtDefs to apply various moods and effects. They usually require a mod extension for the various customization options, so if you get errors when the thought is applied, double-check that the extension and the relevant nodes within it are there.
 
 ```
         <modExtensions>

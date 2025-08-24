@@ -38,7 +38,7 @@ These are the options available in the extension tied specifically to this class
 
 This example can evolve in 4 different ways. If the pawn's shooting or melee passes 10, then combat evolution is replaced with the related shooting/melee gene. If the pawn has at least 80% bloodloss when the check occurs, then this gene replaces itself with the wound healing gene. If the pawn suffers from any level of malnutrition, then there is a 5% chance per hour that the gene will be removed. 
 
-The first 3 are set up to check languages files for the message, though if you just copy this gene over your message will just be the text in the message tags because your language files probably don't have those:
+The first 3 are set up to check languages files for the message, though if you just copy this gene over your message will just be the text in the message nodes because your language files probably don't have those:
 
 ```
     <GeneDef>

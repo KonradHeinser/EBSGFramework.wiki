@@ -10,7 +10,7 @@ This need class allows you to make basic needs that allow you to choose what sta
         </modExtensions>
 ```
 
-These are the tags available with the extension:
+These are the nodes available with the extension:
 
  - fallStat : Stat to multiply the fallPerDay by
  - hediffWhenEmpty : Hediff to apply if the need hits or remains at 0. This doesn't technically need to be added if the only effect is supposed to be mood based

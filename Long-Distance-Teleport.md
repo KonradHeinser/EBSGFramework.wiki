@@ -1,4 +1,4 @@
-This is an upgraded version of the farskip code that tries to add far more customization options to the ability while also removing the Royalty hard requirement. For your basic comp you're going to need code that looks similar to the below comp. The three tags included can be customized as desired, though they should still all be present in the final version:
+This is an upgraded version of the farskip code that tries to add far more customization options to the ability while also removing the Royalty hard requirement. For your basic comp you're going to need code that looks similar to the below comp. The three nodes included can be customized as desired, though they should still all be present in the final version:
 
 ```
         <comps>
@@ -10,7 +10,7 @@ This is an upgraded version of the farskip code that tries to add far more custo
         </comps>
 ```
 
-For your customization tags, you have the below options. It is important to note that if you leave these blank, then the code will try to use the Royalty ones if they are available:
+For your customization nodes, you have the below options. It is important to note that if you leave these blank, then the code will try to use the Royalty ones if they are available:
   - effecterUsed : The effecter used when the ability is cast. This is the one before teleportation
   - maintainedEffect : The effecter maintained for a duration after cast. This is the one after teleportation
     - maintainDuration : Default (60) : dictates the duration of the maintainedEffect
@@ -18,7 +18,7 @@ For your customization tags, you have the below options. It is important to note
   - exitSound : Sound played after teleportation
 
 
-The below customization tags will alter how the teleport itself functions:
+The below customization nodes will alter how the teleport itself functions:
   - maxDistance : The maximum distance away from the caster's position that they can teleport
   - requireAllyAtDestination : Default (False) : Tries to find an ally at the map. If you want this to be true then the ability will try to act similar to farskip
   - bringCorpses : Default (False) : Honestly not sure if anyone would want this, but in theory this will cause the ability to bring valid corpses with the caster. The corpses should follow all the other parameters without issue

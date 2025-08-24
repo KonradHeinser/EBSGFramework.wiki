@@ -7,7 +7,7 @@ This ability comp charges or drains a battery based on whether the change is pos
         </comps>
 ```
 
-There are only 3 tags available for this comp:
+There are only 3 nodes available for this comp:
  - batteryChangeAmount : Default (0) : The amount to change the battery by
  - efficiencyFactorStat : Optional stat factor to use on batteryChangeAmount
  - allowOvercharge : Default (True) : If false and the change amount is positive, the ability will be unusable if the added energy would pass the battery maximum

@@ -7,7 +7,7 @@ This hediff comp allows you to cause mental breaks to set the severity of the he
         </comps>
 ```
 
-This comp has the following tags available to it. Note that you probably shouldn't set any of the severities to 0 unless you want the hediff to disappear when the condition is met:
+This comp has the following nodes available to it. Note that you probably shouldn't set any of the severities to 0 unless you want the hediff to disappear when the condition is met:
  - defaultSeverity : Default (1) : If the pawn is not drafted, in combat, or experiencing any of the listed mental states, this is the severity used
  - fightingSeverity : Default (2) : If the pawn is targeting a hostile and not experiencing any of the listed mental states, this is the severity used
  - draftedSeverity : Default (2) : If the pawn is drafted, not in combat, and not experiencing any of the listed mental states, this is the severity used. This can be set to the same severity as defaultSeverity or fightingSeverity to cause it to have the same effect as those

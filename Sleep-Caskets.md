@@ -19,7 +19,7 @@ Within the extension you have these options:
 - endHediff : A special item that adds hediffs similar to how [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) handles it, with the only exception being that only one hediff can be added, and no li should be used. This version is only for fleshy beings, and the details of what goes inside it can be found below
 - mechEndHediff : A special item that adds hediffs similar to how [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) handles it, with the only exception being that only one hediff can be added, and no li should be used. This version is only for mechanoids, and the details of what goes inside it can be found below
 
-endHediff and mechEndHediff contain these tags:
+endHediff and mechEndHediff contain these nodes:
 - hediff : The HediffDef to add. This is required
 - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
 - onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
@@ -91,7 +91,7 @@ Due to how Rimworld handles jobs, you will also need to make a WorkGiverDef for 
 
 ---
 
-In addition to the class, there is a related comp I made to allow you to make the casket generate energy as long as a pawn is inside. Most of it uses normal power stuff, with the notable exception of two new tags, and a lack of a compClass tag:
+In addition to the class, there is a related comp I made to allow you to make the casket generate energy as long as a pawn is inside. Most of it uses normal power stuff, with the notable exception of two new nodes, and a lack of a compClass tag:
 
 ```
         <comps>

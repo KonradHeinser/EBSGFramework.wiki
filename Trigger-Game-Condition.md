@@ -7,7 +7,7 @@ This ability allows you to start new conditions like eclipses and cold snaps wit
         </comps>
 ```
 
-To make the comp only attempt one condition, there are only two tags involved:
+To make the comp only attempt one condition, there are only two nodes involved:
  - gameCondition : The GameConditionDef to trigger
  - ticks : Default (60,000) : Number of ticks to have it trigger for
 

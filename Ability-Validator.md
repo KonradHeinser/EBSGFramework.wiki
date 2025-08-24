@@ -32,7 +32,7 @@ These are the options for checking the conditions on the caster's map:
 
 ---
 
-Caster checking tags:
+Caster checking nodes:
  - casterRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - casterLightLevel : Default (0\~1) : The light level of the area the pawn is standing must be in this range
 - invertCasterLight : Default (False) : Makes it so casterLightLevel looks to make sure the value is outside the range instead of inside
@@ -51,7 +51,7 @@ Caster checking tags:
 
 ---
 
-Target checking tags:
+Target checking nodes:
  - targetRoof : Default (NoCheck) : Checks the roofing above the caster's head, if there is any. The options are NoRoof, NoThickRoof, AnyRoof, and ThickRoof
 - targetLightLevel : Default (0\~1) : The light level of the area the target is standing must be in this range
 - invertTargetLight : Default (False) : Makes it so targetLightLevel looks to make sure the value is outside the range instead of inside

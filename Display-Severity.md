@@ -7,7 +7,7 @@ Sometimes a hediff's label is intended to just store things like a number of cha
         </comps>
 ```
 
-Tags available for customizing the output line:
+nodes available for customizing the output line:
  - postFactor : Default (1) : The multiplier used on the severity for the displayed number. If this display is intended to show a % progress and the hediff's maxSeverity isn't 100, put 100 / maxSeverity into a calculator, and the output is the factor you want
  - roundDigits : Default (3) : The number of digits after the decimal place. If 0, there is no decimal, and if negative it will start rounding to leave a number of 0s equal to the negative number
  - prependString : The text before the number. Any spaces after this need to be manually included

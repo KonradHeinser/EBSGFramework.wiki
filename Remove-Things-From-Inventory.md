@@ -7,7 +7,7 @@ This ability comp allows you to remove an item from the inventory of the caster 
         </comps>
 ```
 
-These are the tags available:
+These are the nodes available:
  - targetThing : The ThingDef to remove from the target's inventory
  - targetCount : Default (1) : The amount of said thing to remove
  - targetBestEffort : Default (False) : When true, the ability will still cast if the target doesn't have enough of the item available. It will remove whatever amount it can, and not care about the rest

@@ -9,7 +9,7 @@ This ability comp allows you to create bombardment style abilities with a bunch 
         </comps>
 ```
 
-These are the tags you can use to customize how the bombardment functions in general:
+These are the nodes you can use to customize how the bombardment functions in general:
  - preImpactSound : SoundDef played while falling. The vanilla equivalent of this def would be Bombardment_PreImpact
  - count : Default (30) : How many to drop
  - interval : Default (18) : The ticks between drops
@@ -18,7 +18,7 @@ These are the tags you can use to customize how the bombardment functions in gen
  - projectileTexPath : Default (Things/Projectile/Bullet_Big) : The appearance of the projectile
  - projectileColor : Default (255,255,255) : The color used on the projectile graphic. If set to (1, 1, 1, 0) the graphic shouldn't appear
 
-These tags alter the more direct impacts of the explosions:
+These nodes alter the more direct impacts of the explosions:
 - damageDef : Default (Bomb) : The DamageDef to use
 - explosionRadius : Default (6~8) : The radius of the explosion
 - damageAmount : Default (-1) : Defaults to whatever the DamageDef says to use
@@ -30,7 +30,7 @@ These tags alter the more direct impacts of the explosions:
 - postExplosionGasAmount : Default (255) : The amount of gas generated in each cell, with 255 completely filling it
 
 
-These final tags alter the less direct impacts of the explosions, like sounds and things created:
+These final nodes alter the less direct impacts of the explosions, like sounds and things created:
   - explosionSound : The sound the explosion makes. If left blank or not included, the damageDef determines the explosionSound
   - screenShakeFactor : Default (0) : Shake that screen
   - postExplosionThingWater : Creates thing over water when the explosion overlaps with water

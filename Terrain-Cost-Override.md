@@ -9,7 +9,7 @@ This hediff comp that allows you to set how much a specific terrain type costs t
 
 ---
 
-Conditional tags within the class itself apply to the entire comp. The full list of tags available is:
+Conditional nodes within the class itself apply to the entire comp. The full list of nodes available is:
 
  - universalCostOverride : Integer that replaces all path costs not included in terrainSets (will replace those costs anyway if the individual item's conditions aren't met)
 
@@ -28,7 +28,7 @@ Conditional tags within the class itself apply to the entire comp. The full list
 
 ---
 
-These are the tags for each individual terrainSet:
+These are the nodes for each individual terrainSet:
 
  - terrain : The TerrainDef to check for
  - terrains : A list of TerrainDefs to check for

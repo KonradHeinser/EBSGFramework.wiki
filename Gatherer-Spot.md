@@ -27,7 +27,7 @@ The Gatherer Spot comp (not to be confused with vanilla's Gather Spot comp), all
 
 While the options section is all you technically need to fill in, there's also additional options that can be filled in that the job will use
 
- - options : Contains the options for what is created when the pawn is finally done working. This can be limited to one option, or extended to include a myriad of options. Each thing to create requires its own li, which has the following tags available
+ - options : Contains the options for what is created when the pawn is finally done working. This can be limited to one option, or extended to include a myriad of options. Each thing to create requires its own li, which has the following nodes available
    - amountOnFind : A range of numbers to pick from when generating the items. If numbers below 1 are included, then any time those are picked, nothing is found (i.e. putting 0~1 will cause a 50% chance to find 1 item.)
    - thing : The ThingDef to create
    - stuff : The stuff to make the ThingDef out of. If the ThingDef is not stuffable, don't include this as it will cause errors
@@ -80,7 +80,7 @@ When you're setting up options, you can set terrain conditions that cause them t
 
 In cases where the terrain around the building changes, it may take a while for the building to register these changes and update the viable options list. Saving and reloading should cause the list to be remade either way, so if the building keeps refusing to update the list, I recommend trying that.
 
-These tags can be added to any of the li's in the options:
+These nodes can be added to any of the li's in the options:
 
    - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
    - maxWaterDistance : Default (1.9) : How far to look for water

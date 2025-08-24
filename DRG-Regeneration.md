@@ -11,7 +11,7 @@ A DRG equivalent to [Hemogen Regeneration](https://github.com/KonradHeinser/EBSG
         </comps>
 ```
 
-Each li has these tags within it:
+Each li has these nodes within it:
 - mainResourceGene : The resource gene to offset
 - amount : The amount to offset
 - usesGainStat : Default (False) : If true and the resource gene has a gainStat set, the amount is multiplied its value

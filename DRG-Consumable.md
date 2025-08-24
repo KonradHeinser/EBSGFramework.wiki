@@ -19,7 +19,7 @@ For your basic comp, you'll need something like this:
 
 Each resource gene that this item needs to offset will get its own list item. In most cases, I assume there will only ever be one item on this list, but I set it up this way to allow multiple people to point to the same resource. It is important to note that in a situation where multiple resource genes are increasing due to this item, the increases will NOT be divided at all, so all resource genes will increase by the full amount you specify. 
 
-Each li can contain the following tags, though only the mainResourceGene and amount are required:
+Each li can contain the following nodes, though only the mainResourceGene and amount are required:
  - mainResourceGene : The resource gene to offset
  - amount : The amount to offset by. A 0.1 means an offset of 10 in game
  - ticks : Default (100) : The amount of ticks to take for consumption
@@ -29,7 +29,7 @@ Each li can contain the following tags, though only the mainResourceGene and amo
  - floatMenuString : Default ( Consume {0}. ) : What the float menu displays when a pawn with the right gene is selected and the item is right clicked
  - consumeHoldOffset : The HoldOffsetSet to use. Similar to ingestHoldOffsetStanding
 
-IMPORTANT NOTE: If there are multiple resource genes attached to the item that the pawn has, other than the mainResourceGene and its amount, only the first match will be used. This means that the first viable resource gene will dictate the ticks used, and for the rest of the tags the code will sort through the list of items to find any instance where the pawn has the gene and the tag has something in it. For example, if the first gene has all them filled in all of those are used and any other li is ignored. If it has only has the strings filled in, then the code will see if it can find a consume effect, sound and hold offset in a different list.
+IMPORTANT NOTE: If there are multiple resource genes attached to the item that the pawn has, other than the mainResourceGene and its amount, only the first match will be used. This means that the first viable resource gene will dictate the ticks used, and for the rest of the nodes the code will sort through the list of items to find any instance where the pawn has the gene and the tag has something in it. For example, if the first gene has all them filled in all of those are used and any other li is ignored. If it has only has the strings filled in, then the code will see if it can find a consume effect, sound and hold offset in a different list.
 
 If that doesn't make sense to you at the moment, just ignore that for now, and if someone reports unexpected sounds or visuals, know that that mess is why.
 
