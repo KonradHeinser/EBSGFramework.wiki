@@ -19,7 +19,7 @@ These are all the nodes that can be added to the comp:
  - removeHediffAfterwards : Default (True) : If you can't apply multiple hediffs for some reason and need this hediff to do more, set this to false
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-  - reverseInheritence : Default (false) : This set does the reverse of what the inheritable tag says
+  - reverseInheritence : Default (false) : This set does the reverse of what the inheritable node says
   - alwaysRemoveGenes : Default (false) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
   - geneSet : The list of GeneDefs to apply
 

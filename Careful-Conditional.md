@@ -18,7 +18,7 @@ Under the xpath you have 3 options to pick from, along with a debug option:
 
 ---
 
-This example checks for the xpath Defs/GeneDef[defName="FoamSpray"]/displayOrderInCategory to see if the Gene FoamSpray exists, and if so whether it has a displayOrderInCategory already. There are 3 potential results from this patch. First, if it does have the tag, it replaces the value. Second, if the gene doesn't have the tag it adds it. Third, if the GeneDef of FoamSpray doesn't exist (in this case because Biotech isn't active), then the patch will quietly give up because no nomatch is set up. 
+This example checks for the xpath Defs/GeneDef[defName="FoamSpray"]/displayOrderInCategory to see if the Gene FoamSpray exists, and if so whether it has a displayOrderInCategory already. There are 3 potential results from this patch. First, if it does have the  node, it replaces the value. Second, if the gene doesn't have the node it adds it. Third, if the GeneDef of FoamSpray doesn't exist (in this case because Biotech isn't active), then the patch will quietly give up because no nomatch is set up. 
 
 ```
     <Operation Class="EBSGFramework.PatchOperationCarefulConditional">

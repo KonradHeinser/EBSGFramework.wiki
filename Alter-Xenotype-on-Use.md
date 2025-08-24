@@ -8,7 +8,7 @@ This thing comp allows you to make usable things alter a pawn's xenotype similar
 ```
 
 These are the options available in the comp:
-- xenotypes : A weighted list that uses xenotype defNames as the tag, and the weight as the value
+- xenotypes : A weighted list that uses xenotype defNames as the node name and the weight as the value
 - filth : A ThingDef to create around the pawn when the comp triggers
 - filthCount : Default (4-7) : How many of the filth to create, if filth is used
 - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
@@ -22,8 +22,8 @@ These are the options available in the comp:
    - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
    - isAnyOfXenotype : List of XenotypeDefs that the pawn must be one of
    - isNoneOfXenotype : List of XenotypeDefs that the pawn must not be one of
-   - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
-   - complexSkillRequirements : A list of special lists that use the SkillDef's defName for the tag, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
+   - skillRequirements : Special list of skills that use the SkillDef's defName  for the name, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - complexSkillRequirements : A list of special lists that use the SkillDef's defName  for the name, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
 
 ---
 

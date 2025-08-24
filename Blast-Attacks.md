@@ -1,4 +1,4 @@
-This ability comp allows you to create an explosion at a target location/pawn with as much customization as possible. Every single option for explosions that could logically be added to a blast ability has been included here as a tag. Before getting into the various customization options, the basic blast will have a comp that starts like this:
+This ability comp allows you to create an explosion at a target location/pawn with as much customization as possible. Every single option for explosions that could logically be added to a blast ability has been included here as a node. Before getting into the various customization options, the basic blast will have a comp that starts like this:
 
 ```
         <comps>
@@ -9,7 +9,7 @@ This ability comp allows you to create an explosion at a target location/pawn wi
         </comps>
 ```
 
-All options related to the explosion are placed within the explosion tag, with these as the ones that alter the main function:
+All options related to the explosion are placed within the explosion  node, with these as the ones that alter the main function:
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
 

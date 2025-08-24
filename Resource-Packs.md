@@ -2,7 +2,7 @@ If you're looking to only make resource packs that can't be normally be ingested
 
 ---
 
-By this point I am going to assume that you have gone through the considerable work of setting up all your basic resource gene stuff, and now you're looking for something like the hemogen pack to give the pawn a resource, or remove it if having too much is a bad thing. Well, first you're going to want to get an ingestible item set up. This could even be a copy of the hemogen pack if you really wanted, as long as the outcome doer is removed. Now, add all this code inside your ingestible tag.
+By this point I am going to assume that you have gone through the considerable work of setting up all your basic resource gene stuff, and now you're looking for something like the hemogen pack to give the pawn a resource, or remove it if having too much is a bad thing. Well, first you're going to want to get an ingestible item set up. This could even be a copy of the hemogen pack if you really wanted, as long as the outcome doer is removed. Now, add all this code inside your ingestible node.
 
 ```
             <outcomeDoers>

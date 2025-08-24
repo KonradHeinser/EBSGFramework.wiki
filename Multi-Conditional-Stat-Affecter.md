@@ -25,9 +25,9 @@ This conditional can check a wide variety of conditions all at the same time. Th
 
 ### Pawn based conditions
 
-- capLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
-- needLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
-- skillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- capLimiters : Special list of PawnCapacityDefs that uses the DefName  for the name, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- needLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- skillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
 
 - anyOfHediffs : List of HediffDefs that the pawn requires at least one of for the condition to be met
 - allOfHediffs : List of HediffDefs that the pawn needs to have all of for the condition to be met

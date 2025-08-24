@@ -21,7 +21,7 @@ These are the nodes available for the worker:
 - compoundingHatred : Default (False) : Named as such because this was initially for negative opinions, this causes the thought stage to increase based on how many of the relatedGenes are present. If you aren't using relatedGenes, or only have one relatedGene, then this should remain false. The first stage is used if the target has none of the relatedGenes, and for each found gene, the worker will try to add one more stage 
    - For example, if you have a ThoughtDef with 5 stages and 7 genes to check. A target that only has 2 of those genes will activate stage 3, while a target with all 7 will activate stage 5 (the maximum stage). If they have none of the genes, stage 1 is used
 
-Note: This worker doesn't require you use the requiredGenes tag from the extension. Any method used for requiring something, like  requiredTraits, should also work to restrict who experiences the thought.
+Note: This worker doesn't require you use the requiredGenes node from the extension. Any method used for requiring something, like  requiredTraits, should also work to restrict who experiences the thought.
 
 ---
 

@@ -20,7 +20,7 @@ nodes available in this comp for specifying when it can activate:
 
 ---
 
-There are two methods for dictating how much hemogen is gained. The static method gives the same amount of hemogen each time, and only requires you set the following tag to any non-zero number:
+There are two methods for dictating how much hemogen is gained. The static method gives the same amount of hemogen each time, and only requires you set the following node to any non-zero number:
  - staticHemogenGain : Default (0) : If not 0, this is used instead of a portion of the remaining blood in a corpse. If this is not equal to zero, then hemogenEfficiency is never checked
 
 

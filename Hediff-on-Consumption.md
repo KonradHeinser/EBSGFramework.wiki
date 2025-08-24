@@ -13,7 +13,7 @@ This portion of the EBSG extension allows you to create genes that apply a hedif
         </modExtensions>
 ```
 
-The hediffsToGivePostConsumption tag is a special list that acts similar to the one from the [Hediff Adder Class](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder), with the notable exception that this one has an additional list for the ThingDefs that cause the adding. Any number of li's may be added, and all of them have access to these options:
+The hediffsToGivePostConsumption node is a special list that acts similar to the one from the [Hediff Adder Class](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder), with the notable exception that this one has an additional list for the ThingDefs that cause the adding. Any number of li's may be added, and all of them have access to these options:
 - hediff : The HediffDef to add. This is required
 - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
 - onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it

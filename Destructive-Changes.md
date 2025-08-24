@@ -12,7 +12,7 @@ When going through other pages in this wiki, some of the code may be different t
 
 ---
 
-[Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) has merged many of its effects into ranges. This means that instead of using a min tag and a max tag, they are merged into singular ranges with an xml change that would look something like this:
+[Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) has merged many of its effects into ranges. This means that instead of using a min node and a max  node, they are merged into singular ranges with an xml change that would look something like this:
 
 ```
 <min>A</min>
@@ -70,7 +70,7 @@ The old multiply/divide setup has also changed to make it easier to use a wider 
 
 ---
 
-[Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks), [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), and [the Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) now use the explosion tag instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosion exclusions differently, as discussed below the abilities section. This only applies for the 1.6 version
+[Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks), [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), and [the Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) now use the explosion node instead of having all their options directly within the comp to make it easier for me to fix and occasionally expand them in the future. One side effect of this change is that Blast abilities will now default to excluding the caster instead of nobody. As a side note, all explosions in this framework handle explosion exclusions differently, as discussed below the abilities section. This only applies for the 1.6 version
 
 Blast Before:
 
@@ -128,7 +128,7 @@ All explosions in this framework gained a couple options for changing how gases 
 ---
 
 Explosion gases have been tweaked to use values that directly translate to Rimworld's gases to make it more receptive to changes: 
-- None : Remove the tag from the comp. This is now the default for all comps in this framework
+- None : Remove the node from the comp. This is now the default for all comps in this framework
 - Smoke : BlindSmoke
 - Tox : ToxGas
 - Rot : RotStink

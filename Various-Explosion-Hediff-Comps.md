@@ -8,7 +8,7 @@ These comps allow you to create explosions in various situations. These are all 
  - EBSGFramework.HediffCompProperties_ExplodingMeleeAttacks : Create's an explosion centered on the pawn's target when they hit them with a melee attack
  - EBSGFramework.HediffCompProperties_ExplodingRangedAttacks : Create's an explosion centered on the pawn's target when they hit them with a ranged attack
 
-Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), these comps allow you to customize every aspect of the explosion that was available. Much like with burst attacks, these options reside within an explosion tag.
+Much like [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), these comps allow you to customize every aspect of the explosion that was available. Much like with burst attacks, these options reside within an explosion node.
 
 For the main effects of the explosions, you have these options in all of the comps:
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
@@ -45,7 +45,7 @@ These aesthetic nodes will allow you to customize the appearance, sound, and thi
 - preExplosionThingChance : Default (0) : The chances of the thing being created, with 1 being 100%
 - preExplosionSpawnThingCount : Default (1) : Number of things created
 
-HediffCompProperties_ExplodeOnRemoval has one additional option that the others do not have, though this one is placed outside of the explosion tag:
+HediffCompProperties_ExplodeOnRemoval has one additional option that the others do not have, though this one is placed outside of the explosion node:
 - allowDead : Default (True) : If the hediff is removed on death and you don't want the comp to activate in that situation, set this to False
 
 ---

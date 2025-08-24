@@ -9,7 +9,7 @@ This gene class allows you to make genes that cause a pawn's xenotype to change 
 ```
 
 These are the options available in the extension:
-- xenotypes : A special list that uses a Xenotype defName for the tag, and the range of valid ages for the value. If you only put in a singular number, any age at or above that number qualify
+- xenotypes : A special list that uses a Xenotype defName  for the name, and the range of valid ages for the value. If you only put in a singular number, any age at or above that number qualify
 - filth : A ThingDef to create as filth when the change occurs
 - filthAmount : Default (4~7) : The amount of filth to create
 - setXenotype : Default (True) : When True, it replaces all of the pawn's genes, and when False it tries to create a blend between the pawn's current xenotype and the xenotype it retrieved from xenotypes

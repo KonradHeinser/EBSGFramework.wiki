@@ -41,10 +41,10 @@ Caster checking nodes:
 - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
 - casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
 
-- casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
-- casterSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
-- casterStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
-- casterNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
+- casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName  for the name, and the valid range for the value
+- casterSkillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value
+- casterStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
+- casterNeedLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value
 
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
@@ -69,10 +69,10 @@ Target checking nodes:
 - targetHasAllOfGenes : List of GeneDefs that the target needs to have all of for the ability to be usable
 - targetHasNoneOfGenes : List of GeneDefs that prevent casting if the target has any of them
 
-- targetCapLimiters : Special list of PawnCapacityDefs that uses the DefName for the tag, and the valid range for the value
-- targetSkillLimiters : Special list of SkillDefs that uses the DefName for the tag, and the valid range for the value
-- targetStatLimiters : Special list of StatDefs that uses the DefName for the tag, and the valid range for the value
-- targetNeedLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value
+- targetCapLimiters : Special list of PawnCapacityDefs that uses the DefName  for the name, and the valid range for the value
+- targetSkillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value
+- targetStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
+- targetNeedLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value
 
 
 - targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats

@@ -33,7 +33,7 @@ Note 1: If you are using skyfallerLeaving or worldObject just to replace the lab
     </ThingDef>
 ```
 
-Note 2: An EffecterDef can be added to the leaving texture by adding the EBSG extension to the ThingDef and using the effecter tag:
+Note 2: An EffecterDef can be added to the leaving texture by adding the EBSG extension to the ThingDef and using the effecter node:
 
 ```
         <modExtensions>

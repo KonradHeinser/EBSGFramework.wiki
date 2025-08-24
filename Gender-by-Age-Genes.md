@@ -13,7 +13,7 @@ This portion of the EBSG Extension allows for altering the gender of the pawn th
         </modExtensions>
 ```
 
-The genderByAge is a special list that uses the Gender as the tag name, with the age range as the values. 
+The genderByAge is a special list that uses the Gender as the node name, with the age range as the values. 
 - Gender options are Male, Female, and None. When set to None, the pawn's gender is not changed. Generally speaking, you shouldn't ever really need to use None, it's just there as a just in case
 - The range can have two numbers, one number, or no numbers. When two numbers, it acts like a normal range. If only one number is used, then any age at or over that number qualify. If no numbers are used, then all ages apply
 

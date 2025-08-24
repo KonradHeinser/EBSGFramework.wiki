@@ -8,7 +8,7 @@ This addition to the EBSG Extension allows you to hide individual genes when the
         </modExtensions>
 ```
 
-The options you have available within that extension are going to depend on if your hiding individual genes, or hiding everything related to a xenotype. For genes, there's only one tag available for use:
+The options you have available within that extension are going to depend on if your hiding individual genes, or hiding everything related to a xenotype. For genes, there's only one node available for use:
  - hideInGeneTabWhenInactive : Default (False) : When true, this gene will be hidden from the player while it's inactive for any reason
 
 For xenotypes you have three options, one global and one for each hair and skin color

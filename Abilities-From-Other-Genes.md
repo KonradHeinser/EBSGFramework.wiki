@@ -13,7 +13,7 @@ This addition to the EBSG extension allows you to create genes that grant abilit
 
 ```
 
-In the above extension, you'll find the tag geneAbilities, which is a list of all the various conditions that can provide certain abilities. All you need to add a new set is create more li's. The code will give abilities for every condition the pawn meets, and if there are multiple sets that give the same ability, the ability will only be added once. These are the choices you have for each list item:
+In the above extension, you'll find the node geneAbilities, which is a list of all the various conditions that can provide certain abilities. All you need to add a new set is create more li's. The code will give abilities for every condition the pawn meets, and if there are multiple sets that give the same ability, the ability will only be added once. These are the choices you have for each list item:
  - abilities : List of ability defNames to be added if the conditions are met
  - forbiddenGenes : The pawn cannot have any of these genes
  - requireOneOfGenes : The pawn must have at least on of these genes

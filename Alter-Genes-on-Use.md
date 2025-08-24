@@ -15,7 +15,7 @@ These are the options available in the comp:
 - showMessage : Default (True) : If the pawn is in the player's faction, this makes causes a message to be sent on successful alteration
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-  - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
+  - reverseInheritence : Default (False) : This set does the reverse of what the inheritable node says
   - alwaysRemoveGenes : Default (False) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
   - geneSet : The list of GeneDefs to apply
 - prerequisites : A special item that limits who can use the item
@@ -27,8 +27,8 @@ These are the options available in the comp:
    - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
    - isAnyOfXenotype : List of XenotypeDefs that the pawn must be one of
    - isNoneOfXenotype : List of XenotypeDefs that the pawn must not be one of
-   - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
-   - complexSkillRequirements : A list of special lists that use the SkillDef's defName for the tag, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
+   - skillRequirements : Special list of skills that use the SkillDef's defName  for the name, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - complexSkillRequirements : A list of special lists that use the SkillDef's defName  for the name, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
 
 ---
 

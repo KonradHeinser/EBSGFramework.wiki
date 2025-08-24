@@ -1,4 +1,4 @@
-A DRG equivalent to [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) that can offset any number of DRGs at any given time. Each DRG to link needs its own li within the resourcesPerHour tag:
+A DRG equivalent to [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) that can offset any number of DRGs at any given time. Each DRG to link needs its own li within the resourcesPerHour node:
 
 ```
         <comps>

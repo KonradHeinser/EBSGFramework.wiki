@@ -9,7 +9,7 @@ This thing comp allows you to make usable things alter a pawn's xenotype similar
 
 These are the options available in the comp:
 - hediff : The HediffDef this comp is linked to. It is generally recommended that the hediff be little more than a storage that is dedicated solely to remembering how many are consumed unless you intend to have this alter xenotype based on situation instead of cumulative uses
-- initialSeverity : A special list that uses the XenotypeDef as the tag name, and a range of floats (or just a singular one) as the value. If a pawn has a xenotype on this list, then the first time they use one of the items they will start at a random value in the range (or the singular value) instead of starting at severityChange
+- initialSeverity : A special list that uses the XenotypeDef as the node name, and a range of floats (or just a singular one) as the value. If a pawn has a xenotype on this list, then the first time they use one of the items they will start at a random value in the range (or the singular value) instead of starting at severityChange
    - For example, if you have a series of xenotypes obtained through use of this item at 1, 5, and 9 uses, you can use this to make it so if the pawn is already xenoA, they will start at a severity of 2 instead of 1 (1 to reach the first stage + 1 for first use), and if they are already xenoB they can start at 6 instead of 1 (5 to reach the xeno + 1 for the first use). If you gave xenoB a range of 6~9, then there would be a 25% chance of the first use being the last as it would be treated as though the pawn already had 8 uses + 1 for the first one that the player actually did
 - severityChange : Default (1) : The amount of severity to give/add to the hediff. It is generally recommended that this be the only way the hediff's severity is altered unless you are very sure about what you're doing
 - xenotypes : A special list of items that determines what happens after the hediff's severity is changed
@@ -31,8 +31,8 @@ These are the options available in the comp:
    - hasNoneOfGenes : List of GeneDefs that the pawn must have none of
    - isAnyOfXenotype : List of XenotypeDefs that the pawn must be one of
    - isNoneOfXenotype : List of XenotypeDefs that the pawn must not be one of
-   - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
-   - complexSkillRequirements : A list of special lists that use the SkillDef's defName for the tag, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
+   - skillRequirements : Special list of skills that use the SkillDef's defName  for the name, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - complexSkillRequirements : A list of special lists that use the SkillDef's defName  for the name, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then this condition is considered met
 
 
 - sendMessage : Default (False) : Sends a generic message about the xenotype being applied

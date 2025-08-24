@@ -23,15 +23,15 @@ These are the options available in the extension tied specifically to this class
    - ignoreChanceDuringPostAdd : Default (False) : If checkEvolutionsPostAdd is set to True, then this determines if that initial check will use the chancePerCheck
    - message : The message to send on evolution if the pawn is a colonist, colony slave, or colony prisoner as long as said pawn is on a map or in a caravan. {0} is the short version of the pawn's name, {1} is a capitalized version of the result's label, and {2} is the result's label
    - messageType : Default (NeutralEvent) : The MessageTypeDef to use for message
-   - hasAnyOfHediff : Special list of hediffs that uses the HediffDef's defName for the tag, and a range of severities for the value. The pawn must have at least one of the listed hediffs with severities in the range
-   - hasAllOfHediff : Special list of hediffs that uses the HediffDef's defName for the tag, and a range of severities for the value. The pawn must have all of the listed hediffs with severities in the range
-   - hasNoneOfHediff : Special list of hediffs that uses the HediffDef's defName for the tag, and a range of severities for the value. The pawn must have none of the listed hediffs with severities in the range
+   - hasAnyOfHediff : Special list of hediffs that uses the HediffDef's defName  for the name, and a range of severities for the value. The pawn must have at least one of the listed hediffs with severities in the range
+   - hasAllOfHediff : Special list of hediffs that uses the HediffDef's defName  for the name, and a range of severities for the value. The pawn must have all of the listed hediffs with severities in the range
+   - hasNoneOfHediff : Special list of hediffs that uses the HediffDef's defName  for the name, and a range of severities for the value. The pawn must have none of the listed hediffs with severities in the range
    - hasAnyOfGene : List of GeneDefs that the pawn must have at least one of
    - hasAllOfGene : List of GeneDefs that the pawn must have all of
    - hasNoneOfGene : List of GeneDefs that the pawn must have none of
    - validAges : Range of ages that the evolution apply for. If your goal is solely to remove the gene at a certain age, it is recommended to use [Remove at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) instead
-   - skillRequirements : Special list of skills that use the SkillDef's defName for the tag, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
-   - complexSkillRequirements : A list of special lists that use the SkillDef's defName for the tag, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then the pawn will be considered to have met this condition
+   - skillRequirements : Special list of skills that use the SkillDef's defName  for the name, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
+   - complexSkillRequirements : A list of special lists that use the SkillDef's defName  for the name, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then the pawn will be considered to have met this condition
    - overrideKeep : Default (False) : Causes the main gene to do the reverse the results of keepEvolvingGene when maxEvolutions runs out if this is the last result picked. Mostly intended for use when maxEvolutions is set to 1 as other values can act strangely. If result is left empty, then this doesn't do anything
 
 ---

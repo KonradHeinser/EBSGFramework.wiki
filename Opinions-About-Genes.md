@@ -14,7 +14,7 @@ For the basic portions of the ThoughtDef, you'll need a special worker class, al
         </modExtensions>
 ```
 
-Here are all of the nodes related to this worker. compoundingHatred is the only non-list tag:
+Here are all of the nodes related to this worker. compoundingHatred is the only non-list node:
 - relatedGenes : This is the only required nodes. The list of genes is checked, and if any of the genes are found, then the opinion becomes active
 - nullifyingGenes : If a pawn has one of these genes, then they will not have an opinion of the checked genes, and the thought will always be inactive for them. It is important to note that if a relatedGene is not on this list, then you'll create a gene that loves/hates others with their gene, or any other checked gene
 - requiredGenes : This acts as a reverse to nullifyingGenes. The pawn must have one of these genes to consider looking through the genes of the pawn they are developing an opinion of

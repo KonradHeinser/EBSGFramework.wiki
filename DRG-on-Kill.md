@@ -1,4 +1,4 @@
-A DRG equivalent to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that gives pawns a resource offset whenever they kill something while conditions are met. This allows you to link multiple DRGs with the same hediff, and each one can have its own conditions for when the comp activates for it. Each DRG to link needs its own li within the resourceOffsets tag:
+A DRG equivalent to [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) that gives pawns a resource offset whenever they kill something while conditions are met. This allows you to link multiple DRGs with the same hediff, and each one can have its own conditions for when the comp activates for it. Each DRG to link needs its own li within the resourceOffsets node:
 
 ```
         <comps>

@@ -2,7 +2,7 @@ If you're looking to ingestible resource packs similar to the hemogen pack, you 
 
 ---
 
-This thing comp allows you to designate ThingDefs as items that can be consumed by people with the DRG and grants them a resource offset for each one consumed. Because this is just a thing comp instead of a full thing, I'll be showing all of it in my more normal thing comp explain mod rather than the full explainathon I use for most things added by DRG. The only thing to note is that if you want pawns to treat this like a standard resource pack and automatically consume/deliver it, you will need to add it to the main resource gene's resourcePacks tag.
+This thing comp allows you to designate ThingDefs as items that can be consumed by people with the DRG and grants them a resource offset for each one consumed. Because this is just a thing comp instead of a full thing, I'll be showing all of it in my more normal thing comp explain mod rather than the full explainathon I use for most things added by DRG. The only thing to note is that if you want pawns to treat this like a standard resource pack and automatically consume/deliver it, you will need to add it to the main resource gene's resourcePacks node.
 
 For your basic comp, you'll need something like this:
 
@@ -29,7 +29,7 @@ Each li can contain the following nodes, though only the mainResourceGene and am
  - floatMenuString : Default ( Consume {0}. ) : What the float menu displays when a pawn with the right gene is selected and the item is right clicked
  - consumeHoldOffset : The HoldOffsetSet to use. Similar to ingestHoldOffsetStanding
 
-IMPORTANT NOTE: If there are multiple resource genes attached to the item that the pawn has, other than the mainResourceGene and its amount, only the first match will be used. This means that the first viable resource gene will dictate the ticks used, and for the rest of the nodes the code will sort through the list of items to find any instance where the pawn has the gene and the tag has something in it. For example, if the first gene has all them filled in all of those are used and any other li is ignored. If it has only has the strings filled in, then the code will see if it can find a consume effect, sound and hold offset in a different list.
+IMPORTANT NOTE: If there are multiple resource genes attached to the item that the pawn has, other than the mainResourceGene and its amount, only the first match will be used. This means that the first viable resource gene will dictate the ticks used, and for the rest of the nodes the code will sort through the list of items to find any instance where the pawn has the gene and the node has something in it. For example, if the first gene has all them filled in all of those are used and any other li is ignored. If it has only has the strings filled in, then the code will see if it can find a consume effect, sound and hold offset in a different list.
 
 If that doesn't make sense to you at the moment, just ignore that for now, and if someone reports unexpected sounds or visuals, know that that mess is why.
 

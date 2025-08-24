@@ -68,7 +68,7 @@ If the setting is a Toggle, there are only two options available. The general co
 - active : A patch operation that triggers when the setting is active
 - inactive : A patch operation that triggers when the setting is inactive
 
-If the setting is a Dropdown, everything resides within a single tag similar to how PatchOperationSequence is set up:
+If the setting is a Dropdown, everything resides within a single node similar to how PatchOperationSequence is set up:
 - operations : The list of operations that correspond with the related drop down option in the setting. If the option should do nothing, then all you need to put in that spot is a <li \/>. If you put fewer operations than there are options, than options later in the list will all do nothing
 
 The remaining ones are all ultimately just ways of getting numbers from the player, and all use the same options. There are two ways these numbers can be used:

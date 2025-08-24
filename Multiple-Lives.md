@@ -16,7 +16,7 @@ The revival process itself also has some customization options. Please note that
   - hoursToRevive : Default (0) : Sets a static number of in-game hours it takes to revive. If you want to make a pawn revive instantly, set this to -1
   - randomHoursToRevive : Default (0\~0) : A float range that should select a random value between min~max
 
-If you want to set up something similar to the deathless gene, where the pawn can walk off anything except losing their brain, there is a special tag you can enable
+If you want to set up something similar to the deathless gene, where the pawn can walk off anything except losing their brain, there is a special node you can enable
   - needBrainToRevive : Default (False) : Pawn needs to have head and brain to start reviving
 
 For additional options on conditions for the pawn to revive, you have these options

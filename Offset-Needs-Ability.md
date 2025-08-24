@@ -1,4 +1,4 @@
-This ability comp allows you to manipulate the need levels of pawns. This can use any specific NeedDef, or a completely random one the Rimworld gives it if you don't include the need tag. For your basic comp, you'll need something like this:
+This ability comp allows you to manipulate the need levels of pawns. This can use any specific NeedDef, or a completely random one the Rimworld gives it if you don't include the need node. For your basic comp, you'll need something like this:
 
 ```
         <comps>

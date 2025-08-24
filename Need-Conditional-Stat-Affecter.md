@@ -22,4 +22,4 @@ This gene conditional stat affecter causes stat changes when a pawn's health cap
 ```
 
 - label : A label to override the default. The default is generic, so it is recommended to include this
-- needLevels : Special list of NeedDefs that uses the DefName for the tag, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies
+- needLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value. If only a single number is entered, then any value above that number also qualifies

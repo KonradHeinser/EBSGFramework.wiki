@@ -84,8 +84,8 @@ These nodes can be added to any of the li's in the options:
 
    - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
    - maxWaterDistance : Default (1.9) : How far to look for water
-   - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below. For another thing that uses the same concept, look at the requireOne tag that many MemeDefs use
-     - li : This is the only tag available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
+   - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below. For another thing that uses the same concept, look at the requireOne node that many MemeDefs use
+     - li : This is the only node available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
        - li : Condition to check
          - terrain : The TerrainDef to check for
          - count : Default (1) : How many need to be in the area. If set to 0 or lower, then this will check that none of the terrain is in the area
@@ -139,8 +139,8 @@ This is just a repeat of the stuff in Giving Options Conditions. Scrolling up al
 
    - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
    - maxWaterDistance : Default (1.9) : How far to look for water
-   - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below. For another thing that uses the same concept, look at the requireOne tag that many MemeDefs use
-     - li : This is the only tag available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
+   - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below. For another thing that uses the same concept, look at the requireOne node that many MemeDefs use
+     - li : This is the only node available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
        - li : Condition to check
          - terrain : The TerrainDef to check for
          - count : Default (1) : How many need to be in the area. If set to 0 or lower, then this will check that none of the terrain is in the area

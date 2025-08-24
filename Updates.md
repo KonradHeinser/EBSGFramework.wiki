@@ -60,7 +60,7 @@ This page will record the latest updates to the framework, and what said updates
 - July 10, 2025
   - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) gained initialSeverity, a special list of XenotypeDefs and float ranges that pawns that should be at later stages in the process start that way if they gained the xenotype through other means and have not yet used the item
   - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes) gained complexSkillRequirements
-  - Any comp that uses the [prerequisites tag](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Prerequisites) for its prereqs gained skillRequirements and complexSkillRequirements
+  - Any comp that uses the [prerequisites node](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Prerequisites) for its prereqs gained skillRequirements and complexSkillRequirements
 
 - July 9, 2025
   - See July 7, but this time I remembered the post add check
@@ -105,7 +105,7 @@ This page will record the latest updates to the framework, and what said updates
      - If you opt to not update your current code, I will be posting about the destructive changes on this page for the official 1.6 update as well to ensure the link is still easy to find
    - A large number of other things also had their xml updated, but I was able to update those in a way that will allow existing xml to remain unchanged without causing issues in the future. The related wiki pages have been updated to show these changes
    - [Alter Xenotype on Use by Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use-by-Severity) : A variation of [Alter Xenotype on Use](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-on-Use) with the main aim of making it easier to create an item that alters the user's genes based on how many of the item have been used
-   - Comps that use the prerequisites tag can now check for xenotype in addition to checking for genes and hediffs
+   - Comps that use the prerequisites node can now check for xenotype in addition to checking for genes and hediffs
 
 ---
 
@@ -311,7 +311,7 @@ Note: I got permission from Smartkar to absorb the parts of Athena I find intere
 
  - July 28, 2024
    - Compatibility fix between [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) and the Metamorphosis gene from [Cyanobot's Genes](https://steamcommunity.com/sharedfiles/filedetails/?id=2889844371)
-   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) has a new tag that attempts to stop certain PawnKindDefs from ever generating initial relationships. Covers both familial and non-familial relationships, and doesn't stop future relationships from being created
+   - [EBSG Recorder](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Recorder) has a new node that attempts to stop certain PawnKindDefs from ever generating initial relationships. Covers both familial and non-familial relationships, and doesn't stop future relationships from being created
 
  - July 25, 2024
    - [Thoughts About Water](https://github.com/KonradHeinser/EBSGFramework/wiki/Thoughts-About-Water) now has related hydrophobia mental break stuff

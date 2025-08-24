@@ -47,7 +47,7 @@ Examples of adding items while also checking to make sure nobody before you has 
 
 ## Linked Information
 
-Sometimes the recorder requires two things that are linked together, and in these cases it uses a special list of items with the defName of one thing as the tag, and the defName of its partner as its value:
+Sometimes the recorder requires two things that are linked together, and in these cases it uses a special list of items with the defName of one thing  as the node name and the defName of its partner as its value:
 
 ```
     <Operation Class="PatchOperationAdd">
@@ -62,7 +62,7 @@ Sometimes the recorder requires two things that are linked together, and in thes
 
 ### The Special List
 
-- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef for the tag, and the HistoryEventDef for the value
+- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef  for the name, and the HistoryEventDef for the value
 
 ---
 

@@ -91,7 +91,7 @@ Due to how Rimworld handles jobs, you will also need to make a WorkGiverDef for 
 
 ---
 
-In addition to the class, there is a related comp I made to allow you to make the casket generate energy as long as a pawn is inside. Most of it uses normal power stuff, with the notable exception of two new nodes, and a lack of a compClass tag:
+In addition to the class, there is a related comp I made to allow you to make the casket generate energy as long as a pawn is inside. Most of it uses normal power stuff, with the notable exception of two new nodes, and a lack of a compClass node:
 
 ```
         <comps>

@@ -1,4 +1,4 @@
-This ability comp allows you to create an explosion around the caster with as much customization as possible. Every single option for explosions that could logically be added to a burst ability has been included here as a tag. Before getting into the various customization options, the basic burst will include something like this in the AbilityDef:
+This ability comp allows you to create an explosion around the caster with as much customization as possible. Every single option for explosions that could logically be added to a burst ability has been included here as a node. Before getting into the various customization options, the basic burst will include something like this in the AbilityDef:
 
 ```
     <AbilityDef>
@@ -21,7 +21,7 @@ This ability comp allows you to create an explosion around the caster with as mu
     </AbilityDef>
 ```
 
-All options related to the explosion are placed within the explosion tag, with these as the ones that alter the main function:
+All options related to the explosion are placed within the explosion  node, with these as the ones that alter the main function:
 
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size

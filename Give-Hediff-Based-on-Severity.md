@@ -1,4 +1,4 @@
-This outcome doer allows you to create ingestibles that become stronger or weaker based on the severity of specified hediff(s). It contains all of the normal hediff giving ingestion options, in addition to a bunch of extra ones for altering effects. The main difference though, is that the instead of using a static severity tag, it uses a severityCurve.
+This outcome doer allows you to create ingestibles that become stronger or weaker based on the severity of specified hediff(s). It contains all of the normal hediff giving ingestion options, in addition to a bunch of extra ones for altering effects. The main difference though, is that the instead of using a static severity  node, it uses a severityCurve.
 
 ```
       <outcomeDoers>

@@ -12,7 +12,7 @@ Skill changing gene use a special class that allows you to alter the skill level
 	</modExtensions>
 ```
 
-The first thing to take care of is the skill. If you don't choose a skill to be changed, then the code will randomly pick one for you. This tag accepts all SkillDefs:
+The first thing to take care of is the skill. If you don't choose a skill to be changed, then the code will randomly pick one for you. This node accepts all SkillDefs:
 
 ```
         <modExtensions>
@@ -26,7 +26,7 @@ The first thing to take care of is the skill. If you don't choose a skill to be 
 	</modExtensions>
 ```
 
-Finally we have skills and passions. Skill levels just use a change tag like this, which can either have a singular number or a range (i.e. 2~3) :
+Finally we have skills and passions. Skill levels just use a change node like this, which can either have a singular number or a range (i.e. 2~3) :
 
 ```
         <modExtensions>
@@ -40,7 +40,7 @@ Finally we have skills and passions. Skill levels just use a change tag like thi
 	</modExtensions>
 ```
 
-Passions on the other hand, have two options. You can set the passion statically, or use a passion change tag. To set the passion statically, you need the following nodes:
+Passions on the other hand, have two options. You can set the passion statically, or use a passion change node. To set the passion statically, you need the following nodes:
 
 ```
         <modExtensions>
@@ -55,9 +55,9 @@ Passions on the other hand, have two options. You can set the passion statically
 	</modExtensions>
 ```
 
-setPassion is what tells the code to look for a passion, and the passion tag is what the new passion will be. Vanilla has 3 options for this, None, Minor, and Major. I don't know if modded in passion levels work with this as it depends on whether the modder in question had changed the vanilla Passion things, or created their own. The only way to know for certain is to look through their C# to find where they create their passions.
+setPassion is what tells the code to look for a passion, and the passion node is what the new passion will be. Vanilla has 3 options for this, None, Minor, and Major. I don't know if modded in passion levels work with this as it depends on whether the modder in question had changed the vanilla Passion things, or created their own. The only way to know for certain is to look through their C# to find where they create their passions.
 
-To change the skill's passion dynamically instead of statically (i.e. a +1 makes Minor become Major, and None become Minor), you can use the passionChange tag. The system is set up this way because, in theory, a mod that adds passions would include their passion in the vanilla incrementing list, thus causing a +2 to mean something different in vanilla (always Major) than with the mod (depends on mod). Unfortunately, this incrementing only works upward, so a -1 on a modded passion will always become None, because the code has no way of comparing it to the full list.
+To change the skill's passion dynamically instead of statically (i.e. a +1 makes Minor become Major, and None become Minor), you can use the passionChange node. The system is set up this way because, in theory, a mod that adds passions would include their passion in the vanilla incrementing list, thus causing a +2 to mean something different in vanilla (always Major) than with the mod (depends on mod). Unfortunately, this incrementing only works upward, so a -1 on a modded passion will always become None, because the code has no way of comparing it to the full list.
 
 ```
         <modExtensions>

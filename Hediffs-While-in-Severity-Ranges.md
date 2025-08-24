@@ -11,7 +11,7 @@ This hediff comp adds other hediffs to the pawn while the hediff is at certain s
         </comps>
 ```
 
-hediffsAtSeverities is a list of items that uses the HediffDef for the tag, and the range of severities you want that hediff to apply during for the value. If only a single number is entered, then any severity level above that point qualifies
+hediffsAtSeverities is a list of items that uses the HediffDef  for the name, and the range of severities you want that hediff to apply during for the value. If only a single number is entered, then any severity level above that point qualifies
 
 ---
 

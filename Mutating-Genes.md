@@ -16,7 +16,7 @@ These are all the options within the extension:
  - mutationGeneSets : This is the list that contains items that determine what the gene will do when the timer runs out
    - geneSet : The list of genes. To make this gene act as a True mutation, this gene should be included in the set where nothing changes so that removeGenesFromOtherLists or alwaysRemoveGenes will remove it later if a different set is chosen
    - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-   - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
+   - reverseInheritence : Default (False) : This set does the reverse of what the inheritable node says
    - alwaysRemoveGenes : Default (False) : If True, the geneSet will be removed even if removeGenesFromOtherLists is False
 
 ---

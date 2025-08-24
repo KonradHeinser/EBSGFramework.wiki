@@ -33,7 +33,7 @@ For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser
 
 ---
 
-This example creates a variation of the kill thirst gene that accepts any kill to satisfy the need. The need will display the small tick marks at the 30% and the 60% thresholds. Because it just uses the default increasePerKill it technically doesn't need to have that tag at all, it's just there to provide a more thorough example of what it would look like:
+This example creates a variation of the kill thirst gene that accepts any kill to satisfy the need. The need will display the small tick marks at the 30% and the 60% thresholds. Because it just uses the default increasePerKill it technically doesn't need to have that node at all, it's just there to provide a more thorough example of what it would look like:
 
 
 ```

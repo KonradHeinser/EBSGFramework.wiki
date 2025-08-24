@@ -7,7 +7,7 @@ This ability comp allows you to change the amount of experience a pawn has in va
         </comps>
 ```
 
-This comp gives three special lists that you can use to increase skills. They use the SkillDef for the tag, and the value inside for the experience. For random skills, use Random instead. For examples of how these look in the comp, check the abilities at the bottom of this page
+This comp gives three special lists that you can use to increase skills. They use the SkillDef  for the name, and the value inside for the experience. For random skills, use Random instead. For examples of how these look in the comp, check the abilities at the bottom of this page
   - skillsToGiveXP : This is the list applied to both, or just the caster if the target is the caster
   - casterskillsToGiveXP : This list is always applied to the caster
   - targetSkillsToGiveXP : This list is always applied to the target, even if the target is the caster

@@ -15,7 +15,7 @@ These are the options available in the comp:
 - showMessage : Default (False) : If the pawn is in the player's faction, this makes causes a message to be sent on successful alteration
 - geneSets : Special list of items that determines the random options available
   - weightOfGeneSet : Default (1) : Alters how likely it is that this item will be chosen using a weighted average
-  - reverseInheritence : Default (False) : This set does the reverse of what the inheritable tag says
+  - reverseInheritence : Default (False) : This set does the reverse of what the inheritable node says
   - alwaysRemoveGenes : Default (False) : If true, the geneSet will be removed even if removeGenesFromOtherLists is false
   - geneSet : The list of GeneDefs to apply
 

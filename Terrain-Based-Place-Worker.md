@@ -16,7 +16,7 @@ All of these nodes can be used in the comp to set up the conditions:
    - nearbyWaterTilesNeeded : Default (0) : Creates requirement that there be water nearby for this option to be valid. If set to -1, it requires that there be no water within the specified range
    - maxWaterDistance : Default (1.9) : How far to look for water
    - nearbyTerrainsNeeded : An li of li's that requires one of each sub-li be met for the option to be valid. For an example of this headache generator, I've added a mini example below that requires the building be placed next to a water source that isn't an ocean, and must be on or next to soil, rich soil, or sand
-     - li : This is the only tag available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
+     - li : This is the only node available directly within nearbyTerrainsNeeded. Each li at this level is a separate set of conditions that must be met
        - li : Condition to check
          - terrain : The TerrainDef to check for
          - count : Default (1) : How many need to be in the area. If set to 0 or lower, then this will check that none of the terrain is in the area

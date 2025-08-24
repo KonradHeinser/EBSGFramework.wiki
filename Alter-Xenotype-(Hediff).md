@@ -11,7 +11,7 @@ This hediff comp alters the xenotype of the pawn when the hediff is within the s
 ```
 
 These are the options available in the comp:
-- xenotypes : A weighted list that uses xenotype defNames as the tag, and the weight as the value
+- xenotypes : A weighted list that uses xenotype defNames as the node name and the weight as the value
 - severities : Default (0~999) : The severity range the hediff needs to be in for the hediff to activate
 - filth : A ThingDef to create around the pawn when the comp triggers
 - filthCount : Default (4-7) : How many of the filth to create, assuming one is listed

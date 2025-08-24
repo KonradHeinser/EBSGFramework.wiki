@@ -72,7 +72,7 @@ The label is required if you don't have a chemical because there's no reliable w
 	</modExtensions>
 ```
 
-To specify what to consume, you get two lists, validThings and validCategories. You also have a checkIngredients (default False) tag that will have the code check the ingredients of an item to satisfy the need:
+To specify what to consume, you get two lists, validThings and validCategories. You also have a checkIngredients (default False) node that will have the code check the ingredients of an item to satisfy the need:
 
 ```
 <!--checkIngredients will increase performance usage with more map items, especially with categories-->

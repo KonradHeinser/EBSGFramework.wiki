@@ -8,8 +8,8 @@ This mod extension can be added to WeaponTraitDefs to increase the variety of th
 ```
 
 These are the options currently available in the extension:
-- [extraMeleeDamages](https://github.com/KonradHeinser/EBSGFramework/wiki/Extra-Melee-Damages) : As far as I can tell, the extraDamages that traits like EMP Rounds use don't apply to melee attacks, so this can be used to apply a similar effect as that tag for melee attacks specifically
-- [meleeDamageDefOverride](https://github.com/KonradHeinser/EBSGFramework/wiki/Melee-Damage-Def-Override) : As far as I can tell, the damageDefOverride that traits like Incendiary Rounds use don't apply to melee attacks, so this can be used to apply a similar effect as that tag for melee attacks specifically
+- [extraMeleeDamages](https://github.com/KonradHeinser/EBSGFramework/wiki/Extra-Melee-Damages) : As far as I can tell, the extraDamages that traits like EMP Rounds use don't apply to melee attacks, so this can be used to apply a similar effect as that node for melee attacks specifically
+- [meleeDamageDefOverride](https://github.com/KonradHeinser/EBSGFramework/wiki/Melee-Damage-Def-Override) : As far as I can tell, the damageDefOverride that traits like Incendiary Rounds use don't apply to melee attacks, so this can be used to apply a similar effect as that node for melee attacks specifically
 - [projectileOverride](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Override) : Completely replaces the ThingDef that the weapon shoots for this one. CE may not like this due to their ammo system, but I don't use CE so I can neither verify nor rectify the situation
 
 

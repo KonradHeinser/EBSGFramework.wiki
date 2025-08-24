@@ -8,7 +8,7 @@ This ingestion outcome doer allows you to make ingestibles that alter a pawn's x
 ```
 
 These are the options available in the outcome doer:
-- xenotypes : A weighted list that uses xenotype defNames as the tag, and the weight as the value
+- xenotypes : A weighted list that uses xenotype defNames  as the node name and the weight as the value
 - filth : A ThingDef to create around the pawn when the comp triggers
 - filthCount : Default (4-7) : How many of the filth to create, if filth is used
 - setXenotype : Default (True) : While true, most old genes are removed, with the only exceptions being hair and skin color endogenes. When false, only genes that are incompatible with genes from the new xenotype are removed, creating a type of hybrid that still uses the new xenotype's name
