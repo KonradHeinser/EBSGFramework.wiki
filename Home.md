@@ -67,8 +67,6 @@ If only a few specific things rely on this framework (i.e. a couple defs or some
 
 ## Credits / Acknowledgments
 
-[Sovereign](https://steamcommunity.com/id/Sovereign484854/myworkshopfiles/?appid=294100) helped come up with some of the ideas in the mod, and, more importantly, has helped me with art stuff to compensate for my complete inability to do art stuff
-
 [Elseud](https://steamcommunity.com/profiles/76561199377833097/myworkshopfiles/) made the preview and mod icon
 
 [Aelanna](https://steamcommunity.com/id/aelanna/myworkshopfiles/?appid=294100) and [Steve](https://steamcommunity.com/profiles/76561198050761947/myworkshopfiles/?appid=294100) helped answer a lot of my dumb and weird and weirdly dumb questions so I could figure out how to make some of this code actually function instead of blowing up Rimworld
