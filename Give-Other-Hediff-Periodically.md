@@ -10,7 +10,8 @@ This hediff comp can create, or attempt to create, another hediff on a regular i
 These are the options available in the comp:
 - hediff : The HediffDef to apply
 - interval : Default (2500) : How many ticks there should be between attempts
-- severity : Default (1) : The amount of severity to give/add to the applied hediff
+- severity : Default (1) : The amount of severity to give/add to the applied hediff. Can be given a range instead to introduce randomness
+- severityCondition : Default (None) : Restricts when severity is considered valid. The options are Positive and Negative, and in the event that an invalid number is picked (i.e. -0.5 when severityCondition is Positive), the hediff severity will not change. If severity is a single number instead of a range, there is no reason to set this
 - multiplySeverityByParentSeverity : Default (False) : Multiplies severity by the severity of the hediff this is attached to
 - onlyIfNew : Default (False) : If set to True, then severity will only be used for new hediffs. Existing hediffs are unaffected
 - bodyParts : The body parts to attach the hediff to. Each part is treated as a separate entity by onlyIfNew
