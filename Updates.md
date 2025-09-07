@@ -14,6 +14,9 @@ This page will record the latest updates to the framework, and what said updates
 - August 26, 2025
   - Expanded the failsafe set up for [the season conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Season-Conditional-Stat-Affecter) so it will hopefully be able to handle the weirder issues
 
+- August 21, 2025
+  - Stopped the [Weapon Trait Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Weapon-Trait-Extension) from randomly yelling when it can't find Odyssey or Royalty
+
 - August 18, 2025
   - Fix bug where reduceDamagePostDestroy wouldn't properly reduce damage for [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) and [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment)
 
