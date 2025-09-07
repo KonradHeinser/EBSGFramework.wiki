@@ -168,7 +168,7 @@ This page will record the latest updates to the framework, and what said updates
 
  - February 11, 2025
    - [EBSG Render Nodes](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body#head-attachment-render-node) gained hiddenByLayers, relatedBodyPartGroups, and apparelExceptions, which hides the attachment when certain apparel is covering certain layers
-   - [Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats) is temporarily disabled until I find a way to minimize its performance impact better
+   - [Healthiness](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats) is removed due to performance issues I can't solve
 
  - February 7, 2025
    - [Mechanitor Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Mechanitor-Stats) : Various stats a mechanitor has that alter the stats of their mechanoids
