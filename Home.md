@@ -58,7 +58,7 @@ In loadAfter: `<li>EBSG.Framework</li>`
 
 If you have entire defs or patches that are only active with this mod enabled, add this to your LoadFolders.xml, and make the relevant folders :
 
- ```<li IfModActive="EBSG.Framework">1.5/Mods/EBSGFramework</li>```
+ ```<li IfModActive="EBSG.Framework">1.6/Mods/EBSGFramework</li>```
 
 If only a few specific things rely on this framework (i.e. a couple defs or some comps) add this in the node : `MayRequire="EBSG.Framework"`
 
