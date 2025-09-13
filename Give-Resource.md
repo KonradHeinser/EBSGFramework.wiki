@@ -1,4 +1,8 @@
-This comp is a variation of the cost comp mentioned in [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities) that alters the resource levels of the target instead of the caster:
+This should not be confused with [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities), which alters the resource levels of the caster
+
+---
+
+This comp alters the resource levels of the target, with the base of the comp looking like so:
 
 ```
         <comps>
