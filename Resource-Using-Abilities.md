@@ -1,3 +1,7 @@
+This should not be confused with [Give Resource](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Resource), which alters the resource levels of the target
+
+---
+
 These act the same as hemogen cost abilities, they just use a different class and need to be told the main gene's defName.
 
 ```
