@@ -55,7 +55,8 @@ Extra example of the Radiation resource in Superhero Genes gaining a resource bu
             </li>
         </comps>
     </AbilityDef>
-
+```
+```
     <AbilityDef>
         <defName>RadiationGenerator</defName>
         <label>radiation generator</label>
