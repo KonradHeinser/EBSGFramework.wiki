@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- September 13, 2025
+  - [Give Resource](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Resource) : DRG ability comp that offsets the resource levels of the target
+  - Cleaned up the code of [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities) some. I imagine it won't have any actual in-game impacts
+
 - September 7, 2025
   - Fixed bug where low [Gestation Speed](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#misc-stats) wasn't being recognized consistently
 
