@@ -8,7 +8,7 @@ This hediff comp changes the pawn's name to be the color specified in the comp. 
         </comps>
 ```
 
-Note: If multiple hediffs with this comp are added, the last hediff added will take precedence, though saving and loading may sometimes change what the game considers the "last hediff" in some cases. The color should remain consistent after that if it does change, though it ultimately ends up depending on what kind of nonsense happens to the hediff list in between
+Note: If multiple hediffs with this comp are added, the last hediff added will take precedence, though saving and loading may sometimes change what the game considers the "last hediff" in some rare cases. The color should remain consistent after that if it does change, though it ultimately ends up depending on what kind of nonsense happens to the hediff list in between
 
 ---
 
