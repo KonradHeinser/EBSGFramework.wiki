@@ -71,6 +71,8 @@
 - [Aging Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Aging-Hediff)
 - [Alter Xenotype (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Hediff))
 - [Attach Mote](https://github.com/KonradHeinser/EBSGFramework/wiki/Attach-Mote)
+- [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) : Ability comp that changes the target pawn's faction
+- [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Ability comp that changes the target pawn's ideology
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff))
 - [Create Other Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Other-Hediffs)
 - [Damage on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-on-Removal)
@@ -91,6 +93,7 @@
 - [Make Hediff Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage)
 - [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
 - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives)
+- [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Hediff comp that changes the color of a pawn's name, similar to how mental breaks change name color
 - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities)
 - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts)
 - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack)
@@ -101,7 +104,10 @@
 - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff)
 - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
 - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal)
+- [Temporary Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Faction) : Hediff comp that usually changes the pawn's faction until the hediff is removed
 - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes)
+- [Temporary Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Ideology) : Hediff comp that usually changes the pawn's ideology until the hediff is removed
+- [Temporary Relation](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Relation) : Hediff comp that adds a relation to the pawn and/or the hediff's target until the hediff is removed
 - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override)
 - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration)
 - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
