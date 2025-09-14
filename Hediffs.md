@@ -22,6 +22,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Make Hediff Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage)
 - [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) : Hediff stuff that allows you to make hediffs that can be installed and uninstalled with items
 - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Hediff comp that allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
+- [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Hediff comp that changes the color of a pawn's name, similar to how mental breaks change name color
 - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) : Hediff comp that removes the hediff when the severity is over a specified value or within the specified range(s)
 - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) : Removes or damages specific parts
 - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack) : Change the hediff's severity every time the pawn attacks based on the criteria set
@@ -32,7 +33,10 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Skill Change Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) : Change the pawn's skills for the duration of the hediff similar to how [Skill Changing Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) changes skills
 - [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) : Hediff comp that spawns humanlikes at certain intervals, on removal, and/or on death. Includes option for starting development stage, and min/max severity
 - [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal) : Hediff comp that spawns pawns when it's removed
+- [Temporary Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Faction) : Hediff comp that usually changes the pawn's faction until the hediff is removed
 - [Temporary Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Genes) : Adds genes temporarily based on the severity. Multiple gene sets can be made to cause the hediff to give genes based on various situations
+- [Temporary Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Ideology) : Hediff comp that usually changes the pawn's ideology until the hediff is removed
+- [Temporary Relation](https://github.com/KonradHeinser/EBSGFramework/wiki/Temporary-Relation) : Hediff comp that adds a relation to the pawn and/or the hediff's target until the hediff is removed
 - [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) : Set how much a specific terrain type costs to a pawn, or set a universal one that applies to all terrains not included. Only the first applicable hediff applies to the pawn, but specific terrain overrides can be locked behind things like hediffs
 - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) : Gives injury repair/part regrowth based on hediff severity
 - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) : Create hediffs that cause explosions when the pawn dies, is damaged, or damages something. All types use the same options, so they are all on the same page
