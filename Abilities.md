@@ -7,6 +7,8 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) : Ability that acts like bloodfeed, but doesn't require you add a bloodfeeder mark to the target
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Create explosions at a location with the ability to customize every viable option available to explosions
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : Create explosions around the caster with the ability to customize every viable option available to explosions
+- [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) : Ability comp that changes the target pawn's faction
+- [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Ability comp that changes the target pawn's ideology
 - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather) : Immediately change the weather to the new one you specify
 - [Charge Battery](https://github.com/KonradHeinser/EBSGFramework/wiki/Charge-Battery) : Charge or drain a battery's level
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) : Create things with a pattern system similar to vanilla's raise wall ability
