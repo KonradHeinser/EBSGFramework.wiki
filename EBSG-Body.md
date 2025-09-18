@@ -205,7 +205,7 @@ This example causes pawns to have ears on their head that change based on age
 
 ### Body Attachment Render Node
 
-This should have all the same options as the head variant, the only difference is the worker and node class:
+This should have all the same options as the Head Attachment Render Node, the only difference is the worker and node class:
 
 ```
         <li Class="EBSGFramework.PawnRenderNodeProperties_EBSG">
