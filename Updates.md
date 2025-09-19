@@ -2,6 +2,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- September 19, 2025
+  - [Flip Gender Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Flip-Gender-Periodically) : Causes gender to periodically flip between male and female
+  - [Gender by Age Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Hediff) : Hediff version of [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes)
+  - [Dead pawns should explode](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) properly now
+
 - September 13, 2025
   - [Give Resource](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Resource) : DRG ability comp that offsets the resource levels of the target
   - Cleaned up the code of [Resource Using Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Using-Abilities) some. I can't imagine it'll have any actual in-game impacts
