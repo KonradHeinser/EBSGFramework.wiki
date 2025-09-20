@@ -17,6 +17,7 @@
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items)
 - [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
 - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage)
+- [Destroy Corpse](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Corpse)
 - [Destroy Filth](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Filth)
 - [Destroy Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Items)
 - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile)
