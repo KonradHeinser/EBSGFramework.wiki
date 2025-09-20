@@ -2,9 +2,12 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- September 20, 2025
+  - [Destroy Corpse](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Corpse) : Ability comp that destroys a corpse and has some options for making the destruction fancier and/or more useful for the player
+
 - September 19, 2025
   - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) : Simplistic ability comp that just deals damage
-  - [Flip Gender Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Flip-Gender-Periodically) : Causes gender to periodically flip between male and female
+  - [Flip Gender Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Flip-Gender-Periodically) : Hediff comp that causes gender to periodically flip between male and female
   - [Gender by Age Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Hediff) : Hediff version of [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes)
   - [Dead pawns should explode](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) properly now
 
