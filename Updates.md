@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - September 20, 2025
   - [Destroy Corpse](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Corpse) : Ability comp that destroys a corpse and has some options for making the destruction fancier and/or more useful for the player
+  - Reworked the code for [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) a little bit. In theory this shouldn't have any actual impact for users since it was just simiplification
 
 - September 19, 2025
   - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) : Simplistic ability comp that just deals damage
