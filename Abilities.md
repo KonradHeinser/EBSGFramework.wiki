@@ -13,6 +13,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Charge Battery](https://github.com/KonradHeinser/EBSGFramework/wiki/Charge-Battery) : Charge or drain a battery's level
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items) : Create things with a pattern system similar to vanilla's raise wall ability
 - [Create Linked Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs) : Adds a hediff to the target, and/or a hediff on the caster. If one of them dies, the hediff on the other automatically goes away
+- [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) : Simplistic ability comp that just deals damage
 - [Destroy Filth](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Filth) : Destroy filth or decrease the thickness
 - [Destroy Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Items) : Destroy items on or around the target based on the list given
 - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
