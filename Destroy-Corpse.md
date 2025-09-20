@@ -20,6 +20,8 @@ These are the options available in the comp:
 - count : A static amount of the thingToMake to create. If the thing isn't something that comes in stacks, this should be set to 1. If a specific number should always be made, this should be set to that number. This overrides bodySizeFactor
 - stuff : A ThingDef to use as stuffing for the thingToMake. If this is left empty and a stuffing is expected, it will first try to use the target's leatherDef if the thingToMake can be leathery, otherwise it will try to use the defaultStuff
 
+These options give stuff to the caster:
+
 - hemogenGain : Default (0) : Due to how hemogen is coded, these values should be 1% what you desire. For example, if you want to gain 10 hemogen, put 0.1
 - mustBeHemogenic : Default (False) : Requires the pawn be hemogenic to cast the ability. If this is left as False then hemogenGain will be ignored even if it's not 0
 - useHemogenGainFactor : Default (True) : Makes the hemogenGain get multiplied by the gain factor stat
