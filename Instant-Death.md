@@ -1,4 +1,4 @@
-This ability comp causes the target to die instantly, and contains a couple customization options for the exact effects. The basic comp looks something like this:
+This ability comp causes the target to die instantly, and contains a couple customization options for the exact effects:
 
 ```
         <comps>
