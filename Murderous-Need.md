@@ -11,6 +11,7 @@ This need class allows you to create a customizable version of kill thirst that 
 
 These are the options available within the extension:
  - fallPerDay : Default (0.0333) : Amount to reduce per day. Defaults to 3.33%
+- fallStat : Stat to multiply the fallPerDay by
  - minAgeForNeed : Default (13) : Minimum age for the need to be active
  - maxAgeForNeed : Default (9999) : Maximum age for the need to be active
  - increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
@@ -18,6 +19,10 @@ These are the options available within the extension:
  - increasePerRangedKill : Default (1) : Increase when the pawn kills any valid target with a ranged weapon
  - thresholdPercentages : Default ([0.3]) : A list of percentages to place a small marker at
  - displayLowAlert : Default (False) : If false and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
+ - hediffWhenEmpty : Hediff to apply if the need hits or remains at 0. This doesn't technically need to be added if the only effect is supposed to be mood based
+ - initialSeverity : Default (0.001) : Severity to apply when the hediff is first added
+ - risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
+ - fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
 
 Conditionals
 
