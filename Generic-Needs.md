@@ -1,4 +1,4 @@
-This need class allows you to make basic needs that allow you to choose what stat affects the fall rate, if any, and what hediff to apply if the need goes to 0. The NeedDef needs to point to the special EBSG needClass, and the fall rate must be specified in the NeedDef itself rather than the extension. Any extra customization requires the EBSGExtension get added to the NeedDef. For an easy to copy code of all of that:
+This need class allows you to make basic needs that allow you to choose what stat affects the fall rate, if any, and what hediff to apply if the need goes to 0. The NeedDef needs to point to the special EBSG needClass, and the fall rate must be specified in the NeedDef itself rather than the extension:
 
 ```
         <needClass>EBSGFramework.Need_GenericNeed</needClass>
