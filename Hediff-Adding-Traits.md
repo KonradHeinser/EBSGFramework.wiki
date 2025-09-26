@@ -1,4 +1,4 @@
-Similar to the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) gene class, the EBSGExtension can be attached to a TraitDef to have it try to add hediffs post-add. If the trait in question is intended to be added via genes, it is strongly recommended you stick to the Hediff Adder because it tends to have fewer weird situations where stuff breaks:
+Similar to the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) gene class, the EBSGExtension can be attached to a TraitDef to have it try to add hediffs post-add. If the trait in question is intended to be added via genes, it is strongly recommended you stick to the Hediff Adder because it tends to have fewer weird situations where stuff breaks. I've made this as stable as I can, but there are some rare situations where hediffs may not be added/removed properly when the trait is added/removed:
 
 ```
         <modExtensions>
