@@ -1,7 +1,6 @@
 Similar to the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) gene class, the EBSGExtension can be attached to a TraitDef to have it try to add hediffs post-add. If the trait in question is intended to be added via genes, it is strongly recommended you stick to the Hediff Adder because it tends to have fewer weird situations where stuff breaks:
 
-```
-
+``
         <modExtensions>
 	    <li Class="EBSGFramework.EBSGExtension">
                 <hediffsToApply>
