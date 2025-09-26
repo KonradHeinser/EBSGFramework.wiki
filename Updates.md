@@ -4,6 +4,8 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2025
   - Reworked the [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) code to inherit from [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) so all of the things from Generic Needs is available in Murderous Needs without risk of things interacting weirdly and updating the code will be easier in the future
+    - Related to the rework, [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) gains ageRangeForNeed to allow for restricting by age
+    - [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) also gains ageRangeForNeed, and in 1.7 the min/max age for need nodes will be removed. Unrelated, Murderous need also gains targetParams, which will replace the current allowType toggles the extension uses so it's more flexible and easier to update in future Rimworld versions. Both of these changes can be implemented any point between the release of this and 1.7 without issue
   - Reworked the Skill Changing [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) and [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) code to be a bit more efficient. The xml side is untouched
 
 - September 20, 2025
