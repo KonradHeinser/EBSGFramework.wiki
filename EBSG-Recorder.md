@@ -42,39 +42,3 @@ Examples of adding items while also checking to make sure nobody before you has 
         </nomatch>
     </Operation>
 ```
-
----
-
-## Linked Information
-
-Sometimes the recorder requires two things that are linked together, and in these cases it uses a special list of items with the defName of one thing  as the node name and the defName of its partner as its value:
-
-```
-    <Operation Class="PatchOperationAdd">
-        <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/InsertListHere</xpath>
-        <value>
-            <defNameA>defNameB</defNameA>
-        </value>
-    </Operation>
-```
-
----
-
-### The Special List
-
-- geneEvents : Connects genes to specific events that usually need a hard-coding to connect. Uses the GeneDef  for the name, and the HistoryEventDef for the value
-
----
-
-### Example for List of Items
-
-If the bloodfeeder propagation event used this framework instead of hard coding, it would be added like this:
-
-```
-    <Operation Class="PatchOperationAdd">
-        <xpath>Defs/EBSGFramework.EBSGRecorder[defName="EBSG_Recorder"]/geneEvents</xpath>
-        <value>
-            <Bloodfeeder>PropagateBloodfeederGene</Bloodfeeder>
-        </value>
-    </Operation>
-```
