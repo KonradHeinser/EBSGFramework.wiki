@@ -97,7 +97,7 @@ Examples from EBSG - Passion Genes. The first gene just removes all passion in S
                     </li>
                 </skillChanges>
             </li>
-	</modExtensions>
+        </modExtensions>
     </GeneDef>
 
     <GeneDef>
@@ -120,6 +120,6 @@ Examples from EBSG - Passion Genes. The first gene just removes all passion in S
                     </li>
                 </skillChanges>
             </li>
-	</modExtensions>
+        </modExtensions>
     </GeneDef>
 ```
