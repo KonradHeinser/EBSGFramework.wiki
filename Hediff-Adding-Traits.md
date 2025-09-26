@@ -2,13 +2,13 @@ Similar to the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wik
 
 ```
         <modExtensions>
-	    <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGExtension">
                 <hediffsToApply>
                     <li>
                     </li>
                 </hediffsToApply>
-	    </li>
-	</modExtensions>
+            </li>
+        </modExtensions>
 ```
 
 hediffsToApply is a special list of items that has the following options available to it:
