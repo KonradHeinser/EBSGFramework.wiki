@@ -12,14 +12,14 @@ This need class allows you to make basic needs that allow you to choose what sta
 
 These are the nodes available with the extension:
 
- - fallStat : Stat to multiply the fallPerDay by
- - hediffWhenEmpty : Hediff to apply if the need hits or remains at 0. This doesn't technically need to be added if the only effect is supposed to be mood based
- - initialSeverity : Default (0.001) : Severity to apply when the hediff is first added
- - risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
- - fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
- - thresholdPercentages : Default ( [0.3] ) : A list of percentages to place a small marker at
- - displayLowAlert : Default (False) : If true and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
-
+- fallStat : Stat to multiply the fallPerDay by
+- hediffWhenEmpty : Hediff to apply if the need hits or remains at 0. This doesn't technically need to be added if the only effect is supposed to be mood based
+- initialSeverity : Default (0.001) : Severity to apply when the hediff is first added
+- risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
+- fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
+- thresholdPercentages : Default ( [0.3] ) : A list of percentages to place a small marker at
+- displayLowAlert : Default (False) : If true and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
+- ageRange : Range of ages that this need is restricted to, end exclusive, (i.e. 16~30 causes the need to only be active for pawns between 16 and 29 years old). If a single value is put in, any age at or above that value activates the need
 
 For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts).
 
