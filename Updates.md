@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2025
+  - Reworked the [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) code to inherit from [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) so all of the things from Generic Needs is available in Murderous Needs without risk of things interacting weirdly and updating the code will be easier in the future
+  - Reworked the Skill Changing [Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Changing-Genes) and [Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Skill-Change-Hediff) code to be a bit more efficient. The xml side is untouched
+
 - September 20, 2025
   - [Destroy Corpse](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Corpse) : Ability comp that destroys a corpse and has some options for making the destruction fancier and/or more useful for the player
   - [Murderous Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) gained fallStat and the hediff stuff from [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs)
