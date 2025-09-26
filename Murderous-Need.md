@@ -9,32 +9,13 @@ This need class allows you to create a customizable version of kill thirst that 
         </modExtensions>
 ```
 
+See [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) for all the basic need stuff which this can use. This page only covers the murder side of things. It is important to note that if you're using stuff in this extension, you'll need to add `<ageRange>13</ageRange>` to ensure the pawn is capable of murder. The 13 can be a higher number, but probably shouldn't be lower
+
 These are the options available within the extension:
- - fallPerDay : Default (0.0333) : Amount to reduce per day. Defaults to 3.33%
-- fallStat : Stat to multiply the fallPerDay by
- - minAgeForNeed : Default (13) : Minimum age for the need to be active
- - maxAgeForNeed : Default (9999) : Maximum age for the need to be active
- - increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
- - increasePerMeleeKill : Default (0) : Increase when the pawn kills any valid target with a melee weapon or body part
- - increasePerRangedKill : Default (1) : Increase when the pawn kills any valid target with a ranged weapon
- - thresholdPercentages : Default ([0.3]) : A list of percentages to place a small marker at
- - displayLowAlert : Default (False) : If false and there is at least one item in the thresholdPercentages list, this will make an alert while the need is below the first point in the list
- - hediffWhenEmpty : Hediff to apply if the need hits or remains at 0. This doesn't technically need to be added if the only effect is supposed to be mood based
- - initialSeverity : Default (0.001) : Severity to apply when the hediff is first added
- - risePerDayWhenEmpty : Default (0.2) : Severity added to the hediff over the span of each day that the need is empty
- - fallPerDayWhenNotEmpty : Default (0.1) : Severity removed from the hediff over the span of each day that the need is not empty
-
-Conditionals
-
- - allowHumanoids : Default (True) : Killing humanoids satisfies the need
- - allowMechanoids : Default (True) : Killing mechanoids satisfies the need
- - allowDryads : Default (True) : Killing dryads satisfies the need. This is separate from animals
- - allowInsects : Default (True) : Killing insects satisfies the need. This is separate from animals
- - allowAnimals : Default (True) : Killing animals satisfies the need
- - allowEntities : Default (True) : Killing entities satisfies the need
-
-
-For a related need thought, see [Need Thoughts](https://github.com/KonradHeinser/EBSGFramework/wiki/Need-Thoughts).
+- increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
+- increasePerMeleeKill : Default (0) : Increase when the pawn kills any valid target with a melee weapon or body part
+- increasePerRangedKill : Default (1) : Increase when the pawn kills any valid target with a ranged weapon
+- targetParams : The same targeting parameters you can find in things like abilities which restricts what counts as valid targets for need increase on kill
 
 ---
 
