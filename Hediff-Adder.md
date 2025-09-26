@@ -66,7 +66,7 @@ This example adds a damaged kidney hediff, which causes one of the pawn's [kidne
                     </li>
                 </hediffsToApply>
             </li>
-	</modExtensions>
+        </modExtensions>
     </GeneDef>
 
     <HediffDef>
