@@ -14,7 +14,7 @@ See [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-
 These are the options available within the extension:
 - increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
 - increasePerMeleeKill : Default (0) : Increase when the pawn kills any valid target with a melee weapon or body part
-- increasePerRangedKill : Default (1) : Increase when the pawn kills any valid target with a ranged weapon
+- increasePerRangedKill : Default (0) : Increase when the pawn kills any valid target with a ranged weapon
 - targetParams : The same targeting parameters you can find in things like abilities which restricts what counts as valid targets for need increase on kill
 
 ---
