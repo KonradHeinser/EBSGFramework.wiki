@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2025 : Fixing old mistakes
+- September 27, 2025 : Fixing old mistakes
   - XML BREAKING STUFF : [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) is updating the fallPerDay stuff to be less insane by using the fall stuff in the NeedDef. If you're using fallPerDay inside the extension, move it to the main part of the def, otherwise add `<fallPerDay>0.0333</fallPerDay>` to the main part of NeedDef
   - [Propagation Events](https://github.com/KonradHeinser/EBSGFramework/wiki/Propagate-Event) are moving out of the recorder and into the extension. Your xml can be updated any time between the release of this update and 1.7 releasing
   - Reworked the [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) code to inherit from [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) so all of the things from Generic Needs is available in Murderous Needs without risk of things interacting weirdly and updating the code will be easier in the future
