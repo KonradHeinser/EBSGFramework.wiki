@@ -187,7 +187,7 @@ Second, this is a list of some of the vanilla conditionals that may be useful. T
  - ThinkNode_ConditionalHasHediff : Checks if the pawn has the hediff
    - hediff : The HediffDef in question. Must be filled out with a HediffDef because there is no default
    - severityRange : Default (0) : Range of minimum float values for severity. If not filled in, severity doesn't matter. If filled in, picks a random number in the range to see if the hediff severity is higher
- - ThinkNode_ConditionalAbilityCastLastTick : Ticks since the ability was last cast. Mostly useful for stopping the checks the subNodes do when the ability is on cooldown, or for stopping an ability with charges from expending all of them in quick succession
+ - ThinkNode_ConditionalAbilityCastLastTick : Ticks since the ability was last cast. This always returns false when the pawn has never cast the ability, so it's mostly useful for creating chains of ability casting
    - ability : The AbilityDef in question. Must be filled out with an AbilityDef because there is no default
    - minTicksAgo : Default (0) : Does as it promises. Usually set to the cooldown of the ability, but can be any integer
    - maxTicksAgo : Only really useful if the ability is intended to be used in quick succession with itself or another ability
@@ -241,6 +241,10 @@ And finally, this framework adds a bunch of new conditionals that you can use th
    - autoSearch : Default (True) : If the pawn is not currently targeting something, this will cause the pawn to look at the closest viable pawn
 - EBSGFramework.ThinkNode_ConditionalNearbyCover : Checks the cover around the pawn to see if the total cover score is equal to or greater than the value you set. If you aren't sure what value to set, I recommend adding a [record passage](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#record-passage) inside of your condition to see when it does and does not succeed
   - cover : Default (4) : The minimum score to pass
+- EBSGFramework.ThinkNode_ConditionalAbilityCastLastTickOrNever : Ticks since the ability was last cast. This always returns true when the pawn has never cast the ability, so it's mostly useful for having an isolated ability checking itself before casting to avoid using all of its charges
+   - ability : The AbilityDef in question. Must be filled out with an AbilityDef because there is no default
+   - minTicksAgo : Default (0) : Does as it promises. Usually set to the cooldown of the ability, but can be any integer
+   - maxTicksAgo : Only really useful if the ability is intended to be used in quick succession with itself or another ability
 
 ---
 
