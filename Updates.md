@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- October 7, 2025
+  - [ThinkNode_ConditionalAbilityCastLastTickOrNever](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#think-node-conditionals) : A new node to add to ThinkTreeDefs that acts similar to ThinkNode_ConditionalAbilityCastLastTick, but if the ability has never been cast it returns True instead of False. The vanilla one is intended for chaining abilities together in the think tree, while this one is for abilities with charges or low cooldowns that shouldn't be spammed
+  - Fixed a bug in [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) where I wasn't passing the new pawn to the world when adding to a caravan, and I've added allowInCaravans and tickInCaravans (both defaulting to True) to make it possible to stop stuff from happening in caravans
+
 - September 27, 2025 : Fixing old mistakes
   - XML BREAKING STUFF : [Murderous Need](https://github.com/KonradHeinser/EBSGFramework/wiki/Murderous-Need) is updating the fallPerDay stuff to be less insane by using the fall stuff in the NeedDef. If you're using fallPerDay inside the extension, move it to the main part of the def, otherwise add `<fallPerDay>0.0333</fallPerDay>` to the main part of NeedDef
   - [Propagation Events](https://github.com/KonradHeinser/EBSGFramework/wiki/Propagate-Event) are moving out of the recorder and into the extension. Your xml can be updated any time between the release of this update and 1.7 releasing
