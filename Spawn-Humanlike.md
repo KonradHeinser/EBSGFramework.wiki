@@ -52,8 +52,8 @@ This example will kill the pawn after up to an hour passes, and spawn 3 adult hu
 ```
     <HediffDef>
         <defName>SurpriseMurderPawns</defName>
-        <label>test hediff</label>
-        <description>This is a test hediff</description>
+        <label>murder</label>
+        <description>Ouch.</description>
         <everCurableByItem>false</everCurableByItem>
         <initialSeverity>0.001</initialSeverity>
         <stages />
