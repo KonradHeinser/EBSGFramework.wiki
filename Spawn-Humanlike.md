@@ -50,8 +50,15 @@ Some miscellaneous things that apply post-"birth":
 This example will kill the pawn after up to an hour passes, and spawn 3 adult hussars around the death location. A letter is not sent so the game can handle the naming of the hussars automatically. The hussars will be in the player faction unless [an ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) is made to make it usable in-game
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>SurpriseMurderPawns</defName>
+        <label>test hediff</label>
+        <description>This is a test hediff</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_SpawnHumanlike">
                 <staticXenotype>Hussar</staticXenotype>
