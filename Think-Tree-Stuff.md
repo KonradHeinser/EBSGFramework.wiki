@@ -257,6 +257,10 @@ The jobGivers I mention here usually only have one node in common, ability, and 
  - JobGiver_AICastAbilityOnSelf : Cast the ability on the caster. This only works if the ability is either able to be applied on the caster through the targeting parameters, or has targetRequired set to false
  - JobGiver_AICastAnimalWarcall : Attempts to cast the ability on the nearest animal with no faction that doesn't have the BerserkWarcall MentalStateDef. The utility of this one is very limited, but listed here just in case someone finds a use for it
  - JobGiver_AIJumpEscapeEnemies : Targets a location as far away from hostiles as feasibly possible. Personally, I've only made this work with Verb_CastAbilityJump, but other ability verbs can likely work for this as well. As far as I know, escape abilities that rely on comps (like most teleportation abilities) generally will not work well for this, though there may be exceptions. Experimentation is your friend for this one
+ - JobGiver_AIResurrectTarget : Resurrects a nearby ally
+   - abilityDef : Uses this for the AbilityDef instead of just ability
+   - expiryInterval : Default (500) : How long until the job expires automatically. Unless you have a long warmup time, this probably shouldn't be touched
+   - maxRegions : Default (50) : The max regions for the cast position request. Unless you are really confident this needs changed, this should probably remain at the default
  - EBSGFramework.JobGiver_AICastAbilityGoToTarget : Causes the pawn to use a movement ability to get to a target. This should work with both the vanilla jumps and with teleportation comps
    - safeJumpsOnly : Default (True) : Causes pawns to only use half the range to avoid having them jump too far from their allies
    - onlyWhileWieldingMeleeWeapon : Default (True) : Causes pawns to only use the ability if they are armed and not using a ranged weapon
