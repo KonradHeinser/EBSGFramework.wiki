@@ -9,7 +9,7 @@ This need class allows you to create a customizable version of kill thirst that 
         </modExtensions>
 ```
 
-See [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) for all the basic need stuff which this can use. This page only covers the murder side of things. It is important to note that if you're using stuff in this extension, you'll need to add `<ageRange>13</ageRange>` to ensure the pawn is capable of murder. The 13 can be a higher number, but probably shouldn't be lower
+See [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs) for all the basic need stuff which this can use. This page only covers the murder side of things. It is important to note that if you're using stuff in this extension, you'll need to add `<ageRange>13</ageRange>` to ensure the pawn is capable of murder. The 13 can be a higher number, but probably shouldn't be lower. Also, unless you want the pawn to be excessively desperate for murder, you will need to specify the fallPerDay in the NeedDef
 
 These are the options available within the extension:
 - increasePerKill : Default (1) : Increase when the pawn kills any valid target with any weapon or body part
@@ -46,6 +46,7 @@ This example creates a variation of the kill thirst gene that accepts any kill t
         <label>murderous</label>
         <description>This person just wants to kill things and doesn't really care how.</description>
         <baseLevel>0</baseLevel>
+        <fallPerDay>0.0333</fallPerDay> <!--Manually set because the normal need rate is really high-->
         <minIntelligence>ToolUser</minIntelligence>
         <colonistAndPrisonersOnly>true</colonistAndPrisonersOnly>
         <onlyIfCausedByGene>true</onlyIfCausedByGene>
