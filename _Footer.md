@@ -1,1 +1,1 @@
-[The Discord server](https://discord.gg/7CSmJ28yTu) and [The Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163)
+[Back to Main Page](https://github.com/KonradHeinser/EBSGFramework/wiki) | [Steam Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3112549163)
