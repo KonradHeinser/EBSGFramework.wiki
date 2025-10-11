@@ -3,7 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - October 11, 2025
-  - [Resurrect No Side Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Resurrect-No-Side-Effects) : A variation of the vanilla CompProperties_Resurrect which allows you to resurrect pawns without applying sickness or the chancy side effects. As of time of writing, due to a bug in the vanilla resurrect code, pawns which are not rottable (i.e. mechanoids) can only be revived with a comp similar to the one this framework adds
+  - [Resurrect No Side Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Resurrect-No-Side-Effects) : A variation of the vanilla CompProperties_Resurrect which allows you to resurrect pawns without applying sickness or the chancy side effects. As of time of writing, due to a bug in the vanilla resurrect code, pawns which are not rottable (i.e. mechanoids) can only be revived with a comp similar to the one this framework adds, as using the vanilla one will generate null reference errors
 
 - October 7, 2025
   - [ThinkNode_ConditionalAbilityCastLastTickOrNever](https://github.com/KonradHeinser/EBSGFramework/wiki/Think-Tree-Stuff#think-node-conditionals) : A new node to add to ThinkTreeDefs that acts similar to ThinkNode_ConditionalAbilityCastLastTick, but if the ability has never been cast it returns True instead of False. The vanilla one is intended for chaining abilities together in the think tree, while this one is for abilities with charges or low cooldowns that shouldn't be spammed
