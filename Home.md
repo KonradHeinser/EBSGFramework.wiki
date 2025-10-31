@@ -25,7 +25,6 @@ If you have questions or things you'd like added, please take them to [the Disco
 ### Special Gene Classes
 - [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes) : Create genes similar to deathrest with more customization options
 - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) - Create basic resource genes like Hemogen without having to learn or do any C#.
-- [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes) - Create hives that gain hediffs when your hive roles reach your specified thresholds.
 - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) - Create a dependency gene for any ingestible item
 
 ---
