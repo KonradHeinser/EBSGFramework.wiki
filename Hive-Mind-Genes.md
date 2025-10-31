@@ -30,7 +30,7 @@ In this extension, you have the following options available:
 
 ---
 
-Part of an [Example Hive](https://github.com/KonradHeinser/EBSGHiveMindExample/blob/main/1.4/Defs/EBSG_ExampleHiveMind.xml) made to demonstrate all the options.
+Part of an [Example Hive](https://github.com/KonradHeinser/EBSGHiveMindExample/blob/main/Common/Defs) made to demonstrate all the options.
 ```
     <GeneDef>
         <defName>EBSG_HiveCore</defName>
