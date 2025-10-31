@@ -60,6 +60,7 @@
 - [Hediff on Consumption](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Consumption)
 - [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age)
 - [Hide Inactive](https://github.com/KonradHeinser/EBSGFramework/wiki/Hide-Inactive)
+- [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes)
 - [Inactive at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Inactive-at-Age)
 - [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes)
 - [Mutating Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Mutating-Genes)
@@ -193,7 +194,5 @@
 # [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes)
 
 # [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
-
-# [Hive Mind Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hive-Mind-Genes)
 
 # [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes)
