@@ -18,7 +18,7 @@ As an important note, this comp has limited methods for knowing who the parent(s
 
 These are the basic spawn setup options available:
  - maxTotalSpawn : Default (1) : The total number of children that can be spawned. If set to -1, it will spawn indefinitely. If this is attached to a fuel using building, -1 is usually what you want unless you want the building to disappear after it makes a certain number of pawns. If the thing is ruined by CompProperties_TemperatureRuinable, all remaining spawns will be stopped regardless of the value put in here 
- - spawnPerCompletion : Default (1~1) : How many pawns to try to spawn. This number will be limited by how many total spawns are left
+ - spawnPerCompletion : Default (1~1) : How many pawns to try to spawn. This number will be limited by how many total spawns are left. If this comp is attached to a thing with a stack larger than 1, both the amount spawned and the max spawn are multiplied by the stack count. To avoid some weird issues that were popping up, merging stacks isn't possible, so this only applies when the item is created with a larger stack
  - completionTicks : Default (600~600) : How many ticks there are between spawns. This should probably be set to a number higher than 10 seconds
  - deleteOnFinalSpawn : Default (True) : When it runs out of the spawns listed in maxTotalSpawn, the thing is destroyed
  - sendLetters : Default (True) : Send standard birth letters for each pawn made
