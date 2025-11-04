@@ -34,15 +34,27 @@ IMPORTANT STAT NOTE: I have yet to find a reliable way to figure out when a cert
 This example from SHG - Just the Radiomancer would create a link between the radiomancer and an enemy. While both were still alive, the enemy would have a constant debuff, and the Radiomancer would gain resource regen using DRG's [conditional draining / regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes#conditional-draining--regeneration). The ability parent just specifies what pawns can be targeted: 
 
 ```
-    <AbilityDef ParentName="SHG_Radiomancer_DrainLinkAbility">
+    <AbilityDef>
         <defName>SHG_Radiomancer_DrainEnergy</defName>
         <label>drain energy</label>
-        <description>Create a link between this radiomancer and another pawn to begin draining some of that pawn's energy in exchange for increasing the radiomancer's radiation regeneration. If the target survives for the entire duration, this ability will produce a total of 40 radiocative energy.</description>
+        <description>.</description>
         <iconPath>Radiomancer/Decay/Gene_Radiomancer_DrainEnergy</iconPath>
         <cooldownTicksRange>10000</cooldownTicksRange>
         <statBases>
             <Ability_Duration>168</Ability_Duration>
         </statBases>
+        <verbProperties>
+            <range>50</range>
+            <requireLineOfSight>false</requireLineOfSight>
+            <targetParams>
+                <canTargetPawns>True</canTargetPawns>
+                <canTargetSelf>False</canTargetSelf>
+                <canTargetBuildings>False</canTargetBuildings>
+                <canTargetLocations>False</canTargetLocations>
+                <canTargetMechs>False</canTargetMechs>
+                <canTargetPlants>False</canTargetPlants>
+            </targetParams>
+        </verbProperties>
         <comps>
             <li Class="EBSGFramework.CompProperties_CreateLinkedHediff">
                 <hediffOnCaster>SHG_Radiomancer_DrainEnergy</hediffOnCaster>
@@ -98,6 +110,7 @@ This example is far more in-depth, and shows both how basic success chance stuff
         <label>devil's bargain (might)</label>
         <description>.</description>
         <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
         <cooldownTicksRange>60000</cooldownTicksRange>
         <hostile>false</hostile>
         <verbProperties>
@@ -110,7 +123,7 @@ This example is far more in-depth, and shows both how basic success chance stuff
                 <canTargetSelf>false</canTargetSelf>
                 <canTargetBuildings>false</canTargetBuildings>
                 <canTargetMechs>false</canTargetMechs>
-                <canTargetMutants>false</canTargetMutants>
+                <canTargetSubhumans>false</canTargetSubhumans>
                 <onlyTargetColonistsOrPrisonersOrSlaves>true</onlyTargetColonistsOrPrisonersOrSlaves>
             </targetParams>
         </verbProperties>
