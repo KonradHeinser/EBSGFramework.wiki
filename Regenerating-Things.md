@@ -1,4 +1,4 @@
-This comp causes things and items that use those things as stuffing to regenerate over time. It is important to note that this will require the things(or things made from them) to use tickerType normal due to how Rimworld thingcomps trigger. As a result, using it as stuffing isn't recommended unless you're really confident you want to do it, and plan on testing on a variety of things that you want to have capable of regenerating. The basic comp looks like this:
+This comp causes things to regenerate over time. It is important to note that this will require the things to use tickerType normal due to how Rimworld thingcomps trigger, and does not cover using the thing as stuffing:
 
 ```
         <comps>
