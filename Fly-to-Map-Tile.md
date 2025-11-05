@@ -57,6 +57,7 @@ This example causes the pawn to fly over to another map tile, with no leaving or
         <showGizmoOnWorldView>true</showGizmoOnWorldView>
         <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
         <cooldownTicksRange>60</cooldownTicksRange>
         <hostile>false</hostile>
         <verbProperties>
