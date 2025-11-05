@@ -150,7 +150,6 @@
 - [Need Charger Buildings](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers)
 - [Projectile Impact Effects](https://github.com/KonradHeinser/EBSGFramework/wiki/Projectile-Impact-Effects)
 - [Random Shot](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Shot)
-- [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things)
 - [Shield Equipment](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Equipment)
 - [Sleep Caskets](https://github.com/KonradHeinser/EBSGFramework/wiki/Sleep-Caskets)
 - [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby)
