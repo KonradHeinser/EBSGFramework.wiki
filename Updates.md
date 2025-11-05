@@ -4,7 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2025
   - The [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) now checks for CompProperties_TemperatureRuinable, and handles stacks slightly better 
-  - Phasing out the stuffing side of [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) to minimize performance impact and because I didn't like the jankiness of the application. It will still be available as a way to make buildings and similar things repair themselves, it just won't be applied through stuffing anymore
+  - Removing the stuffing side of [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) to minimize performance impact and because I didn't like the jankiness of the application. It will still be available as a way to make buildings and similar things repair themselves, it just won't be applied through stuffing anymore
 
 - October 23, 2025
   - Stopping [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats) from multiplying itself more than once in certain situations
