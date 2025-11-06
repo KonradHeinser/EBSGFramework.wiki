@@ -49,6 +49,9 @@ Caster checking nodes:
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 
+- casterLayers : List of PlanetLayerDefs to check for
+- casterLayerCheck : Default (Required) : Determines how the casterLayers check works. The options are Required (caster must be on/in one of the PlanetLayerDefs listed) and Forbidden (caster cannot be in/on one of the PlanetLayerDefs listed)
+
 ---
 
 Target checking nodes:
@@ -79,6 +82,9 @@ Target checking nodes:
 
 - validTargetFactions : List of FactionDefs that the target must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenTargetFactions : List of FactionDefs that the target cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+
+- targetLayers : List of PlanetLayerDefs to check for
+- targetLayerCheck : Default (Required) : Determines how the targetLayers check works. The options are Required (target must be on/in one of the PlanetLayerDefs listed) and Forbidden (target cannot be in/on one of the PlanetLayerDefs listed)
 
 ---
 
