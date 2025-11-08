@@ -3,12 +3,12 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Soonish, 2025
-  - Fixed [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) not being able to handle destinations in orbit
-  - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) gained options for restricting parts injured by height and depth when bodyParts isn't used
   - Added layers to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) for both the caster and the target
+  - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) gained options for restricting parts injured by height and depth when bodyParts isn't used
+  - Fixed [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) not being able to handle destinations in orbit
   - Improved the default label for [Layer Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Layer-Conditional-Stat-Affecter)
-  - The [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) now checks for CompProperties_TemperatureRuinable, and handles stacks slightly better 
   - Removing the stuffing side of [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) to minimize performance impact and because I didn't like the jankiness of the application. It will still be available as a way to make buildings and similar things repair themselves, it just won't be applied through stuffing anymore
+  - The [Spawn Baby Thing Comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) now checks for CompProperties_TemperatureRuinable, and handles stacks slightly better 
 
 - October 23, 2025
   - Stopping [EBSG_OutgoingDamageFactor](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#damage-stats) from multiplying itself more than once in certain situations
