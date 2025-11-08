@@ -24,6 +24,8 @@ The below customization nodes will alter how the teleport itself functions:
   - bringCorpses : Default (False) : Honestly not sure if anyone would want this, but in theory this will cause the ability to bring valid corpses with the caster. The corpses should follow all the other parameters without issue
   - onlyAllies : Default (True) : Only pawns within the caster's faction will be transferred
 
+Note : As of time of writing, if you are using the target layer restrictions in [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator), this ability comp should be put after it in the xml to make the validator's layer warning appear instead of teleport's arrival action because only one of them can appear at a given time
+
 ---
 
 Adapted example from Superhero Genes. Nothing of note is within the parent:
