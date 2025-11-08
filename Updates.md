@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2025
+- November 8, 2025
   - Added layers to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) for both the caster and the target
   - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) gained options for restricting parts injured by height and depth when bodyParts isn't used
   - Fixed [Long Distance Teleport](https://github.com/KonradHeinser/EBSGFramework/wiki/Long-Distance-Teleport) not being able to handle destinations in orbit
