@@ -85,6 +85,7 @@ Target checking nodes:
 
 - targetLayers : List of PlanetLayerDefs to check for
 - targetLayerCheck : Default (Required) : Determines how the targetLayers check works. The options are Required (target must be on/in one of the PlanetLayerDefs listed) and Forbidden (target cannot be in/on one of the PlanetLayerDefs listed)
+- sameLayerCheck : Default (None) : Determines if the caster should or should not be on the same layer as the target. The options are None (no check), Required (layers must be the same), and Forbidden (layers cannot be the same). This check can be used at the same time as the other layer checks
 
 ---
 
