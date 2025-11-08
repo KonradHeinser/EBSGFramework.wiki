@@ -12,6 +12,8 @@ These are the options available:
 - amount : Default (-1) : The amount of damage to deal. If left at -1, it will use the DamageDef's default
 - armorPenetration : Default (-1) : The armor penetration to give the damage. If left at -1, it will use the DamageDef's default
 - bodyParts : A list of BodyPartDefs to target with the ability. If this is not filled in, the damage worker will usually try to get one for you
+- height : When bodyParts isn't being used and this has a value, this restricts what area of the body is targeted based on its height. The options are Bottom, Middle, and Top
+- depth : When height is being used this can restrict the body parts picked even more to only include those that are Outside or Inside
 - chance : Default (1) : The base chance of the ability working on the target
 - statEffects : A special item that causes chance to change based on the stats specified, if any
   - parentFactor : The StatDef of the caster that the amount is multiplied by
