@@ -29,7 +29,7 @@ The below customization nodes will alter how the teleport itself functions:
 Adapted example from Superhero Genes. Nothing of note is within the parent:
 
 ```
-    <AbilityDef ParentName="SHGPowerAbilitiesBase">
+    <AbilityDef>
         <defName>SHG_Gate</defName>
         <label>open gate</label>
         <description>Teleport yourself and everyone within 10 tiles to a distant location that has at least one colonist.</description>
@@ -39,12 +39,14 @@ Adapted example from Superhero Genes. Nothing of note is within the parent:
         <showGizmoOnWorldView>True</showGizmoOnWorldView>
         <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
         <hostile>false</hostile>
-        <jobDef Inherit="False" />
         <statBases>
             <Ability_EffectRadius>10</Ability_EffectRadius>
         </statBases>
         <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
             <range>10</range>
             <drawAimPie>False</drawAimPie>
             <requireLineOfSight>False</requireLineOfSight>
