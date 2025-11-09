@@ -6,7 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Give Hediff to Killer](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-to-Killer) : Hediff Comp that can give a hediff to another pawn upon being killed
   - [Spawn Humanlike Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-Ability) : Ability variation of the [hediff comp Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
   - Preventing [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) from refreshing the max daily to account for some mods applying their hemogen maximum through set max instead of initial max. This will unfortunately cause 
-  - Updating [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) to function with destinations like those in orbit
+  - Updating [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) to function with destinations in orbit or similar
 
 - November 8, 2025
   - Added layers to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) for both the caster and the target
