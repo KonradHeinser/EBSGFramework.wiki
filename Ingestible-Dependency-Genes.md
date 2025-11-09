@@ -136,7 +136,8 @@ Examples from Expanded Dependency Genes. The first adds a reliance on the wake-u
             </li>
         </modExtensions>
     </GeneDef>
-
+```
+```
     <GeneDef>
         <defName>EBSG_ChocolateDependency</defName>
         <label>chocolate dependency</label>
