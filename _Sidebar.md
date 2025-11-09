@@ -52,6 +52,7 @@
 - [Customizable Bloodclotting](https://github.com/KonradHeinser/EBSGFramework/wiki/Customizable-Bloodclotting)
 - [Damage Modifying Stats Extension](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Modifying-Stats-Extension)
 - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body)
+- [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
 - [Evolving Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Evolving-Genes)
 - [Fertility by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Fertility-By-Age)
 - [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes)
@@ -191,8 +192,6 @@
 
 ---
 
-# [Coma Rest Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Coma-Rest-Genes)
+# Special Nodes
 
-# [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting)
-
-# [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes)
+- [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
