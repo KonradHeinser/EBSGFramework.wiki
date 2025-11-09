@@ -9,6 +9,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - November 9, 2025
   - [Give Hediff to Killer](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-to-Killer) : Hediff Comp that can give a hediff to another pawn upon being killed
+  - Added deleteOnFinalRevive to [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives)
   - Stopping [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) from refreshing the max daily to account for some mods applying their hemogen maximum through set max instead of initial max. This will unfortunately cause the stat to not always update properly due to how the hemogen gene works, but will stop other mods from having their max reset
     - Things that reset the hemogen maximum, like deathresting, will cause the current hemogen maximum update to reflect the stats 
 
