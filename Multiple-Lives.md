@@ -1,4 +1,4 @@
-If at first you don't succeed, die die again. This hediff comp allows you to create pawns that will be resurrected after dying as long as they have still have additional lives. For your basic comp, you will need something similar to this:
+If at first you don't succeed, die die again. This hediff comp allows you to create pawns that will be resurrected after dying as long as they have still have additional lives. This comp will trigger forceRemoveOnResurrection on any hediffs that have it, including the hediff this is attached to:
 
 ```
         <comps>
