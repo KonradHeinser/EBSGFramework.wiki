@@ -10,14 +10,7 @@ This ability comp allows you to change the faction of a pawn into either the cas
 If you want something more in depth than just basic changing faction to the caster's, these are the options available:
 - useStatic : Default (False) : Makes the comp use the static faction you set, or makes them lose their faction if staticFaction is not used
 - staticFaction : The FactionDef to use
-- successChance : A special item that dictates the chance of success. If you don't add this to the comp, then it will always work
-  - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
-  - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
-  - casterStatEffect : Default (Multiply) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
-  - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
-  - targetStatEffect : Default (Divide) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
-  - successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
-  - failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
+- successChance : [A special item that dictates the chance of success.](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) If you don't add this to the comp, then it will always work
 
 Note : Due to how the game handles pawn ai, pawns may choose to wander off the map if their faction is changed to a non-player faction, though if the caster has a Lord and useStatic is False, the pawn should usually be able to change their actions to whatever that Lord tells them to do
 
