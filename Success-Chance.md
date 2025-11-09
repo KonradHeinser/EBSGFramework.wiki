@@ -1,4 +1,4 @@
-Multiple things in this use a special successChance node which handles the chance based aspect of that thing. For the purpose of making things easier for everyone, all of these successChance nodes have the same options within them, and point to this page to minimize the risk that I forget to update one of the many pages if anything is added to successChance.
+Multiple things in this use a special successChance node which handles the chance based aspect of that thing. For the purpose of making things easier for everyone, all of these successChance nodes have the same options within them, and point to this page to minimize the risk that I forget to update one of the many pages if anything is added to or changed in successChance.
 
 These are the basic options:
 - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
