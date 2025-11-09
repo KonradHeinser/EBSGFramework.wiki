@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2025
+  - [Give Hediff to Killer](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-to-Killer) : Hediff Comp that can give a hediff to another pawn upon being killed
+  - [Spawn Humanlike Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-Ability) : Ability variation of the [hediff comp Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
+
 - November 8, 2025
   - Added layers to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) for both the caster and the target
   - [Deal Damage](https://github.com/KonradHeinser/EBSGFramework/wiki/Deal-Damage) gained options for restricting parts injured by height and depth when bodyParts isn't used
