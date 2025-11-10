@@ -11,7 +11,7 @@ This page will record the latest updates to the framework, and what said updates
   - Added deleteOnFinalRevive to [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives)
   - Fixed [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) not being able to find nutrient paste dispensers consistently
   - Stopping [Hemogen Max Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#resource-stats) from refreshing the max daily to account for some mods applying their hemogen maximum through set max instead of initial max. This will unfortunately cause the stat to not always update properly due to how the hemogen gene works, but will stop other mods from having their max reset
-    - Things that reset the hemogen maximum, like deathresting, will cause the current hemogen maximum update to reflect the stats. This shouldn't affect situations where the pawn has the modifier before the max is calculated (i.e. a xenotype with a gene the gives max)
+    - Things that reset the hemogen maximum, like deathresting, will cause the current hemogen maximum update to reflect the stats, and situations where the pawn has the modifier before the max is calculated (i.e. a xenotype with a gene the gives max) will still work without issue
 
 - November 8, 2025
   - Added layers to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) for both the caster and the target
