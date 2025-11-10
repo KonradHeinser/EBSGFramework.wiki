@@ -36,7 +36,7 @@ These are stats that pawns have that can be edited with things like hediffs, tra
 - EBSG_PsyfocusFallRateFactor : Default (1) : Min (0) : A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.
 - EBSG_HemogenMaxOffset : Default (0) : An offset on the maximum amount of hemogen a pawn can store. This takes effect before EBSG_HemogenMaxFactor
 - EBSG_HemogenMaxFactor : Default (1) : Min (0) : A multiplier on the maximum amount of hemogen a pawn can store. This takes effect after EBSG_HemogenMaxOffset
-  - In an attempt to minimize the performance impact, these stats do not get constantly checked by the hemogen to set the maximum, but instead use a one day interval, or any time anything needs to reset the maximum hemogen
+  - Due to some mods applying their max hemogen changes through set max instead of initial max, these stats are unfortunately only able to take effect any time the maximum is calculated (i.e. initial adding of the base hemogenic gene and deathresting)
 
 ---
 
