@@ -1,3 +1,5 @@
+# WARNING : This comp is currently being reworked to be more efficient and hopefully easier for modders to use. If all goes well, this message will be gone in a couple weeks and this page will be reworked to be clearer
+
 This ability comp allow the pawn to "fly" to another world tile. The basic ability comp stuff looks like this:
 
 ```
