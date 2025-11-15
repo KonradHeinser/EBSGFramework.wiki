@@ -1,4 +1,4 @@
-This hediff def will cause humanlikes to pop out of the pawn on occasion without having to rely on the standard birthing process. You can set the minimum and maximum hediff severity required for the hediff, along with what developmental stage they will pop out in. The basic comp looks like this:
+This hediff def will cause humanlikes to pop out of the pawn on occasion without having to rely on the standard birthing process. You can set the minimum and maximum hediff severity required for the hediff, along with what developmental stage they will pop out in:
 
 ```
         <comps>
@@ -47,6 +47,10 @@ Some miscellaneous things that apply post-"birth":
 - bornThought : Default (True) : Apply a baby born thought to parents when the child is born. Doesn't apply to the mother if the child's faction is not the same as theirs
 - motherBabyBornThought : Default (BabyBorn) : The ThoughtDef to try to apply to the mother if bornThought is True and a child is born
 - fatherBabyBornThought : Default (BabyBorn) : The ThoughtDef to try to apply to the father if bornThought is True and a child is born
+- relations : Default (Both) : Determines who relations should formed with when the pawn is spawned. The options are Both, Mother, Father, and Neither
+  - The reason for the default of Both on this and the default relations of Parent is set below is because of the way Ludeon handles generating pawn relations mid-game. Unless mods are used that remove it, pawns generated through this comp are sometimes capable of generating family members randomly, albeit rarely. Only change these relation defaults if you have taken steps to prevent that or are willing to accept the risk
+- motherRelation : Default (Parent) : The PawnRelationDef to assign between the created pawn and the hediff carrier
+- fatherRelation : Default (Parent) : The PawnRelationDef to assign between the created pawn and the hediff applier, if applicable
 
 ---
 
