@@ -9,7 +9,7 @@ This hediff def will cause humanlikes to pop out of the pawn on occasion without
 
 One important thing to note is that the hediff will view the carrier as the "mother", regardless of gender. This is to make it easier to standardize stuff (i.e. if only the giver's xenotype should be used, gender won't break the effect), and shouldn't usually have any notable in-game effect. 
 
-If you plan on adding this hediff via ability, use [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) specifically to make the hediff always use the caster's faction (if available), and to set the father to the caster
+If you plan on adding this hediff via ability, use [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) specifically to make the hediff always use the caster's faction (if available), and to set the "father" to the caster
 
 ---
 
