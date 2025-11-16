@@ -9,12 +9,12 @@ This ability comp allow the pawn to "fly" to another world tile. The basic abili
         </comps>
 ```
 
-The comp has 3 options available:
+These are the options in the comp:
  - maxDistance : Default (10) : The maximum number of world tiles that can be traveled
  - skyfallerLeaving : Default (EBSG_PawnLeaving) : The ThingDef that determines the visuals and sounds related to the pawn leaving. Must be a skyfaller. If you use the EBSGFramework.FlyPawnLeaving thingClass, the graphic will be replaced with the pawn's. The default uses this class, so you only need to include this if you want to change the class, label, description, skyfaller information, or add an EffecterDef
  - worldObject : Default (EBSG_PawnFlying) : The WorldObjectDef used to determine visuals and speed. If the WorldObjectDef uses the EBSGFramework.FlyingPawn worldObjectClass, its textures will be replaced to the pawn's. The default uses this class, so only use this if you want a different class, label, and/or description
  - noMapTravelWhenTooMuchMass : Default (True) : If this is true and the pawn uses this while in a caravan, the total mass of everything, including animals and other pawns, is compared to the caster's carry capacity. If the pawn doesn't have enough carry capacity, then they can't use the ability unless the caravan is split. This usually results in a pawn being unable to transport anything other than itself and a few other things
- - noMapTravelWhileImobilized : Default (True) : If noMapTravelWhenTooMuchMass is false, then this will only stop the caster from transporting the caravan if it is immobilized due to mass. If both this and noMapTravelWhenTooMuchMass are false, then there are no limitations on when the caster can move the caravan
+ - noMapTravelWhileImmobilized : Default (True) : If noMapTravelWhenTooMuchMass is false, then this will only stop the caster from transporting the caravan if it is immobilized due to mass. If both this and noMapTravelWhenTooMuchMass are false, then there are no limitations on when the caster can move the caravan
 
 ---
 
