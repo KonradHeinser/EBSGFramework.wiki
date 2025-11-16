@@ -6,6 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Toggle Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Toggle-Hediff) : Ability comp that makes a hediff adds or removes the hediff from the target depending on if whether they have the hediff or not
   - [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) : Ability variation of the [hediff comp Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
   - Complete rework of [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) so it functions with destinations in orbit and similarly weird situations
+    - Also fixed the typo in noMapTravelWhileImmobilized, so on the off chance someone uses that please make sure you add that extra m in immobilized
   - noGear added to [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) to give an easier method for spawning pawns that have no gear, and relation override stuff was added for those who like gamblin'
   - Stopped [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) from sending two funeral letters when deleteCorpse is True
 
