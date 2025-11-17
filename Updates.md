@@ -2,11 +2,12 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2025
+- November 16, 2025
   - [Toggle Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Toggle-Hediff) : Ability comp that makes a hediff adds or removes the hediff from the target depending on if whether they have the hediff or not
   - [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) : Ability variation of the [hediff comp Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
   - Complete rework of [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) so it functions with destinations in orbit and similarly weird situations that may now pop up post-Odyssey
     - Also fixed the typo in noMapTravelWhileImmobilized, so on the off chance someone uses that please make sure you add that extra m in immobilized
+    - While unlikely, this update may cause issues in saves where a pawn is in mid-flight due to using this ability comp. If this happens to you, [download this version of the framework](https://github.com/KonradHeinser/EBSGFramework/tree/c9d412f0d4f819a08321c6d12e16cfcc826ce995), let the pawn(s) land, and save. From that point forward, the save should be fine with continuing on the most recent version of the framework again
   - noGear added to [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) to give an easier method for spawning pawns that have no gear, and relation override stuff was added for those who like gamblin'
   - Stopped [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) from sending two funeral letters when deleteCorpse is True
 
