@@ -15,76 +15,45 @@ The most important portion of the DRG system is the Resource Gene itself. This i
         <showGizmoWhenDrafted>true</showGizmoWhenDrafted>
         <resourceDescription>Insert resource description here.</resourceDescription>
         <resourceLabel>insert resource label here</resourceLabel>
+	<modExtensions>
+            <li Class="EBSGFramework.DRGExtension">
+            </li>
+	</modExtensions>
 ```
+
 ### Bar customizing
 
-All of that stuff will tell the game that the resource gene is, well a resource. Below all of these would be the extension itself, which gives details about what the code needs to do with the resource. Lets start with customizing the bar, and telling the code that this is the main gene.
+All of that stuff will tell the game that the resource gene is, well a resource. All of the options from here on belong in the extension as they will specify the information specifically handled by the DRG system instead of just vanilla accessible stuff. 
+
+These options handle the resource information:
+- isMainGene : Default (False) : This is what tells the code if this is the gene handling all the resource storage. If the hemogenic genes were made with this system, Hemogenic would have this set to True while HemogenDrain would leave it as false
+- maximum : Default (1) : The maximum amount of the resource that can be stored at any given time. Just like Hemogen, this is coded to display at 100 times the value in-game
+- maxStat : A StatDef that overrides the maximum completely
+- maxFactorStat : A StatDef that multiplies the maximum. This can work with both maximum and maxStat
+- cravingHediff : Optional HediffDef to apply if the resource reaches 0
+- overchargeHediff : Optional HediffDef to apply if the resource reaches the maximum
+- passiveFactorStat : Optional StatDef that multiplies the effects of resource genes and resource drain genes
+- resourcePacks : A list of ThingDefs that the code should check for when trying to refill the resource
+- gainStat : Optional StatDef that multiplies any resource gains from non-gene, non-ability sources, like resourcePacks
+
+These options tweak the gizmo's display:
+- barColor : Default ( (138, 3, 3) ) : The color to make the resource bar when the player isn't hovering over it
+- barHighlightColor : Default ( (145, 42, 42) ) : The color to make the resource bar when the player is hovering over it
+- iconPath : A texture path to use to find an icon in the upper right corner. If this and iconThing are left blank and the gene doesn't have any resourcePacks, then the area will be left blank
+- iconThing : A ThingDef to use for the icon in the upper right corner. If this and iconPath are left blank and the gene doesn't have any resourcePacks, then the area will be left blank
+- addTargetBar : Default (False) : When resourcePacks is left empty, the target levels bar is removed normally. This can be used to override that. If you are using [Need Chargers](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers) or [EBSGFramework.ThinkNode_ConditionalHighResourceLevels](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Need-Chargers) this may be of use to you
+  - If you are using a need charger and don't set this to True, pawns will generally just use the building by themselves when the resource level drops below 50%
+  - The think node will not be relevant for your case if you are using minLevel instead of useTargetValue
+
+These alter what ingesting certain raw foods may do to resource levels:
+- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
+- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
+- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
+- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
 
 ```
 	<modExtensions>
             <li Class="EBSGFramework.DRGExtension">
-                <!--Basics-->
-		<isMainGene>True</isMainGene> <!--Tells the code that this is the gene handling the resource manipulation-->
-<!--Does as their name implies. If you want to see them in action, make the RGBs two very different colors-->
-                <barColor>(255, 255, 0)</barColor> 
-                <barHighlightColor>(205, 205, 50)</barHighlightColor>
-                <iconThing>Uranium</iconThing> <!--For Hemogen, this is that little pack at the top of the gizmo. For radiation, it's the first Uranium icon-->
-            </li>
-	</modExtensions>
-```
-### Max resource and related hediffs
-
-Next up will be demonstrating the nodes that alter the maximum values the stat can have, and what happens when the maximum or minimum are reached. It's important to note that maximum and maxStat are mutually exclusive.
-```
-	<modExtensions>
-            <li Class="EBSGFramework.DRGExtension">
-                <!--Basics-->
-		<isMainGene>True</isMainGene> <!--Tells the code that this is the gene handling the resource manipulation-->
-<!--Does as their name implies. If you want to see them in action, make the RGBs two very different colors-->
-                <barColor>(255, 255, 0)</barColor> 
-                <barHighlightColor>(205, 205, 50)</barHighlightColor>
-                <iconThing>Uranium</iconThing> 
-
-                <!--Limit stuff-->
-                <maximum>10</maximum> <!--The maximum shown in game is 100 times this, so a value of 10 is a maximum of 1,000-->
-                <maxStat>maxStatDefName</maxStat> <!--Multiplies the stat value here by 100 to set the maximum-->
-                <maxFactorStat>maxFactorStatDefName</maxFactorStat> <!--Multiplies whatever maximum is set above by the value of this stat-->
-                <cravingHediff>cravingHediffDefName</cravingHediff> <!--Optional. When the resource is out, this hediff starts climbing-->
-                <overchargeHediff>overchargeHediffDefName</overchargeHediff><!--Optional. When the resource is at the max, this hediff starts climbing-->
-                <gainStat>gainStatDefName</gainStat> <!--Optional. Multiplies any resource gains from non-gene, non-ability sources-->
-                <passiveFactorStat>passiveStatDefName</passiveFactorStat> <!--Optional. Multiplies the effects of resource genes and resource drain genes-->
-
-            </li>
-	</modExtensions>
-```
-
-It is important to remember that every ability that uses the resource has the 100x multiplier, so if you see an ability explained here that has 0.1 in its example, that translates to 10 resource in-game.
-
-### Ingestion
-
-And the final, but probably most important, thing to deal with is telling the gene what things will give the resource. This is split into two categories, resource packs and generic raw foods. The raw foods part may seem weird to some, but those who use Hemogenic a lot may have noticed that raw human flesh gives a bit of Hemogen when consumed. The amount given is based on the nutrition of each item, and the number of items consumed.
-```
-	<modExtensions>
-            <li Class="EBSGFramework.DRGExtension">
-                <!--Basics-->
-		<isMainGene>True</isMainGene> <!--Tells the code that this is the gene handling the resource manipulation-->
-<!--Does as their name implies. If you want to see them in action, make the RGBs two very different colors-->
-                <barColor>(255, 255, 0)</barColor> 
-                <barHighlightColor>(205, 205, 50)</barHighlightColor>
-                <iconThing>Uranium</iconThing> 
-
-                <!--Limit stuff-->
-                <maximum>10</maximum>
-                <maxStat>maxStatDefName</maxStat>
-                <maxFactorStat>maxFactorStatDefName</maxFactorStat>
-                <cravingHediff>cravingHediffDefName</cravingHediff>
-                <overchargeHediff>overchargeHediffDefName</overchargeHediff>
-
-                <!--Resource Packs-->
-                <resourcePacks> <!--Optional-->
-                    <li>ResourcePackDefName</li>
-                </resourcePacks>
-                <gainStat>gainStatDefName</gainStat> <!--Optional. Increases resources gained from packs-->
 
                 <!--Ingestion Effects-->
                 <checkIngestion>True</checkIngestion> <!--If this is not manually set to true, then the code just assumes there aren't special effects-->
