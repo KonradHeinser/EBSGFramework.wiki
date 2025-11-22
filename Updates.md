@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2025
+  - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) is phasing out resourcePacksAllowed because it's not needed anymore post code fix, and gained addTargetBar for overriding the resource packs check on the bar along with icon to override the texture used for the small icon
+
 - November 16, 2025
   - [Toggle Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Toggle-Hediff) : Ability comp that makes a hediff adds or removes the hediff from the target depending on if whether they have the hediff or not
   - [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) : Ability variation of the [hediff comp Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike)
