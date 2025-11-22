@@ -81,7 +81,6 @@ And the final, but probably most important, thing to deal with is telling the ge
                 <overchargeHediff>overchargeHediffDefName</overchargeHediff>
 
                 <!--Resource Packs-->
-                <resourcePacksAllowed>True</resourcePacksAllowed> <!--True is the default value for this, and you should only set it to false if you don't have resource packs-->
                 <resourcePacks> <!--Optional-->
                     <li>ResourcePackDefName</li>
                 </resourcePacks>
