@@ -45,31 +45,19 @@ These options tweak the gizmo's display:
   - If you are using a need charger and don't set this to True, pawns will generally just use the building by themselves when the resource level drops below 50%
   - The think node will not be relevant for your case if you are using minLevel instead of useTargetValue
 
-These alter what ingesting certain raw foods may do to resource levels:
+These alter what ingesting certain raw foods may do to resource levels. These effects scale with the total nutrition consumed:
 - eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
-- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
-- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
-- eggIngestionEffect : Default (0) : Amount to offset the resource by when a raw egg is consumed
+- humanlikeCorpseIngestionEffect : Default (0) : Amount to offset the resource by when a humanlike corpse is consumed
+- corpseIngestionEffect : Default (0) : Amount to offset the resource by when a non-humanlike corpse is consumed
+- humanlikeIngestionEffect : Default (0) : Amount to offset the resource by when meat from a humanlike corpse is consumed
+- genericMeatIngestionEffect : Default (0) : Amount to offset the resource by when meat from a non-humanlike corpse is consumed
 
-```
-	<modExtensions>
-            <li Class="EBSGFramework.DRGExtension">
-
-                <!--Ingestion Effects-->
-                <checkIngestion>True</checkIngestion> <!--If this is not manually set to true, then the code just assumes there aren't special effects-->
-                <eggIngestionEffect>0.04</eggIngestionEffect> <!--Optional. As far as I know, it only counts what Rimworld knows is a raw egg-->
-                <drugIngestionEffect>0.04</drugIngestionEffect> <!--Optional. Probably won't do much since most drugs don't have nutrition, and aren't consumed in massive quantities-->
-                <corpseIngestionEffect>0.04</corpseIngestionEffect> <!--Optional. Still not 100% sure if this works, but it should activate if someone picks up a corpse to eat it-->
-                <humanlikeIngestionEffect>0.04</humanlikeIngestionEffect> <!--Optional. Hemogen uses 0.0375 for this. Only covers raw meat from a humanlike source-->
-                <genericMeatIngestionEffect>0.04</genericMeatIngestionEffect> <!--Optional. Non-human raw meat. If you want all meat to be covered, set both to the same value-->
-            </li>
-	</modExtensions>
-```
 ---
 
 ## Draining genes
 
-The final thing to cover is drain/regen genes, similar to HemogenDrain. These require almost nothing. Slap this code into a GeneDef, and you have yourself a draining gene. Make the loss negative, and you have a regeneration gene.
+The final thing to cover is drain/regen genes, similar to HemogenDrain. These require almost nothing. Slap this code into a GeneDef, and you have yourself a draining gene. Make the loss negative, and you have a regeneration gene:
+
 ```
         <resourceLabel>insert resource label here</resourceLabel>
         <geneClass>EBSGFramework.ResourceDrainGene</geneClass>
@@ -87,7 +75,7 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
 
 ## Conditional Draining / Regeneration
 
-Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some nodes that allow you to only take effect when specific conditions are met.
+Up until this point, all of the drain and regen genes we've been making are constantly active, but what if we only want them to be active in certain situations, like when in light/darkness, or only when the pawn has certain hediffs active? The DRG extension has some nodes that allow you to only take effect when specific conditions are met:
 
  - requiredHediffs : List of hediffs that the pawn needs to have all of to make the gene offset the resource
  - requireOneOfHediffs : List of hediffs that the pawn needs to have any one of to make the gene offset the resource
