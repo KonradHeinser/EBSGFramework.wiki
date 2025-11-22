@@ -68,7 +68,6 @@ The final thing to cover is drain/regen genes, similar to HemogenDrain. These re
                 <mainResourceGene>InsertMainGeneDefNameHere</mainResourceGene> <!--This must be whatever the main resource gene is-->
 	    </li>
 	</modExtensions>
-
 ```
 
 ---
