@@ -13,6 +13,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Hediff) : Hediff comp version of [Gender by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Genes)
 - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer) : Randomly picks a set of genes that are specified in the hediffComp
 - [Give Abilities at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Abilities-at-Severities) : Gives abilities based on hediff severity
+- [Give Hediff to Killer](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediff-to-Killer) : Attempt to give a hediff to another pawn upon being killed
 - [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies) : Version of give hediffs in an area around the pawn to only the pawns in a hostile faction
 - [Give Other Hediff Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Other-Hediff-Periodically) : Regularly gives, or attempts to give, another hediff on a set interval
 - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) : Creates another hediff whenever the pawn kills something. Has customization options for what counts as something to kill for this comp
