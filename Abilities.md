@@ -30,7 +30,9 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) : Make abilities that have a secondary source of limited charges which are replenished by consuming ThingDefs
 - [Remove Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Multiple-Hediffs) : Remove more than one hediff at a time
 - [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) : Removes an item directly from a pawn's inventory
+- [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) : Spawns a humanlike pawn. Unlike [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds), this handles genes in addition to the basic spawn information
 - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
 - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : Causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
 - [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
+- [Toggle Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Toggle-Hediff) : Make a hediff add or vanish from the target depending on if whether they have the hediff or not
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
