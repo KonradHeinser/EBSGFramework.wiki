@@ -12,7 +12,6 @@ This ability comp allows you to specify a hediff that will be added if the targe
 toggle has following options available:
 - hediff : The HediffDef to add. This is required
 - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
-- onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
 - severity : Default (0.5) : The severity to apply/add to the hediff
 - chance : Default (1) : The chances of the hediff actually being added
 - removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless you are really sure
