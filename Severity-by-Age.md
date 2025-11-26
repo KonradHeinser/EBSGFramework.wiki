@@ -1,4 +1,4 @@
-This hediff comp sets the severity of the hediff based on the current biological age of the pawn. By default, the hediff comp normalizes the ages, so if multiple pawns are halfway through their expected life, even if that expectation is different they will all get the same values. Due to the nature of this comp and how it handles things, this page is heavier on examples than normal. The basic comp looks like this:
+This hediff comp sets the severity of the hediff based on the current biological age of the pawn. By default, the hediff comp normalizes the ages, so if multiple pawns are halfway through their expected life, even if that expectation is different they will all get the same values. Due to the nature of this comp and how it handles things, this page is heavier on examples than normal:
 
 ```
         <comps>
