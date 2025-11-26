@@ -2,7 +2,7 @@ This hediff comp sets the severity based on the current gender of the pawn. Usua
 
 ```
         <comps>
-            <li Class="EBSGFramework.HediffCompProperties_SeverityByGender
+            <li Class="EBSGFramework.HediffCompProperties_SeverityByGender">
             </li>
         </comps>
 ```
