@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2025
+- December 1, 2025
   - [Severity by Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Gender) : Hediff Severity Setter that sets the severity based on the gender of the pawn. This usually applies post add, but will check itself at least once a day to make sure that no surprises happened
   - Performance issue in one of my harmony patches was caught and corrected by phinner  
     - I went through some of my other code to apply similar updates elsewhere, though my changes probably won't do as much because it isn't for code that was quite as convoluted as what phinner found
