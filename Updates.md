@@ -4,6 +4,8 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2025
   - [Severity by Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Gender) : Hediff Severity Setter that sets the severity based on the gender of the pawn. This usually applies post add, but will check itself at least once a day to make sure that no surprises happened
+  - Performance issue in one of my harmony patches was caught and corrected by phinner  
+    - I went through some of my other code to apply similar updates elsewhere, though my changes probably won't do as much because it isn't for code that was quite as convoluted as what phinner found
 
 - November 21, 2025
   - [Dynamic Resource Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/The-Genes) is phasing out resourcePacksAllowed and checkIngestion because they are not needed anymore post code rework. No xml changes need to be done until 1.7. Added addTargetBar for overriding the resource packs check on the bar for any abilities that use the target for think trees but don't have resource packs, and added iconPath to override the texture used for the small icon. Also added humanlikeCorpseIngestionEffect so corpses can be differentiated slightly
