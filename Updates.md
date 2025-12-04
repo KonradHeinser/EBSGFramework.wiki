@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- December 3, 2025
+  - Convinced [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) to shoot multiple projectiles properly
+
 - December 2, 2025
   - Added missing null check to one of those performance improvements previously made
 
