@@ -2,6 +2,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- December 20, 2025
+  - [Severity by Need Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Need-Level) : Severity Setter that sets severity based on the current level of a need
+  - Added addedHediffsOnRemove to [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) so it can add hediffs when it removes stuff
+  - Made some more stat reference checks act a little more efficiently (or the exact same in cases where Rimworld doesn't cache the stat)
+
 - December 3, 2025
   - Convinced [Launch Projectile Burst](https://github.com/KonradHeinser/EBSGFramework/wiki/Launch-Projectile-Burst) to shoot multiple projectiles properly
 
