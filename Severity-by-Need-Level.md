@@ -10,7 +10,7 @@ This comp sets the severity of the parent based on the current level of the need
 These are the options available:
 - need : The NeedDef to look for
 - usePercentage : Default (False) : When False, the current level is used, while if true, the current level's percentage is used. This is mostly useful for needs which may have variable maximums (i.e. food), but the desired effect should be based on a specific point on the bar regardless
-- severity : A simple curve that allows you to set 
+- severity : A simple curve that determines what severity to assign to the hediff based on the level. Each li in the curve has the level as the first value, and the severity as the second
 
 ---
 
