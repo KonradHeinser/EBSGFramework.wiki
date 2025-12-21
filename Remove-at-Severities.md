@@ -10,6 +10,12 @@ This Hediff Comp allows you to force hediffs to be removed at certain severities
 These are the options available within the comp:
 - severity : A float, or range of floats, that trigger the removal. When a single value is put in, then any severity level above that value causes the removal
 - severities : A list of float ranges that each get processed similar to severity. Any single one can cause the removal, and if any of them are put as a single value, then any severity level above that causes the removal
+- addedHediffsOnRemove : A special list of items that allow for hediffs to be added when this comp removes the parent. Each li has these options
+  - hediff : The HediffDef to add. This is required
+  - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
+  - onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
+  - severity : Default (0.5) : The severity to apply/add to the hediff
+  - chance : Default (1) : The chances of the hediff actually being added
 
 ---
 
