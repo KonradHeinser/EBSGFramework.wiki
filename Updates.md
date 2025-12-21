@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 202something
+  - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
+  - Added hideChance to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to allow for preventing the success chance from appearing when selecting a target
+
 - December 20, 2025
   - [Severity by Need Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Need-Level) : Severity Setter that sets severity based on the current level of a need
   - Added addedHediffsOnRemove to [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities) so it can add hediffs when it removes stuff
