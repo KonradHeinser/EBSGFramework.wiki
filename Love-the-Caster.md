@@ -28,6 +28,8 @@ This is a variant of the vanilla word of love that just creates a hediff that ta
     </ThoughtDef>
 ```
 
+In addition to the hediff, the comp can also use [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to add a chance that the hediff won't be applied to the target. If you don't add successChance to the comp, then it will always work
+
 ---
 
 Example from SHG - Just the Psionist. This ability raises the opinion the target has of the caster by 50 for 8 hours.
