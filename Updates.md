@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 202something
   - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
+  - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
   - Added hideChance to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to allow for preventing the success chance from appearing when selecting a target
 
 - December 20, 2025
