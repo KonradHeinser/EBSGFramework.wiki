@@ -39,9 +39,9 @@ Example from SHG - Just the Psionist. This ability raises the opinion the target
         <defName>SHG_Psionist_DropTheirGuard</defName>
         <label>drop their guard</label>
         <description>Make another pawn feel more comfortable around this Placater.</description>
-        <iconPath>Psionist/Empath/Gene_Psionist_DropTheirGuard</iconPath>
         <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
         <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
         <statBases>
             <Ability_PsyfocusCost>0.0</Ability_PsyfocusCost>
             <Ability_EntropyGain>50</Ability_EntropyGain>
@@ -99,7 +99,7 @@ Example from SHG - Just the Psionist. This ability raises the opinion the target
         <label>empath manipulation</label>
         <workerClass>InteractionWorker</workerClass>
         <ignoreTimeSinceLastInteraction>True</ignoreTimeSinceLastInteraction>
-        <symbol>Psionist/Empath/Gene_Psionist_DropTheirGuard</symbol>
+        <symbol>Things/Mote/SpeechSymbols/Speech</symbol>
         <logRulesInitiator>
             <rulesStrings>
                 <li>r_logentry->[RECIPIENT_nameDef]'s perception of [INITIATOR_nameDef] has been psychically improved for a time.</li>
