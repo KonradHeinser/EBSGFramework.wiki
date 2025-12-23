@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Soonish, 202something
   - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
   - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
+    - Also fixed it not properly assigning duration to the Disappears Comp when the comp isn't marked as psychic
   - Added hideChance to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to allow for preventing the success chance from appearing when selecting a target
     - successChance messages can now use {0} for the caster's name, and {1} for the target's name
 
