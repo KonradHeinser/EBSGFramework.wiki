@@ -49,6 +49,7 @@ Example from SHG - Just the Psionist. This ability raises the opinion the target
         </statBases>
         <verbProperties>
             <range>15</range>
+            <verbClass>Verb_CastAbility</verbClass>
             <requireLineOfSight>False</requireLineOfSight>
             <warmupTime>2</warmupTime>
             <targetParams>
