@@ -2,8 +2,8 @@ Multiple things in this use a special successChance node which handles the chanc
 
 These are the basic options:
 - baseSuccessChance : Default (1) : Chance of the ability to succeed, with 1 being 100%
-- successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn
-- failureMessage : Optional. Message given if this comp fails and the caster is a player pawn
+- successMessage : Optional. Message given if this comp succeeds and the caster is a player pawn. Messages can use {0} for the caster's name, and {1} for the target's name
+- failureMessage : Optional. Message given if this comp fails and the caster is a player pawn. Messages can use {0} for the caster's name, and {1} for the target's name
 
 These are the "caster" options, with caster referencing the ability user, the hediff haver, the gene carrier, etc:
 - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
