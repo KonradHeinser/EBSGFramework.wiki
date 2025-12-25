@@ -2,7 +2,8 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 202something
+- December 25, 2025
+  - Added chance and endOn to [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) 
   - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death)
   - Added [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) to [Love the Caster](https://github.com/KonradHeinser/EBSGFramework/wiki/Love-the-Caster)
     - Also fixed it not properly assigning duration to the Disappears Comp when the comp isn't marked as psychic
