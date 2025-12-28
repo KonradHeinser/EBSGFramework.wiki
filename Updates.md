@@ -3,7 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - December 28, 2025
-  - Fixed an issue where some of the [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) would not stop exploding on a building until it was destroyed
+  - Fixed an issue where some of the [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) would not stop exploding on certain buildings until it was destroyed
 
 - December 25, 2025
   - Added chance and endOn to [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) and [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal) 
