@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- December 29, 2025
+  - Stopped the [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) gizmo from panicking when there are no charges and no ammo set
+
 - December 28, 2025
   - Fixed an issue where some comps would generate errors when exploding if the DamageDef used didn't have an explosion sound set
   - Fixed an issue where some of the [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps) would not stop exploding on certain buildings until it was destroyed
