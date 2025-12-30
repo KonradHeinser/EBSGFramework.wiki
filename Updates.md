@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- December 30, 2025
+  - Fixed [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) getting confused when it has multiple modules, especially when it's multiple of the same module
+
 - December 29, 2025
   - Stopped the [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) gizmo from panicking when there are no charges and no ammo set
 
