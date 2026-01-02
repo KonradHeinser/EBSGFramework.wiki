@@ -109,10 +109,6 @@ This example is a slight variation of the one used by DetVisor for the stoneborn
         <description>A shoulder replacement multi-arm socket.</description>
         <defaultInstallPart>Shoulder</defaultInstallPart>
         <hediffClass>EBSGFramework.Hediff_ModularAddedPart</hediffClass>
-        <stages>
-            <li>
-            </li>
-        </stages>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_Modular">
                 <slots>
