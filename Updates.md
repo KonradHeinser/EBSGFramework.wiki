@@ -6,6 +6,9 @@ This page will record the latest updates to the framework, and what said updates
   - Added traits to [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) and cleaned up its code
     - Also reworded some of its messages to be more concise
 
+- January 7, 2026
+  - Removed forgotten testing logging in modular hediffs
+
 - December 30, 2025
   - Fixed [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) getting confused when it has multiple modules, especially when it's multiple of the same module
 
