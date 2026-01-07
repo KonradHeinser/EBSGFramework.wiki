@@ -39,6 +39,11 @@ These categories can be mixed as desired, though if you use multiple lists test 
  - requiredHediffsToEquip : The pawn must have all of these hediffs
  - requireOneOfHediffsToEquip : The pawn must have any one of these hediffs
  - forbiddenHediffsToEquip : The pawn must have none of these hediffs
+### Restricting by Traits
+ - requiredTraitsToEquip : The pawn must have all of these traits
+ - requireOneOfTraitsToEquip : The pawn must have any one of these traits
+ - forbiddenTraitsToEquip : The pawn must have none of these traits
+   - All three of these are special lists of items that use the trait's defname for the node name, and the degree for the value (or no value if there is only one degree). For examples, `<PsychicSensitivity>-1</PsychicSensitivity>` is psychically dull, while `<Undergrounder />` is the undergrounder trait
 
 ---
 
