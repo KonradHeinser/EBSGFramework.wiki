@@ -3,7 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - January 8, 2026
-  - Stopped [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) from trying to activate twice as fast as it should, and made it process heals correctly
+  - Stopped [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration) from trying to activate twice as fast as it should, and made it process heals properly
 
 - January 7, 2026
   - Added traits to [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) and cleaned up its code
