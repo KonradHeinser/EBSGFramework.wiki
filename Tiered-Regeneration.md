@@ -32,26 +32,24 @@ Adapted code of the Superhero Genes ability, Regenesis. This ability applied a h
                     <li>
                         <repeatHealCount>1</repeatHealCount>
                         <healAmount>0.1</healAmount>
-                        <maxSeverity>1</maxSeverity>
+                        <validSeverity>0~1</validSeverity>
                     </li>
                     <li>
                         <repeatHealCount>10</repeatHealCount>
                         <healAmount>0.1</healAmount>
-                        <minSeverity>1.001</minSeverity>
-                        <maxSeverity>2</maxSeverity>
+                        <validSeverity>1~2</validSeverity>
                     </li>
                     <li>
                         <ticksToRegrowPart>300000</ticksToRegrowPart>
                         <repeatHealCount>10</repeatHealCount>
                         <healAmount>0.1</healAmount>
-                        <minSeverity>2.001</minSeverity>
-                        <maxSeverity>3</maxSeverity>
+                        <validSeverity>2~3</validSeverity>
                     </li>
                     <li>
                         <ticksToRegrowPart>120000</ticksToRegrowPart>
                         <repeatHealCount>10</repeatHealCount>
                         <healAmount>0.3</healAmount>
-                        <minSeverity>3.001</minSeverity>
+                        <validSeverity>3</validSeverity>
                     </li>
                 </regenSets>
             </li>
