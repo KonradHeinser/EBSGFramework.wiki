@@ -77,6 +77,8 @@ Target checking nodes:
 - targetStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
 - targetNeedLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value
 
+- targetMentalStates : A list of MentalStateDefs to check the target for
+- targetMentalStateCheck : Default (Required) : Determines how targetMentalStates behaves, with the options being Required (target must have one of the listed mental states) and Forbidden (target must not be in any of the listed mental states)
 
 - targetGroup : Restricts the ability to cover only those who fit into certain categories (usually faction based). The options are Player, NonPlayer, Hostiles, and NoFaction. Hostiles goes by Rimworld's definition, so usually it only covers opposing factions or immediate threats
 
