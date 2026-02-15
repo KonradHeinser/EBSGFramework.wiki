@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- February 14, 2026
+  - Tweak [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) code to have some backup null checks
+
 - February 1, 2026
   - Added target mental state stuff to [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator), namely targetMentalStates (list of MentalStateDefs) and targetMentalStateCheck (sets the list to Required (the default) and Forbidden)
   - Added some additional null checks to [Equip Restrict](https://github.com/KonradHeinser/EBSGFramework/wiki/Equipment-Restricting) just in case something weird is making checks
