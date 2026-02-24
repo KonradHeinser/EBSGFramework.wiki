@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- February 24, 2026
+  - Stopping the [Resource Packs for DRG](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs) from panicking when something that doesn't have any genes consumes them
+
 - February 18, 2026
   - Fixed typo in [Terrain Cost Override](https://github.com/KonradHeinser/EBSGFramework/wiki/Terrain-Cost-Override) that was causing errors on load
 
