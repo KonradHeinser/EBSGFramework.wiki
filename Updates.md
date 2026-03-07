@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- March 7, 2026
+  - Stopped [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) from getting confused when a shield hediff using VEF's shield code is also being used
+  - Added some error warnings to a few comps so they will properly warn modders when a required field is missing. At the moment, it's mostly just severity setters that got more warnings, but other comps may end up gaining some new warnings in the future as well
+
 - February 24, 2026
   - Stopping the [Resource Packs for DRG](https://github.com/KonradHeinser/EBSGFramework/wiki/Resource-Packs) from panicking when something that doesn't have any genes consumes them
 
