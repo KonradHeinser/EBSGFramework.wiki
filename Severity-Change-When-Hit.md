@@ -13,7 +13,7 @@ There are two ways this can increase severity, though they aren't mutually exclu
 
 There are additional nodes that can be used to add conditionals for when the severity change can occur:
  - cooldownTicks : Default (10) : Requires a certain number of ticks occur between hits to avoid rapid increases/decreases caused by extremely fast weapons being used against the pawn, or to add a limiter for any other purpose
- - validSeverity : Default (0~99999) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
+ - validSeverity : Default (0) : Causes the effect to only activate when in this range. If a single value is entered, then any severity above that number will be considered valid
  - validDamageDefs : A list of DamageDef defNames that trigger this comp
  - forbiddenDamageDefs : List of DamageDef defNames that prevent this comp from triggering. If using validDamageDefs, this won't do anything
 
