@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Eventually(tm), 2026
+  - Changed the default cooldownTicks of [Severity Change When Hit)[https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit] from 0 to 10 to minimize some potential issues 
+
 - March 7, 2026
   - Stopped [Shield Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) from getting confused when a shield hediff using VEF's shield code is also being used
   - Added some error warnings to a few comps so they will properly warn modders when a required field is missing. At the moment, it's mostly just severity setters that got more warnings, but other comps may end up gaining some new warnings in the future as well
