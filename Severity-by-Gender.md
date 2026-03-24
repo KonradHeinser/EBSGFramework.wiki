@@ -13,4 +13,3 @@ These are the options available:
 
 ---
 
-Example is a work in progress. This is currently technically untested, but with a high chance of working as is. It is still only in the github version though, so the chances of someone seeing this are slim. To quote a wise man, "ski-ba-bop-da-dop-bop"
