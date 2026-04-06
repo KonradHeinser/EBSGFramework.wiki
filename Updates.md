@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - April 6th, 2026
+  - [Remove When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-When-Damaged) : Hediff comp that removes the hediff when the pawn is damaged. Has options for restricting what kind of damage qualifies and how much must be taken before the hediff is removed
   - Added interval, duration, and successChance to [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies)
   - Added successChance to [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike), [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks), and [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks)
   - Changed the default cooldownTicks of [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit) from 0 to 10 to minimize some potential risks
