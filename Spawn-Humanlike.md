@@ -32,6 +32,8 @@ These are the basic spawn setup options available:
 - xenotypeSource : Default (Hybrid) : If there is no static xenotype, then this will attempt to inherit genes from the related parent(s). The options are Hybrid, Mother, and Father. If staticXenotype is empty and this fails, the child will be born as a baseliner
 - staticPawnKind : A static PawnKindDef to use. If not filled in, the game will attempt to use the mother's pawn kind def, followed by the father's, followed by colonist if both of those fail
 - noGear : Default (False) : When True, the pawn will spawn without any gear regardless of what pawn kind is used
+- successChance : [A special item that dictates the chance of success](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance). If you don't add this to the comp, then it will always work. This will treat the "mother" as the caster, and the "father" as the target
+- removeSpawnLeftOnFail : Default (False) : If successChance fails, this determines whether or not the number of pawns left to spawn should still decrease. If maxTotalSpawn is -1, this does nothing
 
 ---
 
