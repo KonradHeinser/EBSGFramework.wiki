@@ -9,6 +9,8 @@ This ability comp allows you to create an explosion at a target location/pawn wi
         </comps>
 ```
 
+This comp can use [successChance, which is a special item that dictates the chance of successfully starting the explosion](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance). If you don't add this to the comp, then it will always work. Due to the nature of explosions, successChance can only treat the clicked on object as the target, if any.
+
 All options related to the explosion are placed within the explosion  node, with these as the ones that alter the main function:
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
