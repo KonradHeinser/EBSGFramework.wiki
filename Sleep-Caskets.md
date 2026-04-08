@@ -18,6 +18,9 @@ Within the extension you have these options:
 - relatedJob : Default (EBSG_EnterSleepCasket) : The JobDef to use to enter the casket. It is strongly recommended that you do not change this unless you are very sure
 - endHediff : A special item that adds hediffs similar to how [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) handles it, with the only exception being that only one hediff can be added, and no li should be used. This version is only for fleshy beings, and the details of what goes inside it can be found below
 - mechEndHediff : A special item that adds hediffs similar to how [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) handles it, with the only exception being that only one hediff can be added, and no li should be used. This version is only for mechanoids, and the details of what goes inside it can be found below
+- ejectLabel : If isPlayerEjectable is set to True in the building Properties, this will change what the label shows
+- ejectDescription : If isPlayerEjectable is set to True in the building Properties, this will change what the description says
+- ejectIcon : If isPlayerEjectable is set to True in the building Properties, this will change what the icon is
 
 endHediff and mechEndHediff contain these nodes:
 - hediff : The HediffDef to add. This is required
