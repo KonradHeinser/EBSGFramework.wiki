@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- April 8th, 2026
+  - Ejectable [Sleep Caskets](https://github.com/KonradHeinser/EBSGFramework/wiki/Sleep-Caskets) now check the internal item's faction it the casket's faction isn't player so containers without factions don't need claimed to eject properly. Also added ejectLabel, ejectDescription, and ejectIcon to allow for changing its gizmo
+
 - April 6th, 2026
   - [Remove When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-When-Damaged) : Hediff comp that removes the hediff when the pawn is damaged. Has options for restricting what kind of damage qualifies and how much must be taken before the hediff is removed
   - Added interval, duration, and successChance to [Give Hediffs to Non-Allies](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies)
