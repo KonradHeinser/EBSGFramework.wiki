@@ -45,7 +45,7 @@ Regardless of whether you're making a chemical or a unique ingestible dependency
 	</modExtensions>
 ```
 
-From here there's going to be a bit of a difference between chemical and ingestible genes. Chemical genes only have one more step, and that's adding the chemical directly into the GeneDef like so:
+From here there's going to be a bit of a difference between chemical and ingestible genes, though both can be used at the same time. Chemical genes only have one more step, and that's adding the chemical directly into the GeneDef like so:
 
 ```
     <GeneDef>
