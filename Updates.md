@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- April 9th, 2026
+  - Tweaked the [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) code some to allow both chemicals and things to be specified at the same time, and to get rid of a weird bug that occassionally caused ingredients to not be checked in certain situations by validThings
+
 - April 8th, 2026
   - Ejectable [Sleep Caskets](https://github.com/KonradHeinser/EBSGFramework/wiki/Sleep-Caskets) now check the internal item's faction it the casket's faction isn't player so containers without factions don't need claimed to eject properly. Also added ejectLabel, ejectDescription, and ejectIcon to allow for changing its gizmo
 
