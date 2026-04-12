@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- April 12th, 2026
+  - Fixed issue with [Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#need-stats) that was causing out/indoor needs to not get affected by the stats properly and also fixed compatibility issue with bar overflow
+
 - April 9th, 2026
   - Tweaked the [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) code some to allow both chemicals and things to be specified at the same time, and to get rid of a weird bug that occassionally caused ingredients to not be checked in certain situations by validThings
 
