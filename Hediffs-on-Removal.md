@@ -13,7 +13,8 @@ This hediff comp creates other hediffs when the attached hediff is removed. The 
 
 These are the options available:
 - hediffsToGive : A special list of items that handles hediff adding, with these as the options in each li:
-  - hediffDef : Each desired hediff will require its own list item
+  - hediffDef : A singular hediff to apply
+  - hediffDefs : Multiple hediffs to apply
   - chance : Default (1) : The chance of the hediffDef actually applying
   - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain
   - bodyParts : A list of body parts to apply the hediff to. Overrides onlyBrain
