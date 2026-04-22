@@ -19,4 +19,41 @@ There are additional nodes that can be used to add conditionals for when the sev
 
 ---
 
-Unfortunately, I do not have an example to provide at the moment
+This example goes up slowly over the course of a quadrum, but drops rapidly if the pawn suffers flame or burn damage:
+
+```
+    <HediffDef>
+        <defName>AMX_Barkskin</defName>
+        <label>barkskin</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <hediffClass>HediffWithComps</hediffClass>
+        <initialSeverity>0.001</initialSeverity>
+        <minSeverity>0.001</minSeverity>
+        <stages>
+            <li>
+                <statFactors>
+                    <MoveSpeed>0.8</MoveSpeed>
+                </statFactors>
+                <statOffsets>
+                    <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+                    <PawnBeauty>-2</PawnBeauty>
+                </statOffsets>
+                <multiplyStatChangesBySeverity>True</multiplyStatChangesBySeverity>
+            </li>
+        </stages>
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_SeverityChangeWhenDamaged">
+                <severityChangeFactor>-0.1</severityChangeFactor>
+                <validDamageDefs>
+                    <li>Flame</li>
+                    <li>Burn</li>
+                </validDamageDefs>
+            </li>
+            <li Class="HediffCompProperties_SeverityPerDay">
+                <severityPerDay>20</severityPerDay>
+            </li>
+        </comps>
+    </HediffDef>
+```
