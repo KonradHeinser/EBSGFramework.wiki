@@ -19,9 +19,8 @@ These are the additional options available for this comp:
  - allowAnimals : Default (True) : Killing animals triggers this hediff
  - allowEntities : Default (True) : Killing entities triggers this hediff
 
- - onlyMaleVictims : Default (False) : Only triggers the effects if the killed target is male. Things with no gender will be automatically excluded
- - onlyFemaleVictims : Default (False) : Only triggers the effects if the killed target is female. Things with no gender will be automatically excluded
-
+ - onlyMaleVictims : Default (False) : Only triggers the effects if the killed target is male. Things with no gender will not be included if this is True
+ - onlyFemaleVictims : Default (False) : Only triggers the effects if the killed target is female. Things with no gender will not be included if this is True
 ---
 
 Example of a generic hediff that creates and increments another hediff called HumanKiller when a human is killed:
