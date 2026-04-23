@@ -26,9 +26,15 @@ These are the additional options available for this comp:
 Example of a generic hediff that creates and increments another hediff called HumanKiller when a human is killed:
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>HediffOnKill</defName>
         <label>hediff on kill</label>
+        <description>RIP</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_HediffOnKill">
                 <hediff>HumanKiller</hediff>
