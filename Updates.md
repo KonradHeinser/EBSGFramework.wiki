@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2026
   - Added hideGizmo to [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) so the gizmo can be hidden if the caster does not have the things in their inventory
+  - Fixed bug in [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) that caused added abilities to not be properly removed
   - Fixed bug in [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) where a pawn with multiple sources of lives would burn through them twice as quickly
   - Fixed bug in [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) that was causing effects to not be properly added if gene or anyOfGene were missing
 
