@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Soonish, 2026
+  - Fixed bug in [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) where a pawn with multiple sources of lives would burn through them twice as quickly
   - Fixed bug in [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) that was causing effects to not be properly added if gene or anyOfGene were missing
 
 - April 12th, 2026
