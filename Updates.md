@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026
+  - Fixed bug in [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) that was causing effects to not be properly added if gene or anyOfGene were missing
+
 - April 12th, 2026
   - Fixed issue with [Need Stats](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Stats#need-stats) that was causing out/indoor needs to not get affected by the stats properly and also fixed compatibility issue with bar overflow
 
