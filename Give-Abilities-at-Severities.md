@@ -31,28 +31,23 @@ Adapted example of the Hemoshifter from Superhero Genes. The hediff severity was
                 <abilitiesAtSeverities>
                     <li>
                         <abilityDef>SHG_Hemomancer_ShiftNormal</abilityDef> 
-                        <maxSeverity>99</maxSeverity> <!--Always active-->
                     </li>
                     <li>
                         <abilityDef>SHG_Hemomancer_ShiftSnakeBolt</abilityDef>
-                        <minSeverity>4.0</minSeverity>
-                        <maxSeverity>4.9</maxSeverity> 
+                        <validSeverity>4.0~4.9</validSeverity>
 <!--If using a hediff that gradually gains/loses severity, the Snake's max should be same as Starfish's min to avoid having a gap-->
                     </li>
                     <li>
                         <abilityDef>SHG_Hemomancer_ShiftStarfishStartSplitting</abilityDef>
-                        <minSeverity>5.0</minSeverity>
-                        <maxSeverity>5.9</maxSeverity>
+                        <validSeverity>5.0~5.9</validSeverity>
                     </li>
                     <li>
                         <abilityDef>SHG_Hemomancer_ShiftBearHibernation</abilityDef>
-                        <minSeverity>6.0</minSeverity>
-                        <maxSeverity>6.9</maxSeverity>
+                        <validSeverity>6.0~6.9</validSeverity>
                     </li>
                     <li>
                         <abilityDef>SHG_Hemomancer_ShiftChameleonInvisibility</abilityDef>
-                        <minSeverity>7.0</minSeverity>
-                        <maxSeverity>7.9</maxSeverity>
+                        <validSeverity>7.0~7.9</validSeverity>
                     </li>
                 </abilitiesAtSeverities>
             </li>
