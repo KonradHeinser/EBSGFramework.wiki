@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 2, 2026
+  - Fixed bug where certain hediff adding things (i.e. [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)) would cause double severity to be applied because the hediff was accidentally added twice
+
 - April 29, 2026
   - Added hideGizmo to [Remove Things From Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-Things-From-Inventory) so the gizmo can be hidden if the caster does not have the things in their inventory
   - Fixed bug in [Abilities From Other Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Abilities-From-Other-Genes) that caused added abilities to not be properly removed
