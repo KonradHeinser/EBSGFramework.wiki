@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026
+  - Added CanCast check to [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to ensure nothing can cause accidental casting when charges are out
+
 - May 2, 2026
   - Fixed bug where certain hediff adding things (i.e. [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs)) would cause double severity to be applied because the hediff was accidentally added twice
 
