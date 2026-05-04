@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2026
+- May 3, 2026
   - Added CanCast check to [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to ensure nothing can cause accidental casting when charges are out
 
 - May 2, 2026
