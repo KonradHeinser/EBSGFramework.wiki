@@ -85,7 +85,6 @@
 - [Damage Over Time](https://github.com/KonradHeinser/EBSGFramework/wiki/Damage-Over-Time)
 - [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death)
 - [Display Severity](https://github.com/KonradHeinser/EBSGFramework/wiki/Display-Severity)
-- [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond)
 - [Flip Gender Periodically](https://github.com/KonradHeinser/EBSGFramework/wiki/Flip-Gender-Periodically)
 - [Gender by Age Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Gender-by-Age-Hediff)
 - [Gene Randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
@@ -105,6 +104,8 @@
 - [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff)
 - [Remove at Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Severities)
 - [Remove/Damage Parts](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts)
+- [Remove on Faction Change](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-on-Faction-Change)
+- [Remove When Damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-When-Damaged)
 - [Severity Change per Attack](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-per-Attack)
 - [Severity Change When Hit](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Change-When-Hit)
 - [Severity Per Day by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-Per-Day-by-Genes)
@@ -121,6 +122,7 @@
 - [Tiered Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Tiered-Regeneration)
 - [Various Explosion Hediff Comps](https://github.com/KonradHeinser/EBSGFramework/wiki/Various-Explosion-Hediff-Comps)
 - Severity Setters
+  - [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond)
   - [Severity by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Age)
   - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes)
   - [Severity by Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Gender)
@@ -131,6 +133,7 @@
   - [Severity by Need Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Need-Level)
   - [Severity by Other Hediff Severities](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Other-Hediff-Severities)
   - [Severity by Time of Day](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Time-of-Day)
+  - [Severity When Downed](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-When-Downed)
 
 # [Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Needs)
 - [Generic Needs](https://github.com/KonradHeinser/EBSGFramework/wiki/Generic-Needs)
