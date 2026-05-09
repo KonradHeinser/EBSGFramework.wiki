@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 8, 2026
+  - [Remove on Faction Change](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-on-Faction-Change) : Hediff comp that removes the hediff if the pawn's faction changes. Mostly intended to hand situations where hediffs are supposed to be on hostile pawns, and you want to make sure that player pawns don't have the same effect
+  - [Severity When Downed](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-When-Downed) : A severity setter that changes the severity when the pawn is downed, with an option for also having a specific severity when they are not
+
 - May 3, 2026
   - Added CanCast check to [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to ensure nothing can cause accidental casting when charges are out
 
