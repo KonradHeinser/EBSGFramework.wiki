@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 11, 2026
+  - [Severity by Map](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Map) : A severity setter that sets the severity based on whether the pawn is on a map or not, with some options for setting specific severities when they are in an ambush/camp, in a pocket map, or in a player map
+
 - May 8, 2026
   - [Remove on Faction Change](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-on-Faction-Change) : Hediff comp that removes the hediff if the pawn's faction changes. Mostly intended to hand situations where hediffs are supposed to be on hostile pawns, and you want to make sure that player pawns don't have the same effect
   - [Severity When Downed](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-When-Downed) : A severity setter that changes the severity when the pawn is downed, with an option for also having a specific severity when they are not
