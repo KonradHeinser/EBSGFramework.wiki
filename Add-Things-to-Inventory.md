@@ -1,4 +1,4 @@
-This ability comp allows you to add an item directly to the caster's and/or the target's inventory. Because this allows you to set the stuffing as well, you can make equipment and other items with this. The basic comp looks like this:
+This ability comp allows you to add an item directly to the caster's and/or the target's inventory. Because this allows you to set the stuffing as well, you can make equipment and other items with this:
 
 ```
         <comps>
