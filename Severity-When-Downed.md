@@ -1,4 +1,4 @@
-This hediff comp sets the hediff's severity when the game says the pawn is downed, with an option for also setting severity when the pawn is not downed. Keep in mind that this will involve being downed for any reason, including surgery or pain from non-injuries
+This hediff comp sets the hediff's severity when the game says the pawn is downed, with an option for also setting severity when the pawn is not downed. Keep in mind that this will involve being downed for any reason, including surgery or pain from non-injuries:
 
 ```
         <comps>
