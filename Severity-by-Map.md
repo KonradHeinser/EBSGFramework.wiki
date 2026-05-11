@@ -9,7 +9,7 @@ This hediff comp sets the hediff's severity based on whether the pawn is on a ma
 
 These are the options available:
 - notInMap : Default (1) : Severity to use when the pawn isn't being held in a map (usually due to being in a caravan, shuttle, or other type of transportation
-- inMap : Default (0.5) : Severity to use when the pawn is in a map, assuming that map isn't covered by one of the other options. The other options are put in order of priority, with the highest one being the used severity even if multiple somehow qualify
+- inMap : Default (0.5) : Severity to use when the pawn is in a map, assuming that map isn't covered by one of the other options. The other options are put in order of priority, with the highest one being the only used severity even if multiple somehow qualify
 - inTempIncidentMap : Default (0) : When not 0, this is the severity used when the pawn is in a map that the game labels a "temporary incident" map, which mostly consists of ambushes and camps
 - inPlayerHome : Default (0) : When not 0, this is the severity used when the pawn is in a map that the game considers a player home (usually just the colony and/or gravship landing sites)
 - inPocketMap : Default (0) : When not 0, this is the severity used when the pawn is in a pocket map
