@@ -58,6 +58,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
    - [Severity by Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Gender) : Sets the hediff's severity based on gender
    - [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) : Sets the hediff's severity based on how various genetic requirements
    - [Severity by Light Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Light-Level) : Use a light level curve to set the severity of the hediff
+   - [Severity by Map](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Map) : Sets the severity based on whether the pawn is on a map or not, with some options for setting specific severities when they are in an ambush/camp, in a pocket map, or in a player map
    - [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) : Sets the hediff's severity based on whether or not the pawn is drafted, undrafted, or in specific mental states
    - [Severity by Nearby Pawns](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Nearby-Pawns) : Sets the severity based on the number of viable nearby pawns
    - [Severity by Need Level](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Need-Level) : Severity Setter that sets severity based on the current level of a need
