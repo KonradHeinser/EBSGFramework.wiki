@@ -8,9 +8,9 @@ This hediff comp allows you to create pawns that will be resurrected after dying
         </comps>
 ```
 
-After you've set up the maximum number of lives, you're going to need to decide what system is handling said lives, either the hediff severity or the hediff comp itself. If you use severity, then the max severity is going to determine how much hediff severity is taken each time a life is lost. These two nodes are mutually exclusive
+After you've set up the maximum number of lives, you're going to need to decide what system is handling said lives, either the hediff severity or the hediff comp itself. These two nodes are mutually exclusive
 - daysToRecoverLife : Default (0) : Handled by the comp itself. If you have things that will influence hediff severity, but you don't want those things to influence life count, use this. If this is set to 0 and you aren't using severity, the pawn will never regain lives
-- useSeverityNotDays : Default (False) : When set to true, this comp will use the hediff severity to determine life count, and reduce the severity whenever a life is lost (other than the final one). Each life takes an equal amount of severity, so if you have a special label for each life, make sure to set the minSeverities to those points
+- useSeverityNotDays : Default (False) : When set to true, this comp will use the hediff severity to determine life count, and reduce the severity whenever a life is lost (other than the final one). Each life takes an equal amount of severity, so if you have a special label for each life, make sure to set the minSeverities to those points. The max severity determines how much hediff severity is taken each time a life is lost, with each life taking an amount of severity equal to (maximum severity - 0.001) / extraLives. The -0.001 just is there to make sure that taking the final life won't remove the hediff. The pawn dies normally if the hediff severity is not greater than the amount taken each life
 
 The revival process itself also has some customization options. Please note that even if you want a pawn to revive instantly, you'll need to set one of these so the code knows that
 - hoursToRevive : Default (0) : Sets a static number of in-game hours it takes to revive. If you want to make a pawn revive instantly, set this to-1
