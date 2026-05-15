@@ -1,4 +1,4 @@
-explosion is a node that customizes how something explodes, like with [Burst Attacks]() or the [Various Explosion Hediff Comps](). The format between them is set up the same to make them easier to work with. All options related to the explosion are placed within the explosion node, with these as the ones that alter the main function:
+explosion is a node that customizes how something explodes, like with [Burst Attacks]() or the [Various Explosion Hediff Comps](). The format is set up the same between them to make it easier to work with explosions in this framework. All options related to the explosion are placed within the explosion node, with these as the ones that alter the main function:
 
 - radius : Default (0) : How wide the explosion should be. Mutually exclusive with statRadius
 - statRadius : The StatDef to use to determine the explosion size
