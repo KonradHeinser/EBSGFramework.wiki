@@ -203,4 +203,5 @@
 
 # Special Nodes
 
+- [explosion](https://github.com/KonradHeinser/EBSGFramework/wiki/Explosion)
 - [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
