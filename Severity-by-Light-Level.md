@@ -62,7 +62,6 @@ Example from SHG - Just the Radiomancer with a hediff that caused the pawn to st
                         <li>(1, 0.01)</li>
                     </points>
                 </timeToSeverityCurve>
-
             </li>
             <li Class="EBSGFramework.HediffCompProperties_TieredRegeneration">
                 <healWhileRegrowing>True</healWhileRegrowing>
