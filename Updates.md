@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Eventually, 2026
+  - [Hediffs While Drafted](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-Drafted) : A hediff comp that will apply other hediffs based on whether or not the pawn is drafted
   - Added excludeNonPawnsAndNonBuildings to [Explosions](https://github.com/KonradHeinser/EBSGFramework/wiki/Explosion)
 
 - May 11, 2026
