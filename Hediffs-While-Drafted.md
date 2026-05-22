@@ -8,7 +8,7 @@ This hediff comp applies hediffs based on whether or not the pawn is drafted. It
         </comps>
 ```
 
-This comp has two options, both of which are special lists of items that have the same stuff in each option. For those familiar with the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder), the overall structure is almost exactly the same, with the removal of onlyIfNew, chance, and removeOnRemove being the only difference:
+This comp has two options, both of which are special lists of items that have the same stuff in each option. For those familiar with the [Hediff Adder](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder), the overall structure is almost exactly the same, with the removal of onlyIfNew, chance, and removeOnRemove being the only difference. One or both of the lists can be used:
 - draftedHediffs : The special list of items which dictate how to handle adding hediffs when the pawn is drafted
 - undraftedHediffs : The special list of items which dictate how to handle adding hediffs when the pawn is not drafted
 
