@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Eventually, 2026
+- May 24, 2026
   - [Hediffs While Drafted](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-Drafted) : A hediff comp that will apply other hediffs based on whether or not the pawn is drafted
   - Added excludeNonPawnsAndNonBuildings to [Explosions](https://github.com/KonradHeinser/EBSGFramework/wiki/Explosion)
   - Fixed issue where [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) wouldn't center on the pawn when other variables are in play
