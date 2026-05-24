@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Eventually, 2026
   - [Hediffs While Drafted](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-Drafted) : A hediff comp that will apply other hediffs based on whether or not the pawn is drafted
   - Added excludeNonPawnsAndNonBuildings to [Explosions](https://github.com/KonradHeinser/EBSGFramework/wiki/Explosion)
+  - Fixed issue where [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) wouldn't center on the pawn when other variables are in play
 
 - May 11, 2026
   - [Severity by Map](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Map) : A severity setter that sets the severity based on whether the pawn is on a map or not, with some options for setting specific severities when they are in an ambush/camp, in a pocket map, or in a player map
