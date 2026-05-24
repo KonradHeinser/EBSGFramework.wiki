@@ -36,16 +36,13 @@ Slightly altered example from SHG - Only the Hemomancer. This ability create a b
         <description>There was a description here.</description>
         <iconPath>UI/Icons/Genes/Gene_Bloodfeeder</iconPath>
         <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
-        <canUseAoeToGetTargets>True</canUseAoeToGetTargets>
+        <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
         <targetRequired>false</targetRequired>
         <ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>
         <showCastingProgressBar>true</showCastingProgressBar>
         <aiCanUse>True</aiCanUse>
         <category>Sanguophage</category>
         <cooldownTicksRange>2500</cooldownTicksRange>
-        <statBases>
-            <Ability_EffectRadius>10</Ability_EffectRadius>
-        </statBases>
         <verbProperties>
             <verbClass>Verb_CastAbility</verbClass>
             <range>10</range>
