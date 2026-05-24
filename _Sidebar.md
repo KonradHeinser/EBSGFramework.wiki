@@ -95,6 +95,7 @@
 - [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill)
 - [Hediffs on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-on-Removal)
 - [Hediff While Moving](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-While-Moving)
+- [Hediffs While Drafted](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-Drafted)
 - [Hediffs While in Severity Ranges](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-in-Severity-Ranges)
 - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill)
 - [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration)
