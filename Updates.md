@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - May 26, 2026
   - [Remove on Damage Taken](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-on-Damage-Taken) : A hediff comp that removes the hediff in the event that the pawn takes damage, with options for how much damage must be dealt and what defs are valid/ignored
+  - Fixed issue where a couple of the settings this mod had were defaulting to active
 
 - May 24, 2026
   - [Hediffs While Drafted](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-While-Drafted) : A hediff comp that will apply other hediffs based on whether or not the pawn is drafted
