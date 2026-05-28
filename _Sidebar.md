@@ -12,6 +12,7 @@
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks)
 - [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction)
 - [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology)
+- [Change Traits](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Traits)
 - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather)
 - [Charge Battery](https://github.com/KonradHeinser/EBSGFramework/wiki/Charge-Battery)
 - [Create Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items)
