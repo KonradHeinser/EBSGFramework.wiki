@@ -14,6 +14,12 @@ These are the options available in the comp:
    - Both of these are special lists that use the trait's defname for the node name, and the degree for the value (or no value if there is only one degree). For examples:
      - `<PsychicSensitivity>-1</PsychicSensitivity>` is psychically dull
      - `<Undergrounder />` is the undergrounder trait
+
+- haveNoneOfAddedTraits : Default (False) : If True, the target cannot have any of the addedTraits
+- haveAnyOfRemovedTraits : Default (False) : If True, the target must have at least one of the removedTraits
+- haveAllOfRemovedTraits : Default (False) : If True, the target must have at all of the removedTraits. If this is True, there is no need to set haveAnyOfRemovedTraits to True
+- applyOnSelf : Default (False) : Causes the trait changing to happen to both the caster and the target
+- onlySelf : Default (False) : Causes the trait changing to happen only to the caster, and not the target
 - successChance : [A special item that dictates the chance of success.](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) If you don't add this to the comp, then it will always work
 
 ---
