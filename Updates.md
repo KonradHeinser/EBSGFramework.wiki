@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 28, 2026
+  - Made various performance improvements, the most notable of which being the bill tab when using [Nice Bill Tab]([https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671](steam://openurl/https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671))
+
 - May 26, 2026
   - [Remove on Damage Taken](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-on-Damage-Taken) : A hediff comp that removes the hediff in the event that the pawn takes damage, with options for how much damage must be dealt and what defs are valid/ignored
   - Fixed issue where a couple of the settings this mod had were defaulting to active
