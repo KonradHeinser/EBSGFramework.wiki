@@ -4,7 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - May 28, 2026
   - [Change Traits](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Traits) : An ability comp that changes the target's and/or the caster's traits
-  - Fixed issue where certain Harmony Patches wouldn't work if other mods did certain things before the game loads completely
+  - Fixed rare issue where certain Harmony patches wouldn't work if other mods did certain things before the game loads completely
   - Made various performance improvements, the most notable of which being the bill tab when using [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671)
 
 - May 26, 2026
