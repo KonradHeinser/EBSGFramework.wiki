@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- May 29, 2026
+  - Fixed bug in [Shield Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) that was causing their gizmo to panic
+
 - May 28, 2026
   - [Change Traits](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Traits) : An ability comp that changes the target's and/or the caster's traits
   - Fixed rare issue where certain Harmony patches wouldn't work if other mods did certain things before the game loads completely
