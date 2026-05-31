@@ -8,7 +8,7 @@ This hediff comp changes the faction of the pawn to something else, usually unti
 ```
 
 These are the options available for those who want to do something other than set the faction to another pawn's faction:
-- useStatic : Default (False) : Makes the comp use the static faction you set, or makes them lose their faction if staticFaction is not used
+- useStatic : Default (False) : Makes the comp use the static faction you set. If this remains False, then the comp will see if the hediff is a HediffWithTarget, and use the target's faction instead, or scream if there is no target because the comp won't know what to do
 - staticFaction : The FactionDef to use
 - temporary : Default (True) : Not generally intended to be set to False unless you are adding the hediff via something other than an ability, and need the faction to stick around after the hediff is gone
 
