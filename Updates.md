@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2026
   - Fixed bug in [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) that was causing errors when added to a pawn via initial hediffs
+  - Improved code for [Give Hediffs to Non-Allies in Range](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Hediffs-to-Non%E2%80%90Allies) to be able to assign a target if it's a HediffWithTarget and recognize the carrier if the hediff placed on non-allies has [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) or [Spawn Pawn Kind on Removal](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kind-on-Removal)
 
 - May 29, 2026
   - Fixed bug in [Shield Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) that was causing their gizmo to panic
