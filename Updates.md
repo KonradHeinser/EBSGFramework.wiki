@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026
+  - Fixed old bug in [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) that was causing errors when added to a pawn via initial hediffs
+
 - May 29, 2026
   - Fixed bug in [Shield Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Shield-Hediff) that was causing their gizmo to panic
 
