@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- June 20, 2026
+  - Fixed the logic behind some utility stuff that was making them have the reverse effect of what was intended
+
 - June 17, 2026
   - Set showIfUndefined to False for stats in this mod 
 
