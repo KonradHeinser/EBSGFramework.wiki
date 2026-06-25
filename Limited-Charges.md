@@ -19,7 +19,8 @@ These are the options available within the comp:
 - filthOnFinalUse : Filth to create below/around the pawn when the final charge is used
 - filthCount : Default (1) : How many of the filth to try to make
 - chargeNoun : Default (charge) : The label for the charges. This only affects the stats panel and inspect panel on the equipment, but not the ability tooltip itself as that is handled by the ability (and in a way that made it too annoying to want to replace it)
-- hideCharges : Default (False) : Makes it so the charge information doesn't appear in the equipment's display. This is mainly for abilities which use [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) and don't use normal charge information since what the ability would display wouldn't match what the player needs to know. This can still be set to True if not using that comp without issue, and if using both regular charges and ammo it can safely remain False. Setting this to True makes chargeNoun do nothing
+- showAmmo : Default (False) : If your ability focuses on using the [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to restrict casting instead of normal charges and cooldown stuff, set this to True to replace the values shown in the equipment to use ammo instead of charges. chargeNoun will still be used for this, it's just changing what value is shown
+- hideCharges : Default (False) : If you don't want the equipment to show the charges/ammo remaining in its stats screen and inspection block, set this to True. It won't do anything for the ability though for the same reason that chargeNoun doesn't change that display
 - saveCooldown : Default (True) : While True, the comp will try to ensure that the cooldown of the ability is not reset when the equipment is put down and picked back up. You can set this to False if you do intend for the cooldown to reset each time
 
 Important Note: This will not change the costs of the ability, so if the ability has a cost like heat gain or hemogen, it will still require it. This also won't overwrite cooldowns, so that must still be set in the AbilityDef. It will overwrite charges though, so if you want to set the ability charges, you must do it with the maxCharges in this comp rather than the charges node in the AbilityDef.
@@ -178,3 +179,5 @@ This example allows a pawn to turn themselves invisible once, afterwhich the cap
         </comps>
     </ThingDef>
 ```
+
+This final example uses [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to give an ability that requires ammunition
