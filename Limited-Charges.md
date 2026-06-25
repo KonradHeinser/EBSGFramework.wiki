@@ -173,11 +173,151 @@ This example allows a pawn to turn themselves invisible once, afterwhich the cap
         </recipeMaker>
         <comps>
             <li Class="EBSGFramework.CompProperties_AbilityLimitedCharges">
-                <abilityDef>RevenantInvisibility</abilityDef>
+                <abilityDef>InvisibilityCape</abilityDef>
                 <spawnOnFinalUse>Apparel_Cape</spawnOnFinalUse>
             </li>
         </comps>
     </ThingDef>
+
+
+    <AbilityDef>
+        <defName>InvisibilityCape</defName>
+        <label>invisibility</label>
+        <description>Vanish for a short time.</description>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <iconPath>UI/Abilities/Invisibility</iconPath>
+        <writeCombatLog>True</writeCombatLog>
+        <hotKey>Misc12</hotKey>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <targetRequired>False</targetRequired>
+        <statBases>
+            <Ability_Duration>15</Ability_Duration>
+        </statBases>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
+            <range>0.9</range>
+            <onlyManualCast>True</onlyManualCast>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="CompProperties_AbilityGiveHediff">
+                <compClass>CompAbilityEffect_GiveHediff</compClass>
+                <hediffDef>PsychicInvisibility</hediffDef>
+                <psychic>True</psychic>
+            </li>
+            <li Class="CompProperties_AbilityFleckOnTarget">
+                <fleckDef>PsycastPsychicEffect</fleckDef>
+            </li>
+        </comps>
+    </AbilityDef>
 ```
 
-This final example uses [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to give an ability that requires ammunition
+This final example uses [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to give an ability that requires ammunition. It's just a variation of the invisibility cape from before with the extra stuff added on:
+
+```
+    <ThingDef ParentName="ApparelMakeableBase">
+        <defName>Apparel_InvisibilityCape</defName>
+        <label>invisibility cape</label>
+        <description>A cape that can be used once to turn invisible for a time up to 10 times before it needs splashed with chemfuel. They can't see you if you're on fire.</description>
+        <possessionCount>1</possessionCount>
+        <graphicData>
+          <texPath>Things/Pawn/Humanlike/Apparel/Cape/Cape</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>1.05</drawSize>
+        </graphicData>
+        <costStuffCount>80</costStuffCount>
+        <stuffCategories>
+          <li>Fabric</li>
+          <li>Leathery</li>
+        </stuffCategories>
+        <thingCategories>
+          <li>ApparelNoble</li>
+        </thingCategories>
+        <statBases>
+          <MaxHitPoints>200</MaxHitPoints>
+          <WorkToMake>16000</WorkToMake>
+          <Mass>2</Mass>
+          <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+          <StuffEffectMultiplierInsulation_Cold>0.60</StuffEffectMultiplierInsulation_Cold>
+          <StuffEffectMultiplierInsulation_Heat>0.85</StuffEffectMultiplierInsulation_Heat>
+          <EquipDelay>3</EquipDelay>
+        </statBases>
+        <apparel>
+          <bodyPartGroups>
+            <li>Torso</li>
+            <li>Neck</li>
+            <li>Shoulders</li>
+            <li>Arms</li>
+            <li>Legs</li>
+          </bodyPartGroups>
+          <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Cape/Cape</wornGraphicPath>
+          <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+          <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+          <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+          <shellRenderedBehindHead>true</shellRenderedBehindHead>
+          <layers>
+            <li>Shell</li>
+          </layers>
+          <tags>
+            <li>Cape</li>
+            <li>Royal</li>
+            <li>RoyalTier2</li>
+            <li>RoyalTier5</li>
+          </tags>
+        </apparel>
+        <colorGenerator Class="ColorGenerator_StandardApparel" />
+        <recipeMaker>
+          <displayPriority>235</displayPriority>
+        </recipeMaker>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityLimitedCharges">
+                <abilityDef>InvisibilityCape</abilityDef>
+                <destroyAfterLast>False</destroyAfterLast>
+                <chargeNoun>Vanishings</chargeNoun>
+                <showAmmo>True</showAmmo>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <AbilityDef>
+        <defName>InvisibilityCape</defName>
+        <label>invisibility</label>
+        <description>Vanish for a short time.</description>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <iconPath>UI/Abilities/Invisibility</iconPath>
+        <writeCombatLog>True</writeCombatLog>
+        <hotKey>Misc12</hotKey>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <targetRequired>False</targetRequired>
+        <statBases>
+            <Ability_Duration>15</Ability_Duration>
+        </statBases>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <warmupTime>1</warmupTime>
+            <range>0.9</range>
+            <onlyManualCast>True</onlyManualCast>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="CompProperties_AbilityGiveHediff">
+                <compClass>CompAbilityEffect_GiveHediff</compClass>
+                <hediffDef>PsychicInvisibility</hediffDef>
+                <psychic>True</psychic>
+            </li>
+            <li Class="CompProperties_AbilityFleckOnTarget">
+                <fleckDef>PsycastPsychicEffect</fleckDef>
+            </li>
+            <li Class="EBSGFramework.CompProperties_AbilityReloadable">
+                <maxCharges>10</maxCharges>
+                <ammoPerCharge>10</ammoPerCharge>
+                <ammoDef>Chemfuel</ammoDef>
+            </li>
+        </comps>
+    </AbilityDef>
+```
