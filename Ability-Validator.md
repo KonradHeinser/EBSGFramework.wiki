@@ -41,6 +41,13 @@ Caster checking nodes:
 - casterHasAllOfHediffs : List of HediffDefs that the pawn needs to have all of for the ability to be usable
 - casterHasNoneOfHediffs : List of HediffDefs that prevent casting if the pawn has any of them
 
+- casterHasAnyOfTraits : A special list of traits that the caster must have at least one of to use the ability
+- casterHasAllOfTraits : A special list of traits that the caster must have all of to use the ability
+- casterHasNoneOfTraits : A special list of traits that the caster must have none of to use the ability
+   - Rhese are special lists use the trait's defname for the node name, and the degree for the value (or no value if there is only one degree). For examples:
+     - `<PsychicSensitivity>-1</PsychicSensitivity>` is psychically dull
+     - `<Undergrounder />` is the undergrounder trait
+
 - casterCapLimiters : Special list of PawnCapacityDefs that uses the DefName  for the name, and the valid range for the value
 - casterSkillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value
 - casterStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
@@ -64,6 +71,13 @@ Target checking nodes:
 - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
 - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
 - targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
+
+- targetHasAnyOfTraits : A special list of traits that the target must have at least one of to use the ability on them
+- targetHasAllOfTraits : A special list of traits that the target must have all of to use the ability on them
+- targetHasNoneOfTraits : A special list of traits that the target must have none of to use the ability on them
+   - Rhese are special lists use the trait's defname for the node name, and the degree for the value (or no value if there is only one degree). For examples:
+     - `<PsychicSensitivity>-1</PsychicSensitivity>` is psychically dull
+     - `<Undergrounder />` is the undergrounder trait
 
  - targetIsOneOfXenotype : List of XenotypeDefs that can be targeted. Doesn't work so well with the gene options due to how xenotypes are handled
  - targetIsNoneOfXenotype : List of XenotypeDefs that cannot be targeted. Ideally a specific gene would be used in place of this due to how inheritance and xenotypes are handled, but this can be used if you only want certain groups of pawns with the gene to be immune
