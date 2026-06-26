@@ -12,11 +12,12 @@ Within the comp you have these options:
 - ammoDef : The ThingDef that acts as "ammo" for the ability. If you leave this empty, then the ability will never be reloadable
 - ammoPerCharge : How much of the ammo to use for each charge
 - removeOnceEmpty : Default (False) : Removes the ability from the pawn when it runs out of charges. Probably only useful if you left ammoDef empty
+- hideWhenEmpty : Default (False) : Hides the Gizmo when the ability is out of ammo charges. It can still be replenished as normal, which will cause the gizmo to reappear, but you should still exercise caution when using this as it may cause player confusion depending on situation
 - reloadDuration : Default (60) : How many ticks the pawn spends with the ammo to reload the ability
 - reloadSound : SoundDef played once when the reload is complete
 - disableAutoSearch : Default (False) : Prevents the job from making pawns automatically reload this ability. Generally only recommended if the ammoDef is something rare or valuable that has other purposes beyond reloading abilities
-- noChargesRemaining : Default(AbilityNoCharges) : The string used to tell the user there are no charges remaining
-- remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain
+- noChargesRemaining : Default(AbilityNoCharges) : The string used to tell the user there are no charges remaining. Can be a bunch of text or a link to a language file
+- remainingCharges : Default (ChargesRemaining) : The string used to tell the user how many charges remain. Can be a bunch of text or a link to a language file
 
 ---
 
