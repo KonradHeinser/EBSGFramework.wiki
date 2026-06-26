@@ -6,6 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - Added traits to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator)
   - Updated [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) code to work with [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) to make it possible for equipment to give reloadable abilities that way
     - Related to that, added showAmmo and hideCharges to [Limited Charges](https://github.com/KonradHeinser/EBSGFramework/wiki/Limited-Charges) to allow for changing what information the equipment reports
+    - Still Slightly related, added hideWhenEmpty to [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities)
 
 - June 20, 2026
   - Fixed the logic behind some C# utility stuff this mod contains that was making them have the reverse effect of what was intended
