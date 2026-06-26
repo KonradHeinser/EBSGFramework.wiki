@@ -10,7 +10,7 @@ This comp allows you to make any type of equippable item that gives an ability w
 
 These are the options available within the comp:
 - maxCharges : Default (1) : How many charges to give the equipment. If the abilityDef has the [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) comp, both limits are recorded separately, with that comp handling most of the ammo related stuff. 
-  - If ammo is supposed to be the only limiter, leave maxCharges at 1 and give the ability a cooldown (can be a short 60 second cooldown if time is supposed to be completely negligible)
+  - If ammo is supposed to be the only limiter, leave maxCharges at 1 and give the ability a cooldown (I recommend 60 ticks to be safe)
 - destroyAfterLast : Default (True) : Destroys the item as soon as the last charge is gone
 - spawnOnFinalUse : A ThingDef to spawn when the final charge is used
 - spawnStuffing : The ThingDef to use for stuffing the new item. This is only needed if the item with this comp doesn't have a stuffing, or if you want to override that stuffing with a static one
