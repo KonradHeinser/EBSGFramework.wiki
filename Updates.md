@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- July 4, 2026
+  - Tweaked the [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) to change when it calculates the first bomb location to hopefully make it a little more accurate, and also fixed the warmup ticks being ignored
+
 - July 2, 2026
   - Added traits to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator)
   - Fixed bug in [Additional Lovin' Results](https://github.com/KonradHeinser/EBSGFramework/wiki/Additional-Lovin'-Results) that caused partnerMemory to remove the basic lovin thought when it shouldn't
