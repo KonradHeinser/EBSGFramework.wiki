@@ -28,7 +28,7 @@ Note : As of time of writing, if you are using the target layer restrictions in 
 
 ---
 
-Adapted example from Superhero Genes. Nothing of note is within the parent:
+Adapted example from Superhero Genes:
 
 ```
     <AbilityDef>
