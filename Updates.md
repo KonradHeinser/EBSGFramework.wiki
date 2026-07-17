@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2026
   - Fixed some on kill effects like [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) not recognizing drones as a type of mechanoid
+  - Shield Hediffs now has an option of what color to give the bar (coded by Merryck)
 
 - July 4, 2026
   - Tweaked the [Orbital Strike](https://github.com/KonradHeinser/EBSGFramework/wiki/Orbital-Strike) to change when it calculates the first bomb location to hopefully make it a little more accurate, and also fixed the warmup ticks being ignored
