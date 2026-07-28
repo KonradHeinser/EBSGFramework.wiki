@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Eventually, 2026
+  - Fixing the typo in the class name of the [hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) and [gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) conditional stat affecters (they are spelled affector instead of affecter because typos are fun). Both spellings will be allowed until 1.7 rolls around. This change is also noted on the [Destructive Changes Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes)
+
 - July 22, 2026
   - Fixed some on kill effects like [Hediff on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-on-Kill) not recognizing drones as a type of mechanoid
   - Shield Hediffs now has an option of what color to give the bar (coded by Merryck)
