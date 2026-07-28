@@ -6,7 +6,7 @@ This gene conditional stat affecter causes stat changes when the pawn has certai
 
 ```
         <conditionalStatAffecters>	
-            <li Class="EBSGFramework.ConditionalStatAffector_OtherGenes">
+            <li Class="EBSGFramework.ConditionalStatAffecter_OtherGenes">
                 <label>label</label>
                 <statFactors>
 
