@@ -3,7 +3,24 @@ Things listed on this page are alterations to basic xml stuff that will be trigg
 When going through other pages in this wiki, some of the code may be different than your existing code, but those changes aren't listed here. In those cases, I was able to make my changes in a way that shouldn't have any impact going forward, and updating those portions of your code is recommended, but optional.
 
 ---
+---
+# Changes for 1.7
 
+---
+
+### Gene Stuff
+
+---
+
+[Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_OtherGenes` instead of `EBSGFramework.ConditionalStatAffector_OtherGenes`
+
+---
+
+[Hediff Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_Hediffs` instead of `EBSGFramework.ConditionalStatAffector_Hediffs`
+
+
+---
+---
 # Changes for 1.6
 
 ---
