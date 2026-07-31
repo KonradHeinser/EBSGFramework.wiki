@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Eventually, 2026
+  - [Severity by Equipped](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on worn apparel or held weapon
   - Fixing the typo in the class name of the [hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) and [gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) conditional stat affecters (they are spelled affector instead of affecter because typos are fun). Both spellings will be allowed until 1.7 rolls around. This change is also noted on the [Destructive Changes Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes)
 
 - July 22, 2026
