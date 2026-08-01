@@ -18,4 +18,5 @@ These are the options available:
 
 
 Note: If you give the name without a value (i.e. `<Gun_Revolver />` or `<IndustrialBasic />`, then the value will be automatically assigned as 1 (i.e. `<Gun_Revolver>1</Gun_Revolver>` and `<Gun_Revolver />` mean the same thing)
+
 Note 2: The check will only use the first item found unless set to All, and will check for the ThingDefs before it looks for tags
