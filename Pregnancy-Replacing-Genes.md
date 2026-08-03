@@ -9,6 +9,7 @@ This gene mod extension allows you to set up genes that cause a pawn to always l
 
 The extension by itself prevents all pregnancies similar to setting fertility to 0 (though if stopping pregnancies is your only goal, stick to the sterile gene). These are the options available within the extension:
 
+- removeNormalPregnancy : Default (True) : Only set this to False if the goal is to apply effects when the pawn becomes pregnant, and not to replace the pregnancy entirely
 - fatherRequiresOneOf : A list of GeneDefs that the "father" must have at least one of to spawn things or add hediffs. Even if the father does not have any of these genes, the pregnancy will still be removed, just without any additional effect. This can be the same as the gene this extension is attached to
 - motherHediff : A hediff to give to the mother. This will set the father as the "other" pawn for certain classes and comps, as listed lower on this page
 - fatherHediff : A hediff to give to the father. This will set the mother as the "other" pawn for certain classes and comps, as listed lower on this page
