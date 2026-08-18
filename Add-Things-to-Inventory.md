@@ -16,7 +16,7 @@ These are the nodes available:
 - casterCount : Default (1) : The amount of said thing to add
 - casterStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
-- tryEquip : Default (True) : Makes the caster and target try to have the item equipped when it's given to them. If the item isn't equippable, this is ignored as it isn't relevant. If the item is a ranged weapon, brawlers will never start with it equipped. The same is try for pawns that already have something in the slot, or just wouldn't be able to equip it normally
+- tryEquip : Default (True) : Makes the caster and target try to have the item equipped when it's given to them. If the item isn't equippable, this is ignored as it isn't relevant. If the item is a ranged weapon, brawlers will never start with it equipped. The same is true for pawns that already have something in the slot, or just wouldn't be able to equip it normally
 
 ---
 
