@@ -9,10 +9,14 @@ This ability comp allows you to add an item directly to the caster's and/or the 
 
 These are the nodes available:
 - targetThing : The ThingDef to add to the target's inventory. If the target is the caster, then both this and casterThing are added
+- targetCategory : The ThingCategoryDef to pull from. If a static thing is set, this is ignored. Increasing the count will provide more of the same item. This is completely random, and ignores things like value and rarity
+- excludeTargetCategory : ThingDefs to exclude from the category when selecting an item. This can be used to exclude items that are too expensive to generate, or which are supposed to be obtained through other sources
 - targetCount : Default (1) : The amount of said thing to add
 - targetStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
 - casterThing : The ThingDef to add to the caster's inventory
+- casterCategory : The ThingCategoryDef to pull from. If a static thing is set, this is ignored. Increasing the count will provide more of the same item. This is completely random, and ignores things like value and rarity
+- excludeCasterCategory : ThingDefs to exclude from the category when selecting an item. This can be used to exclude items that are too expensive to generate, or which are supposed to be obtained through other sources
 - casterCount : Default (1) : The amount of said thing to add
 - casterStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
 
@@ -20,7 +24,7 @@ These are the nodes available:
 
 ---
 
-These examples just add items to the caster's inventory, namely 100 steel with the first one, and a steel long sword with the second one
+These examples just add items to the caster's inventory, namely 100 steel with the first one, a steel long sword with the second one, and 5 doses of any drug, excluding luciferium, with the third
 
 ```
     <AbilityDef>
@@ -68,6 +72,34 @@ These examples just add items to the caster's inventory, namely 100 steel with t
                 <casterThing>MeleeWeapon_LongSword</casterThing>
                 <casterCount>1</casterCount>
                 <casterStuffing>Steel</casterStuffing>
+            </li>
+        </comps>
+    </AbilityDef>
+```
+```
+    <AbilityDef>
+        <defName>GetDrugs</defName>
+        <label>get drugs</label>
+        <description>Do not try this at home</description>
+        <targetRequired>False</targetRequired>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>0.9</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AddItemToInventory">
+                <casterCategory>Drugs</casterCategory>
+                <excludeCasterCategory>
+                    <li>Luciferium</li>
+                </excludeCasterCategory>
+                <casterCount>5</casterCount>
             </li>
         </comps>
     </AbilityDef>
