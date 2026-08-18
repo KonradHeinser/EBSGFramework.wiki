@@ -27,6 +27,7 @@ These examples just add items to the caster's inventory, namely 100 steel with t
         <defName>GetSteel</defName>
         <label>get steel</label>
         <description>Do as the name says</description>
+        <targetRequired>False</targetRequired>
         <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
         <cooldownTicksRange>60</cooldownTicksRange>
         <verbProperties>
