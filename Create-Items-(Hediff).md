@@ -35,6 +35,8 @@ The list of special lists are a series of lists that will pick one of the option
 
 The innermost li has the same options between the four lists of special lists that determine what is spawned, and when it is okay to spawn:
 - thing : The ThingDef to spawn
+- category : The ThingCategoryDef to pull from. If a static thing is set, this is ignored. Increasing the count will provide more of the same item. This is completely random, and ignores things like value and rarity
+- excludeCategory : ThingDefs to exclude from the category when selecting an item. This can be used to exclude items that are too expensive to generate, or which are supposed to be obtained through other sources
 - count : Default (1) : How many of the thing to try to spawn
 - chance : Default (1) : The chance that the spawn will actually occur when the option is picked
 - stuff : The ThingDef to make the spawn out of, if applicable
@@ -80,6 +82,42 @@ This example will make wood and either steel or plasteel every 600 ticks. When t
                 <onDeathOrRemovalThings>
                     <li>
                         <li><thing>WoodLog</thing></li>
+                    </li>
+                </onDeathOrRemovalThings>
+            </li>
+        </comps>
+    </HediffDef>
+```
+
+This example makes use of the category options to randomly generate ThingDefs in the Drugs category. Every 600 ticks it generates 5 doses of any drug other than luciferium, and on death it generates 1 more dose of any drug, without excluding luciferium
+
+```
+    <HediffDef>
+        <defName>EBSG_DrugSpawner</defName>
+        <label>spawn</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
+        <comps>
+            <li Class="EBSGFramework.HediffCompProperties_CreateItems">
+                <intervalTicks>600</intervalTicks>
+                <intervalThings>
+                    <li>
+                        <li>
+                            <category>Drugs</category>
+                            <excludeCategory>
+                                <li>Luciferium</li>
+                            </excludeCategory>
+                            <count>5</count>
+                        </li>
+                    </li>
+                </intervalThings>
+                <onDeathOrRemovalThings>
+                    <li>
+                        <li><category>Drugs</category></li>
                     </li>
                 </onDeathOrRemovalThings>
             </li>
