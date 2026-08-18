@@ -49,8 +49,15 @@ The innermost li has the same options between the four lists of special lists th
 This example will make wood and either steel or plasteel every 600 ticks. When the pawn dies, or if this hediff is removed, they will drop one more wood log:
 
 ```
-    <HediffDef ParentName="EBSG_TestHediffBase">
+    <HediffDef>
         <defName>EBSG_ThingSpawner</defName>
+        <label>spawn</label>
+        <description>.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>0.001</initialSeverity>
+        <stages />
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
         <comps>
             <li Class="EBSGFramework.HediffCompProperties_CreateItems">
                 <intervalTicks>600</intervalTicks>
