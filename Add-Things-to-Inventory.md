@@ -13,12 +13,15 @@ These are the nodes available:
 - excludeTargetCategory : ThingDefs to exclude from the category when selecting an item. This can be used to exclude items that are too expensive to generate, or which are supposed to be obtained through other sources
 - targetCount : Default (1) : The amount of said thing to add
 - targetStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
+- targetQuality : Default (Normal) : The quality to make the item, if applicable. This is always statically set. The options are: Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
+
 
 - casterThing : The ThingDef to add to the caster's inventory
 - casterCategory : The ThingCategoryDef to pull from. If a static thing is set, this is ignored. Increasing the count will provide more of the same item. This is completely random, and ignores things like value and rarity
 - excludeCasterCategory : ThingDefs to exclude from the category when selecting an item. This can be used to exclude items that are too expensive to generate, or which are supposed to be obtained through other sources
 - casterCount : Default (1) : The amount of said thing to add
 - casterStuffing : What to make the thing out of. Note that this will cause errors if a non-stuffable thing is given this
+- casterStuffing : Default (Normal) : The quality to make the item, if applicable. This is always statically set. The options are: Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
 
 - tryEquip : Default (True) : Makes the caster and target try to have the item equipped when it's given to them. If the item isn't equippable, this is ignored as it isn't relevant. If the item is a ranged weapon, brawlers will never start with it equipped. The same is true for pawns that already have something in the slot, or just wouldn't be able to equip it normally
 
