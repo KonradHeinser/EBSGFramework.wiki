@@ -6,6 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Memory on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Memory-on-Kill) : A hediff comp that causes a memory when the pawn kills something, with options to give certain memories based on what was killed
   - [Severity by Equipped](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Equipped) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on worn apparel or held weapon
   - ThingCategories can now be used for [Add Things to Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) and [Create Items (Hediff)](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Items-(Hediff))
+    - Also added targetQuality and casterQuality to [Add Things to Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory)
   - Fixing the typo in the class name of the [hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) and [gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) conditional stat affecters (they are spelled affector instead of affecter because typos are fun). Both spellings will be allowed until 1.7 rolls around. This change is also noted on the [Destructive Changes Page](https://github.com/KonradHeinser/EBSGFramework/wiki/Destructive-Changes)
 
 - July 22, 2026
