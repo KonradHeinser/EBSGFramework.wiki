@@ -56,6 +56,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
    - [Faction Bond](https://github.com/KonradHeinser/EBSGFramework/wiki/Faction-Bond) : Sets the severity to be equal to the number of people in the faction on the current map that have the hediff
    - [Severity by Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Age) : Sets the hediff's severity based on how old the pawn is. Includes some normalization options to handle some things having very different lifespans
    - [Severity by Colony Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Genes) : Sets the hediff's severity based on how many allies on the map/in the caravan meet the genetic requirements
+   - [Severity by Colony Wealth](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Wealth) : Sets the hediff's severity based on the wealth of the colony
    - [Severity by Equipped](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Equipped) : Sets the hediff's severity based off of the apparel and/or weapon the pawn has equipped
    - [Severity by Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Gender) : Sets the hediff's severity based on gender
    - [Severity by Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Genes) : Sets the hediff's severity based on how various genetic requirements
