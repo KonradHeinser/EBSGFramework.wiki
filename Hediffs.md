@@ -24,6 +24,7 @@ Most of these hediff comps were made to be attached to genes I've made sometimes
 - [Hemogen on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-on-Kill) : While severity is at specified levels, gain hemogen every time the pawn kills something within range
 - [Hemogen Regeneration](https://github.com/KonradHeinser/EBSGFramework/wiki/Hemogen-Regeneration) : Offsets hemogen over time
 - [Make Hediff Invisible at Stage](https://github.com/KonradHeinser/EBSGFramework/wiki/Invisible-at-Stage)
+- [Memory on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Memory-on-Kill) : Causes a memory when the pawn kills something, with options to give certain memories based on what was killed
 - [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) : Hediff stuff that allows you to make hediffs that can be installed and uninstalled with items
 - [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) : Allows you to create a reviving pawn with options for how many lives they have, how the pawn regains a lost life, if applicable, and how long it takes for them to get back up
 - [Name Color Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Name-Color-Hediff) : Changes the color of a pawn's name, similar to how mental breaks change name color
