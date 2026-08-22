@@ -27,8 +27,11 @@ These are the options available in the extension tied specifically to this class
    - hasAllOfHediff : Special list of hediffs that uses the HediffDef's defName  for the name, and a range of severities for the value. The pawn must have all of the listed hediffs with severities in the range
    - hasNoneOfHediff : Special list of hediffs that uses the HediffDef's defName  for the name, and a range of severities for the value. The pawn must have none of the listed hediffs with severities in the range
    - hasAnyOfGene : List of GeneDefs that the pawn must have at least one of
+   - removeFirstGene : Removes the first gene that the pawn has from hasAnyOfGene when evolving. It will attempt to go in the same order as hasAnyOfGene when picking the gene to remove
    - hasAllOfGene : List of GeneDefs that the pawn must have all of
+   - removeAllHasAllGene : Default (False) : Remove all of the genes in hasAllOfGene when evolving
    - hasNoneOfGene : List of GeneDefs that the pawn must have none of
+   - addHasNoneCount : Default (0) : Adds genes from hasNoneOfGene when evolving, allowing you to provide multiple genes or a random gene. If set to -1, it will add all of the genes, and if set to a number above 0 it will add that many randomly selected from the list (i.e. if there are 2 genes in hasNoneOfGene and this is set to 1, 1 of them will be picked at random to add)
    - validAges : Range of ages that the evolution apply for. If your goal is solely to remove the gene at a certain age, it is recommended to use [Remove at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-at-Age) instead
    - skillRequirements : Special list of skills that use the SkillDef's defName  for the name, and a range of skill levels for the value. If no value is entered (i.e. <Melee />), then the condition is met as long as the skill is not disabled. Aptitude is not included in the level, so other genes won't affect this
    - complexSkillRequirements : A list of special lists that use the SkillDef's defName  for the name, and a range of skill levels for the value. Each li acts similar to skillRequirements where all of skills in the li must be within the range. If any of the li's have all of their skills met, then the pawn will be considered to have met this condition
