@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Eventually, 2026
+- August 22, 2026
   - [Memory on Kill](https://github.com/KonradHeinser/EBSGFramework/wiki/Memory-on-Kill) : A hediff comp that causes a memory when the pawn kills something, with options to give certain memories based on what was killed
   - [Severity by Colony Wealth](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Colony-Wealth) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on the wealth of the colony
   - [Severity by Equipped](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Equipped) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on worn apparel or held weapon
