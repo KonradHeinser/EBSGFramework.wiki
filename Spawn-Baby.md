@@ -1,4 +1,4 @@
-This thing comp causes the thing in question to spawn new baby humans periodically. This will check for fuel and growth where applicable, so buildings without fuel and plants/pawns that are not fully grown will not create humans. If the thing is ruined by CompProperties_TemperatureRuinable, then all of the remaining spawns will be lost:
+This thing comp causes the thing in question to spawn new baby humans periodically. This will check for fuel and growth where applicable, so buildings with the fuelable comp that lack fuel and plants/pawns that are not fully grown will not create humans. If the thing is ruined by CompProperties_TemperatureRuinable, then all of the remaining spawns will be lost:
 
 ```
         <comps>
