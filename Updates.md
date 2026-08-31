@@ -3,7 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - August 31, 2026
-  - Tweaked the ingestible decision code used by [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) to avoid hated foods when possible, and made it obey food/drug policy forbidding
+  - Tweaked the ingestible decision code used by [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) to avoid hated foods when possible, and made it obey food policy forbidding
 
 - August 30, 2026
   - Convinced [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) to stop getting confused when all their options are forbidden
