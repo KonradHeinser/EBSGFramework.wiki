@@ -55,25 +55,15 @@ This example from SHG - Just the Radiomancer would create a link between the rad
         </comps>
     </AbilityDef>
 
-    <HediffDef Name="SHG_Radiomancer_DecayLink" Abstract="True">
+    <HediffDef>
+        <defName>SHG_Radiomancer_DrainEnergy_Debuff</defName>
+        <label>drain energy</label>
+        <description>There was a description here.</description>
         <everCurableByItem>false</everCurableByItem>
         <initialSeverity>1</initialSeverity>
         <hediffClass>HediffWithTarget</hediffClass>
         <scenarioCanAdd>false</scenarioCanAdd>
         <maxSeverity>1.0</maxSeverity>
-        <comps>
-            <li Class="HediffCompProperties_Disappears">
-                <disappearsAfterTicks>10000</disappearsAfterTicks>
-                <showRemainingTime>true</showRemainingTime>
-            </li>
-            <li Class="HediffCompProperties_DisappearsOnDeath"/>
-        </comps>
-    </HediffDef>
-
-    <HediffDef ParentName="SHG_Radiomancer_DecayLink">
-        <defName>SHG_Radiomancer_DrainEnergy_Debuff</defName>
-        <label>drain energy</label>
-        <description>There was a description here.</description>
         <stages>
             <li>
                 <hungerRateFactorOffset>2</hungerRateFactorOffset>
@@ -84,10 +74,15 @@ This example from SHG - Just the Radiomancer would create a link between the rad
         </stages>
     </HediffDef>
 
-    <HediffDef ParentName="SHG_Radiomancer_DecayLink">
+    <HediffDef>
         <defName>SHG_Radiomancer_DrainEnergy</defName>
         <label>drain energy</label>
         <description>There was a description here.</description>
+        <everCurableByItem>false</everCurableByItem>
+        <initialSeverity>1</initialSeverity>
+        <hediffClass>HediffWithTarget</hediffClass>
+        <scenarioCanAdd>false</scenarioCanAdd>
+        <maxSeverity>1.0</maxSeverity>
         <stages />
     </HediffDef>
 ```
