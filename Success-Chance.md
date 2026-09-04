@@ -7,10 +7,16 @@ These are the basic options:
 
 These are the "caster" options, with caster referencing the ability user, the hediff haver, the gene carrier, etc:
 - casterStatChance : StatDef of the caster that is checked to determine success chance. Normally the higher above 0 this is, the higher the chance of success
-- casterStatEffect : Default (Multiply) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
+- casterStatEffect : Default (Multiply) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide, Add, and Subtract. The OneMinus options mean 1 - Stat Value
+- casterSkills : A list of SkillDefs to get the sum of. All skill values are taken and added up, with disabled skills acting as a 0
+- casterSkillCurve : A curve that assigns a value to the total of the skills, with the left number being the skill sum and the right being the effect 
+- casterSkillEffect : Default (Multiply) : Dictates what the skill effect does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide, Add, and Subtract. The OneMinus options mean 1 - Stat Value
 
 These are the target options for when there is another thing affecting chance, usually the ability target:
 - targetStatChance : StatDef of the target that is checked to determine success chance. Normally the higher above 0 this is, the lower the chance of success
-- targetStatEffect : Default (Divide) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide. The OneMinus options mean 1 - Stat Value
+- targetStatEffect : Default (Divide) : Dictates what the stat does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide, Add, and Subtract. The OneMinus options mean 1 - Stat Value
+- targetSkills : A list of SkillDefs to get the sum of. All skill values are taken and added up, with disabled skills acting as a 0
+- targetSkillCurve : A curve that assigns a value to the total of the skills, with the left number being the skill sum and the right being the effect 
+- targetSkillEffect : Default (Multiply) : Dictates what the skill effect does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide, Add, and Subtract. The OneMinus options mean 1 - Stat Value
 
 Important Note : If multiple comps with successChance are used, the success for each individual one is handled separately. This can result in abilities that only partially fail, but also means that each success can use entirely different parameters if so desired.
