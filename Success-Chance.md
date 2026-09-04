@@ -20,3 +20,5 @@ These are the target options for when there is another thing affecting chance, u
 - targetSkillEffect : Default (Multiply) : Dictates what the skill effect does to the chance. The options are Multiply, Divide, OneMinusMultiply, and OneMinusDivide, Add, and Subtract. The OneMinus options mean 1 - Stat Value
 
 Important Note : If multiple comps with successChance are used, the success for each individual one is handled separately. This can result in abilities that only partially fail, but also means that each success can use entirely different parameters if so desired.
+
+For examples of most of the things in successChance, see [Create Linked Hediffs examples](https://github.com/KonradHeinser/EBSGFramework/wiki/Create-Linked-Hediffs)
