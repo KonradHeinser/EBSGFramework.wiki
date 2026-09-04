@@ -202,6 +202,8 @@ This example is far more in-depth, and shows both how basic success chance stuff
     </ThoughtDef>
 ```
 
+---
+
 This example is a variation of the devil's bargain from before, but this one references skills instead. The higher the combined shooting and melee skills, the higher the chance of success. Targets with no melee skill have no interest in the offer, and pawns with higher melee skill will be less inclined to take the offer:
 
 ```
