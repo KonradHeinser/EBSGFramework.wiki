@@ -60,3 +60,44 @@ This example just causes a duplicate of the targeted pawn to appear, with no spe
         </comps>
     </AbilityDef>
 ```
+
+---
+
+This example creates 2-4 copies of the caster and assigns them random genders
+
+```
+    <AbilityDef>
+        <defName>WTF</defName>
+        <label>WTF</label>
+        <description>Some would say you're beside yourself. Others would have no clue what's going on.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+        <targetRequired>False</targetRequired>
+        <statBases>
+            <Ability_Duration>42</Ability_Duration>
+        </statBases>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>-1</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetAnimals>false</canTargetAnimals>
+                <canTargetBuildings>false</canTargetBuildings>
+                <canTargetMechs>false</canTargetMechs>
+                <canTargetSubhumans>false</canTargetSubhumans>
+                <canTargetLocations>false</canTargetLocations>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityDuplicatePawn">
+                <duplicateCaster>True</duplicateCaster>
+                <count>2~4</count>
+                <randomGender>True</randomGender>
+            </li>
+        </comps>
+    </AbilityDef>
+```
