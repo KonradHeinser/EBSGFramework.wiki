@@ -28,6 +28,8 @@ These are the options available:
   - replaceExisting : Default (False) : If true and the pawn already has the hediff, that hediff is removed (can trigger this comp on that hediff), and a new version of it is added
   - severity : Default (1) : The severity to give, or add to the existing one if replaceExisting and skipExisting are false. If a range of values is given instead of a singular value, then a random number in that range is used for the severity. If this number is less than or equal to 0, the li is skipped unless replaceExisting is true, in which case the hediffDef is removed
 
+Note : It is possible to make the duplicates temporary by giving them a hediff with HediffCompProperties_DisappearsAndKills and [Destroy on Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-on-Death), but due to how death notifications are handled by Rimworld, there isn't any good way to ensure that pawns won't become sad and want a funeral for the temporary copy. I have not yet found any sort of toggle in pawn code that lets the game know that the pawn in question isn't worth having a funeral over
+
 ---
 
 This example just causes a duplicate of the targeted pawn to appear, with no special effects:
