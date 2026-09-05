@@ -6,7 +6,7 @@ This page will record the latest updates to the framework, and what said updates
   - Added Add, Subtract, and skills to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
   - Fixed bug where harvestable plants using the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) wouldn't spawn babies when harvested
     - Also fixed some bugs in the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) the caused it to not inherit genes and/or xenotypes properly sometimes
-  - Increased the flexibility of [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) by allowing it to ignore defaults or have certain mental states cause no effect
+  - Increased the flexibility of [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) by allowing it to ignore defaults or allowing for easier specification that certain mental states cause will no effect
 
 - August 31, 2026
   - Tweaked the ingestible decision code used by [Ingestible Dependency Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) to avoid hated foods when possible, and made it obey food policy forbidding
