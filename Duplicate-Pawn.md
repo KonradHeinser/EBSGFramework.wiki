@@ -1,0 +1,60 @@
+This ability comp duplicates a pawn, with options for things like adding hediffs, changing the gender, or using the caster's faction instead of the targets if different:
+
+```
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityDuplicatePawn">
+            </li>
+        </comps>
+```
+
+These are the options available:
+- count : Default (1~1) : How many duplicates to spawn
+- duplicateCaster : Default (False) : Causes the ability to duplicate the caster instead of the target
+- keepName : Default (True) : If False, this ensures that the new pawn will have a different name from the source pawn
+- gender : The options are None (no static gender, flip between male and female), Female, and Male. If not added to the comp, the new pawn's gender will be the same as the source
+- keepNameOnGenderChange : Default (False) : If True and gender is being used, this ensures that the changing of the gender won't cause the name to also change
+- useCasterFaction : Default (True) : If the source's faction is different from the caster's, then the new pawn(s) will have the caster's faction instead of the target's if this is True. For obvious reasons, this doesn't matter if duplicateCaster is True
+- hediffsToGive : A special list of items that gives hediffs to the new pawn(s) (using the same method as [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs), for those familiar with that comp), with these as the options in each li:
+  - hediffDef : Each desired hediff will require its own list item
+  - chance : Default (1) : The chance of the hediffDef actually applying
+  - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain
+  - bodyParts : A list of body parts to apply the hediff to. Overrides onlyBrain
+  - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target. This is only really useful if there is supposed to be some effect on the caster that scales based on how many pawns were actually created
+  - applyToTarget : Default (true) : Applies this hediff to the target. Usually no reason to set this to false due to the below node
+  - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single node. This is only really useful if there is supposed to be some effect on the caster that scales based on how many pawns were actually created
+  - skipExisting : Default (False) : If true and the pawn already has the hediff on all of the parts, then this hediff is skipped. If the hediff is only on some parts, the comp will still add the hediff to those parts
+  - replaceExisting : Default (False) : If true and the pawn already has the hediff, that hediff is removed (can trigger this comp on that hediff), and a new version of it is added
+  - severity : Default (1) : The severity to give, or add to the existing one if replaceExisting and skipExisting are false. If a range of values is given instead of a singular value, then a random number in that range is used for the severity. If this number is less than or equal to 0, the li is skipped unless replaceExisting is true, in which case the hediffDef is removed
+
+---
+
+This example just causes a duplicate of the targeted pawn to appear, with no special effects:
+
+```
+    <AbilityDef>
+        <defName>DuplicatePerson</defName>
+        <label>duplicate person</label>
+        <description>duplicate person.</description>
+        <iconPath>Things/Mote/SpeechSymbols/Speech</iconPath>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <hostile>false</hostile>
+        <verbProperties>
+            <verbClass>Verb_CastAbility</verbClass>
+            <range>30</range>
+            <warmupTime>0.5</warmupTime>
+            <requireLineOfSight>False</requireLineOfSight>
+            <targetParams>
+                <canTargetAnimals>false</canTargetAnimals>
+                <canTargetBuildings>false</canTargetBuildings>
+                <canTargetMechs>false</canTargetMechs>
+                <canTargetSubhumans>false</canTargetSubhumans>
+                <canTargetLocations>false</canTargetLocations>
+                <canTargetSelf>True</canTargetSelf>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="EBSGFramework.CompProperties_AbilityDuplicatePawn" />
+        </comps>
+    </AbilityDef>
+```
