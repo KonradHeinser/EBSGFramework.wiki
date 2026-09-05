@@ -12,6 +12,7 @@ These are the options available:
 - duplicateCaster : Default (False) : Causes the ability to duplicate the caster instead of the target
 - keepName : Default (True) : If False, this ensures that the new pawn will have a different name from the source pawn
 - gender : The options are None (no static gender, flip between male and female), Female, and Male. If not added to the comp, the new pawn's gender will be the same as the source
+- randomGender : Default (False) : If True, the new pawn's gender is randomly chosen, with whatever you have in gender being ignored
 - keepNameOnGenderChange : Default (False) : If True and gender is being used, this ensures that the changing of the gender won't cause the name to also change
 - useCasterFaction : Default (True) : If the source's faction is different from the caster's, then the new pawn(s) will have the caster's faction instead of the target's if this is True. For obvious reasons, this doesn't matter if duplicateCaster is True
 - hediffsToGive : A special list of items that gives hediffs to the new pawn(s) (using the same method as [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs), for those familiar with that comp), with these as the options in each li:
