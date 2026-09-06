@@ -2,7 +2,7 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Soonish, 2026
+- September 6, 2026
   - [Change Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Gender) : An ability comp that changes the gender of the caster and/or target
   - [Disliked in Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Disliked-in-Faction) : A thought worker class that becomes active when the pawn is disliked by spawned pawns on the same map in the same faction
   - [Duplicate Pawn](https://github.com/KonradHeinser/EBSGFramework/wiki/Duplicate-Pawn) : An ability comp that duplicates a pawn
