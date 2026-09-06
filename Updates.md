@@ -5,7 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Soonish, 2026
   - [Change Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Gender) : An ability comp that changes the gender of the caster and/or target
   - [Duplicate Pawn](https://github.com/KonradHeinser/EBSGFramework/wiki/Duplicate-Pawn) : An ability comp that duplicates a pawn
-  - [Random Opinion](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Opinion) : A thought comp that adds a random number from the specified range to the base opinion of the thought, or sets the opinion if no base opinion is set
+  - [Random Opinion](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Opinion) : A memory thought class that adds a random number from the specified range to the base opinion of the thought, or sets the opinion if no base opinion is set
   - Added Add, Subtract, and skills to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
   - Fixed bug where harvestable plants using the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) wouldn't spawn babies when harvested
     - Also fixed some bugs in the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) the caused it to not inherit genes and/or xenotypes properly sometimes
