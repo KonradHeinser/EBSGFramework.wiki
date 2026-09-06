@@ -6,7 +6,6 @@ This thought worker class causes stages to become active when the pawn is dislik
             <li Class="EBSGFramework.EBSGThoughtExtension">
             </li>
         </modExtensions>
-
 ```
 
 If you don't include the extension, the worker will still function. Without the things from the extension, it will make the thought active at the first stage if the pawn is disliked by anyone (opinion below, but not including, 0), and active at the second stage (if there is a second stage) if nobody dislikes them. If you do include the extension in your code, these are the options available:
