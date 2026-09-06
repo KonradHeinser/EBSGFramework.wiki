@@ -8,6 +8,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Create explosions at a location with the ability to customize every viable option available to explosions
 - [Burst Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Burst-Attacks) : Create explosions around the caster with the ability to customize every viable option available to explosions
 - [Change Faction](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Faction) : Changes the target pawn's faction
+- [Change Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Gender) : Changes the gender of the caster and/or target
 - [Change Ideology](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Ideology) : Changes the target pawn's ideology
 - [Change Traits](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Traits) : Changes the target's and/or the caster's traits
 - [Change Weather](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Weather) : Immediately change the weather to the new one you specify
@@ -18,6 +19,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Destroy Corpse](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Corpse) : Destroys a corpse and has some options for making the destruction fancier and/or more useful for the player
 - [Destroy Filth](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Filth) : Destroy filth or decrease the thickness
 - [Destroy Items](https://github.com/KonradHeinser/EBSGFramework/wiki/Destroy-Items) : Destroy items on or around the target based on the list given
+- [Duplicate Pawn](https://github.com/KonradHeinser/EBSGFramework/wiki/Duplicate-Pawn) : Duplicates a pawn
 - [Fly to Map Tile](https://github.com/KonradHeinser/EBSGFramework/wiki/Fly-to-Map-Tile) : After using this ability the pawn will "fly" to any passable world map tile within the specified range
 - [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) : Give Hediff on steroids
 - [Instant Death](https://github.com/KonradHeinser/EBSGFramework/wiki/Instant-Death) ability comp, which kills a target instantly. Can also have it destroy the corpse and create blood if so desired
