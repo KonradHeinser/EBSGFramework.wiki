@@ -55,3 +55,49 @@ This first example involves the least amount of stuff. If any spawned pawn on th
         </stages>
     </ThoughtDef>
 ```
+
+---
+
+This example makes the pawn happier the more of the fellow spawned faction members on the map hate them. If at least 2 pawns have under -20 opinion of the pawn, they gain 2 mood. Once it reaches 5, the mood increases to 5, and at 20 it increases to 20. The thought is not active if there aren't at least 2 pawns with -20 opinion of the pawn:
+
+```
+    <ThoughtDef>
+        <defName>SocialObsession</defName>
+        <thoughtClass>Thought_Situational</thoughtClass>
+        <workerClass>EBSGFramework.ThoughtWorker_DislikedInFaction</workerClass>
+        <validWhileDespawned>true</validWhileDespawned>
+        <requiredGenes>
+            <li>SocialObsession</li>
+        </requiredGenes>
+        <stages>
+            <li>
+                <label>socially obsessed</label>
+                <description>Their anger makes me happy in ways I can't quite explain.</description>
+                <baseMoodEffect>2</baseMoodEffect>
+            </li>
+            <li>
+                <label>socially obsessed</label>
+                <description>Anger leads to hate, hate leads to funny.</description>
+                <baseMoodEffect>5</baseMoodEffect>
+            </li>
+            <li>
+                <label>socially obsessed</label>
+                <description>Get rage baited idiots.</description>
+                <baseMoodEffect>20</baseMoodEffect>
+            </li>
+        </stages>
+        <modExtensions>
+            <li Class="EBSGFramework.EBSGThoughtExtension">
+                <maxOpinion>-20</maxOpinion>
+                <curve>
+                    <points>
+                        <li>(0,0)</li>
+                        <li>(2,1)</li>
+                        <li>(5,2)</li>
+                        <li>(10,3)</li>
+                    </points>
+                </curve>
+            </li>
+        </modExtensions>
+    </ThoughtDef>
+```
