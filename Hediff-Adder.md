@@ -39,6 +39,8 @@ Other Important Note: If you're finding that the hediffs are not being added, do
 
 Third Important Note: If you are looking for min/max age stuff, the hediff will not be added/removed properly by this class. This can be solved by using [Hediffs at Age](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs-at-Age) instead
 
+Fourth, and Probably Final Note: Most of the gene classes in this framework inherit from this class, which means that if they have their own specific class, they can also usually do anything that this class also does
+
 ---
 
 This example adds a damaged kidney hediff, which causes one of the pawn's [kidneys to become damaged](https://github.com/KonradHeinser/EBSGFramework/wiki/Remove-or-Damage-Parts) shortly after spawning:
