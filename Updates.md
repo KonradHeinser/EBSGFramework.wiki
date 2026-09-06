@@ -9,7 +9,7 @@ This page will record the latest updates to the framework, and what said updates
   - [Random Opinion](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Opinion) : A memory thought class that adds a random number from the specified range to the base opinion of the thought, or sets the opinion if no base opinion is set
   - [Random Periodic Interaction](https://github.com/KonradHeinser/EBSGFramework/wiki/Random-Periodic-Interaction) : A gene class that causes the pawn to periodically interact and/or give thoughts to nearby pawns in the same faction
   - Added Add, Subtract, and skills to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
-  - Fixed bug where harvestable plants using the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) wouldn't spawn babies when harvested
+  - Fixed bug where harvestable plants using the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) wouldn't spawn babies when harvested, and some fully grown plants wouldn't register as fully grown
     - Also fixed some bugs in the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) the caused it to not inherit genes and/or xenotypes properly sometimes
   - Increased the flexibility of [Severity by Mental State](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Mental-State) by allowing it to ignore defaults, made it easier to specificy that certain mental states cause will no effect, and allowed it to increment severity in specific situations instead of only replacing
 
