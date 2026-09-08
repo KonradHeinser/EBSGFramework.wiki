@@ -6,7 +6,6 @@ This gene class allows you to make genes that get replaced/removed when certain 
             <li Class="EBSGFramework.EBSGExtension">
             </li>
         </modExtensions>
-
 ```
 
 These are the options available in the extension tied specifically to this class:
