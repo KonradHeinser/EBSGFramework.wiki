@@ -19,7 +19,7 @@ Everything goes inside this extension:
         </modExtensions>
 ```
 
-Unlike most stuff in this wiki, there isn't much explanation needed for most of the individual options. The related texture will be replaced by whatever multi-texture the code finds at the end of the path given. The ones without body types attached to them are defaults that get used when none of the other filled in types work for the pawn, or if there aren't other parts. The des ones are for desiccated pawns The only exception to this are children graphics, which will only check the child graphic:
+Unlike most stuff in this wiki, there isn't much explanation needed for most of the individual options. The related texture will be replaced by whatever multi-texture the code finds at the end of the path given. The ones without body types attached to them are defaults that get used when none of the other filled in types work for the pawn, or if there aren't other parts. The des ones are for desiccated pawns. The only exception to this are children graphics, which will only check the child graphic:
 
 - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
 - desChildHead
@@ -40,7 +40,7 @@ Unlike most stuff in this wiki, there isn't much explanation needed for most of 
 - desHulk
 - desFat
 - desBody
-- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Each li has these options:
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Children can use both graphic and child, prioritizing child if available. Each li has these options:
   - ageRange : Default (0\~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0\~25, then a pawn that has turned 25 will no longer qualify
   - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
   - childHead
@@ -113,7 +113,7 @@ To use the age based stuff for an attachment, you can use the EBSGFramework.Pawn
         </renderNodeProperties>
 ```
 
-The options available in the li. Same as before, these point to the multi-graphic that you want to use for that particular body type, and graphic acts as a default if no other option is available:
+The options available in the li. Same as before, these point to the multi-graphic that you want to use for that particular body type, and graphic acts as a default if no other option is available. Children will not use the default, and instead only use the child specific options:
 - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
 - hiddenByLayers : A list of ApparelLayerDefs that result in the attachment being hidden. If this is the only thing filled out, then vanilla render node stuff will take over if the apparel layer is not filled
 - relatedBodyPartGroups : List of BodyPartGroupDefs that the apparel must be in to count. If left empty, then only the layer matters
@@ -127,7 +127,7 @@ The options available in the li. Same as before, these point to the multi-graphi
 - desHulk
 - desFat
 - desGraphic
-- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Children will use the generic graphic if none of the relevant child nodes are used
   - ageRange : Default (0\~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0\~25, then a pawn that has turned 25 will no longer qualify
   - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
   - child
