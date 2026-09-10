@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Eventually, 2026
   - [Alter Item](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Item) : An ability comp that changes various properties of most things, like their hp, biocoding, quality, or stuffing
   - [Start on Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Start-on-Cooldown) : An ability comp that causes the ability to start without charges and on cooldown. Charges refers to normal ability charges, not the [Reloadable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) charges
+  - Fixed [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body) age links not defaulting to graphic for children
 
 - September 6, 2026
   - [Change Gender](https://github.com/KonradHeinser/EBSGFramework/wiki/Change-Gender) : An ability comp that changes the gender of the caster and/or target
