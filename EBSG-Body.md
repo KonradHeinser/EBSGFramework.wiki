@@ -40,7 +40,7 @@ Unlike most stuff in this wiki, there isn't much explanation needed for most of 
 - desHulk
 - desFat
 - desBody
-- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Children can use both graphic and child, prioritizing child if available. Each li has these options:
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Each li has these options:
   - ageRange : Default (0\~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0\~25, then a pawn that has turned 25 will no longer qualify
   - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
   - childHead
@@ -125,7 +125,7 @@ The options available in the li. Same as before, these point to the multi-graphi
 - desHulk
 - desFat
 - desGraphic
-- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Children will use the generic graphic if none of the relevant child nodes are used
+- ageGraphics : A special list of items for replacing non-desiccated bodies/heads based on age. Children will use graphic if none of the relevant child nodes are used
   - ageRange : Default (0\~9999) : The range of ages that this graphic applies for. The end year is exclusive, so if you set it to 0\~25, then a pawn that has turned 25 will no longer qualify
   - referenceGender : Default (False) : When set to true, male and female head/body will check for gender instead of body type. Children don't check this, as their male/female graphics are always based on gender
   - child
