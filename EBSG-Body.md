@@ -119,8 +119,6 @@ The options available in the li. Same as before, these point to the multi-graphi
 - relatedBodyPartGroups : List of BodyPartGroupDefs that the apparel must be in to count. If left empty, then only the layer matters
 - apparelExceptions : List of ThingDefs that don't hide the attachment
 - desChild
-- desFemaleChild
-- desMaleChild
 - desMale
 - desFemale
 - desThin
