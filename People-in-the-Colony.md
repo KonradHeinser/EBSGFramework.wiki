@@ -14,7 +14,7 @@ The moods themselves use a curve within the modExtension. The curve point repres
 ```
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
-                <peopleToMoodCurve>
+                <curve>
                     <points>
                         <li>(1, -8)</li>
                         <li>(2, -6)</li>
@@ -29,7 +29,7 @@ The moods themselves use a curve within the modExtension. The curve point repres
                         <li>(15, 8)</li>
                         <li>(16, 12)</li>
                     </points>
-                </peopleToMoodCurve>
+                </curve>
             </li>
         </modExtensions>
 ```
@@ -76,7 +76,7 @@ The pack member gene from Environmental Genes has the following thought related 
         </stages>
         <modExtensions>
             <li Class="EBSGFramework.EBSGThoughtExtension">
-                <peopleToMoodCurve>
+                <curve>
                     <points>
                         <li>(1, -8)</li>
                         <li>(2, -6)</li>
@@ -91,7 +91,7 @@ The pack member gene from Environmental Genes has the following thought related 
                         <li>(15, 8)</li>
                         <li>(16, 12)</li>
                     </points>
-                </peopleToMoodCurve>
+                </curve>
             </li>
         </modExtensions>
     </ThoughtDef>
