@@ -1,4 +1,4 @@
-This ability comp changes various properties of most things, like their hp, biocoding, quality, or stuffing:
+This ability comp changes various properties of most things, like their hp, biocoding, quality, or stuffing. This cannot change items while are presently equipped or otherwise not targetable by the ability:
 
 ```
         <comps>
@@ -8,8 +8,29 @@ This ability comp changes various properties of most things, like their hp, bioc
 ```
 
 These are the options available:
+- hpRestore : Default (0) : A static amount of hit points to give the item. If set to a negative number, this will reduce the hit points
+- maxHPPercentRestore : Default (0) : The amount of max hit points to restore (i.e. 0.1 on an item with 100 max hp will restore 10). If set to a negative number, this will reduce the hit points
+- requireHitPoints : Default (False) : Requires the targeted item uses hit points (i.e. this will render a stack of silver untargetable). You can add onlyTargetDamagedThings to the targetParams to restrict to only damaged items
 
+- uncode : Default (False) : If the item is biocoded, remove the biocoding
+- requireBiocode : Default (False) : Requires the targeted item be biocoded
 
+- untaint : Default (False) : If the item is tainted, remove the tainting
+- requireTaint : Default (False) : Requires the targeted item be tainted apparel
+
+- increaseQuality : Default (False) : Increments the quality of the item
+- maxQuality : Default (Legendary) : The highest quality an item can be increased to. The options are: Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
+- decreaseQuality : Default (False) : Decrements the quality of the item
+- minQuality : Default (Awful) : The lowest quality an item can be decreased to. The options are: Awful, Poor, Normal, Good, Excellent, Masterwork, and Legendary
+- requireQuality : Default (False) : Requires the item have the quality comp
+
+- stuffingChange : A list of lists which designate progression for stuffing changes. The outer li's are used for individual progression paths, with the inner ones listing the ThingDefs to upgrade to. I recommend looking at the Reforge example because how this functions is probably a lot clearer with that
+- requireStuffing : Default (False) : Requires the item uses stuff instead of only using static items
+
+- requireAny : Default (False) : Makes it so the ability can only be used on items which this comp will change in some way, like the item being tainted while untaint is True, or one of the quality altering options are active and the max/min hasn't been reached yet. If any of the individual require options are used, this will not be useful
+- requireFinished : Default (True) : While true, unfinished items can't be targeted by the ability. This should usually remain True to avoid some weird results that could happen when trying to change an unfinished/unbuilt item, and if you do set it to False make sure to test thoroughly
+
+Note : The individual require options (i.e. requireBiocode) can be used even if their related settings (i.e. uncode) are not used to make the comp a little more flexible (i.e. can create an ability that only repairs biocoded items)
 
 ---
 
@@ -50,6 +71,8 @@ These are examples from [Superhero Genes](https://steamcommunity.com/sharedfiles
     </AbilityDef>
 ```
 
+Note for refurbish, because it only messes with taint and biocoding, it sets canTargetBuildings to minimize the amount of work the ability needs to do to realize that the target is not valid. Also, it uses requireAny so that it can target non-tainted biocoded items or non-biocoded tainted items
+
 ```
     <AbilityDef ParentName="SHG_RePowerBase">
         <defName>SHG_Refurbish</defName>
@@ -78,7 +101,6 @@ These are examples from [Superhero Genes](https://steamcommunity.com/sharedfiles
         <verbProperties>
             <targetParams>
                 <onlyTargetDamagedThings>True</onlyTargetDamagedThings>
-                <canTargetBuildings>False</canTargetBuildings>
             </targetParams>
         </verbProperties>
         <comps>
