@@ -52,6 +52,8 @@ Caster checking nodes:
 - casterSkillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value
 - casterStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
 - casterNeedLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value
+- casterAgeRange : A range of ages that the caster must be between to cast the ability. If a single value is put, then any age at or above that value will be valid (i.e. `<casterAgeRange>20</casterAgeRange>` works for casters who are 20 years old or older)
+- invertCasterAgeRange : Default (False) : Causes the age range to act in reverse, so the caster must be outside of the range or below the singular value
 
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
@@ -90,6 +92,8 @@ Target checking nodes:
 - targetSkillLimiters : Special list of SkillDefs that uses the DefName  for the name, and the valid range for the value
 - targetStatLimiters : Special list of StatDefs that uses the DefName  for the name, and the valid range for the value
 - targetNeedLevels : Special list of NeedDefs that uses the DefName  for the name, and the valid range for the value
+- targetAgeRange : A range of ages that the target must be between to cast the ability on them. If a single value is put, then any age at or above that value will be valid (i.e. `<targetAgeRange>20</targetAgeRange>` works for targets who are 20 years old or older)
+- invertTargetAgeRange : Default (False) : Causes the age range to act in reverse, so the target must be outside of the range or below the singular value
 
 - targetMentalStates : A list of MentalStateDefs to check the target for
 - targetMentalStateCheck : Default (Required) : Determines how targetMentalStates behaves, with the options being Required (target must have one of the listed mental states) and Forbidden (target must not be in any of the listed mental states)
