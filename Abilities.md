@@ -3,6 +3,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator) : Set specific conditions for an ability to be usable, like the target/caster having specific genes/hediffs, the time of day, the current map condition, the light level, and any other random thing that pops up in my mind or gets requested
 - [Add Things To Inventory](https://github.com/KonradHeinser/EBSGFramework/wiki/Add-Things-to-Inventory) : Adds an item directly to a pawn's inventory, from resources to stuffable items
 - [Alter Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Genes) : Alter genes similar to [the gene randomizer](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Randomizer)
+- [Alter Item](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Item) : Changes various properties of most things, like their hp, biocoding, quality, or stuffing
 - [Alter Xenotype (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Xenotype-(Ability)) : Override or merge with the target's current xenotype
 - [Blood Drain](https://github.com/KonradHeinser/EBSGFramework/wiki/Blood-Drain) : Ability that acts like bloodfeed, but doesn't require you add a bloodfeeder mark to the target
 - [Blast Attacks](https://github.com/KonradHeinser/EBSGFramework/wiki/Blast-Attacks) : Create explosions at a location with the ability to customize every viable option available to explosions
@@ -36,6 +37,7 @@ These ability comps allow you to perform additional functions beyond what Vanill
 - [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) : Spawns a humanlike pawn. Unlike [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds), this handles genes in addition to the basic spawn information
 - [Spawn Pawn Kinds](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Pawn-Kinds) : Ability comp that spawns pawns
 - [Spew](https://github.com/KonradHeinser/EBSGFramework/wiki/Spew) : Causes a cone of damage similar to fire spew, with options for what type of damage, filth, and effecter to use
+- [Start on Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Start-on-Cooldown) : Causes the ability to start without charges and on cooldown. Charges refers to normal ability charges, not the [Reloadable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) charges
 - [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) : A variation of stop mental break without the psychic focus stuff being forced
 - [Toggle Hediff](https://github.com/KonradHeinser/EBSGFramework/wiki/Toggle-Hediff) : Make a hediff add or vanish from the target depending on if whether they have the hediff or not
 - [Trigger Game Condition](https://github.com/KonradHeinser/EBSGFramework/wiki/Trigger-Game-Condition) : Add map conditions like cold snaps and eclipses
