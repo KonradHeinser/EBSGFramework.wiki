@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026
+  - Fixed issue in [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) where items at full hit points couldn't lose hit points due to negative regeneration
+
 - September 12, 2026
   - [Alter Item](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Item) : An ability comp that changes various properties of most things, like their hp, biocoding, quality, or stuffing
   - [Start on Cooldown](https://github.com/KonradHeinser/EBSGFramework/wiki/Start-on-Cooldown) : An ability comp that causes the ability to start without charges and on cooldown. Charges refers to normal ability charges, not the [Reloadable Ability](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) charges
