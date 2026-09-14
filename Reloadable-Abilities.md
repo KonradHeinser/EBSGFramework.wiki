@@ -10,6 +10,7 @@ This comp allows you to make abilities that require the things be consumed in or
 Within the comp you have these options:
 - maxCharges : Default (1) : How many of these charges the pawn can have at any given time. This is also the amount they will have when they spawn
 - initialCharges : Default (-1) : How many charges the ability actually starts with. If left at -1, it starts with the same number as maxCharges. This can be set to a number higher than maxCharges if you want the ability to provide extra charges when initially obtained
+- chargesPerUse : Default (1) : How many charges are consumed each activation. This should only be set to a value above 1 if the amount of ammo that is supposed to be consumed in a single cast is greater than the stack limit for that item
 - ammoDef : The ThingDef that acts as "ammo" for the ability. If you leave this empty, then the ability will never be reloadable
 - ammoPerCharge : How much of the ammo to use for each charge
 - removeOnceEmpty : Default (False) : Removes the ability from the pawn when it runs out of charges. Probably only useful if you left ammoDef empty
