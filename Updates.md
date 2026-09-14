@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Soonish, 2026
   - Fixed issue in [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) where items at full hit points couldn't lose hit points due to negative regeneration
+  - Gave [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) chargesPerUse to give a way to have each activation require more ammunition than a single stack allows for 
 
 - September 12, 2026
   - [Alter Item](https://github.com/KonradHeinser/EBSGFramework/wiki/Alter-Item) : An ability comp that changes various properties of most things, like their hp, biocoding, quality, or stuffing
