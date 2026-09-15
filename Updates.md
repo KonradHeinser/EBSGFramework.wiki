@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Soonish, 2026
+  - [Severity by Season](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Season) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on the season and optionally the day of the quadrum as well
   - Fixed issue in [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) where items at full hit points couldn't lose hit points due to negative regeneration
   - Fixed white line issue caused on damaged walls due to EBSG_FlightPod using the Things/Mote/SparkFlash and Graphic_Single for its texture. I don't know why it was causing an issue, but it somehow was
   - Gave [Reloadable Abilities](https://github.com/KonradHeinser/EBSGFramework/wiki/Reloadable-Abilities) chargesPerUse to give a way to have each activation require more ammunition than a single stack allows for 
