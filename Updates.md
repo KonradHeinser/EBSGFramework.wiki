@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Eventually, 2026
+  - [Pawn Crate](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Crate) : A thing class that spawns a pawn when opened or destroyed with the same faction as the destroyer/opener
+
 - September 15, 2026
   - [Severity by Season](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Season) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on the season and optionally the day of the quadrum as well
   - Fixed issue in [Regenerating Things](https://github.com/KonradHeinser/EBSGFramework/wiki/Regenerating-Things) where items at full hit points couldn't lose hit points due to negative regeneration
