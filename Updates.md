@@ -5,6 +5,7 @@ This page will record the latest updates to the framework, and what said updates
 - Eventually, 2026
   - [Pawn Crate](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Crate) : A thing class that spawns a pawn when opened or destroyed with the same faction as the destroyer/opener
   - Added changeFactor to [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)), which allows for setting a StatDef to alter the success chance
+  - Changed the backup pawn kind for [Spawn Humanlike (Ability)](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike-(Ability)) and [Spawn Humanlike](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Humanlike) has changed to EBSG_BlankColonist, a variation of the colonist PawnKindDef that has 0 techHediffsChance and apparelMoney
 
 - September 15, 2026
   - [Severity by Season](https://github.com/KonradHeinser/EBSGFramework/wiki/Severity-by-Season) : A [Severity Setter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediffs#severity-setters) that sets the hediff's severity based on the season and optionally the day of the quadrum as well
