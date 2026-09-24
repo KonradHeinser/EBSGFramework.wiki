@@ -11,7 +11,8 @@ This thing class that spawns a pawn when opened or destroyed with the same facti
 If the extension isn't added, the defaults will still be used. These are the options available within the extension for the class:
 - xenotype : Default (Baseliner) : The XenotypeDef used for the created pawn
 - developmentalStage : Default (Adult) : The developmental state to assign to each pawn when made. Options are Newborn, Baby, Child, and Adult
-- pawnKind : Default (Colonist) : The PawnKindDef to use for the created pawn
+- pawnKind : Default (EBSG_BlankColonistist) : The PawnKindDef to use for the created pawn
+  - The default has no apparel, weapons, or implants
 
 ---
 
