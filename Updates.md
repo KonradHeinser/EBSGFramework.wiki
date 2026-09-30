@@ -2,6 +2,10 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- September 30, 2026
+  - Added successChance to [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) on both a global and individual level
+  - Tweaked the [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) code to have it double check some stuff before it tries to take items from another pawn's inventory
+
 - September 27, 2026
   - [Pawn Crate](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Crate) : A thing class that spawns a pawn when opened or destroyed with the same faction as the destroyer/opener
   - Added changeFactor to [Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)), which allows for setting a StatDef to alter the success chance
