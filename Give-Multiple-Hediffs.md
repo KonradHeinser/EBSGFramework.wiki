@@ -12,9 +12,12 @@ This acts like Vanilla's GiveHediff, but allows for a lot more options. Each ind
 ```
 
 These are the options available:
+- successChance : [A special item that dictates the chance of success.](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) If you don't add this to the comp, then it will always work. If this fails, then none of the hediff chances are checked, even if they have individual chances as well
 - hediffsToGive : A special list of items that handles hediff adding, with these as the options in each li:
   - hediffDef : Each desired hediff will require its own list item
   - chance : Default (1) : The chance of the hediffDef actually applying
+  - successChance : [A special item that dictates the chance of success.](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance) This takes the place of chance if added to the item (changing chance will no longer change the chance, and endOn checks the results of this), and if neither this nor chance are added to the item, the hediff is always added (assuming the psychic check passes)
+  - psychic : Default (False) : The hediff is only added to pawns which are not psychically deaf (in the stat sense, not the trait/gene sense)
   - onlyBrain : Default (false) : Instead of applying to the entire body, it applies the hediff to the brain
   - bodyParts : A list of body parts to apply the hediff to. Overrides onlyBrain
   - applyToSelf : Default (false) : Applies this hediff to the caster, regardless of the selected target
