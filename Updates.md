@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026
+  - Tweaked the code for [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) and [DRG](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) to make mods like [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781) less likely to confuse the delivery code
+
 - September 30, 2026
   - Added successChance to [Give Multiple Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Give-Multiple-Hediffs) on both a global and individual level
   - Tweaked the [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) code to have it double check some stuff before it tries to take items from another pawn's inventory
