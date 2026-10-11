@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Soonish, 2026
+  - Fixed the [Spawn Baby comp](https://github.com/KonradHeinser/EBSGFramework/wiki/Spawn-Baby) sending a miscarriage thought when a valid plant is cut, and changed the destroyed check to a stack count check
   - Tweaked the code for [IDG](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) and [DRG](https://github.com/KonradHeinser/EBSGFramework/wiki/Dynamic-Resource-Genes) to make mods like [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781) less likely to confuse the delivery code
 
 - September 30, 2026
