@@ -16,7 +16,7 @@ Options:
 - minorChance : Default (1) : The success chance to fix minor breaks
 - majorChance : Default (0.5) : The success chance to fix major breaks
 - extremeChance : Default (0.25) : The success chance to fix extreme breaks or catatonic. If the target is catatonic, then this is always the one used
-- changeFactor : An optional StatDef that multiplies all success chances. If the target's value for the stat is negative or 0, then the ability can never be used on them
+- chanceFactor : An optional StatDef that multiplies all success chances. If the target's value for the stat is negative or 0, then the ability can never be used on them
 
 ---
 
