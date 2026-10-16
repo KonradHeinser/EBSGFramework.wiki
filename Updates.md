@@ -2,6 +2,11 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Soonish, 2026 : Compatibility Continues Consequentially
+  - Updated to 1.7. This does not involve any destructive code changes like there was for 1.5 > 1.6 to avoid breaking the compatibility between 1.6 and 1.7
+
+---
+
 - October 11, 2026
   - Fixed [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) taking all implants from a stack instead of just one
     - Credit to [vladislemon](https://github.com/vladislemon) for finding and assisting with correcting the bug
