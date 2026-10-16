@@ -4,7 +4,7 @@ When going through other pages in this wiki, some of the code may be different t
 
 ---
 ---
-# Changes for 1.7
+# Changes for 1.8
 
 ---
 
@@ -12,11 +12,11 @@ When going through other pages in this wiki, some of the code may be different t
 
 ---
 
-[Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_OtherGenes` instead of `EBSGFramework.ConditionalStatAffector_OtherGenes`
+[Gene Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Gene-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_OtherGenes` instead of `EBSGFramework.ConditionalStatAffector_OtherGenes`. This available for 1.6 and 1.7 as well, the removal of the old one just got pushed off a version to avoid breaking stuff in 1.7 when 1.7 broke so few things
 
 ---
 
-[Hediff Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_Hediffs` instead of `EBSGFramework.ConditionalStatAffector_Hediffs`
+[Hediff Conditional Stat Affecter](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Conditional-Stat-Affecter) has its typo fixed so the class name is now `EBSGFramework.ConditionalStatAffecter_Hediffs` instead of `EBSGFramework.ConditionalStatAffector_Hediffs`. This available for 1.6 and 1.7 as well, the removal of the old one just got pushed off a version to avoid breaking stuff in 1.7 when 1.7 broke so few things
 
 
 ---
