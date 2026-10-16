@@ -12,7 +12,7 @@ When going through other pages in this wiki, some of the code may be different t
 
 ### Ability Stuff
 
-[Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) had it's typo fixed for chanceFactor (was previously changeFactor). This only applies for 1.7+
+[Stop Mental Break (No Psychic)](https://github.com/KonradHeinser/EBSGFramework/wiki/Stop-Mental-Break-(No-Psychic)) had it's typo fixed for chanceFactor (was previously changeFactor). This only applies for 1.7+, and is only enforced in 1.8
 
 ### Gene Stuff
 
