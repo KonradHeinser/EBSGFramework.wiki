@@ -209,6 +209,7 @@
 
 - [Careful Conditional](https://github.com/KonradHeinser/EBSGFramework/wiki/Careful-Conditional)
 - [EBSG Body](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Body)
+- [EBSG Fur](https://github.com/KonradHeinser/EBSGFramework/wiki/EBSG-Fur)
 - [Force Starting Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Force-Starting-Hediffs)
 
 ---
