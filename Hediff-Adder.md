@@ -3,10 +3,12 @@ This gene class adds hediffs to the pawn when the gene is added to the pawn, and
 ```
         <!--Basic gene class for genes that don't need to use another class-->
         <geneClass>EBSGFramework.HediffAdder</geneClass>
-
+```
+```
         <!--Use this in place of Gene_HemogenDrain if you need to add hediffs as well-->
         <geneClass>EBSGFramework.Gene_HemoHediffAdder</geneClass>
-
+```
+```
 <!--If you're using any other class within this framework, then you can access all the hediff adding stuff listed on this page.
 The only exception is the spawn age limiter because the HediffAdder inherits from that-->
 
