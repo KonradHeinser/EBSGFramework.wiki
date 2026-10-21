@@ -13,13 +13,13 @@ If you're using any other class within this framework, then you can access all t
 The only exception is the spawn age limiter because the HediffAdder inherits from that
 ```
         <modExtensions>
-	    <li Class="EBSGFramework.EBSGExtension">
+            <li Class="EBSGFramework.EBSGExtension">
                 <hediffsToApply>
                     <li>
                     </li>
                 </hediffsToApply>
-	    </li>
-	</modExtensions>
+            </li>
+        </modExtensions>
 ```
 
 hediffsToApply is a special list of items that has the following options available to it:
