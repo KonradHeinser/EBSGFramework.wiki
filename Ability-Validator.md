@@ -70,6 +70,8 @@ Target checking nodes:
   - For example, if you set the light level to 0.3\~0.7, then invert it, instead of looking for light levels between 30% and 70%, it looks for light levels below 30% or above 70%
 - bodySize : Default (0\~999) : The body size of the target must be in this range
 - invertBodySize : Default (False) : Makes it so bodySize looks to make sure the value is outside the range instead of inside
+- targetAsleepOrDowned : Default (False) : Checks if the game views the pawn as being awake or not
+
 - targetHasAnyOfHediffs : List of HediffDefs that the target requires at least one of for the ability to be usable
 - targetHasAllOfHediffs : List of HediffDefs that the target needs to have all of for the ability to be usable
 - targetHasNoneOfHediffs : List of HediffDefs that prevent casting if the target has any of them
