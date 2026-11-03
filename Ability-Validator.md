@@ -57,6 +57,7 @@ Caster checking nodes:
 
 - validCasterFactions : List of FactionDefs that the caster must be part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
 - forrbiddenCasterFactions : List of FactionDefs that the caster cannot be a part of. It is generally recommended to have disableGizmo and hideGizmo set to true when using this
+- requiredResearchProjects : List of ResearchProjectDefs that must be completed to cast the ability. In the case of non-player pawns, they will use their faction's tech level. If they have no faction, they will use the Animal tech level
 
 - casterLayers : List of PlanetLayerDefs to check for
 - casterLayerCheck : Default (Required) : Determines how the casterLayers check works. The options are Required (caster must be on/in one of the PlanetLayerDefs listed) and Forbidden (caster cannot be in/on one of the PlanetLayerDefs listed)
