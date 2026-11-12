@@ -2,8 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
-- Eventually, 2026
+- November 12, 2026
   - Added requiredResearchProjects to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator). Credit to [Pahanda](https://github.com/Pahanda) for most of the code
+  - Fixed [Multiple Lives](https://github.com/KonradHeinser/EBSGFramework/wiki/Multiple-Lives) throwing errors on pawns with no faction
 
 - October 30, 2026 : Compatibility Continues Consequentially
   - Updated to 1.7. This does not involve any destructive code changes like there was for 1.5 > 1.6 to avoid breaking the compatibility between 1.6 and 1.7. All updates from this point forward (including the two listed below), are for 1.7 only
