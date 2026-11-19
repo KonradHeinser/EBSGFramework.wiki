@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - Eventually, Probably 2026
   - Added hediffsToRemove to [Hediff Adders](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) to handle cases where a hediff that the gene adds new hediffs themselves, and those hediffs also need cleaned up post-remove
+  - hediffsOnFail added to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
 
 - November 12, 2026
   - Added requiredResearchProjects to the [Ability Validator](https://github.com/KonradHeinser/EBSGFramework/wiki/Ability-Validator). Credit to [Pahanda](https://github.com/Pahanda) for most of the code
