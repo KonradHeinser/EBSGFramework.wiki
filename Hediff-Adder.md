@@ -22,16 +22,16 @@ The only exception is the spawn age limiter because the HediffAdder inherits fro
         </modExtensions>
 ```
 
-hediffsToApply is a special list of items that has the following options available to it:
-- hediff : The HediffDef to add. This is required
-- bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
-- onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
-- severity : Default (0.5) : The severity to apply/add to the hediff
-- chance : Default (1) : The chances of the hediff actually being added
-- removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless you are really sure
-
-In addition to hediffsToApply, there is also an option to make the gene delete itself shortly after it finishes adding the hediff(s). This should go directly after the closing </hediffsToApply> or directly before the opening <hediffsToApply>
-- vanishingGene : Default (False) : When the hediff(s) are done being added, delete the gene. The hediffs will never be removed by the gene when this triggers
+These are the options available:
+- hediffsToApply is a special list of items that has the following options available to it:
+  - hediff : The HediffDef to add. This is required
+  - bodyParts : The list of BodyPartDefs to add the hediff to. If left blank, then it will add to the full body
+  - onlyIfNew : Default (False) : While True, the hediff won't be added to a pawn/pawn part if the pawn already has it
+  - severity : Default (0.5) : The severity to apply/add to the hediff
+  - chance : Default (1) : The chances of the hediff actually being added
+  - removeOnRemove : Default (True) : If set to false, then this specific hediff will be not be removed when the gene is removed by anything. It is recommended to leave this as True unless you are really sure
+- hediffsToRemove : A list of HediffDefs to remove. This list can't target specific body parts, and is mostly only intended for situations where other hediffs applied by the gene may generate new hediffs themselves, and those new hediffs should be removed as well
+- vanishingGene : Default (False) : When the hediff(s) are done being added, delete the gene. The hediffsToApply will never be removed by the gene when this triggers, though hediffsToRemove will still trigger
 
 ---
 
