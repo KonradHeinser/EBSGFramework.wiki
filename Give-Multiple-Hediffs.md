@@ -24,7 +24,7 @@ These are the options available:
   - applyToTarget : Default (true) : Applies this hediff to the target. Usually no reason to set this to false due to the below node
   - onlyApplyToSelf : Default (false) : Equivalent to setting applyToTarget to false, and applyToSelf to true, just does both in a single node
   - skipExisting : Default (False) : If true and the pawn already has the hediff on all of the parts, then this hediff is skipped. If the hediff is only on some parts, the comp will still add the hediff to those parts
-  - replaceExisting : Default (False) : If true and the pawn already has the hediff, that hediff is removed, and a new version of it is added
+  - replaceExisting : Default (False) : If true and the pawn already has the hediff, that hediff is removed and a new version of it is added
   - severity : Default (1) : The severity to give, or add to the existing one if replaceExisting and skipExisting are false. If a range of values is given instead of a singular value, then a random number in that range is used for the severity. If this number is less than or equal to 0, the li is skipped unless replaceExisting is true, in which case the hediffDef is removed
 - endOn : Default (End) : Determines at what point hediffs are done being added. The options are End (end of the list), Success (any hediffs are marked as added), Fail (chance failed or the hediffs were psychic but couldn't be added due to psychic sensitivity being 0), FailIgnorePsychic (chance failed)
 
