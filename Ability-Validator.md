@@ -110,6 +110,54 @@ Target checking nodes:
 - targetLayerCheck : Default (Required) : Determines how the targetLayers check works. The options are Required (target must be on/in one of the PlanetLayerDefs listed) and Forbidden (target cannot be in/on one of the PlanetLayerDefs listed)
 - sameLayerCheck : Default (None) : Determines if the caster should or should not be on the same layer as the target. The options are None (no check), Required (layers must be the same), and Forbidden (layers cannot be the same). This check can be used at the same time as the other layer checks
 
+
+- targetHasParts : A list of lists of BodyPartDefs that the target must have for the ability to be usable on them. All of the outer lis must be met for the ability to work, with the inner lis allowing any of the body parts to count. Only non-missing body parts are included, and parts can only be used once (i.e. if arms appears twice on the list, then the target must have at least two non-missing arms). Because this goes by defs, mods which give their pawns new types of BodyPartDefs may require adding addition things to your lists if you want those pawns to be affected. Here are some quick examples:
+
+Target has a brain of any kind:
+
+```
+                <targetHasParts>
+                    <li>
+                        <li>Brain</li>
+                        <li>ArtificialBrain</li>
+                    </li>
+                </targetHasParts>
+```
+
+Target has an organic brain. This generally includes things like animals and insectoids while excluding mechanoids. Modded creatures which use the Brain BodyPartDef will fall under this regardless of what type of pawn they are though
+
+```
+                <targetHasParts>
+                    <li>
+                        <li>Brain</li>
+                    </li>
+                </targetHasParts>
+```
+
+Includes targets that have two arms, be they normal organic arms or MechanicalArms
+
+```
+                <targetHasParts>
+                    <li>
+                        <li>Arm</li>
+                        <li>MechanicalArm</li>
+                    </li>
+                    <li>
+                        <li>Arm</li>
+                        <li>MechanicalArm</li>
+                    </li>
+                </targetHasParts>
+```
+
+This includes all pawns with at least one MechanicalArm, which usually only includes very specific mechanoids (i.e. scythers but not militors)
+```
+                <targetHasParts>
+                    <li>
+                        <li>MechanicalArm</li>
+                    </li>
+                </targetHasParts>
+```
+
 ---
 
 These are examples from SHG - Just the Radiomancer. The first one is impossible to cast on pawns that have the radiomancer gene (a prerequisite for the cellular destabilization gene), and the second one is impossible to cast on pawns that already have the related hediff
