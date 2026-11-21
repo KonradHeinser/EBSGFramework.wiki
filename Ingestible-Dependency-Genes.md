@@ -72,7 +72,7 @@ The label is required if you don't have a chemical because there's no reliable w
 	</modExtensions>
 ```
 
-To specify what to consume, you get two lists, validThings and validCategories. You also have a checkIngredients (default False) node that will have the code check the ingredients of an item to satisfy the need:
+To specify what to consume, you get two lists, validThings and validCategories. You also have a checkIngredients (default False) node that will have the code check the ingredients of an item to satisfy the need. Due to how Rimworld generates foods, checkIngredients won't always get all foods with ingredients as foods generated through non-player sources (i.e. traders, settlements, etc.) don't actually fill in the information for CompIngredients. checkIngredients helps somewhat with mod compatibility, but validThings and validCategories will still be needed to cover those types of situations:
 
 ```
 <!--checkIngredients will increase performance usage with more map items, especially with categories-->
