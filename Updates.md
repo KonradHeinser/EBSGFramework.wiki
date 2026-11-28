@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- November 28, 2026
+  - Fixed Building_PawnCrate not being suspended
+
 - November 27, 2026
   - Added hediffsToRemove to [Hediff Adders](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) to handle cases where a hediff that the gene adds new hediffs themselves, and those hediffs also need cleaned up post-remove
   - hediffsOnFail added to [successChance](https://github.com/KonradHeinser/EBSGFramework/wiki/Success-Chance)
