@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- November 29, 2026
+  - Fixed [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) hediffs not being properly added when the gene has a minimum age and the pawn grows up to reach that age
+
 - November 28, 2026
   - Fixed [Pawn Crates](https://github.com/KonradHeinser/EBSGFramework/wiki/Pawn-Crate) not suspending the pawn when spawned
 
