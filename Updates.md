@@ -4,6 +4,7 @@ This page will record the latest updates to the framework, and what said updates
 
 - November 30, 2026
   - Fixed [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) hediffs not being satisfied by pawns which are in weirder situations that shouldn't require satisfying the need (i.e. Outposts from VE Outposts)
+  - Added displayAvailability to [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
 
 - November 29, 2026
   - Fixed [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) hediffs not being properly added when the gene has a minimum age and the pawn grows up to reach that age
