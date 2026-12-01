@@ -18,6 +18,7 @@ This hediff comp (and optional classes) allow you to make hediffs that can be in
 
 When any of the ThingDefs that install parts looks for a slot, it checks the hediffs the pawn has for this modular hediff comp to install into. These are the options available within the comp:
 - dropModulesOnRemoval : Default (True) : When the hediff is removed, anything currently slotted in will try to drop. If any individual module has ejectable set to False, they will be destroyed instead
+- displayAvailability : Default (False) : Shows how much of the capacity in each slot is used
 - slots : A special list of items that specifies what the hediff makes available for the pawn
    - slotID : This is akin to a defName for a slot. The ThingDefs we will discuss later have a list of slotIDs that they look for, and if any of them match with this one, then the ThingDef will view this as a valid hediff
      - While these would normally need to be unique, there may be some instances where you want other mods to interact with this without making compatibility patches constantly. If the modular hediff replaces a part, make your slotID have the name of the part it's replacing followed by the word Socket. For example, if it's installed in the shoulder to replace the arm, use armSocket. For hands use handSocket, legs use legSocket, etc. 
