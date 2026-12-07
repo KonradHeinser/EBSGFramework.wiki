@@ -2,6 +2,9 @@ This page will record the latest updates to the framework, and what said updates
 
 ---
 
+- Eventually, 2026ish
+  - severity in [Hediff Adder Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) can now choose to use a range instead of being limited to only a singular value. This will have no impact on existing genes
+
 - November 30, 2026
   - Fixed [Ingestible Dependency Gene](https://github.com/KonradHeinser/EBSGFramework/wiki/Ingestible-Dependency-Genes) hediffs not being satisfied by pawns which are in weirder situations that shouldn't require satisfying the need (i.e. Outposts from VE Outposts)
   - Added displayAvailability to [Modular Hediffs](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs)
