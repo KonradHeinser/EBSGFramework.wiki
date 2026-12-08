@@ -3,6 +3,7 @@ This page will record the latest updates to the framework, and what said updates
 ---
 
 - Eventually, 2026ish
+  - added noSlotMessage and excludedMessage to [CompProperties_UseEffectHediffModule](https://github.com/KonradHeinser/EBSGFramework/wiki/Modular-Hediffs) for those who want to give a more specific message than No valid slots available
   - severity in [Hediff Adder Genes](https://github.com/KonradHeinser/EBSGFramework/wiki/Hediff-Adder) can now choose to use a range instead of being limited to only a singular value. This will have no impact on existing genes
 
 - November 30, 2026
